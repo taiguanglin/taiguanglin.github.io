@@ -120,6 +120,8 @@ python3 -m http.server -d /Users/paul/tai/taiguanglin.github.io 8000
   時間欄唯讀、▶ 變「☐ 無音訊（無音可播）」、點文字不可播；不需也不應寫 `meta.lastPlayed`，
   但此旗標仍直接視為已確認。調整前後段時可穿越本段，且不得把時間填回。`zero` 是既有
   JSON／注入器的相容旗標；注入器 `tool/word2ebook/core/audio_map_injector.py` 遇 `zero` 直接跳過。
+  ⚠️ **與 audio_map3 的「零長度」不同**：答疑這裡是「無音訊」，必須清空時間；audio_map3 的講經
+  才是「零長度」，保留 `start == end` 的零寬錨點，兩種行為不得互相套用。
 - 重新產生 JSON：`tool/word_audio_map2/build_maps.py --all --apply`（會覆蓋月份 JSON；章節子題拆分
   已凍結，重跑**不會**再拆被併的子題）。
 

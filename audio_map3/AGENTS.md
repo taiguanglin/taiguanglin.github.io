@@ -95,12 +95,15 @@ cd <repo root> && python3 -m http.server 8931   # 或 audio/serve.py（需 Range
   - `pendingSave` 標記（`storage.js`，經 `safeSetItem()` 不會拋 quota 例外）記錄「上傳開始但沒完成」，
     成功才清除，下次看到草稿時對話框會明說上次上傳未完成。存檔失敗不會丟任何東西。
 
-### 「零長度」標記（`"zero": true`，2026-09 新增，與 audio_map2 同步）
+### 「零長度」標記（`"zero": true`，2026-09 新增；與 audio_map2 的「無音訊」不同）
 
 勾選＝此段音檔長度為零（師父沒念，多半是不念的經文段）。行為：起訖強制相等（原起始為錨點）、
 時間欄唯讀、卡片淡化禁播；調整前後段時邊界自動吸附（可連續穿越多個零段）。管線保護：
 `build_maps.py` 的 `merge_existing` 保留 `zero` 並把起訖壓回相等；`realign_dtw.py` 把 zero 段與
 confirmed 鐵錨同等 pin 住。人工校正「誤留極短長度的沒念段」就用這個勾選修復。
+
+⚠️ **不可套用 audio_map2 的「無音訊」邏輯**：講經只提供「零長度」，必須保留零寬 `[t,t]`；
+不得把 `start/end` 清成 null。audio_map2 的答疑才使用「無音訊」並清空時間，兩者性質不同。
 
 ## 0a. 產線現實（2026-09 定稿，最優先讀）
 
