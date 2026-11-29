@@ -729,9 +729,8 @@ function flushEditorTimesIntoMap() {
         const changed = prevStart !== nextStart || prevEnd !== nextEnd;
         const zeroLocked = isZeroItem(entry.item);
         if (zeroLocked) {
-            // 零長度段：起訖強制相等（以輸入的結束值為準）。
-            applyRangeToItem(entry.item, { ...range, start: range.end }, { markManual: changed || entry.item.status === 'manual' });
-            collapseToZero(entry.item);
+            // 無音訊段：即使舊資料留有起訖，儲存時也一律清空。
+            clearNoAudioTimes(entry.item);
         } else {
             applyRangeToItem(entry.item, range, { markManual: changed || entry.item.status === 'manual' });
         }
@@ -764,27 +763,27 @@ function currentSession() {
     return state.map?.sessions?.find((s) => s.session_id === state.sessionId) || null;
 }
 
-// ---- 「音檔長度為零」段落（師父沒念）--------------------------------------
-// 勾選卡片右上角「零長度」＝這一段完全沒有對應音檔（長度為零）。行為：
-//   * 起訖永遠相等（零寬），手動輸入會被壓回同一點；
-//   * 調整前／後段落時，本段邊界自動吸附（不會被拉開，可穿越連續多個零段）；
-//   * 不可點播（無音可播）。
+// ---- 「無音訊」段落（師父沒念）--------------------------------------
+// 勾選卡片右上角「無音訊」＝這一段沒有可播放的對應音檔。行為：
+//   * start/end 與時間標籤全部清空，時間輸入唯讀；
+//   * 調整前／後段落時仍可穿越本段，但不會把時間填回來；
+//   * 不可點播，且不需 lastPlayed 即視為已確認。
+// zero 旗標保留作為既有 JSON／注入器的相容格式。
 function isZeroItem(item) {
     return item?.zero === true;
 }
 
-/** 把段落壓成零寬 [t, t]；尚無任何時間時落在 0（錨點恆以起始為優先）。 */
-function collapseToZero(item) {
+/** 清空無音訊段的時間；空標籤可避免 normalizeItemTimes 把舊值讀回。 */
+function clearNoAudioTimes(item) {
     if (!item) return;
-    const t = Number.isFinite(item.start) ? item.start
-        : Number.isFinite(item.end) ? item.end : 0;
-    item.start = t;
-    item.end = t;
-    item.start_label = secondsToTimecode(t);
-    item.end_label = secondsToTimecode(t);
+    item.start = null;
+    item.end = null;
+    item.start_label = '';
+    item.end_label = '';
+    item.srt_preview = '';
 }
 
-/** 從 idx 出發往 dir 方向找第一個「非零長度」段落的 index；找不到回 null。 */
+/** 從 idx 出發往 dir 方向找第一個有音訊段落的 index；找不到回 null。 */
 function resolveZeroChain(items, idx, dir) {
     for (let i = idx + dir; i >= 0 && i < items.length; i += dir) {
         if (!isZeroItem(items[i].item)) return i;
@@ -793,10 +792,9 @@ function resolveZeroChain(items, idx, dir) {
 }
 
 /**
- * 把 segmentIndex 一側的時間同步給相鄰段落（可穿越中間的零長度段）：
- * 改 start → 上一個非零段的 end；改 end → 下一個非零段的 start；
- * 夾在中間的零長度段兩邊一起吸到同一點。沒有零長度段時，行為與
- * 「同步緊鄰段落」完全相同。
+ * 把 segmentIndex 一側的時間同步給相鄰段落（可穿越中間的無音訊段）：
+ * 改 start → 上一個有音訊段的 end；改 end → 下一個有音訊段的 start；
+ * 中間的無音訊段保持空時間。沒有無音訊段時，行為與「同步緊鄰段落」相同。
  */
 function propagateEdgeThroughZero(segmentIndex, edge, seconds) {
     const items = sessionItems();
@@ -1116,7 +1114,7 @@ function countSessionMeta(session) {
     for (const item of mustItems) {
         const hasPlayed = Boolean(item?.meta?.lastPlayed) || isZeroItem(item);
         const hasEdited = Boolean(item?.meta?.lastEdited);
-        // 「完成」= 必須項已聽過（含收場；不含開場）；零長度段無音可聽，直接算已確認。
+        // 「完成」= 必須項已聽過（含收場；不含開場）；無音訊段無音可聽，直接算已確認。
         if (hasPlayed) completed += 1;
         if (hasPlayed && hasEdited) both += 1;
         else if (hasPlayed) played += 1;
@@ -1187,8 +1185,8 @@ function scrollEditorToProgress() {
 }
 
 // ---- 段落跳瀏（下一個未確認／已確認）--------------------------------------
-// 「確認」＝ 聽過（meta.lastPlayed 有值）或勾了「零長度」（zero: true，無音可聽），
-//   與側邊欄「完成」統計同源；零長度段不會被當成未確認跳到。
+// 「確認」＝ 聽過（meta.lastPlayed 有值）或勾了「無音訊」（zero: true，無音可聽），
+//   與側邊欄「完成」統計同源；無音訊段不會被當成未確認跳到。
 // 跳瀏＝只定位（不播放、不寫 lastPlayed，避免誤標已確認）；右鍵／長按才播放並記錄。
 function isItemConfirmed(item) {
     return Boolean(item?.meta?.lastPlayed) || isZeroItem(item);
@@ -1301,7 +1299,7 @@ function updateMetaStrip(items) {
     let edited = 0;
     let none = 0;
     for (const { item } of must) {
-        // 零長度段（zero: true）沒有最後播放／最後編輯，也一律視為已確認。
+        // 無音訊段（zero: true）沒有最後播放／最後編輯，也一律視為已確認。
         const hasPlayed = Boolean(item?.meta?.lastPlayed) || isZeroItem(item);
         const hasEdited = Boolean(item?.meta?.lastEdited);
         if (hasPlayed) completed += 1;
@@ -1397,8 +1395,8 @@ function renderSegmentCard(entry, segmentIndex) {
         commitHistory();
         applyRangeToItem(item, range);
         if (isZeroItem(item)) {
-            // 零長度段：起訖強制相等（以手動輸入的結束值為準）。
-            collapseToZero(item);
+            // 無音訊段：不接受時間輸入，始終保持清空。
+            clearNoAudioTimes(item);
             timeInput.value = formatTimeMarker(item, kind);
             timeInput.dataset.startTc = item.start_label;
             timeInput.dataset.endTc = item.end_label;
@@ -1411,7 +1409,7 @@ function renderSegmentCard(entry, segmentIndex) {
         timeInput.dataset.startTc = item.start_label;
         timeInput.dataset.endTc = item.end_label;
         if (startChanged) {
-            // 連動相鄰段（可穿越中間的零長度段）。
+            // 連動相鄰段（可穿越中間的無音訊段）。
             propagateEdgeThroughZero(segmentIndex, 'start', range.start);
         }
         if (endChanged) {
@@ -1432,13 +1430,11 @@ function renderSegmentCard(entry, segmentIndex) {
     timeLine.append(timeInput, playButton);
     body.append(timeLine);
 
-    // 「零長度」checkbox：卡片右上角。勾選＝這一段完全沒有對應音檔（師父沒念），
-    // 起訖壓成相等，前後段落調整時自動吸附此段邊界，且不可點播。
+    // 「無音訊」checkbox：勾選後清空時間、不可點播，並視為已確認。
     if (kind === 'segment') {
         const zeroLabel = document.createElement('label');
         zeroLabel.className = 'checkbox-row compact segment-zero-toggle';
-        zeroLabel.title = '勾選表示此段音檔長度為零（師父未念）：起訖永遠相等、'
-            + '調整前後段落時自動吸附此段、不可點播。';
+        zeroLabel.title = '勾選表示此段無音訊：清空起訖時間、不可點播，並視為已確認。';
         const zeroBox = document.createElement('input');
         zeroBox.type = 'checkbox';
         zeroBox.checked = isZeroItem(item);
@@ -1448,7 +1444,7 @@ function renderSegmentCard(entry, segmentIndex) {
             item.zero = zeroBox.checked;
             zeroLabel.classList.toggle('on', zeroBox.checked);
             if (zeroBox.checked) {
-                collapseToZero(item);
+                clearNoAudioTimes(item);
                 timeInput.value = formatTimeMarker(item, kind);
                 timeInput.dataset.startTc = item.start_label;
                 timeInput.dataset.endTc = item.end_label;
@@ -1457,23 +1453,18 @@ function renderSegmentCard(entry, segmentIndex) {
             node.classList.toggle('zero-seg', zeroBox.checked);
             applySegmentEditability(node);
             onSegmentEdit(segmentIndex);
-            // 勾選零長度＝確認此段（無音可聽，等同「已聽過」）；取消則須重新確認。
+            // 無音訊由 zero 旗標判定完成，不偽造實際播放時間；取消則須重新確認。
             const meta = ensureMeta(item);
-            if (zeroBox.checked) {
-                // zero 段視為已確認，但不需要 lastPlayed 時間戳：確認判定已含 zero。
-                meta.lastPlayed = meta.lastPlayed || nowStamp();
-            } else {
-                meta.lastPlayed = '';
-            }
+            meta.lastPlayed = '';
             refreshSegmentMetaChips(segmentIndex);
             updateMetaStrip(sessionItems());
             renderSessionList();
             commitHistory();
-            setStatus(zeroBox.checked ? '已標記本段「零長度」（師父未念）：起訖相等、不可點播，並確認此段'
-                : '已取消「零長度」標記（此段須重新確認）', 'ok');
+            setStatus(zeroBox.checked ? '已標記本段「無音訊」：時間已清空、不可點播，並確認此段'
+                : '已取消「無音訊」標記（此段須重新確認）', 'ok');
         });
         const zeroText = document.createElement('span');
-        zeroText.textContent = '零長度';
+        zeroText.textContent = '無音訊';
         zeroLabel.append(zeroBox, zeroText);
         const actions = node.querySelector('.segment-actions');
         if (actions) actions.insertBefore(zeroLabel, actions.firstChild);
@@ -1511,7 +1502,7 @@ function renderSegmentCard(entry, segmentIndex) {
     applyAm2CardExtras(node, item, kind);
 
     // Click question / answer to play (same as ▶); keep text selection for copy.
-    const playHint = isZeroItem(item) ? '此段為零長度（師父未念），無音可播' : '點擊播放這一段';
+    const playHint = isZeroItem(item) ? '此段為無音訊（師父未念），無音可播' : '點擊播放這一段';
     bindPlayOnTextClick(titleField, playButton, playHint);
     bindPlayOnTextClick(answerEl, playButton, playHint);
     // Ensure Q/A surfaces never keep form focus that would swallow P / ← / →.
@@ -1760,7 +1751,7 @@ function formatTimeMarker(item, kind) {
 
 function updatePlayButton(button, markerText, segmentIndex, title, zeroLocked = false) {
     if (zeroLocked) {
-        button.textContent = '☐ 零長度（師父未念，無音可播）';
+        button.textContent = '☐ 無音訊（師父未念，無音可播）';
         button.disabled = true;
         button.onclick = null;
         return;
@@ -1768,7 +1759,7 @@ function updatePlayButton(button, markerText, segmentIndex, title, zeroLocked = 
     const range = parseTimeMarkerValue(markerText);
     if (!range) {
         // 「未對齊」＝音檔裡沒有這一段（音檔未讀／純文字答覆），不是 0 秒，
-        // 也不是「零長度（師父未念）」——三者不可混為一談。
+        // 也不是「無音訊（師父未念）」——三者不可混為一談。
         button.textContent = String(markerText || '').includes(UNALIGNED_MARK)
             ? '☐ 未對齊（音檔無此段，須人工填時間）'
             : '▶ 時間格式無效';
@@ -1801,12 +1792,12 @@ function updatePlayButton(button, markerText, segmentIndex, title, zeroLocked = 
 function playSegmentByIndex(segmentIndex) {
     const items = sessionItems();
     if (segmentIndex == null || !items[segmentIndex]) return false;
-    // 零長度段（師父未念）不可播：改播下一個非零段。
+    // 無音訊段（師父未念）不可播：改播下一個有音訊段。
     const target = isZeroItem(items[segmentIndex].item)
         ? resolveZeroChain(items, segmentIndex, +1)
         : segmentIndex;
     if (target == null) {
-        setStatus('此段標記為零長度（師父未念），且後面已無可播放的段落', 'ok');
+        setStatus('此段標記為無音訊（師父未念），且後面已無可播放的段落', 'ok');
         return true;
     }
     const card = els.editorRoot.querySelector(`.segment-card[data-segment-index="${target}"]`);
@@ -1862,7 +1853,7 @@ function nudgeSegmentStart(delta, opts = {}) {
     if (!Number.isFinite(delta) || delta === 0) return;
 
     const prev = items[idx - 1]?.item;
-    // 起始下限：跳過上一側的零長度段，取「上一個非零段」的起始（零長度段被前一段壓成零寬，不能當下限）。
+    // 起始下限：跳過上一側的無音訊段，取「上一個有音訊段」的起始（無音訊段被前一段壓成零寬，不能當下限）。
     let limitItem = prev;
     for (let k = idx - 1; k >= 0 && limitItem && isZeroItem(limitItem); k -= 1) {
         limitItem = items[k - 1]?.item;
@@ -1887,7 +1878,7 @@ function nudgeSegmentStart(delta, opts = {}) {
 
     const signed = next >= item.start ? `+${(next - item.start).toFixed(3)}` : (next - item.start).toFixed(3);
     setSegmentEdge(idx, 'start', next);
-    // 上一側是零長度段時，穿越它把「上一個非零段」的結束一併同步（連續多段零長度也一次穿過）。
+    // 上一側是無音訊段時，穿越它把「上一個有音訊段」的結束一併同步（連續多段無音訊也一次穿過）。
     propagateEdgeThroughZero(idx, 'start', next);
     const label = itemKindLabel(entry.kind, entry.number);
     const previewNote = opts.previewShort ? ' · 將試播 3 秒' : '';
@@ -1931,7 +1922,7 @@ async function replaySegment(segmentIndex, { maxDuration } = {}) {
     const entry = sessionItems()[segmentIndex];
     const session = currentSession();
     if (!entry || (!session?.audio_file && !session?.media_parts?.length)) return;
-    // 零長度段（師父未念）：無音可播，直接略過。
+    // 無音訊段（師父未念）：無音可播，直接略過。
     if (isZeroItem(entry.item)) return;
     const start = entry.item.start;
     const end = entry.item.end;
@@ -1983,20 +1974,23 @@ function setSegmentEdge(segmentIndex, edge, seconds, { markEdited = true } = {})
     const entry = items[segmentIndex];
     if (!entry || seconds == null || !Number.isFinite(seconds)) return false;
     const item = entry.item;
+    // 邊界連動可穿越無音訊段，但不得把時間重新填入。
+    if (isZeroItem(item)) {
+        clearNoAudioTimes(item);
+        return true;
+    }
     const value = roundSeconds(seconds);
-    // 零長度段（師父沒念）：起訖永遠相等，不可被拉開。
-    const zero = isZeroItem(item);
     if (edge === 'start') {
         item.start = value;
         item.start_label = secondsToTimecode(value);
-        if (zero || item.end == null || item.end < value) {
+        if (item.end == null || item.end < value) {
             item.end = value;
             item.end_label = secondsToTimecode(value);
         }
     } else {
         item.end = value;
         item.end_label = secondsToTimecode(value);
-        if (zero || item.start == null || item.start > value) {
+        if (item.start == null || item.start > value) {
             item.start = value;
             item.start_label = secondsToTimecode(value);
         }
@@ -2020,13 +2014,13 @@ function setSegmentEdge(segmentIndex, edge, seconds, { markEdited = true } = {})
 function applyPlayerTime(segmentIndex, edge, seconds) {
     commitHistory();
     if (!setSegmentEdge(segmentIndex, edge, seconds)) return;
-    // 連動相鄰段（可穿越中間的零長度段）；遇零長度段即穿越，設到下一個非零段。
+    // 連動相鄰段（可穿越中間的無音訊段）；遇無音訊段即穿越，設到下一個有音訊段。
     propagateEdgeThroughZero(segmentIndex, edge, seconds);
     const entry = sessionItems()[segmentIndex];
     const label = edge === 'start' ? '起始' : '結束';
     const items = sessionItems();
     const hit = resolveZeroChain(items, segmentIndex, edge === 'start' ? -1 : +1);
-    const note = hit != null ? `（連動至第 ${items[hit].number} 段，穿越零長度段）` : '';
+    const note = hit != null ? `（連動至第 ${items[hit].number} 段，穿越無音訊段）` : '';
     setStatus(`已將第 ${entry?.number || segmentIndex + 1} 段${label}時間設為 ${secondsToTimecode(seconds)}${note}`, 'ok');
     commitHistory();
     renderSessionList();
@@ -2064,7 +2058,7 @@ function applySegmentEditability(card) {
     const editable = !isMobileDock() || card.classList.contains('editing');
     for (const field of card.querySelectorAll('.segment-title, .marker-input')) {
         if (field.dataset.locked === '1' || (field.classList.contains('marker-input') && card.classList.contains('zero-seg'))) {
-            // 零長度段：時間輸入框鎖定唯讀（起訖恆等，無意義可編）。
+            // 無音訊段：時間已清空，輸入框鎖定唯讀。
             field.readOnly = true;
         } else {
             field.readOnly = !editable;
@@ -2130,11 +2124,11 @@ function updateSegmentMetaChips(card, item) {
     if (clearPlayed) clearPlayed.classList.toggle('hidden', !hasPlayed);
     if (clearEdited) clearEdited.classList.toggle('hidden', !hasEdited);
     let status = 'none';
-    if (hasPlayed && hasEdited) status = 'both';
+    // 無音訊段一律算已確認，不需要 lastPlayed；lastEdited 只是標記動作紀錄。
+    if (isZeroItem(item)) status = 'both';
+    else if (hasPlayed && hasEdited) status = 'both';
     else if (hasPlayed) status = 'played';
     else if (hasEdited) status = 'edited';
-    // 零長度段（師父未念）即使最後播放／最後編輯都沒有值，也算已確認（both）。
-    else if (isZeroItem(item)) status = 'both';
     card.dataset.status = status;
 }
 
@@ -2370,11 +2364,11 @@ function mergeSegmentsWithNext(firstIndex) {
     merged.start = starts.length ? Math.min(...starts) : null;
     merged.end = ends.length ? Math.max(...ends) : null;
     merged.zero = first.zero === true && second.zero === true;
-    if (merged.zero) collapseToZero(merged);
+    if (merged.zero) clearNoAudioTimes(merged);
     normalizeItemTimes(merged);
     if (merged.start == null || merged.end == null) {
-        merged.start_label = null;
-        merged.end_label = null;
+        merged.start_label = '';
+        merged.end_label = '';
     }
     // 章節對應取聯集（前段先、後段補、去重）：兩段的電子書子題都指向合併段。
     merged.chapter_question_ids = [...new Set([
@@ -2435,7 +2429,7 @@ function splitSegmentAtCaret(segmentIndex) {
     if (!session) return;
     const item = entry.item;
     if (isZeroItem(item)) {
-        setStatus('零長度段（師父未念）沒有可分拆的音檔範圍', 'error');
+        setStatus('無音訊段（師父未念）沒有可分拆的音檔範圍', 'error');
         return;
     }
     const answer = String(item.answer_text || '');

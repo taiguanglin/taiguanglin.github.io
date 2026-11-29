@@ -30,8 +30,8 @@ description: >-
    不要四捨五入。cue 粒度不足時用 **FunASR 字級 timestamp**，不要按比例硬猜。
 5. **誠實信心度**：≥0.95 cue 直讀無歧義；0.85–0.9 內容實讀確認但 ASR 變形／cue 含過渡語；<0.5 只有
    「按比例夾入、未實讀」才保留；空答案／音檔未讀 → `start/end=null`、`confidence=0.0`＋notes。
-6. **零長度**（`"zero": true`）：師父沒念 → 起訖嚴格相等、不可點播、勾選即視為已確認；「誤留極短
-   長度的沒念段」用此標記修復，不要手改成完全相等。
+6. **無音訊**（`"zero": true`）：師父沒念 → `start/end=null`、`start_label/end_label=''`、不可點播，
+   勾選即視為已確認；不需也不應寫入 `meta.lastPlayed`。`zero` 僅為既有 JSON／注入器的相容旗標。
 7. **不要跑 `build_maps.py --all --apply`**（覆蓋人工成果）；也不要對已對齊月份重跑
    `resplit_by_html.py --apply`。修完直接覆寫 `<month>.json`（`ensure_ascii=False, indent=2`＋尾隨 `\n`）。
 

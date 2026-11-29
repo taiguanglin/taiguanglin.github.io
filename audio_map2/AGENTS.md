@@ -34,7 +34,7 @@
 
 **完成／review 判定以「最後播放」為準**：UI 實際播放某段時寫入 `meta.lastPlayed`。只有
 「有 `meta.lastPlayed`」且 `start != null` 的段，重建電子書後前 12 章才會出現播放鈕。
-唯一例外：`zero: true`（零長度）段即使無 `lastPlayed`／`lastEdited` 也一律視為已確認。
+唯一例外：`zero: true`（無音訊）段即使無 `lastPlayed`／`lastEdited` 也一律視為已確認。
 align 器產出的 `status`（`manual/reviewed/auto/missing`）**不再是注入閘門**。
 
 ## 使用
@@ -95,7 +95,7 @@ python3 -m http.server -d /Users/paul/tai/taiguanglin.github.io 8000
 | 徽章 高/中/⚠低信心 | ≥0.8 / 0.5–0.8 / <0.5 |
 | notes: 待人工確認 | 找不到逐字對應、時間為比例夾入（用「待人工」過濾鍵集中審） |
 | 雙檔合併時間軸 | 該日音檔分（上）（下）或文字檔未分段，UI 自動換檔播放 |
-| 紅左框淡化卡 | 「零長度」段（師父未念）：起訖恆等、不可點播、自動算確認 |
+| 紅左框淡化卡 | 「無音訊」段（師父未念）：時間清空、不可點播、自動算確認 |
 
 ## 段落結構操作：合併／分拆／刪除
 
@@ -108,7 +108,7 @@ python3 -m http.server -d /Users/paul/tai/taiguanglin.github.io 8000
   `meta.lastPlayed`**。
 - **✂ 分拆**：文字分界＝游標處（無游標退第一個空行）；時間分界優先＝播放位置，否則＝本段結束時間。
   前半 `[start,分界]`、新段 `[分界,原結束]`；章節對應留前半、新段不帶、`q_text` 留空、`notes` 記
-  `ui-split from #N`，須聽過才寫 `lastPlayed`。**零長度段不可分拆。**
+  `ui-split from #N`，須聽過才寫 `lastPlayed`。**無音訊段不可分拆。**
 - **🗑 刪除**：整段移除（帶章節對應會警告）；後面重新編號；**前後段時間邊界不連動**。
 
 ## 特別注意
@@ -116,9 +116,10 @@ python3 -m http.server -d /Users/paul/tai/taiguanglin.github.io 8000
 - **2024-02…08**：主題式講解（未逐題念問題）且 ASR 差，「待人工」比例高，每段都要人工聽檔。
   **2024-11 之後**：逐題念名＋`师父说` 開收場，品質高、抽查即可。
 - `2025-03-12`、`2024-12-09`：合併時間軸特例（見 tool README）。
-- **零長度 `"zero": true`**：師父沒念。起訖強制相等（原起始為錨點）、時間欄唯讀、▶ 變「☐ 零長度
-  （無音可播）」、點文字不可播；調整前後段時邊界自動吸附（可穿越多個零段）。注入器
-  `tool/word2ebook/core/audio_map_injector.py` 遇 `zero` 直接跳過。
+- **無音訊 `"zero": true`**：師父沒念。勾選後 `start/end=null`、`start_label/end_label=''`、
+  時間欄唯讀、▶ 變「☐ 無音訊（無音可播）」、點文字不可播；不需也不應寫 `meta.lastPlayed`，
+  但此旗標仍直接視為已確認。調整前後段時可穿越本段，且不得把時間填回。`zero` 是既有
+  JSON／注入器的相容旗標；注入器 `tool/word2ebook/core/audio_map_injector.py` 遇 `zero` 直接跳過。
 - 重新產生 JSON：`tool/word_audio_map2/build_maps.py --all --apply`（會覆蓋月份 JSON；章節子題拆分
   已凍結，重跑**不會**再拆被併的子題）。
 

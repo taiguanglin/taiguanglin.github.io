@@ -1354,7 +1354,7 @@ textarea.marker-heading {
     }
 }
 
-/* 卡片右上角「零長度」checkbox（勾選＝此段音檔長度為零／師父未念）。 */
+/* 卡片右上角「無音訊」checkbox（勾選＝此段音檔長度為零／師父未念）。 */
 .segment-zero-toggle {
     background: color-mix(in srgb, var(--border) 30%, transparent);
     border: 1px solid var(--border);
@@ -1381,7 +1381,7 @@ textarea.marker-heading {
     font-weight: 600;
 }
 
-/* 零長度段整張卡片的淡化樣式：此段沒有對應音檔。
+/* 無音訊段整張卡片的淡化樣式：此段沒有對應音檔。
    zero 段視為已確認（data-status="both"），仍維持紅左框淡化、不套用確認配色。 */
 .segment-card.zero-seg {
     border-left: 4px solid var(--danger, #b42318);
