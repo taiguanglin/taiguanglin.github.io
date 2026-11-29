@@ -1,0 +1,18 @@
+{
+  "series": "liuzutanjing",
+  "scope": "User requested resume from L19 through L27; do not alter L17/L18 work in progress or earlier golden",
+  "baseline": "/tmp/liuzutanjing_before_L19_r3.json",
+  "baseline_sha256": "81669d06af9bc56810373653ea26f689175483a84e061f9758f3514c97e32d0d",
+  "golden_protection": "L2-L7 latest human golden, every confirmed/reviewed flag, and every non-target lecture canonical JSON byte-identical",
+  "subagent_limit": 1,
+  "in_progress": 19,
+  "pending": [20, 21, 22, 23, 24, 25, 26, 27],
+  "completed": {},
+  "notes": [
+    "L17 uncommitted completed work in current tree must be preserved",
+    "L18 is outside the user's latest resume point and is not modified",
+    "L19-L27 were re-segmented in late November; old r2 indices are not current indices",
+    "L19 has 108 paragraphs: 98 unconfirmed READ candidates and 10 confirmed zero anchors",
+    "series_cls now shares build_maps HTMLParser; all 11,139 current paragraphs across five series passed pid/text/class tests"
+  ]
+}

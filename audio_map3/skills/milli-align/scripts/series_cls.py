@@ -17,10 +17,12 @@ import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
+sys.path.insert(0, str(ROOT / "tool" / "jiangjing_para_map"))
+from build_maps import parse_ebook  # noqa: E402
 
 # series → (ebook html, basename 樣式)
 SERIES_BOOKS = {
-    "ganen": ("04.html", r"感恩经\((\d+)\)"),
+    "ganen": ("04.html", r"感恩与讲经\((\d+)\)"),
     "sishierzhang": ("07.html", r"四十二章经\((\d+)\)"),
     "lengqie": ("08.html", r"楞伽经\((\d+)\)"),
     "liuzutanjing": ("09.html", r"六祖坛经\((\d+)\)"),
@@ -29,32 +31,21 @@ SERIES_BOOKS = {
 
 
 def load_ebook_cls_series(series):
-    """與 align_lengqie.load_ebook_cls 同款：{lecture_no: [{"pid","cls"}…]}。"""
+    """與 align_lengqie.load_ebook_cls 同款，共用完整 HTMLParser。
+
+    舊 regex 在巢狀 sutra-pin 包層與重分段後會漏段／漏 class；必須與
+    build_maps.parse_ebook 同源，不可再維護第二份段落解析器。
+    """
     book, pat = SERIES_BOOKS[series]
-    html = (ROOT / "ebook" / book).read_text(encoding="utf-8")
-    marks = list(re.finditer(r'<h2 id="[^"]*">(.*?)</h2>', html, re.S))
     out = {}
-    for i, m in enumerate(marks):
-        am = re.search(r'data-audio="([^"]+)"', m.group(1))
-        if not am:
-            continue
-        base = urllib.parse.unquote(am.group(1)).rsplit("/", 1)[-1]
-        base = re.sub(r"\.opus$", "", base)
-        mn = re.search(pat, base)
+    for lec in parse_ebook(ROOT / "ebook" / book):
+        mn = re.search(pat, lec["basename"])
         if not mn:
             continue
-        body = html[m.end():marks[i + 1].start() if i + 1 < len(marks) else len(html)]
-        cls = []
-        for b in re.finditer(r"<(p|div)\b([^>]*)>(.*?)</\1>", body, re.S):
-            cm = re.search(r'class="([^"]*)"', b.group(2))
-            pm = re.search(r'id="(p-s[0-9a-f]+)"', b.group(2))
-            if not pm or not cm or "para-block" not in cm.group(1).split():
-                continue
-            txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", b.group(3))).strip()
-            if txt:
-                cls.append({"pid": pm.group(1),
-                            "cls": ("SUTRA" if "sutra-text" in cm.group(1) else "COMM")})
-        out[mn.group(1)] = cls
+        out[mn.group(1)] = [
+            {"pid": p["pid"], "cls": "SUTRA" if "sutra-text" in p["cls"] else "COMM"}
+            for p in lec["paragraphs"]
+        ]
     return out
 
 

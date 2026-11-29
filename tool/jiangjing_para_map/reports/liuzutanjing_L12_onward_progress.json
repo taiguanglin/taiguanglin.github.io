@@ -8,7 +8,7 @@
     "protection": "L6/L7 latest人工 golden and all other non-target lectures byte-identical"
   },
   "skill": "audio_map3/skills/liuzutanjing-milli-align/SKILL.md",
-  "in_progress": "L17 independent reviewer (single sub-agent)",
+  "in_progress": "L18 initial table recovered; earcheck completion before independent review",
   "pending": [
     12,
     13,
@@ -136,6 +136,31 @@
         "tool/jiangjing_para_map/reports/liuzutanjing_L16_structural_r3.json",
         "tool/jiangjing_para_map/reports/liuzutanjing_L16_sandbox_r3.json"
       ]
+    },
+    "17": {
+      "entries": 118,
+      "changed": 117,
+      "zero_flips": 0,
+      "independent_review": "118 reviewed: 114 accept / 4 replace / 6 note_fix",
+      "replacements": {
+        "33": 326.964,
+        "86": 1539.801,
+        "114": 2077.496,
+        "122": 2302.94
+      },
+      "idempotent": "3/3 sha256 81669d06af9bc56810373653ea26f689175483a84e061f9758f3514c97e32d0d",
+      "structural": "PASS; all non-target and latest人工 golden preserved",
+      "metric_within_03": "0/36 -> 25/36",
+      "metric_within_07": "4/36 -> 28/36",
+      "span_ok": "109/129 -> 111/129",
+      "pin": "0 -> 10 exact; bleed 0",
+      "reports": [
+        "tool/jiangjing_para_map/reports/liuzutanjing_L17_adjudication_r3.json",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L17_earcheck_r3.md",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L17_review_r3.json",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L17_structural_r3.json",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L17_sandbox_r3.json"
+      ]
     }
   },
   "verification": {
@@ -196,6 +221,16 @@
       "audio_map3_node_tests": "4 passed",
       "pin_bleed": "0 in available L12-L16 caches",
       "span_note": "L16 span 103/128; most other dumps were missing during final full-series run"
+    },
+    "L17_final": {
+      "sync_para_pids": "all five series OK",
+      "books2ebook_build": "complete 18791/18791",
+      "books2ebook_pytest": "105 passed, 2 skipped",
+      "word2ebook_pytest": "686 passed",
+      "check_site": "SITE CHECK OK",
+      "audio_map3_node_tests": "4 passed",
+      "pin_bleed": "0 in available L12-L17 caches",
+      "span_note": "L17 span 111/129; most other dumps were missing during final full-series run"
     }
   },
   "L12_initial": {
@@ -303,5 +338,17 @@
     "pin": "0 -> 10 exact; bleed 0",
     "high_risk": "23 changes >2s; 24 conf<=.75; 107 contact; 2 ASR holes",
     "followup_review": "span regression L32 sent to reviewer"
+  },
+  "L18_initial": {
+    "entries": 137,
+    "changed": 135,
+    "zero_flips": 0,
+    "sandbox": "PASS 3/3 structural and idempotence",
+    "metric_within_03": "7/45 -> 23/46",
+    "metric_within_07": "13/45 -> 30/46",
+    "span_ok": "117/150 -> 118/150",
+    "pin": "0 -> 9 exact; bleed 0",
+    "high_risk": "54 changes >2s; 9 conf<=.65; 82 contact; 3 ASR holes",
+    "followup_review": "span regressions L18/L80/L81/L82 must be included"
   }
 }

@@ -27,7 +27,7 @@ description: >-
 - 通用證據器：`audio_map3/skills/milli-align/scripts/` 的 `boundary_walk.py`、`seq_align.py`、`milli_refine.py`、`milli_audit.py`、`batch_verify.py`、`clip_probe.py`。
 - 專用保護稽核：`scripts/audit_alignment.py --baseline <施工前快照> --lectures <N或範圍>`；最後加 `--require-clean` 驗目標講次。音訊交疊例外在 table 用 `preserve_end:true`＋明示 end＋note，不能借它隱藏未解決鏈破口。
 - 停頓：先 `volumedetect` 量底噪；本系列常用 **−28dB/0.20–0.30s strict** 與 **−22dB/0.20s soft**，高底噪檔不可只用 −38dB。V4 以 gap 與實體停頓 **重疊≥0.10s** 判讀。
-- `build_maps.parse_ebook` 已改用 HTMLParser 巢狀深度收齊全部 `.para-block`，修掉舊 regex 對 `.sutra-pin-host` 的漏段；`tool/jiangjing_para_map/tests/test_parse_ebook.py` 守門全五系列 11,772 段 pid/text 一致。不得再讓 span_audit 回退到 `BLOCK_RE`。
+- `build_maps.parse_ebook` 已改用 HTMLParser 巢狀深度收齊全部 `.para-block`，修掉舊 regex 對 `.sutra-pin-host` 的漏段；`tool/jiangjing_para_map/tests/test_parse_ebook.py` 守門全五系列全量段落的 pid/text 一致。不得再讓 span_audit 或 `series_cls` 回退到 regex 段落解析；重分段後總段數可改，不得寫死。
 - `span_audit` 只把 `end<=start` 當 zero；**短於 1 秒的實念仍按 READ 稽核**，不得再出現 L6[48] 被誤報 `skip_ok` 的假綠。
 
 ## 3. own_first：先語義、後時間
