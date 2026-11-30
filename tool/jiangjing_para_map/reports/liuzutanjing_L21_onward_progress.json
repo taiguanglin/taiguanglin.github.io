@@ -1,0 +1,17 @@
+{
+  "series": "liuzutanjing",
+  "scope": "User requested resume from L21 on 2026-11-30; preserve all L1-L20 work and all confirmed/reviewed flags",
+  "baseline": "/tmp/liuzutanjing_before_L21_r3.json",
+  "baseline_sha256": "cc2a6283185e1c219ce1b5a0989e781381eb7ff571c1e252ec1a66e184de039a",
+  "golden_protection": "L1-L20 latest work, every confirmed/reviewed flag, and every non-target lecture canonical JSON byte-identical",
+  "subagent_limit": 1,
+  "in_progress": 21,
+  "pending": [22, 23, 24, 25, 26, 27],
+  "completed": {},
+  "notes": [
+    "L19-L27 were re-segmented in late November; old r2 indices and paragraph counts are not current",
+    "L21 currently has 122 paragraphs: 13 confirmed head-zero anchors and 109 unconfirmed READ candidates",
+    "Current L1-L20 pid/text all match generated ebook; do not rebuild or re-align them",
+    "audio_map2/2024-03.json is unrelated user work and must not be modified"
+  ]
+}
