@@ -5,14 +5,101 @@
   "baseline_sha256": "81669d06af9bc56810373653ea26f689175483a84e061f9758f3514c97e32d0d",
   "golden_protection": "L2-L7 latest human golden, every confirmed/reviewed flag, and every non-target lecture canonical JSON byte-identical",
   "subagent_limit": 1,
-  "in_progress": 19,
-  "pending": [20, 21, 22, 23, 24, 25, 26, 27],
-  "completed": {},
+  "in_progress": "L20 independent high-risk review; initial 108/108 table and sandbox PASS; SoT not applied",
+  "pending": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "completed": {
+    "19": {
+      "entries": 98,
+      "changed": 95,
+      "zero_flips": [
+        40
+      ],
+      "independent_review": "34 reviewed: 28 accept / 6 replace / 4 note_fix",
+      "replacement_starts": {
+        "20": 217.99,
+        "21": 220.056,
+        "22": 232.308,
+        "23": 265.59,
+        "24": 266.96,
+        "30": 366.91
+      },
+      "idempotent": "3/3 identical sha256 7f2570f1204b1eea7ba77bc4c7dd61c1a11232169e97eb3dbd5a273f80a486dd",
+      "structural": "PASS; all non-target and latest golden preserved",
+      "metric_within_03": "12/44 -> 28/48",
+      "metric_within_07": "19/44 -> 34/48",
+      "span_ok": "86/108",
+      "pin_bleed": 0,
+      "reports": [
+        "tool/jiangjing_para_map/reports/liuzutanjing_L19_adjudication_r3.json",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L19_earcheck_r3.md",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L19_review_r3.json",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L19_structural_r3.json",
+        "tool/jiangjing_para_map/reports/liuzutanjing_L19_sandbox_r3.json"
+      ]
+    }
+  },
   "notes": [
     "L17 uncommitted completed work in current tree must be preserved",
     "L18 is outside the user's latest resume point and is not modified",
     "L19-L27 were re-segmented in late November; old r2 indices are not current indices",
     "L19 has 108 paragraphs: 98 unconfirmed READ candidates and 10 confirmed zero anchors",
     "series_cls now shares build_maps HTMLParser; all 11,139 current paragraphs across five series passed pid/text/class tests"
-  ]
+  ],
+  "L19_initial": {
+    "entries": 98,
+    "changed": 95,
+    "zero_flips": [
+      40
+    ],
+    "low_conf": [
+      11,
+      12,
+      13,
+      14,
+      18,
+      19,
+      65
+    ],
+    "metric_within_03": "12/44 -> 31/48",
+    "metric_within_07": "19/44 -> 37/48",
+    "span_ok": "86/108",
+    "pin_bleed": [
+      24
+    ]
+  },
+  "L20_initial": {
+    "entries": 108,
+    "changed": 105,
+    "zero_flips": 0,
+    "over_2s": 22,
+    "low_conf": [
+      9,
+      19,
+      22,
+      24,
+      47,
+      48,
+      51,
+      60,
+      67,
+      77,
+      78,
+      96,
+      99,
+      107,
+      111
+    ],
+    "metric_within_03": "7/43 -> 27/45",
+    "metric_within_07": "28/43 -> 39/45",
+    "span_ok": "102/116",
+    "pin_bleed": 0
+  }
 }
