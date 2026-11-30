@@ -1,7 +1,7 @@
 # audio_map2 — 時間序 Word 音檔 Mapping 審核 UI 與進度
 
 > Repo-wide rules: [`../AGENTS.md`](../AGENTS.md)。
-> **對齊校對 skill（月份 JSON、第一字錨定、工具、ASR 速查）**：[`SKILL.md`](SKILL.md)。
+> **毫秒級校準 skill（以 2024-03-29／03-30 人工 golden 歸納；工具 `tools/golden_calib.py`）**：[`SKILL.md`](SKILL.md)。
 > 產生器／規則：[`../tool/word_audio_map2/README.md`](../tool/word_audio_map2/README.md)。
 
 ## 這是什麼
