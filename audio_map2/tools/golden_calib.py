@@ -14,6 +14,7 @@
              對未 review 段：整場轉錄粗定位 → 雙解碼器短窗字級 onset → 套 lead，輸出候選
     apply    --month M --session S --proposals P [--skip i,j] [--set i=秒 ...] [--inplace]
              寫回 start（end 由 start 鏈反推）、label、confidence、status、notes；
+             null 段（非 zero）只有 --set 才補時間；
              **不寫 `meta.lastPlayed`**（那是人工實聽的完成閘門）。
 """
 import argparse
@@ -389,21 +390,24 @@ def cmd_apply(args):
     changed = 0
     for g in s['segments']:
         i = g['index']
-        if g.get('start') is None or g.get('zero') or i in skip:
+        if g.get('zero') or i in skip:
+            continue
+        if g.get('start') is None and i not in manual:
             continue
         p = props.get(i, {})
         new = manual.get(i, p.get('new'))
         if new is None:
             continue
         old = g['start']
-        if abs(new - old) >= 0.0005:
+        if old is None or abs(new - old) >= 0.0005:
             changed += 1
         g['start'] = round(new, 3)
         how = 'manual-set' if i in manual else f"{p.get('flag')}/{p.get('method')}"
         ev = (f"opus/mp3 {p.get('opus')}/{p.get('mp3')}" if i not in manual
               else 'onset 人工判讀')
+        old_s = 'null' if old is None else f'{old:.3f}'
         g['notes'] = (g.get('notes') or '').rstrip(' |') + \
-            f" | {stamp} golden-calib: {old:.3f}→{g['start']:.3f}（{how}；{ev}；lead≤{LEAD_MAX}s）"
+            f" | {stamp} golden-calib: {old_s}→{g['start']:.3f}（{how}；{ev}；lead≤{LEAD_MAX}s）"
         g['status'] = 'manual'
         if i in manual:
             g['confidence'] = max(float(g.get('confidence') or 0), 0.85)

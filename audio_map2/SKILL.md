@@ -60,6 +60,8 @@ start = onset − lead            ← 毫秒，三位小數
 | `第二个问题，…`／`还有…` | 同字 | 該過渡語 onset（文字含它就屬本段） | 03-29、03-30 多例 |
 | 正文（文字不含過渡語） | `还有这个＋正文` | 正文 onset；`还有这个／下一个`**屬上一段** | 03-30 多例 |
 | 正文，但老師先唸了題目關鍵詞 | `还有这个平等佛性 … 佛教说的平等佛性` | 關鍵詞 onset（唸回題幹屬本段） | 03-28 #9 |
+| 人名（老師沒唸名字） | `还有这个＋正文`（以過渡語代替點名） | 過渡語 onset（它就是本段的開場） | 03-27 #26 |
+| 正文 | `你＋正文`（同一口氣） | 含那個 `你`，不要切在字中間 | 03-27 #22 |
 | 第一段 | 開場無框語 | 首字 onset −0.15s；`opening = [0, #1.start]` | 03-29 #1、03-30 #1 |
 
 容許：golden 有少數例把緊貼正文的 `还有` 一起算進本段。這種 ≤1s 的差異不必強求，
@@ -70,12 +72,20 @@ start = onset − lead            ← 毫秒，三位小數
 - `end[i] = start[i+1]`；`opening.end = #1.start`；末段 `end = closing.start`。
 - **末段一路延到講話結束**；`closing.start` ＝最後一個字之後，`closing.end` ＝ `ffprobe` 實測檔長。
 - `segments[]` 是播放順序；音檔先答後題時依音訊序重排（golden 03-29 有 `reordered:` 例）。
-- null 段：整場轉錄＋SRT 都查得到 → 補時間；真的沒唸才 `zero: true`（`start/end=null`、label `''`）。
+  `propose` 對某段 `NOHIT`、或舊窗裡聽到的是**別段**的答案，先用整場轉錄搜答案關鍵詞確認音訊序；
+  順序錯了就用 `swap_order.py --shift <sid>:A:B` 搬位（它會重編 `index`／`stable_key`，這是
+  §2.4 唯一允許的例外；A 在前時落在 B−1 的位置），再把搬過的段 `start` 暫設為粗定位值重跑
+  `propose`（`propose` 只在舊值 −60s／+20s 內找）。實例：03-27 舊 #10 共济会 實際在 706s，
+  搬到 #13；它的舊窗裡其實是下一段「坚持到往生极乐」(325s) 的答案。
+- null 段：整場轉錄＋SRT 都查得到 → `apply --set i=秒` 補時間（只有 `--set` 會補 null 段）；
+  真的沒唸才 `zero: true`（`start/end=null`、label `''`）。實例：03-27 #50 那米「音檔中找不到」，
+  其實在 3517.85，原本被併在 #49 尾巴。
 
 ### 2.4 不可以動的
 
 - 文字欄位一字不動：`q_text / answer_text / questioner / question_time / index / question_id /
-  stable_key / chapter_* / *_preview / opening.text / closing.text`。
+  stable_key / chapter_* / *_preview / opening.text / closing.text`（`index`／`stable_key` 只有
+  §2.3 依音訊序重排時由 `swap_order.py` 改）。
 - **不寫 `meta.lastPlayed`／`meta.lastEdited`**：那是「人工在 UI 實際聽過」的完成閘門
   （電子書播放鈕只注入有 `lastPlayed` 的段）。校準只把時間做對，完成仍要人去 UI 聽。
 - 只動目標 session；其他 session 與 `stats` 原封不動。
@@ -123,9 +133,10 @@ cp ../../audio_map2/$M.json /tmp/$M.backup.json
 ## 4. 驗收
 
 - [ ] 從每個新 `start` 起，短窗第一個字＝答案首詞（容許 ASR 變形），`onset − start` 落在 0–0.3s
-      （2024-03-28：0.06–0.21s，中位 0.15s）。
+      （2024-03-28：0.06–0.21s；2024-03-27：0.01–0.33s，中位都是 0.15s）。
 - [ ] 鏈完整、嚴格遞增；`opening.end == #1.start`；末段 `end == closing.start`；`closing.end == 檔長`。
-- [ ] 與備份比對：非時間欄位 0 改動、其他 session 0 改動、無新增 `meta`。
+- [ ] 與備份比對（以 `question_id` 對應段落）：非時間欄位 0 改動（重排段的 `index`／`stable_key` 除外）、
+      其他 session 0 改動、無新增 `meta`。
 - [ ] `git diff --stat` 只有目標 session 的行（JSON 以 `ensure_ascii=False, indent=2`＋尾隨換行寫回）。
 - [ ] 回報改了哪些段、哪些是人工判讀（含 onset 證據），並提醒：到 UI 實聽後才會出現播放鈕。
 
@@ -141,4 +152,10 @@ cp ../../audio_map2/$M.json /tmp/$M.backup.json
    #10 舊 notes 記著正確的第一次人名 onset，start 卻停在第二次。
 5. **背景執行 ASR 要用 Shell 工具的背景模式**，不要用 `( … &)`——子行程會隨 shell 結束被收掉，
    log 停在模型載入、看起來像卡住。
-6. 整場轉錄只用來粗定位；中段可漂數秒，**絕對時間只信 12s 內的短窗**。
+6. 整場轉錄只用來粗定位；中段可漂數秒（03-27 末段約 +3.3s），**絕對時間只信 12s 內的短窗**。
+7. **英文字母串會把字級時間戳拉長**：03-27 #16 `chyb121` 在 10s 窗裡 `C` 861.70 與 `HYB` 865.6 之間
+   空了 4s、後面的「清明节」也晚了 1.5s；從 863.5 起的窄窗反而正確。遇到字母名、或不同窗的
+   onset 差 >0.1s 時，直接看**能量包絡**（ffmpeg 轉 16k PCM、每 20–50ms 算 RMS）找靜音後的第一口氣：
+   03-27 #16 861.65、#34 1946.26、#36 2210.78 都是這樣定案／確認的。
+8. 驗收時看到新起點後「第一個字」是上一段的尾字（`急还有…`、`能还有…`），多半又是第 1 條的
+   字標錯位：`着急`／`可能` 不可能被 1.5s 停頓拆開。以停頓或能量包絡判定，不要因此把起點往後挪。
