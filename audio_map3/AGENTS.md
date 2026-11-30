@@ -2,6 +2,8 @@
 
 > 校對程序、五種念誦情況、結構錯誤型態、ASR 同音對照、逐講驗收 →
 > [`skills/milli-align/SKILL.md`](skills/milli-align/SKILL.md)。
+> **通用「全邊界重裁 → 高風險獨立覆核 → 隔離驗收 → 保護式套用」流程** →
+> [`skills/audio-boundary-review/SKILL.md`](skills/audio-boundary-review/SKILL.md)。
 > **《六祖壇經》專用規則（L2–L7 人工 golden 校准）** →
 > [`skills/liuzutanjing-milli-align/SKILL.md`](skills/liuzutanjing-milli-align/SKILL.md)；
 > L2/L3 差異見 [`GOLDEN_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_ANALYSIS.md)，
