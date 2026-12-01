@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 1,
+  "passed": true,
+  "baseline_sha256": "28bc5c342f16f5e5da3aec61594eb6a1367d7f9142af77cb65a04d2dabf42eab",
+  "sandbox_sha256": "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8",
+  "apply_sha256": [
+    "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8",
+    "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8",
+    "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8"
+  ],
+  "apply_2_changes": 0,
+  "apply_3_changes": 0,
+  "table_coverage": 99,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "checks": {
+    "non_target_byte_identical": true,
+    "pid_text_unchanged": true,
+    "confirmed_unchanged": true,
+    "reviewed_unchanged": true,
+    "start_monotonic": true,
+    "negative_spans": [],
+    "unlinked": [],
+    "last_read_end_equals_duration": true,
+    "zero_consistent": true,
+    "all_numbers_finite": true,
+    "pre_apply_SoT_matched_baseline": true
+  },
+  "post_apply": {
+    "SoT_byte_identical_to_sandbox": true,
+    "non_target_byte_identical": true,
+    "pid_text_unchanged": true,
+    "confirmed_reviewed_unchanged": true,
+    "chain_and_duration_valid": true,
+    "apply_2_changes": 0,
+    "apply_3_changes": 0
+  }
+}

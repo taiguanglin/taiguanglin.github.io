@@ -1,0 +1,323 @@
+{
+  "schema_version": 2,
+  "series": "lengyanjing",
+  "workflow": "audio-boundary-review",
+  "status": "lecture_2_initial_adjudication",
+  "lecture_order": "ascending_numeric_and_date",
+  "current_lecture": 2,
+  "current_audio": "2025年12月12日Tai师父讲经·楞严经(2).opus",
+  "current_paragraph_count": 80,
+  "next_i": 42,
+  "completed_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "completed_lectures": [
+    1
+  ],
+  "pending_lectures": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "batch_history": [
+    {
+      "lo": 0,
+      "hi": 5,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 6,
+      "hi": 11,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 12,
+      "hi": 17,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 18,
+      "hi": 23,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 24,
+      "hi": 29,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 30,
+      "hi": 35,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 36,
+      "hi": 41,
+      "count": 6,
+      "readback_valid": true
+    }
+  ],
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "review_limitation": "User forbids subagents; the skill's independent-reviewer completion item cannot be claimed.",
+  "golden_limitation": "Lectures 1-4 have no confirmed paragraphs; golden_offsets could not run because later dumps are not generated. No lecture 2-4 work was started for this reason.",
+  "confirmed_reviewed_untouched": true,
+  "updated_at": "2026-12-01T16:34:24.747331+08:00",
+  "lecture_history": [
+    {
+      "lecture": 1,
+      "status": "completed",
+      "paragraphs": 99,
+      "baseline": {
+        "path": "/tmp/lengyanjing_before_L1_r3.json",
+        "sha256": "28bc5c342f16f5e5da3aec61594eb6a1367d7f9142af77cb65a04d2dabf42eab",
+        "pid_text_match_ebook": true,
+        "confirmed_indices": [],
+        "reviewed": false,
+        "duration": 2199.729
+      },
+      "evidence": {
+        "asr_dump": "/tmp/funasr_cache/lengyanjing/1.json",
+        "asr_sha256": "9d2c518820c7df2cb08f00bd4ccb539730a21977eb80df2793ef86d6aa49c30a",
+        "asr_timestamp_pairs": 10150,
+        "asr_nonfinite_values": 0,
+        "physical_pauses": "/tmp/lengyanjing_L1_pauses.json",
+        "strict_threshold": "-28dB:d=0.30",
+        "strict_pause_count": 654,
+        "soft_threshold": "-22dB:d=0.20",
+        "soft_pause_count": 1082,
+        "mean_volume_db": -11.9,
+        "asr_gaps": "/tmp/lengyanjing_L1_asr_gaps.json",
+        "asr_gaps_over_2_5s": 7
+      },
+      "adjudication": "tool/jiangjing_para_map/reports/lengyanjing_L1_adjudication_r2.json",
+      "review": "tool/jiangjing_para_map/reports/lengyanjing_L1_review_r2.json",
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L1_structural_r2.json",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L1_sandbox_r2.json",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L1_earcheck_r2.md",
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "SoT_sha256": "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8",
+      "batch_history": [
+        {
+          "lo": 0,
+          "hi": 5,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 6,
+          "hi": 11,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 12,
+          "hi": 16,
+          "count": 5,
+          "readback_valid": true
+        },
+        {
+          "lo": 17,
+          "hi": 22,
+          "count": 6,
+          "readback_valid": true,
+          "amended_previous": {
+            "i": 16,
+            "start": 354.726,
+            "reason": "merge 0.004645s fragmented silence event"
+          }
+        },
+        {
+          "lo": 23,
+          "hi": 28,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 29,
+          "hi": 34,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 35,
+          "hi": 40,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 41,
+          "hi": 46,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 47,
+          "hi": 52,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 53,
+          "hi": 58,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 59,
+          "hi": 64,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 65,
+          "hi": 70,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 71,
+          "hi": 76,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 77,
+          "hi": 82,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 83,
+          "hi": 88,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 89,
+          "hi": 94,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 95,
+          "hi": 98,
+          "count": 4,
+          "readback_valid": true
+        }
+      ]
+    }
+  ],
+  "baseline": {
+    "path": "/tmp/lengyanjing_before_L2_r3.json",
+    "sha256": "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8",
+    "pid_text_match_ebook": true,
+    "confirmed_indices": [],
+    "reviewed": false,
+    "duration": 1892.06
+  },
+  "evidence": {
+    "asr_dump": "/tmp/funasr_cache/lengyanjing/2.json",
+    "asr_sha256": "7bfba9476897a5733e8587439d8c386912877dc13960f5e9c7ffe794bc7c3b89",
+    "asr_timestamp_pairs": 8263,
+    "asr_nonfinite_values": 0,
+    "physical_pauses": "/tmp/lengyanjing_L2_pauses.json",
+    "strict_threshold": "-28dB:d=0.30",
+    "strict_pause_count": 565,
+    "soft_threshold": "-22dB:d=0.20",
+    "soft_pause_count": 968,
+    "mean_volume_db": -12.1,
+    "asr_gaps": "/tmp/lengyanjing_L2_asr_gaps.json",
+    "asr_gaps_over_2_5s": 8
+  },
+  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L2_adjudication_r4_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L2_adjudication_r4.json",
+  "previous_reports_preserved": [
+    "tool/jiangjing_para_map/reports/lengyanjing_L2_adjudication.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L2_fix2.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L2_fix3.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L2_earcheck.md"
+  ],
+  "durable_work_table": true,
+  "migrated_from_tmp": {
+    "path": "/tmp/lengyanjing_L2_adjudication_r4_work.json",
+    "sha256": "d86f8141a447913bab1ae1a149ce044b05943fc81612f3ef1bee6242a4008d17",
+    "entries": 36,
+    "pid_match": true,
+    "readback_valid": true
+  },
+  "resumed_at": "2026-12-01T16:34:24.747331+08:00",
+  "resume_check": {
+    "SoT_sha256": "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8",
+    "work_table_sha256_before": "d86f8141a447913bab1ae1a149ce044b05943fc81612f3ef1bee6242a4008d17",
+    "verified_entries": 36,
+    "actual_resume_i": 36,
+    "sequential": true,
+    "pid_match": true,
+    "readback_valid": true
+  },
+  "work_table_sha256": "d47f6c8bc72d841313b56c4feffcad66b27e37e6838252b93525e6c1b714de44"
+}

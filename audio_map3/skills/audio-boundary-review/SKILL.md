@@ -44,6 +44,54 @@ description: >-
 5. 預設一次只進行一個 agent：初裁完成才啟動 reviewer，reviewer 完成才進下一期。
    root 可跑工具與整合，但不得用多個並行 agent 趕進度。
 
+## 0.1 跨 session 逐段進度（強制）
+
+長流程必須假設「任何一批後都可能中斷，並由完全沒有前文的 agent 接手」。進度與裁決本體
+不得以聊天內容、`todo` 或 `/tmp` 為唯一保存位置。
+
+### 固定順序與耐久檔
+
+1. 依各講 `audio` 檔名解析日期，**日期升冪、同日期再依講次數字升冪**；講內依 `paragraphs[]`
+   索引逐一處理。不可跳講、跳段、只處理工具旗標或從最新日期倒做。
+2. 總進度固定寫在
+   `tool/jiangjing_para_map/reports/<series>_audio_boundary_progress.json`。
+3. 當講工作表固定寫在
+   `tool/jiangjing_para_map/reports/<series>_L<N>_adjudication_rN_work.json`；
+   完成後另存去 `_work` 的正式表。舊 rN 一律不覆寫。
+4. `/tmp` 只放可重建的 baseline、ASR、停頓、metric 與 sandbox。**工作表或進度只在 `/tmp`
+   即視為尚未保存**；接手時應先把仍存在的舊 `/tmp` 工作表驗證後遷入上述 repo 路徑。
+
+### 每 3–6 段的 checkpoint
+
+每批完成後，在同一批內做完以下事项，才能繼續下一段：
+
+1. 原子寫入工作表與總進度（先寫同目錄暫存檔，再 `os.replace`），並重新讀回 JSON。
+2. 工作表必須是完整累積表，不是只含本批；段索引無重複、無缺口，`pid` 與目前 SoT 同索引
+   完全一致，所有數值 finite。每一筆仍須符合 §2.3 的證據欄位。
+3. 總進度至少記：`schema_version / series / workflow / status / lecture_order /
+   current_lecture / current_audio / current_paragraph_count / next_i / completed_indices /
+   completed_lectures / pending_lectures / batch_history / work_table / final_table /
+   baseline（含 SoT SHA-256）/ evidence（含可重建來源與 SHA-256）/ updated_at /
+   lecture_history / review_mode / 各種 limitation`。
+4. `next_i` 必須等於工作表第一個未完成索引；`completed_indices` 必須與工作表一致。
+   `batch_history` 記本批 `lo / hi / count / readback_valid`，修改前一批時另記 amended 項。
+5. 每講完成初裁、覆核、sandbox、正式套用時都更新 `status`；只有正式表、review、structural、
+   sandbox、earcheck 與 SoT 套用後 SHA 均齊備，才可把該講列入 `completed_lectures`。
+   agent 不得為了推進度代勾 `confirmed`／`reviewed`。
+
+### 新 session 接手程序
+
+1. 先讀本 skill、repo／目錄規則與總進度，再讀工作表；不要憑聊天摘要重建任何段值。
+2. 檢查工作樹與其他 session 變更。目前 SoT SHA 必須符合進度中的 baseline 或最近已完成狀態；
+   不符時先停止套用，依 `pid + text` 對帳，不可讓舊表覆蓋較新人工版。
+3. 驗證工作表索引、`pid`、必要的 `text`、舊值與 SoT；以「完整累積表的第一個缺段」決定下一段，
+   不可只信 `next_i`。已完成講次也須有上述交付物及 SoT SHA 佐證才可跳過。
+4. `/tmp` evidence 遺失時，可依原音與既有工具重建；repo 工作表存在時不得重做自己完成的段落。
+   若工作表也遺失，標記資料缺口並從該講第一個無耐久裁決的段落重建，不得假稱無縫接手。
+5. 接手後的第一個 checkpoint 要記 `resumed_at` 與 `resume_check`，列出 SoT SHA、工作表 SHA、
+   已驗證段數與實際接手索引。使用者只須要求「依 audio-boundary-review skill 從
+   `<series>_audio_boundary_progress.json` 繼續未完成部分」。
+
 ## 1. 備齊獨立證據
 
 - 原音檔與真實 duration；
@@ -102,6 +150,11 @@ note 必含：前段尾、own_first、首次宣讀／白話開頭、所選停頓
 
 初裁表完成前不得啟動 reviewer。reviewer 必須是未參與初裁的新 agent／新上下文，
 任務是**挑錯，不是背書**；不可只讀初裁 note 就接受。
+
+**使用者明確禁止 subagent 時，不得啟用 reviewer agent。** root 須在完整初裁表落地後，
+另做一輪從原始字流、原音停頓與前／本／後段文字出發的高風險覆核，並在進度、review、
+sandbox 與交付說明統一記 `review_mode=root_only_recheck_not_independent_reviewer`。
+這只能稱「root 自我覆核」，不得宣稱完成獨立 reviewer 項目；覆核範圍與證據要求不變。
 
 ### 3.1 必查集合（取聯集）
 

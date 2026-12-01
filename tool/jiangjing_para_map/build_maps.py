@@ -569,7 +569,7 @@ def main():
             print(f"[{series}] dry-run: not writing {out_path}")
         elif out_doc["lectures"]:
             out_path.write_text(
-                json.dumps(out_doc, ensure_ascii=False, indent=2),
+                json.dumps(out_doc, ensure_ascii=False, indent=2, allow_nan=False),
                 encoding="utf-8")
             print(f"[{series}] wrote {out_path} "
                   f"({len(out_doc['lectures'])} lectures)")

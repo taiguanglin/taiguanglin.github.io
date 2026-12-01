@@ -40,6 +40,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import re
 import sys
@@ -409,6 +410,14 @@ def _t_of(times, char_i: int) -> float:
     if t != t:  # NaN fallback
         t = times[char_i - 1][1] if char_i > 0 else 0.0
     return t
+
+
+def _finite_or(value, fallback: float) -> float:
+    """Return a JSON-safe timestamp, or the supplied finite fallback."""
+    try:
+        return value if math.isfinite(value) else fallback
+    except (TypeError, ValueError):
+        return fallback
 
 
 def _conf_of(d_norm: float, exact: bool) -> float:
@@ -3171,17 +3180,24 @@ def main():
                 last_t = r["end"]
 
         paras_out = []
+        last_end = 0.0
         for p, r in zip(lec["paragraphs"], res):
             o = old_by_pid.get(p["pid"], {})
+            # Missing FunASR timestamps can propagate NaN through DTW. Never
+            # serialize it: an unknown end collapses to its start for later
+            # human review, without setting the explicit `zero` marker.
+            start = _finite_or(r.get("start"), last_end)
+            end = _finite_or(r.get("end"), start)
             entry = {
                 "pid": p["pid"], "text": p["text"],
-                "start": r["start"], "end": r["end"],
+                "start": start, "end": end,
                 "conf": r["conf"], "method": r["method"],
                 "confirmed": bool(o.get("confirmed", False)),
             }
             if r.get("zero"):
                 entry["zero"] = True
             paras_out.append(entry)
+            last_end = end
         out_doc["lectures"][str(n)] = {
             "audio": basename + ".opus",
             "title": lec["title"],
@@ -3203,8 +3219,9 @@ def main():
     if args.dry_run:
         print(f"[{args.series}] dry-run, not writing")
     else:
-        out_path.write_text(json.dumps(out_doc, ensure_ascii=False, indent=2),
-                            encoding="utf-8")
+        out_path.write_text(
+            json.dumps(out_doc, ensure_ascii=False, indent=2, allow_nan=False),
+            encoding="utf-8")
         print(f"[{args.series}] wrote {out_path}")
 
 

@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 1,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "28bc5c342f16f5e5da3aec61594eb6a1367d7f9142af77cb65a04d2dabf42eab",
+    "sandbox_and_SoT_all_three_applies": "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8"
+  },
+  "apply": {
+    "first_changes": 95,
+    "second_changes": 0,
+    "third_changes": 0,
+    "SoT_byte_identical_to_sandbox": true
+  },
+  "metric": {
+    "before": {
+      "n": 83,
+      "within_0_3": "56/83 (67%)",
+      "within_0_7": "66/83 (80%)",
+      "median": 0.0,
+      "mean": -0.3,
+      "min": -6.37,
+      "max": 2.35
+    },
+    "after_sandbox": {
+      "n": 83,
+      "within_0_3": "46/83 (55%)",
+      "within_0_7": "64/83 (77%)",
+      "median": -0.19,
+      "mean": -0.31,
+      "min": -1.88,
+      "max": 2.51
+    },
+    "interpretation": "lead-in增加是停頓轉場制設計；19個殘餘逐筆裁定如下，無覆蓋不視為正確。",
+    "residuals": [
+      {
+        "i": 1,
+        "d": -1.26,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 3,
+        "d": -0.85,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 5,
+        "d": -0.95,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 6,
+        "d": -0.97,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 20,
+        "d": -0.71,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 27,
+        "d": -1.84,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 28,
+        "d": -0.98,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 32,
+        "d": 1.0,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "metric命中前段「這點他」，不是本段開頭；start由前段末字END決定。"
+      },
+      {
+        "i": 33,
+        "d": -1.22,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 35,
+        "d": 1.02,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "metric命中前段「斷章」，不是本段開頭；start由前段末字END決定。"
+      },
+      {
+        "i": 43,
+        "d": -1.59,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 45,
+        "d": -0.76,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 46,
+        "d": 0.84,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "metric命中前段「者／中」，不是本段開頭；start由前段末字END決定。"
+      },
+      {
+        "i": 47,
+        "d": -1.88,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 48,
+        "d": -1.54,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 53,
+        "d": -1.86,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 60,
+        "d": -1.44,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      },
+      {
+        "i": 72,
+        "d": 2.51,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "metric命中前段「從梵文」，不是本段開頭；start由前段末字END決定。"
+      },
+      {
+        "i": 82,
+        "d": -1.73,
+        "classification": "intentional_pause_or_contact_lead_in",
+        "adjudication": "start對應前段末字END或實體停頓；t_first在後方本段own_first，屬停頓轉場制設計，非新增錯位。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 0,
+    "after_suspects": 0,
+    "before_verbatim": 39,
+    "after_verbatim": 40
+  },
+  "milli_audit": {
+    "before_defects": 0,
+    "after_defects": 0,
+    "before_chain_breaks": 0,
+    "after_chain_breaks": 0
+  },
+  "span_audit": {
+    "before": "span_ok 99/99; bad+unknown 0",
+    "after": "span_ok 99/99; bad+unknown 0"
+  },
+  "pin_check": {
+    "before": "verbatim 44; pinned 44 (100%); lead-in 0; bleed 0",
+    "after": "verbatim 45; pinned 10 (22%); lead-in 35; bleed 0",
+    "interpretation": "35個lead-in均有逐段停頓/contact證據；bleed維持0，不把pin比例當人工正確率。"
+  },
+  "structural_flags": {
+    "before": 0,
+    "after": 0
+  },
+  "ASR_gaps": {
+    "boundary": [
+      12,
+      16,
+      53,
+      60,
+      82
+    ],
+    "internal_only": [
+      15,
+      88
+    ]
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "confirmed/reviewed were not set by agent."
+  ]
+}

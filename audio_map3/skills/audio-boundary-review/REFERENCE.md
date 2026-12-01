@@ -145,13 +145,20 @@ $V tool/jiangjing_para_map/pin_check.py "$SERIES"
 
 每期建議：
 
+- `<series>_L<N>_adjudication_rN_work.json`：每 3–6 段原子落盤的**完整累積工作表**；
+  中斷時以此接手，不可只留 `/tmp`；
 - `<series>_L<N>_adjudication_rN.json`：合併 reviewer 後的完整最終表；
-- `<series>_L<N>_review_rN.json`：accept／replace／note_fix 原始覆核；
+- `<series>_L<N>_review_rN.json`：accept／replace／note_fix 原始覆核；禁用 subagent 時
+  明記 `root_only_recheck_not_independent_reviewer`；
 - `<series>_L<N>_earcheck_rN.md`：大改動、弱證據、ASR 洞、殘餘與人工順序；
 - `<series>_L<N>_structural_rN.json`：保護與結構結果；
 - `<series>_L<N>_sandbox_rN.json`：3 次 hash、before/after metric、batch 等；
 - 必要時 `<series>_L<N>_confirmed_zero_blocked_rN.json`；
-- 總進度 JSON：已完成、進行中、尚未處理、最新 baseline、後續測試。
+- `<series>_audio_boundary_progress.json`：跨 session 總進度，必填欄位、每批讀回與
+  接手對帳程序見 `SKILL.md` §0.1。
+
+接手時最少列印：目前 SoT SHA、工作表 SHA、連續且 pid 相符的段數、第一個缺段索引及其
+`pid/text/start/end`。這四項對得上才從該段繼續；不可只憑 `status` 或 `next_i`。
 
 完成所有目標講次後，才依 `audio_map3/AGENTS.md` 跑：
 `sync_para_pids.py` → 鎖版 venv `gen_all.py` → books2ebook／word2ebook pytest →

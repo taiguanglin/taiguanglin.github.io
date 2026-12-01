@@ -1,0 +1,191 @@
+[
+  {
+    "i": 1,
+    "verdict": "replace",
+    "start": 24.45,
+    "conf": 0.85,
+    "reason": "strict停頓末25.910比本段那@25.710晚0.200s，吞本段開頭；改取前段經END 24.450。"
+  },
+  {
+    "i": 2,
+    "verdict": "replace",
+    "start": 48.76,
+    "conf": 0.85,
+    "reason": "soft停頓末49.254比本段咱@49.120晚0.134s，吞本段開頭；改取前段相END 48.760。"
+  },
+  {
+    "i": 3,
+    "verdict": "replace",
+    "start": 77.2,
+    "conf": 0.85,
+    "reason": "strict停頓末78.105比本段那@78.050晚0.055s，吞本段開頭；改取前段相END 77.200。"
+  },
+  {
+    "i": 6,
+    "verdict": "replace",
+    "start": 139.66,
+    "conf": 0.85,
+    "reason": "strict停頓末140.688比本段那@140.630晚0.058s，吞本段開頭；改取前段的END 139.660。"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "接觸邊界复核：前段的END 183.230與像onset相接，soft微停不足0.3s。"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "前段想END 199.300與第onset相接；實停落在妄想詞中，維持contact。"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "切片外raw复核：strict 212.616–213.160在本段主@213.500前結束，中點212.888可保留；主播=只不過。"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "246–286切片复核前段吧、洞內啊、下段那么；own_first晚於實停尾，259.394可保留。"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "兩切片一致称278.67、嗯279.33、我280.25/280.36；主 dump 我280.350在實停尾280.269之後，280.027可保留。"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "333.495–336.160洞位於本段內部，不是[15]/[16]段界；前後仍為初禅說法與妄想解釋，無需改界。"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "合併strict與soft為同一停；切片那355.940與停頓末355.947僅0.007s量化差，conf0.7保留354.726。"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "360–400精確pair前段末字END 375.020；兩窗內容順序一致，contact可保留，conf0.65列耳核。"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "主 dump 然395.250在實停尾395.159之後；切片前段激394.000排除錯尾，394.675可保留。"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "前段的END 485.320與回本段onset相接；實停切前段的，contact可保留。"
+  },
+  {
+    "i": 27,
+    "verdict": "replace",
+    "start": 573.6,
+    "conf": 0.85,
+    "reason": "合併停頓末575.343比本段哈@575.220晚0.123s，吞本段開頭；改取前段佛END 573.600。"
+  },
+  {
+    "i": 34,
+    "verdict": "replace",
+    "start": 711.58,
+    "conf": 0.85,
+    "reason": "合併停頓末713.569比本段那@713.440晚0.129s，吞本段開頭；改取前段整END 711.580。"
+  },
+  {
+    "i": 38,
+    "verdict": "replace",
+    "start": 814.67,
+    "conf": 0.8,
+    "reason": "soft停頓末815.141比本段對@815.100晚0.041s，吞本段開頭；改取前段條END 814.670。"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "raw复核前段易END 1001.230、下段下@1003.110；舊值早4.490s，contact修正正確。"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "無head候選改以raw复核：前段中END 1126.710與可onset相接，實停切中，contact可保留。"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "切片補出爭議的啊與下段那後面；strict/soft中點差0.003s，1154.784可保留。"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "前段的END 1307.990；實停切的，鄧秋靜=楞伽經為同音辨讀，contact可保留。"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "主 dump 那1327.230在實停尾1327.146之後；切片證實前段的1324.420，1325.786可保留。"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "主 dump 如1343.700在實停尾1343.593之後；切片與實停支持前段來已結束，1343.345可保留。"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "無head候選以raw复核：前段樣END 1393.530與那onset相接，實停切樣，contact可保留。"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "無head候選以raw复核：前段行END 1438.750，實停切行，contact可保留。"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "未改動抽樣：前段長END 1561.680與後onset相接，兩側實停均不可用，維持。"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "未改動抽樣：前段的END 1608.540與所onset相接，實停切的，維持。"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "切片補出啊那么總結；主 dump 那1820.670在實停尾1819.909之後，1818.939可保留，conf0.7。"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "strict/soft同時切前段什與本段么，contact=什END 1845.670正確。"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "未改動抽樣：前段種END 1885.910與那onset相接，實停在種之前，維持。"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "未改動抽樣：語氣哈歸前段，哈END 1920.530與後onset相接，維持。"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "2002.870–2005.690洞位於本段內部，不是[88]/[89]段界；段界仍由1980.983–1981.358 soft停證據支持。"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "前段的END 2117.480，本段哎@2117.640；舊值落在前段目onset，contact修正正確。"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "前段對=看的END 2179.530，實停切看，contact可保留；那么千星=楞伽經。"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "末READ复核：strict 2192.253–2192.601在本段這@2192.850前結束，取末−0.1=2192.501；end由duration接2199.729。"
+  }
+]
