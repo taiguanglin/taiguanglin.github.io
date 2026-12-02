@@ -68,7 +68,7 @@
     8,
     9
   ],
-  "next_i": 92,
+  "next_i": 93,
   "completed_indices": [
     10,
     11,
@@ -151,7 +151,8 @@
     88,
     89,
     90,
-    91
+    91,
+    92
   ],
   "completed_lectures": [
     21
@@ -267,12 +268,13 @@
     },
     {
       "lo": 88,
-      "hi": 91,
-      "count": 4,
+      "hi": 92,
+      "count": 5,
       "readback_valid": true,
       "high_risk": [
         90,
-        91
+        91,
+        92
       ]
     }
   ],
@@ -349,7 +351,7 @@
       "clip_timestamps_used": false
     }
   },
-  "updated_at": "2026-12-02T17:11:21.274673+08:00",
+  "updated_at": "2026-12-02T17:13:08.586943+08:00",
   "lecture_history": [
     {
       "work_table": {
@@ -424,7 +426,7 @@
     "ASR and physical-pause evidence guide candidates; weak evidence remains in earcheck.",
     "Ebook rebuild is deferred until all target lectures are complete; reviewed=false prevents public injection."
   ],
-  "work_table_sha256": "4bf968f1fa1cefa27e06399764219656324b151b0070d3f142bf34b420f58b53",
+  "work_table_sha256": "d0db2e8062d938c18daaf26ba7f8543001d8cd412f06af2b470644cc535c9517",
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r3_work.json",
   "review_completed_indices": [],
   "review_pending_indices": [],
@@ -473,10 +475,10 @@
     "work_table_sha256": "34fe570d58380fa6606ff885b1909103c9192bb578eafa04b4679c92e4e39355",
     "readback_valid": true
   },
-  "last_completed_i": 91,
-  "last_checkpoint_at": "2026-12-02T17:11:21.274673+08:00",
+  "last_completed_i": 92,
+  "last_checkpoint_at": "2026-12-02T17:13:08.586943+08:00",
   "readback_valid": true,
-  "next_action": "adjudicate_paragraph_92",
+  "next_action": "adjudicate_paragraph_93",
   "resumed_at": "2026-12-02T16:33:34.108755+08:00",
   "progress_repair": {
     "at": "2026-12-02T16:33:34.107276+08:00",
