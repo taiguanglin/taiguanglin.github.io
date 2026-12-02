@@ -68,7 +68,7 @@
     8,
     9
   ],
-  "next_i": 93,
+  "next_i": 103,
   "completed_indices": [
     10,
     11,
@@ -152,7 +152,17 @@
     89,
     90,
     91,
-    92
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102
   ],
   "completed_lectures": [
     21
@@ -268,13 +278,37 @@
     },
     {
       "lo": 88,
-      "hi": 92,
-      "count": 5,
+      "hi": 93,
+      "count": 6,
       "readback_valid": true,
       "high_risk": [
         90,
         91,
-        92
+        92,
+        93
+      ]
+    },
+    {
+      "lo": 94,
+      "hi": 99,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        95,
+        96,
+        98,
+        99
+      ]
+    },
+    {
+      "lo": 100,
+      "hi": 102,
+      "count": 3,
+      "readback_valid": true,
+      "high_risk": [
+        100,
+        101,
+        102
       ]
     }
   ],
@@ -351,7 +385,7 @@
       "clip_timestamps_used": false
     }
   },
-  "updated_at": "2026-12-02T17:13:08.586943+08:00",
+  "updated_at": "2026-12-02T17:30:06.030113+08:00",
   "lecture_history": [
     {
       "work_table": {
@@ -426,7 +460,7 @@
     "ASR and physical-pause evidence guide candidates; weak evidence remains in earcheck.",
     "Ebook rebuild is deferred until all target lectures are complete; reviewed=false prevents public injection."
   ],
-  "work_table_sha256": "d0db2e8062d938c18daaf26ba7f8543001d8cd412f06af2b470644cc535c9517",
+  "work_table_sha256": "ff98a1252100ed7d61e8a9b975ad27a62a11c6a60d4d7bfec2a2edbe69673574",
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r3_work.json",
   "review_completed_indices": [],
   "review_pending_indices": [],
@@ -475,10 +509,10 @@
     "work_table_sha256": "34fe570d58380fa6606ff885b1909103c9192bb578eafa04b4679c92e4e39355",
     "readback_valid": true
   },
-  "last_completed_i": 92,
-  "last_checkpoint_at": "2026-12-02T17:13:08.586943+08:00",
+  "last_completed_i": 102,
+  "last_checkpoint_at": "2026-12-02T17:30:06.030113+08:00",
   "readback_valid": true,
-  "next_action": "adjudicate_paragraph_93",
+  "next_action": "adjudicate_paragraph_103",
   "resumed_at": "2026-12-02T16:33:34.108755+08:00",
   "progress_repair": {
     "at": "2026-12-02T16:33:34.107276+08:00",
