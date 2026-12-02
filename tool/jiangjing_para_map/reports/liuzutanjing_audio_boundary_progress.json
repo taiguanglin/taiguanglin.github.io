@@ -68,7 +68,7 @@
     8,
     9
   ],
-  "next_i": 81,
+  "next_i": 83,
   "completed_indices": [
     10,
     11,
@@ -140,7 +140,9 @@
     77,
     78,
     79,
-    80
+    80,
+    81,
+    82
   ],
   "completed_lectures": [
     21
@@ -230,13 +232,23 @@
     },
     {
       "lo": 76,
-      "hi": 80,
-      "count": 5,
+      "hi": 81,
+      "count": 6,
       "readback_valid": true,
       "high_risk": [
         77,
         78,
-        79
+        79,
+        81
+      ]
+    },
+    {
+      "lo": 82,
+      "hi": 82,
+      "count": 1,
+      "readback_valid": true,
+      "high_risk": [
+        82
       ]
     }
   ],
@@ -313,7 +325,7 @@
       "clip_timestamps_used": false
     }
   },
-  "updated_at": "2026-12-02T15:55:09.904630+08:00",
+  "updated_at": "2026-12-02T16:38:27.150876+08:00",
   "lecture_history": [
     {
       "work_table": {
@@ -374,28 +386,26 @@
   "legacy_progress": "tool/jiangjing_para_map/reports/liuzutanjing_L21_onward_progress.json",
   "resume_check": {
     "SoT_sha256": "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5",
-    "work_table_sha256_before": "0ead2f120507dbdc43d5809132b4fb0e7d2a8f1e9344f8cb0241532d57a456c3",
-    "verified_entries": 70,
-    "actual_resume_i": 80,
-    "actual_resume_pid": "p-s1bdc8417",
+    "work_table_sha256_before": "8719fbcee0e108b721c0f899ebce898d2e188be61b827eb557c789ca0ef45287",
+    "verified_entries": 71,
+    "actual_resume_i": 81,
+    "actual_resume_pid": "p-sfd2cd8e6",
     "sequential": true,
     "pid_match": true,
     "readback_valid": true,
-    "work_table_sha256_after": "8719fbcee0e108b721c0f899ebce898d2e188be61b827eb557c789ca0ef45287"
+    "work_table_sha256_after": "95544d4e7503ae4a39617bd9653e6649d147def6e1896dc1331c6382f425e156"
   },
   "limitations": [
     "Agent never sets confirmed/reviewed.",
     "ASR and physical-pause evidence guide candidates; weak evidence remains in earcheck.",
     "Ebook rebuild is deferred until all target lectures are complete; reviewed=false prevents public injection."
   ],
-  "work_table_sha256": "8719fbcee0e108b721c0f899ebce898d2e188be61b827eb557c789ca0ef45287",
+  "work_table_sha256": "ae46d54bc14f60635bcdeb6276920f438fd60ada7510838772c90f310b391a17",
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r3_work.json",
   "review_completed_indices": [],
   "review_pending_indices": [],
   "review_next_i": null,
-  "review_work_sha256": "031585b3768551636b15826ad2a16f2b0d182d075079c17d1f61025a68edddc0",
   "review_target_indices": [],
-  "final_table_sha256": "102cfe37da2ed75400a269b0acd6850c5b4da31678c4bf4faf0504f7c64c3529",
   "resume_history": [
     {
       "resumed_at": "2026-12-01T16:43:29.230345+08:00",
@@ -439,9 +449,32 @@
     "work_table_sha256": "34fe570d58380fa6606ff885b1909103c9192bb578eafa04b4679c92e4e39355",
     "readback_valid": true
   },
-  "last_completed_i": 80,
-  "last_checkpoint_at": "2026-12-02T15:55:09.904630+08:00",
+  "last_completed_i": 82,
+  "last_checkpoint_at": "2026-12-02T16:38:27.150876+08:00",
   "readback_valid": true,
-  "next_action": "adjudicate_paragraph_81",
-  "resumed_at": "2026-12-02T15:55:09.904630+08:00"
+  "next_action": "adjudicate_paragraph_83",
+  "resumed_at": "2026-12-02T16:33:34.108755+08:00",
+  "progress_repair": {
+    "at": "2026-12-02T16:33:34.107276+08:00",
+    "reason": "Removed previous lecture's stale top-level review fields; lecture_history is unchanged.",
+    "cleared_fields": [
+      "review_work_sha256",
+      "review_batch_history",
+      "review_summary",
+      "amendments",
+      "review_complete",
+      "final_review",
+      "final_review_sha256",
+      "final_table_sha256",
+      "structural",
+      "sandbox",
+      "earcheck",
+      "sandbox_rejections",
+      "sandbox_sha256",
+      "structural_sha256",
+      "review_union_indices",
+      "last_reviewed_i",
+      "review_criteria"
+    ]
+  }
 }
