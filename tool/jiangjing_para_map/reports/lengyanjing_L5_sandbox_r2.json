@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 5,
+  "passed": true,
+  "status": "formal_apply_completed_earcheck_pending",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "8b9c8b04d442d06f75713ef39c2b58e8ac5c5c3d7dabc3605921fc25cd7f41da",
+    "sandbox_all_three_applies": "ebe79f06bd377c86156b9c9427b309c02402915e562e3ddcbb8ac8a0cf608231"
+  },
+  "apply": {
+    "first_changes": 95,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true
+  },
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L5_structural_r2.json",
+    "sha256": "369645a908744679f341542c872649fc4ff3badfc89e259ccdb9a7611293c330",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 3,
+    "read_count": 92
+  },
+  "metric": {
+    "before": {
+      "n": 38,
+      "within_0_3": "13/38 (34%)",
+      "within_0_7": "18/38 (47%)",
+      "median": -0.21,
+      "mean": -0.583,
+      "min": -6.33,
+      "max": 2.9
+    },
+    "after_sandbox": {
+      "n": 41,
+      "within_0_3": "21/41 (51%)",
+      "within_0_7": "37/41 (90%)",
+      "median": -0.3,
+      "mean": -0.314,
+      "min": -1.34,
+      "max": 1.0
+    },
+    "interpretation": "停頓轉場制下early/lead-in增加是設計；所有after |d|>0.7均逐筆裁定，未覆蓋不視為正確。",
+    "residuals": [
+      {
+        "i": 17,
+        "d": -1.34,
+        "classification": "intentional_long_pause_with_clip",
+        "adjudication": "strict長停中點312.612；雙切片證明洞中無話語，own_first還@313.950。"
+      },
+      {
+        "i": 22,
+        "d": -0.9,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict=406.076521–407.476958中點406.777，own_first情均天倫@407.680，屬停頓轉場。"
+      },
+      {
+        "i": 43,
+        "d": 1.0,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=869.280是前段第一個原因的一；本段第二個原因@870.490，start=870.280為前段呢END。"
+      },
+      {
+        "i": 58,
+        "d": -0.84,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict=1118.420250–1120.184937中點1119.303，own_first這@1120.140，屬停頓轉場。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 11,
+    "after_suspects": 6,
+    "residuals": [
+      {
+        "i": 19,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；原字流為再@368.310、講@368.530，strict中點367.327正確。"
+      },
+      {
+        "i": 25,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；下@479.070、一@479.270、句@479.370，strict中點478.026。"
+      },
+      {
+        "i": 29,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；下@536.020、一@536.180、句@536.280，strict中點534.824。"
+      },
+      {
+        "i": 39,
+        "issue": [
+          "fuzzy-early? -22.39s"
+        ],
+        "adjudication": "fuzzy低分命中763.130是本段後續生老邏輯，不是段首佛說742.290；合併實停中點740.736正確。"
+      },
+      {
+        "i": 45,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；下@908.600、一@908.780、句@908.900，最後strict中點908.404。"
+      },
+      {
+        "i": 50,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "然後後面說實音為然後再說@955.950，strict中點955.475，屬改述非錯位。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 4,
+    "after_defects": 8,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首全文未連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首全文未連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首全文未連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 19,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；原字流為再@368.310、講@368.530，strict中點367.327正確。"
+      },
+      {
+        "i": 25,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；下@479.070、一@479.270、句@479.370，strict中點478.026。"
+      },
+      {
+        "i": 29,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；下@536.020、一@536.180、句@536.280，strict中點534.824。"
+      },
+      {
+        "i": 45,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句短導言；下@908.600、一@908.780、句@908.900，最後strict中點908.404。"
+      },
+      {
+        "i": 50,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "然後後面說實音為然後再說@955.950，strict中點955.475，屬改述非錯位。"
+      }
+    ],
+    "note": "after新增短導言no-evidence是舊錯位修正後開始被窗內檢查，均有原字流證據，不是未裁定。"
+  },
+  "span_audit": {
+    "before_lecture_5": {
+      "span_ok": 80,
+      "skip_ok": 3,
+      "span_bad": 3,
+      "unknown": 9,
+      "ok_rate": "83/95 = 87.4%"
+    },
+    "after_lecture_5": {
+      "span_ok": 87,
+      "skip_ok": 3,
+      "span_bad": 0,
+      "unknown": 5,
+      "ok_rate": "90/95 = 94.7%"
+    },
+    "residuals": [
+      {
+        "i": 19,
+        "evidence": "下一句改述再講，ASR無逐字頭；strict實停支持367.327。"
+      },
+      {
+        "i": 50,
+        "evidence": "t_head=954.270是前段這樣回答；本段然後再說@955.950，strict中點955.475。"
+      },
+      {
+        "i": 60,
+        "evidence": "t_head=1180.080是前段程度的度；本段我@1180.620，start=1180.360為前段的END。"
+      },
+      {
+        "i": 66,
+        "evidence": "t_head=1242.420是前段下一句的一；本段阿@1243.890，strict中點1243.698。"
+      },
+      {
+        "i": 85,
+        "evidence": "t_head=1582.360是前段直接；前段答@1583.600–1583.760，本段如(阿)@1583.760，contact正確。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_L5_only": "verbatim 17; pinned 5 (29%); lead-in 11; bleed 1; no-verbatim-hit 78",
+    "after_L5_only": "verbatim 19; pinned 1 (5%); lead-in 18; bleed 0; no-verbatim-hit 76",
+    "interpretation": "pinned比例下降是停頓轉場設計；bleed 1→0、覆蓋17→19，所有lead-in沿用逐段裁決。"
+  },
+  "ASR_gaps": {
+    "boundary": [
+      17
+    ],
+    "internal_only": [
+      70
+    ],
+    "clip_proof": "306–318與309–321雙窗確認坐起來解釋→無話語長停→後面注釋，時基約0.02s一致。"
+  },
+  "metadata_changes": {
+    "confirmed_false_keys_removed": 15,
+    "confirmed_true_before": 0,
+    "confirmed_true_after": 0,
+    "reviewed_unchanged": true
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck reviewed 60 indices: 58 accept, 0 replace, 2 note_fix (7,73).",
+    "confirmed/reviewed were not set by agent.",
+    "Span improves to 94.7%; five unknown residuals are adjudicated but remain non-green."
+  ],
+  "evidence_artifacts": [
+    {
+      "path": "/tmp/lengyanjing_L5_three_apply_result.json",
+      "sha256": "369645a908744679f341542c872649fc4ff3badfc89e259ccdb9a7611293c330"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_metric_before.json",
+      "sha256": "132c696509b8496fb5c92fb4418369b9af98f25e52dc39c4e92b150bf64d6d82"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_metric_after.json",
+      "sha256": "16ce2461c5cdca9609ed502afc4820b9d50a8a6614dc6e99120898ebf4597818"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_batch_before.json",
+      "sha256": "53a69b4423e34138aabc091200c37d937c1a26ae87011da3965616a66d8fb1d8"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_batch_after.json",
+      "sha256": "bc0ea18fe008c9da5b56d732d5895d2e3e52cae3e9a3ff5b702991e50d02d70a"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_milli_before.json",
+      "sha256": "c305dd76174e09ca6c30ab346ab83f64a1595d3610f026be7163a54149b7b988"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_milli_after.json",
+      "sha256": "62f9c0cfc42532227c1360753b0889b233ff2374f820ef5b9a6873d2fbe8d596"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_span_before.log",
+      "sha256": "516e6fff832717796a98d793f7a9902ece30475a5f7255a059d4d010df64d1c9"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_span_after.log",
+      "sha256": "0e4bda3b627c15ba491711e5ff73fccb78b84ca73713304b6b3c73c02366c15e"
+    },
+    {
+      "path": "/tmp/span_audit_lengyanjing_l5r2test.json",
+      "sha256": "87351e7966f4e7c6b299736758fcc45f96a35ce3bc1a772307667c692bd7c67f"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_pin_l5base.log",
+      "sha256": "0369c16cf6be0e8ce2ab12bddd60ef3c459ddabb2773ceaea2deae4eeb9a08fb"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_pin_l5after.log",
+      "sha256": "1cdec12eb75fc91b47890c2a0d3d948abc7419cc96e4993c9f22ed681cd1a359"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_clip_306_321.txt",
+      "sha256": "b08ee87409c72ffc8646e5b052272f1e2b55ae3b2bf7518e2e6aa14cefc14740"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_sandbox_dryrun.log",
+      "sha256": "346e2388d0509acde7a3f3a9315f4ba9fa1945547f7c5828548b086c1dc4fddf"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_sandbox_apply1.log",
+      "sha256": "b89b5513c7ed93c524c01539daa092529f3d495a4266a6e5b9d506a7c34a67f8"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_sandbox_apply2.log",
+      "sha256": "f8aa7092bb4321f2de7d8aa8fcef26e5c3dba3a2cc2ff8e442a16b3dbe5280cb"
+    },
+    {
+      "path": "/tmp/lengyanjing_L5_sandbox_apply3.log",
+      "sha256": "f8aa7092bb4321f2de7d8aa8fcef26e5c3dba3a2cc2ff8e442a16b3dbe5280cb"
+    }
+  ],
+  "post_apply": {
+    "SoT_sha256": "ebe79f06bd377c86156b9c9427b309c02402915e562e3ddcbb8ac8a0cf608231",
+    "non_target_byte_identical": true,
+    "SoT_byte_identical_to_sandbox": true,
+    "apply_2_changes": 0,
+    "apply_3_changes": 0,
+    "formal_apply_log_sha256": {
+      "apply1": "478b63c683e4279ea886169845f54597895c9e7686eeaed564ecf2c9c37f44f5",
+      "apply2": "ed344eca6df37aa2d48b9e1a4ec6a6dee569b781d83586dcc93c8f1ea5302d5e",
+      "apply3": "ed344eca6df37aa2d48b9e1a4ec6a6dee569b781d83586dcc93c8f1ea5302d5e"
+    }
+  }
+}

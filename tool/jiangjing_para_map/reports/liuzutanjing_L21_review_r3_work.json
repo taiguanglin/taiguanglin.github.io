@@ -1,0 +1,227 @@
+[
+  {
+    "i": 13,
+    "verdict": "accept",
+    "start": 0.9,
+    "reason": "重讀講首：南(坛)1.100、经1.340、第1.640，strict初始靜音至1.067583；0.900為onset−0.200，[0]-[12]保護零段不動，accept。"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "start": 66.18,
+    "reason": "前段弃(趣)END=66.180、後段很=66.500；strict/soft無66.180→66.500實停，contact正確，accept。"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "start": 143.09,
+    "reason": "原字流為所以→判斷一一段→完整判斷一个义理；無實停，取不完整遍段END=143.090，符合完整遍規則，accept。"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "start": 161.797,
+    "reason": "前段北END=160.000；最後strict=161.632229–161.992458後接中啊、法162.500、制英英雄現有刺激＝法即一种见有迟疾；161.797在正確內容轉場，accept。"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "start": 164.53,
+    "reason": "前段激(疾)END=164.530，後接以法呢这个修法；soft僅0.202s且切疾尾，contact正確，accept。"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "start": 179.559,
+    "reason": "前段慢END=179.180、何179.810；strict=179.335792–179.822583在兩者之間，179.559未切詞且與舊175.838之前段內部不同，accept。"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "start": 183.844,
+    "reason": "前段剑(渐)END=183.750，什183.990；strict=183.660604–184.060979為故名顿渐到什么叫顿渐的實體轉場，183.844正確，accept。"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "start": 227.8,
+    "reason": "前段呢END=227.800、秀曰=228.340–228.760，後才这个时侯就秀就说；soft不足0.3s，contact正確，0.96s僅承載秀曰短R而非全文21字，accept。"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "start": 269.87,
+    "reason": "前段的END=269.870、如270.070；soft=268.657–269.118會吞要解脱的，contact正確，accept。"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "start": 357.739,
+    "reason": "ASR洞內仍須取最後實停：strict=357.559542–357.950917，後所358.040；357.739不切前段样355.380或本段所以，accept。"
+  },
+  {
+    "i": 38,
+    "verdict": "replace",
+    "start": 423.81,
+    "conf": 0.7,
+    "reason": "原字流近@423.520–423.810，初裁誤把onset 423.520當END；strict/soft無其後實停，replace為contact近END 423.810。"
+  },
+  {
+    "i": 40,
+    "verdict": "replace",
+    "start": 456.02,
+    "conf": 0.75,
+    "reason": "原字流为(曰/呃)@455.780–456.020，初裁誤取onset 455.780；有@456.320前無實停，replace為contact為END 456.020。"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "start": 509.175,
+    "reason": "前段绝END=509.000，strict=509.004479–509.376333在拒绝与但509.350之間，509.175正確，accept。"
+  },
+  {
+    "i": 42,
+    "verdict": "replace",
+    "start": 538.74,
+    "conf": 0.7,
+    "reason": "原字流的@538.440–538.740，初裁誤取的onset；後soft僅0.298979s仍不足門檻，replace為contact的END 538.740。"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "start": 559.384,
+    "reason": "前段的END=558.910，soft=558.897896–559.774521完整覆蓋至时559.790前，strict只涵前段；採soft取559.384有依據，accept。"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "start": 563.553,
+    "reason": "前段共(会)END=563.410，strict=563.398083–563.735771在会与以563.740引子之間，563.553正確，accept。"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "start": 596.442,
+    "reason": "前段惜END=595.680，strict=595.624354–596.641292後接这个志诚引子及对不是；後顺序为我不是啊→何得不是，插講由[51]攜帶，accept。"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "start": 715.2,
+    "reason": "前段看END=715.200、智(志)onset同點，soft=713.997896–714.578854在细细看看之前，contact正確，accept。"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "start": 792.481,
+    "reason": "前段看END=792.230，strict=792.268000–792.733542在看与诚793.020之间，792.481正確，accept。"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "start": 845.73,
+    "reason": "前段是END=845.730、吾845.890；strict=844.797146–845.321438切前段收尾，contact正確，accept。"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "start": 848.28,
+    "reason": "前段例(汝)END=848.280、惠848.380；無实停，contact正確，accept。"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "start": 919.8,
+    "reason": "前段别END=919.800、那920.000；strict=918.993292–919.296208在如何更别内部，contact正確，accept。"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "start": 962.451,
+    "reason": "最後strict=962.227646–962.715312在慢960.910與汝962.710之間；960.921–961.811是較早停，取最後strict 962.451有依據，accept。"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "start": 1111.31,
+    "reason": "前段了END=1111.310，不增不减自金刚在這個自性本身之前實際宣讀，屬語序前置；contact正確，accept。"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "start": 1148.063,
+    "reason": "strict=1147.549167–1148.476583後僅状态里3字短尾，随后诚1149.230；短收尾归下段有明確規則，accept。"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "start": 1193.58,
+    "reason": "前段尽(净)END=1193.580、蕴1193.920；兩個實停都在法还不净内部，contact正確，accept。"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "start": 1318.49,
+    "reason": "正知正见末字解(见)END=1318.490，下一见(见性)onset=1318.670；兩个见字已分開，contact正確，accept。"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "start": 1342.86,
+    "reason": "前段他END=1342.860、应同點；strict=1341.990937–1342.355729在障碍他内部，contact正確，accept。"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "start": 1376.55,
+    "reason": "前段行(性)END=1376.550、这同點；soft=1375.511792–1376.275583在叫见性之前，contact正確，accept。"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "start": 1395.04,
+    "reason": "不立义啊末字利END=1395.040，志(就)1395.100；切片文字顺序吻合，contact正確，accept。"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "start": 1489.21,
+    "reason": "前段了END=1489.210、诸(我)同點；soft=1489.408292–1489.701896在诸法之间，contact正確，accept。"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "start": 1511.57,
+    "reason": "前段懈END=1511.570、这1511.710；strict=1510.596875–1511.004333在朝夕不懈之前，contact正確，accept。"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "start": 1525.989,
+    "reason": "兩strict停僅隔0.010166s、soft僅隔0.002625s，合併合理；停后侍奉2字短尾归下段，1525.989在那么1527.000之前，accept。"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "start": 1580.01,
+    "reason": "前段定END=1580.010、都1580.230；無實停，contact正確，+4.641s是舊值落前段句中所致，accept。"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "start": 1614.87,
+    "reason": "前段的END=1614.870、所同點；contact正確，舊值提前落前段自由纵横句中，accept。"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "start": 1686.54,
+    "reason": "前段度END=1686.540、所同點；contact正確，accept。"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "start": 1696.18,
+    "reason": "前段思END=1696.180、这1696.440；strict/soft長停在前段意思内部，contact正確，accept。"
+  }
+]

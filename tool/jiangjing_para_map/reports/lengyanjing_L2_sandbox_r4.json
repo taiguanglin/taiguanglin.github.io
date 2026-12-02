@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 2,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "53f94276271dc8a42639704245a449e9d5504f20506316ecd7c26a8e5f78fce8",
+    "sandbox_all_three_applies": "5f424c61c6b4664f5f95e8b924e31281f454521521274a8f6714963e5875f7a6"
+  },
+  "apply": {
+    "first_changes": 80,
+    "second_changes": 0,
+    "third_changes": 0,
+    "SoT_byte_identical_to_sandbox": true,
+    "status": "formal_apply_completed"
+  },
+  "metric": {
+    "before": {
+      "n": 57,
+      "within_0_3": "30/57 (53%)",
+      "within_0_7": "33/57 (58%)",
+      "median": 0.0,
+      "mean": -0.519,
+      "min": -3.15,
+      "max": 1.88
+    },
+    "after_sandbox": {
+      "n": 59,
+      "within_0_3": "29/59 (49%)",
+      "within_0_7": "45/59 (76%)",
+      "median": -0.28,
+      "mean": -0.333,
+      "min": -1.54,
+      "max": 2.44
+    },
+    "interpretation": "停頓轉場制下early/lead-in增加是設計；三個late離群均命中前段文字，不是真的晚於own_first。無覆蓋不視為正確。",
+    "residuals": [
+      {
+        "i": 2,
+        "d": 1.11,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=44.860是前段目錄內容；本段own_first=那@46.740，start=45.971為實停中點。"
+      },
+      {
+        "i": 3,
+        "d": -0.72,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=70.827是實停中點，own_first=後@71.550。"
+      },
+      {
+        "i": 4,
+        "d": -0.96,
+        "classification": "intentional_contact_lead_in",
+        "adjudication": "start=96.420是前段人END，own_first=他@97.380，無可用實停。"
+      },
+      {
+        "i": 8,
+        "d": -0.82,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=191.927是實停中點，own_first=從@192.750。"
+      },
+      {
+        "i": 18,
+        "d": -1.37,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "root覆核改取strict中點443.734，夾在前段哈END 442.750與我@445.100之間。"
+      },
+      {
+        "i": 22,
+        "d": 1.54,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=563.510是前段所以；本段own_first=就@565.900，start=565.047為合併實停中點。"
+      },
+      {
+        "i": 26,
+        "d": -1.54,
+        "classification": "ASR_gap_pause_lead_in",
+        "adjudication": "切片補回前段嘛與本段嗯還有，start=656.090為合併實停中點，own_first還@657.630。"
+      },
+      {
+        "i": 36,
+        "d": 2.44,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=829.060是前段五十五的五；本段十信之十由主dump石@831.640與實停確認。"
+      },
+      {
+        "i": 39,
+        "d": -1.08,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=890.942是strict中點，own_first=總@892.020。"
+      },
+      {
+        "i": 46,
+        "d": -1.29,
+        "classification": "ASR_gap_pause_lead_in",
+        "adjudication": "root覆核改取長實停中點1038.181，夾在哈END 1036.920與那@1039.470之間。"
+      },
+      {
+        "i": 47,
+        "d": -0.78,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "root覆核改取strict中點1064.991，own_first=你@1065.770。"
+      },
+      {
+        "i": 56,
+        "d": -0.88,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict三件合併中點1317.081，own_first=沒@1317.960。"
+      },
+      {
+        "i": 63,
+        "d": -1.38,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "root覆核改取長實停中點1478.355，own_first=下@1479.730。"
+      },
+      {
+        "i": 65,
+        "d": -1.26,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "root覆核改取長實停中點1526.714，own_first=下@1527.970。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 6,
+    "after_suspects": 1,
+    "before_verbatim": 25,
+    "after_verbatim": 28,
+    "before_fuzzy_only": 51,
+    "after_fuzzy_only": 50,
+    "after_no_evidence": 1,
+    "residual": {
+      "i": 72,
+      "issue": "no-evidence",
+      "adjudication": "主dump在1679.565–1709.910完全無字；1694–1713切片逐字恢復在這裡只有給孤獨長者，rate=4.63字/s合理，start由strict中點1697.477決定。保留conf0.65及耳核，不把no-evidence當正確。"
+    }
+  },
+  "milli_audit": {
+    "before_defects": 5,
+    "after_defects": 2,
+    "before_chain_breaks": 0,
+    "after_chain_breaks": 0,
+    "after_rows": [
+      {
+        "i": 58,
+        "issue": "zero",
+        "adjudication": "唯一zero；完整經文由i59行內引文攜帶，zero@1353.045與i59 start相同。"
+      },
+      {
+        "i": 72,
+        "issue": "no-evidence",
+        "adjudication": "與batch殘餘相同，ASR長洞已由切片文字及實停補證，保留耳核。"
+      }
+    ]
+  },
+  "span_audit": {
+    "before_lecture_2": "span_ok 76; skip_ok 2; span_bad 2 ([78],[79])",
+    "after_lecture_2": "span_ok 76; skip_ok 1; span_bad 3 ([71],[72],[79])",
+    "interpretation": "i78原span_bad已修復；i71/i72由零寬恢復READ後，主dump長洞使工具無法取得本段文字，故bad數表面增加，不是把正確段改壞。i58的skip_ok不作zero正確性的證明，所有權由逐段③裁決。",
+    "residuals": [
+      {
+        "i": 71,
+        "evidence": "t_head=1671.430屬前段；兩切片補出所以說啊這個我，start=1674.923由soft實停決定，conf0.6。"
+      },
+      {
+        "i": 72,
+        "evidence": "t_head=1673.570屬ASR洞前雜訊；切片本段在@1697.610，start=1697.477由strict中點決定，conf0.65。"
+      },
+      {
+        "i": 79,
+        "evidence": "t_head=1884.890是前段內容；兩切片與主dump一致收場那@1890.420、就@1890.700、講@1890.940、到這（鬧鐘）@1891.080/1891.260，start=1889.218為合併strict中點。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before": "verbatim 74; pinned 37 (50%); lead-in 36; bleed 1; no-verbatim-hit 105",
+    "after": "verbatim 76; pinned 16 (21%); lead-in 60; bleed 0; no-verbatim-hit 103",
+    "interpretation": "pinned比例下降是停頓轉場與root覆核修正contact的設計結果；bleed 1→0。所有lead-in不能只憑工具判錯，已由80段走查及高風險覆核處理。"
+  },
+  "structural_flags": {
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 1,
+    "read_count": 79
+  },
+  "ASR_gaps": {
+    "boundary": [
+      26,
+      46,
+      72,
+      73
+    ],
+    "content_recovery_also_checked": [
+      71
+    ],
+    "internal_only": [
+      1,
+      39,
+      40,
+      62,
+      75
+    ],
+    "long_gap": "1679.565–1709.910 (30.345s)，已由1678–1696與1694–1713切片恢復i71/i72/i73內容順序，時間以實停為準。"
+  },
+  "metadata_changes": {
+    "confirmed_false_keys_removed": 78,
+    "confirmed_true_before": 0,
+    "confirmed_true_after": 0,
+    "reviewed_unchanged": true
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck issued 33 replacements and 18 accepts; all replacements were merged into the full table.",
+    "confirmed/reviewed were not set by agent.",
+    "Formal SoT is byte-identical to the validated sandbox; second and third applies both changed 0 rows."
+  ],
+  "post_apply": {
+    "SoT_sha256": "5f424c61c6b4664f5f95e8b924e31281f454521521274a8f6714963e5875f7a6",
+    "non_target_byte_identical": true,
+    "pid_text_unchanged": true,
+    "confirmed_reviewed_unchanged": true,
+    "apply_2_changes": 0,
+    "apply_3_changes": 0
+  }
+}

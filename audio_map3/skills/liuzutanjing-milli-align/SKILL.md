@@ -94,7 +94,7 @@ own_first 是「**本段語義開頭，在音檔中的第一次實際宣讀**」
 ## 7. 施工與驗收
 
 1. pull、快照、記錄 golden hash；建立 dump 與 strict/soft pauses。
-2. 全講每個未 confirmed 邊界都走 §5；先盤點既有 rN，只寫下一個未用編號，只套用自己產生的表。**每批 3–6 段立即把裁決追加到暫存 JSON，再續下一批**，不得把全講數值只留在模型 context；每批寫後讀回驗證 JSON，避免長講完成後因一個輸出錯誤整批遺失。
+2. 全講每個未 confirmed 邊界都走 §5；先盤點既有 rN，只寫下一個未用編號，只套用自己產生的表。**每完成一段就立即追加到完整累積工作表、更新總進度，兩者原子寫入並讀回後才做下一段**；3–6 段僅是 `boundary_walk` 證據顯示與彙總批次，不是保存週期。固定檔名、逐段／覆核 checkpoint、SHA 對帳與新 session 接手程序，一律依 `../audio-boundary-review/SKILL.md` §0.1；不得把全講數值只留在模型 context 或 `/tmp`。
 3. **第二輪獨立複核先行**：zero 雙向翻轉、ASR 洞、首次宣讀／重引、>2s 改動、preserve_end 與 conf≤0.65 都要由未參與初裁的 agent 重看原始字流／停頓；單次 LLM 語義盲測在 L4 會退化，不得一人一案直接落地。
 4. **先 sandbox、後碰 SoT**：以鎖版 ASR venv 跑 `scripts/sandbox_episode.py --lecture <N> --table <表> --baseline <快照> --workdir /tmp/l<N>_sandbox --require-clean`。它會隔離套用 3 次驗冪等、跑結構保護及 before/after metric、batch、milli_audit；未 PASS 就回表重裁。
 5. sandbox 全綠後才對 SoT 跑 `milli_refine.py` dry-run→apply；第 2、3 次必須 **0 段變更**。head-zero 另查，不得只看 READ 鏈。

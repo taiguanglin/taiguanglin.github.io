@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 3,
+  "passed": true,
+  "status": "sandbox_passed_formal_apply_pending",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "5f424c61c6b4664f5f95e8b924e31281f454521521274a8f6714963e5875f7a6",
+    "sandbox_all_three_applies": "14f6e5f52ec361cdc8633794ccfdd67b75a10dfc781d33a21d90d5f766e76d7c"
+  },
+  "apply": {
+    "first_changes": 101,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "SoT_byte_identical_to_sandbox": true,
+    "status": "formal_apply_completed"
+  },
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L3_structural_r2.json",
+    "sha256": "de4fcca4f9ea2bc23527cc2d40008b38fca68e933f64763ee39cb4ae13d4e9e8",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 3,
+    "read_count": 98
+  },
+  "metric": {
+    "before": {
+      "n": 49,
+      "within_0_3": "22/49 (45%)",
+      "within_0_7": "32/49 (65%)",
+      "median": 0.0,
+      "mean": -0.07,
+      "min": -3.8,
+      "max": 2.66
+    },
+    "after_sandbox": {
+      "n": 54,
+      "within_0_3": "32/54 (59%)",
+      "within_0_7": "45/54 (83%)",
+      "median": -0.19,
+      "mean": -0.14,
+      "min": -1.5,
+      "max": 2.66
+    },
+    "interpretation": "停頓轉場制下early/lead-in增加是設計；所有>0.7s殘餘均逐筆裁定，無覆蓋不視為正確。",
+    "residuals": [
+      {
+        "i": 5,
+        "d": -0.86,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict中點51.587，own_first這@52.450，前段威儀完整。"
+      },
+      {
+        "i": 7,
+        "d": -0.85,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict合併中點94.169，own_first那@95.020，前段佛子尾字完整。"
+      },
+      {
+        "i": 10,
+        "d": -0.72,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict中點184.227，own_first所@184.950。"
+      },
+      {
+        "i": 11,
+        "d": -0.77,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict中點223.273，own_first善(汕)@224.040。"
+      },
+      {
+        "i": 12,
+        "d": 0.95,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=249.740是前段輪迴的輪；本段能(容)@251.050，start=250.686為strict中點。"
+      },
+      {
+        "i": 17,
+        "d": 0.97,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=331.720是前段這樣的任務文字；本段嚴@332.960，start=332.692為strict中點。"
+      },
+      {
+        "i": 60,
+        "d": 1.92,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=1089.360是前段迦葉和阿難為上首的迦；本段迦@1091.540，start=1091.280為前段首END。"
+      },
+      {
+        "i": 86,
+        "d": 2.66,
+        "classification": "metric_previous_repeated_text_false_hit",
+        "adjudication": "t_first=1609.800是前段二十七歲的重複數字；本段二十七歲從1612.460開始，start為前段哈END，不能据重複句後移。"
+      },
+      {
+        "i": 90,
+        "d": -1.5,
+        "classification": "ASR_gap_metric_time_unreliable",
+        "adjudication": "主dump長洞；三切片給啊@1714.090、如@1714.270，start=1714.029由strict實停決定，t_first=1715.530不作真值。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 8,
+    "after_suspects": 1,
+    "before_verbatim": 23,
+    "after_verbatim": 24,
+    "before_fuzzy_only": 74,
+    "after_fuzzy_only": 74,
+    "before_no_evidence": 1,
+    "after_no_evidence": 0,
+    "residual": {
+      "i": 89,
+      "issue": "fuzzy-early? -20.67s",
+      "adjudication": "t=1705.720命中i89後段初禪內容，不是段頭；三切片證明i88跑掉後i89想找師父從1685.03/1685.06開始，start=1685.050保留conf0.60與耳核。"
+    }
+  },
+  "milli_audit": {
+    "before_defects": 4,
+    "after_defects": 3,
+    "before_chain_breaks": 0,
+    "after_chain_breaks": 0,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": "zero",
+        "adjudication": "章首全文未連續宣讀，zero@0.0為leading-zero canonical鏈值。"
+      },
+      {
+        "i": 1,
+        "issue": "zero",
+        "adjudication": "同章首zero所有權，無獨立R。"
+      },
+      {
+        "i": 2,
+        "issue": "zero",
+        "adjudication": "同章首zero所有權，i63才是波斯匿王獨立宣讀。"
+      }
+    ],
+    "note": "測試系列通用class標籤為?；zero/結構與原字流判定不受影響。"
+  },
+  "span_audit": {
+    "before_lecture_3": {
+      "span_ok": 90,
+      "skip_ok": 3,
+      "span_bad": 2,
+      "unknown": 6,
+      "ok_rate": "93/101 = 92.1%"
+    },
+    "after_lecture_3": {
+      "span_ok": 96,
+      "skip_ok": 3,
+      "span_bad": 0,
+      "unknown": 2,
+      "ok_rate": "99/101 = 98.0%"
+    },
+    "residuals": [
+      {
+        "i": 89,
+        "evidence": "unknown/t_head=1683.880是i88跑掉內容；三切片恢復i89想找師父@1685.03/1685.06，保留低conf與耳核。"
+      },
+      {
+        "i": 100,
+        "evidence": "unknown/t_head=1920.740是前段勾引住了的住；本段今@1921.920，start=1921.160為前段了END，短收場DTW弱不當錯位。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_L3_only": "verbatim 26; pinned 19 (73%); lead-in 5; bleed 2; no-verbatim-hit 75",
+    "after": "verbatim 27; pinned 8 (30%); lead-in 19; bleed 0; no-verbatim-hit 74",
+    "interpretation": "pinned比例下降是停頓轉場設計；bleed 2→0、verbatim覆蓋26→27，lead-in逐段由初裁與root覆核處理。"
+  },
+  "ASR_gaps": {
+    "boundary": [
+      21,
+      29,
+      89,
+      90
+    ],
+    "internal_only": [
+      65,
+      74
+    ],
+    "long_gap": "1679–1710由三切片恢復i88/i89/i90順序，volumedetect mean=-11.4dB；不用稀疏主dump時間作真值。"
+  },
+  "metadata_changes": {
+    "confirmed_false_keys_removed": 34,
+    "confirmed_true_before": 0,
+    "confirmed_true_after": 0,
+    "reviewed_unchanged": true
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck reviewed 53 indices: 49 accept, 4 replace (including 3 leading-zero schema replacements).",
+    "confirmed/reviewed were not set by agent.",
+    "Sandbox residuals are adjudicated but [89] and [100] remain tool-unknown, not fake-green."
+  ],
+  "post_apply": {
+    "SoT_sha256": "14f6e5f52ec361cdc8633794ccfdd67b75a10dfc781d33a21d90d5f766e76d7c",
+    "non_target_byte_identical": true,
+    "SoT_byte_identical_to_sandbox": true,
+    "apply_2_changes": 0,
+    "apply_3_changes": 0,
+    "formal_apply_result": "/tmp/lengyanjing_L3_formal_apply_result.json",
+    "formal_apply_result_sha256": "fa186581fa1c67aa9724f7c9e843ae388c65e8f26e8d8a7edbe211f8692b22e7"
+  },
+  "evidence_artifacts": [
+    {
+      "path": "/tmp/lengyanjing_L3_three_apply_result.json",
+      "sha256": "2ecae3b663c8b9fd6ca0b692494fccf91fdd2a4c22cefb6306257431cb8be162"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_metric_before.json",
+      "sha256": "0dc9699f116aff3eba6b55c1b07b1c20b55eff12c2d6365df02f0424e6dbf81d"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_metric_after.json",
+      "sha256": "cc561208b1b2b5ae62c6b7fc0dc9359dec4a268dba87ef567a5b11b689b89f5d"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_batch_before.json",
+      "sha256": "861a79c6a2e698b1ca3724d67457543336941a8dd262e08df846d80edba55d02"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_batch_after.json",
+      "sha256": "5c939d1a9404ad15d2c1ccd128533ee40a110dc0fb5dddf533e4b314666946ed"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_milli_before.json",
+      "sha256": "b39d00e7f4c841f06b581869dd95e454842e176c37e697c82364f6ac57c048c0"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_milli_after.json",
+      "sha256": "6f5221164c15d5be678693aef017e1c3f538c6e2d6d98a0400ead2b5e623f500"
+    },
+    {
+      "path": "/tmp/span_audit_lengyanjing_test.json",
+      "sha256": "068f5e5dad16d287c0dcfcdc8595243da03a28f22abaf018e5a320726a2649eb"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_span_before.log",
+      "sha256": "39dda19c0beb616114d7b0f85bd059a7ca0322414ed3ced0d80f49cc467d4858"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_span_after.log",
+      "sha256": "752eacf08f98e7b201fa91e530775d95dc346b201a4b7ae59fce39b044184d74"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_pin_l3base.log",
+      "sha256": "7b8eae7946410a50cd037a7a0a2cc5b1bfb19b61e65e92f3c5077eac9b51b4d8"
+    },
+    {
+      "path": "/tmp/lengyanjing_L3_pin_after.log",
+      "sha256": "669c3f1efd37c103aff3fa5110e894dd179defcb03cfe65d89f0e0fcaf0147a6"
+    }
+  ]
+}

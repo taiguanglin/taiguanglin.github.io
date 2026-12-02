@@ -61,11 +61,16 @@ description: >-
 4. `/tmp` 只放可重建的 baseline、ASR、停頓、metric 與 sandbox。**工作表或進度只在 `/tmp`
    即視為尚未保存**；接手時應先把仍存在的舊 `/tmp` 工作表驗證後遷入上述 repo 路徑。
 
-### 每 3–6 段的 checkpoint
+### 每段即時 checkpoint（3–6 段僅為證據顯示／彙總批次）
 
-每批完成後，在同一批內做完以下事项，才能繼續下一段：
+**每完成一段裁決，必須先完成該段的耐久 checkpoint 並讀回，才能處理下一段。** 不得把 3–6 段
+只留在聊天或記憶體再一次寫入；3–6 段只用於 `boundary_walk` 輸出與 `batch_history` 彙總，
+不是允許遺失進度的保存週期。任何一次寫入或讀回驗證失敗就停止前進，先修復落盤問題。
 
-1. 原子寫入工作表與總進度（先寫同目錄暫存檔，再 `os.replace`），並重新讀回 JSON。
+每段完成後，立即做完以下事項：
+
+1. 將該段追加到完整累積工作表，更新總進度，兩者都原子寫入（先寫同目錄暫存檔、`flush`＋
+   `os.fsync`，再 `os.replace`），並分別重新讀回 JSON、核對剛完成段與 SHA 後才繼續。
 2. 工作表必須是完整累積表，不是只含本批；段索引無重複、無缺口，`pid` 與目前 SoT 同索引
    完全一致，所有數值 finite。每一筆仍須符合 §2.3 的證據欄位。
 3. 總進度至少記：`schema_version / series / workflow / status / lecture_order /
@@ -74,10 +79,18 @@ description: >-
    baseline（含 SoT SHA-256）/ evidence（含可重建來源與 SHA-256）/ updated_at /
    lecture_history / review_mode / 各種 limitation`。
 4. `next_i` 必須等於工作表第一個未完成索引；`completed_indices` 必須與工作表一致。
-   `batch_history` 記本批 `lo / hi / count / readback_valid`，修改前一批時另記 amended 項。
+   每段另記 `last_completed_i`、`last_checkpoint_at`、`work_table_sha256` 與 `readback_valid:true`；
+   `batch_history` 在 3–6 段彙總時記 `lo / hi / count / readback_valid`，修改前一批時另記 amended 項。
+   若中斷時只有工作表寫成功、總進度尚未更新，接手者以工作表為準重建總進度並記修復原因。
 5. 每講完成初裁、覆核、sandbox、正式套用時都更新 `status`；只有正式表、review、structural、
    sandbox、earcheck 與 SoT 套用後 SHA 均齊備，才可把該講列入 `completed_lectures`。
    agent 不得為了推進度代勾 `confirmed`／`reviewed`。
+6. **覆核階段也逐筆即時 checkpoint**：高風險聯集先固定成有序 `review_pending_indices`；
+   每裁完一筆就把完整累積結果原子寫入 `<series>_L<N>_review_rN_work.json` 並讀回，同步更新
+   `review_completed_indices / review_pending_indices / review_next_i / review_work` 與 SHA。
+   `replace` 必須同步修訂 adjudication 工作表、記 amended 原因並重驗 pid／索引／鏈；未完成覆核
+   不得只靠 `status` 推測完成度。新 session 以 review 工作表第一個未裁索引續做，完成後才另存
+   去 `_work` 的正式 review。後續合併、sandbox、正式套用若分批，也沿用同樣的耐久索引欄位。
 
 ### 新 session 接手程序
 
