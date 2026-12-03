@@ -471,7 +471,7 @@
   "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
   "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
   "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-03T16:49:39.676295+08:00",
+  "updated_at": "2026-12-03T17:06:00.383476+08:00",
   "lecture_history": [
     {
       "lecture": 1,
@@ -2985,7 +2985,7 @@
     "tool/jiangjing_para_map/reports/lengyanjing_L10_earcheck.md"
   ],
   "durable_work_table": true,
-  "next_action": "root_review_i_72",
+  "next_action": "root_review_i_90",
   "ordered_lectures": [
     1,
     2,
@@ -3010,26 +3010,8 @@
     21
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "work_table_sha256": "bf51a4d42b0bfe635fe2bad44ab020d943020cde86a96b54e95deff16a998d12",
+  "work_table_sha256": "e2ba571b7629b61859ac64bfe2faec1968123ef1f44aa3baff42281662b19686",
   "review_pending_indices": [
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
     90,
     91,
     92,
@@ -3140,11 +3122,29 @@
     68,
     69,
     70,
-    71
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
   ],
-  "review_next_i": 72,
+  "review_next_i": 90,
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L10_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-03T16:49:39.676295+08:00",
+  "last_checkpoint_at": "2026-12-03T17:06:00.383476+08:00",
   "readback_valid": true,
   "last_completed_i": 126,
   "resumed_at": "2026-12-03T15:28:53.906281+08:00",
@@ -3289,14 +3289,14 @@
     126
   ],
   "review_complete": false,
-  "review_work_sha256": "de75ad4df3af54d6be0102564116bb42c41b826aee69fca6a7d5b0eacb724fdb",
+  "review_work_sha256": "ddba36cc6fb1c6dc811e3cb26188fce91f9e81ea38319c77760177efa839a341",
   "review_criteria": {
     "all_initial_rows_rechecked": true,
     "reason": "All L10 rows were explicitly high-risk flagged during initial adjudication; includes unchanged i=119 as an unchanged-row control.",
     "raw_context_required": true,
     "independent_reviewer": false
   },
-  "last_reviewed_i": 71,
+  "last_reviewed_i": 89,
   "review_batch_history": [
     {
       "indices": [
@@ -3465,6 +3465,47 @@
       "readback_valid": true,
       "accept": 1,
       "note_fix": 1
+    },
+    {
+      "indices": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "count": 6,
+      "replace": 4,
+      "readback_valid": true,
+      "accept": 2
+    },
+    {
+      "indices": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "count": 6,
+      "accept": 5,
+      "readback_valid": true,
+      "replace": 1
+    },
+    {
+      "indices": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
     }
   ],
   "amendments": [
@@ -3579,6 +3620,46 @@
       "new_start": 1012.32,
       "source": "root_review",
       "work_table_sha256": "e8db600bbd9eb02f614253487f101ef08e49d52b74768a2250d360832ab9048c"
+    },
+    {
+      "at": "2026-12-03T16:59:25.318587+08:00",
+      "i": 72,
+      "previous_start": 1039.674,
+      "new_start": 1037.578,
+      "source": "root_review",
+      "work_table_sha256": "9814d451f8a6c219d10cbaf9e1e934e3d7d5909627e7d83800f7f6d96c8f8736"
+    },
+    {
+      "at": "2026-12-03T16:59:25.358097+08:00",
+      "i": 73,
+      "previous_start": 1049.033,
+      "new_start": 1050.61,
+      "source": "root_review",
+      "work_table_sha256": "bd83cac13a7b395bec495e3430c48900065a4ffad564b873080a2cbc3160a5c4"
+    },
+    {
+      "at": "2026-12-03T16:59:25.436474+08:00",
+      "i": 75,
+      "previous_start": 1078.581,
+      "new_start": 1079.36,
+      "source": "root_review",
+      "work_table_sha256": "0e177f0b1f2701d2022e73077e693eadd28564343e65e7f18afe442c6edf7ad2"
+    },
+    {
+      "at": "2026-12-03T16:59:25.514035+08:00",
+      "i": 77,
+      "previous_start": 1111.254,
+      "new_start": 1110.44,
+      "source": "root_review",
+      "work_table_sha256": "68e9c2673da5aa2c650157306655eef56274268038f45eb8151fc39a71cee102"
+    },
+    {
+      "at": "2026-12-03T17:03:43.590939+08:00",
+      "i": 80,
+      "previous_start": 1149.087,
+      "new_start": 1147.83,
+      "source": "root_review",
+      "work_table_sha256": "e2ba571b7629b61859ac64bfe2faec1968123ef1f44aa3baff42281662b19686"
     }
   ]
 }
