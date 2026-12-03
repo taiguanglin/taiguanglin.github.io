@@ -22419,11 +22419,11 @@
         "text": "",
         "text_preview": "",
         "start": 0,
-        "end": 3.13,
+        "end": 3.03,
         "start_label": "00:00:00.000",
-        "end_label": "00:00:03.130",
+        "end_label": "00:00:03.030",
         "confidence": 0.85,
-        "status": "auto",
+        "status": "manual",
         "notes": "",
         "srt_preview": ""
       },
@@ -22433,10 +22433,10 @@
           "question_time": "2024-03-19 18:37",
           "q_text": "Tai师父你好！\n1、请问一个修行人若看到一位穿着正常的美丽女人而起了淫欲心这个罪过算谁的？是都怪这个女人长的太好看了吗？",
           "answer_text": "掌南飞，一个修行人看到美丽的女人起了淫心，这个罪过算谁的？这没有罪，起淫心正常，这个不能算罪，没有行动的话都不算罪，多看几眼没关系的。你别看有些书上什么看了几眼美女，然后就减寿多少年，那世界上有几个男人能活到老死？不可能的事情。所以怎么说？论迹不论心，论心无圣人。就是说你没有实际行动的话就不算罪过，都是你内心活动就没事了。一个男人正常情况下，一天能有好几十次几百次的那种性幻想，这都算罪的话他活不了，是吧？",
-          "start": 3.13,
-          "end": 54.13,
-          "start_label": "00:00:03.130",
-          "end_label": "00:00:54.130",
+          "start": 3.03,
+          "end": 56.251,
+          "start_label": "00:00:03.030",
+          "end_label": "00:00:56.251",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name | anchor:字級 opus/mp3 3.31 | 2026-11-30 golden-calib: 3.290→3.130（agree/body8+name；opus/mp3 3.28/3.31；lead≤0.15s）",
@@ -22455,16 +22455,20 @@
           "chapter_answer_ids": [
             "answer-c35096f8a0c4"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:31",
+            "lastEdited": "2026-12-03 17:31"
+          }
         },
         {
           "questioner": "掌南飞",
           "question_time": "2024-03-19 18:37",
           "q_text": "2、您在以前的书里提到通过修行可以让没牙的人长出牙齿，那有牙的人对自己的牙不满意比如蛀牙、不整齐，也可以通过修行让原本的牙齿脱落重新长牙吗？感谢！",
           "answer_text": "长牙在一些感应书上——地藏菩萨感应集，还有观音菩萨感应集书上有过，但我认为现在已经不太可能了。为什么？因为现在有牙医了。古代是没有牙医的，而且食物也是比较糙的，所以有些人想正常吃饭，牙没有的话，就很难。他可以求佛菩萨加持，让他长个牙，可以的。但现在不是有牙医了吗，这种小事佛菩萨就不愿意管。你拿个大事去说，别拿长个牙去求，拿个这种小事来求的话，有点不拿佛菩萨当回事了。",
-          "start": 54.13,
+          "start": 56.251,
           "end": 100.15,
-          "start_label": "00:00:54.130",
+          "start_label": "00:00:56.251",
           "end_label": "00:01:40.150",
           "confidence": 0.92,
           "status": "manual",
@@ -22484,7 +22488,11 @@
           "chapter_answer_ids": [
             "answer-1ded27f1e678"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:31",
+            "lastEdited": "2026-12-03 17:31"
+          }
         },
         {
           "questioner": "Skywatch",
@@ -22492,7 +22500,7 @@
           "q_text": "请问太师，神治文明的神是完全听上面的话吗，他们知道他们是被安排下来的吗，知道佛法和宇宙真相吗，会不会发生上面让他们撤他们不肯走的情况？",
           "answer_text": "Skywatch，神治文明的神，可以说基本上全听上边的话的，因为他们这个神也是想办法和上面联系的，他不是单纯地就靠自己的智慧来干。还有想让他们撤的话，只要让他们生不出孩子来就行，没有什么特别难的，生不出孩子来，下一代就没有了。",
           "start": 100.15,
-          "end": 124.08,
+          "end": 124.28,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "sky watch 啊啊，神之文明的神啊，你说的那个这念记账，今后有了嗯发生生了病了啊，这个很正常。一开始刚修行的时候都有这种现象，不光是生病，还会破财，还会倒霉，还会受伤啊。如果是有这样现象的话，应该是靠高兴的，因为你修行走上正路了。如果…",
@@ -22503,7 +22511,7 @@
             4
           ],
           "start_label": "00:01:40.150",
-          "end_label": "00:02:04.080",
+          "end_label": "00:02:04.280",
           "notes": "ms-snapped:cue-boundary | reordered:整段搬到原 #3 的位置（依音訊序）— 依音訊順序（音檔先答後者的題）重排；原 Word 收錄順序相反 | anchor:字級 manual | anchor:字級 opus/mp3 100.30 | anchor:字級 opus/mp3 100.37/100.29 | 2026-11-30 golden-calib: 104.360→100.150（agree/head8；opus/mp3 100.31/100.3；lead≤0.15s）",
           "index": 3,
           "question_id": "question-2f95d9f76dbd",
@@ -22513,14 +22521,17 @@
           "chapter_answer_ids": [
             "answer-b81c69062ea3"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:31"
+          }
         },
         {
           "questioner": "Skywatch",
           "question_time": "2024-03-19 15:28",
           "q_text": "太师父，听了师父的话开始念地藏经，念了十几二十分钟腰的左下方开始疼痛，念了两天疼了两天我没管他，昨天晚上念的时候左边不疼了，右边开始疼。今天一大早起来发现感冒了，因为我现在还比较年轻，感觉有好长时间没有感冒了，这次还挺严重的，这算是在消业吗？",
           "answer_text": "你说的念地藏经后生了病了，这个很正常。一开始刚修行的时候都有这种现象，不光是生病，还会破财，还会倒霉，还会受伤。如果有这样现象的话，应该是高兴的，因为你修行走上正路了。如果你修行一年、两年都没有任何变化的话，反而可能是你修错了，所以疼的话应该算是好事吧。",
-          "start": 124.08,
+          "start": 124.28,
           "end": 152.18,
           "confidence": 0.9,
           "status": "manual",
@@ -22531,7 +22542,7 @@
           "chapter_indexes": [
             7
           ],
-          "start_label": "00:02:04.080",
+          "start_label": "00:02:04.280",
           "end_label": "00:02:32.180",
           "notes": "ms-snapped:cue-boundary | anchor:字級 manual | 2026-11-30 golden-calib: 124.210→124.080（agree/head4；opus/mp3 124.25/124.23；lead≤0.15s）",
           "index": 4,
@@ -22542,7 +22553,11 @@
           "chapter_answer_ids": [
             "answer-dbc28126254d"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:31",
+            "lastEdited": "2026-12-03 17:31"
+          }
         },
         {
           "questioner": "偶米大",
@@ -22550,9 +22565,9 @@
           "q_text": "师父好！我因为工作的原因，偶尔要交际，主要是内心的执着，想买一块表。最近看重欧米茄，感觉贪欲甚重，改为浪琴，但价格也高达一万。这种贪欲行为，我也感觉到不如法，内心纠结中，请师父慈悲开示。",
           "answer_text": "偶米大，你喜欢贪物，想买个好表，你两个都买不就完了吗？欧米茄也买，浪琴也买，都买一下不就可以了吗？人都有这样那样的贪欲，你不要想着修行一下就把贪欲都给灭了，这不可能的。至少贪东西总比贪其他的不好的东西——毒品、赌博那些要好得多吧。我认为反正你不犯法，一切都是好的，不伤害别人，一切都是好的。而且修行有一段时间，也得给自己一点奖励。你赚了点钱就买一个东西给自己奖励一下，你开开心心的多好，没事，不用拿这种东西去纠结。",
           "start": 152.18,
-          "end": 204.94,
+          "end": 205.04,
           "start_label": "00:02:32.180",
-          "end_label": "00:03:24.940",
+          "end_label": "00:03:25.040",
           "confidence": 0.85,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 opus/mp3 152.40/152.32 | anchor:字級 opus/mp3 152.55/152.35 | anchor:字級 manual | 2026-11-30 golden-calib: 152.340→152.180（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -22571,17 +22586,20 @@
           "chapter_answer_ids": [
             "answer-8e33aeddd5a4"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:32"
+          }
         },
         {
           "questioner": "摩尼宝珠Lotus",
           "question_time": "2024-03-19 11:51",
           "q_text": "顶礼师父！请问自己造塔（用石膏，里面装经文的那种），放到野外的做法有功德吗？比印经，造佛像的功德如何，这些方法都可以作为日常积累善行功德的方式吗？",
           "answer_text": "摩尼宝珠，你怎么老喜欢这种在外边造功德的事，修行是往里修。你要造功德，放生就可以了。你外边造塔，城建部门允许吗？可以让你随便造塔吗？我不知道。比印经造像功德如何？造塔按理说，放在古代里，这是功德很大的，可以说是仅次于救人那么大的功德。但是到现在好像不允许这么干的。你得先去得到允许，否则你造完了让人给推了，这个是功德还是怎么算？是不是？",
-          "start": 204.94,
-          "end": 254.02,
-          "start_label": "00:03:24.940",
-          "end_label": "00:04:14.020",
+          "start": 205.04,
+          "end": 254.12,
+          "start_label": "00:03:25.040",
+          "end_label": "00:04:14.120",
           "confidence": 0.92,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 opus/mp3 205.18/205.12 | anchor:字級 opus/mp3 205.11/205.39 | anchor:字級 opus/mp3 205.10/205.12 | anchor:字級 opus/mp3 205.15/205.39 | anchor:字級 manual | 2026-11-30 golden-calib: 205.130→204.940（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -22600,17 +22618,21 @@
           "chapter_answer_ids": [
             "answer-fc8edc5675c8"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:32",
+            "lastEdited": "2026-12-03 17:32"
+          }
         },
         {
           "questioner": "天才樱木花路",
           "question_time": "2024-03-19 10:39",
           "q_text": "顶礼太师父！问题一： 太师父说第七识是分别心，但看玄奘法师的八识规矩颂好像是说第七识是执着，执第八识为我，不知这里有啥说法没？（第七识颂：带质有覆通情本，随缘执我量为非，八大遍行别境慧，贪痴我见慢相随。恒审思量我相随，有情日夜镇昏迷，四惑八大相应起，六转呼为染净依。）",
           "answer_text": "天才樱木花路，你问的这个第一个问题，我前面讲的，第八识是阿赖耶识，第七识是末那识，然后是执着——第六识，我是这么讲的。但是还有一种说法是有九识的，在他的那个说法里，第六识是六根，文字妄想，注意力，到这里是第六识。然后文字妄想后面的情绪到四禅，无色界定这个部分叫第七识，然后分别心叫第八识，然后起妄想的那个最后一个心叫第九识，第九识叫阿摩罗识，我记得是这样的。阿摩罗识，前面叫阿赖耶识，再前面叫末那识有这个说法。\n\n所以玄奘法师译的书——法相宗、唯识宗这些书，我个人认为是故意把简单问题复杂化，把意识讲得很乱、很复杂，显得这样就比较厉害似的，他们自己比较厉害，我个人是不赞成这种做法的。你越简单越好，你要传法，你越简单，让人听起来一听就懂多好。\n\n我现在教大家的是上边的就不用管，就拿最下边三个，一个是文字妄想，其次注意力，然后情绪。你把这三个都明白了，情绪在膻中开始，然后文字妄想和注意力是脑子里的，你把这三个弄明白了就可以了，你这一生的修行都没什么问题。",
-          "start": 254.02,
-          "end": 364.33,
-          "start_label": "00:04:14.020",
-          "end_label": "00:06:04.330",
+          "start": 254.12,
+          "end": 364.43,
+          "start_label": "00:04:14.120",
+          "end_label": "00:06:04.430",
           "confidence": 0.85,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 manual | 2026-11-30 golden-calib: 254.380→254.020（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -22629,17 +22651,21 @@
           "chapter_answer_ids": [
             "answer-acd33855f445"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:32",
+            "lastEdited": "2026-12-03 17:32"
+          }
         },
         {
           "questioner": "天才樱木花路",
           "question_time": "2024-03-19 10:39",
           "q_text": "问题二：之前一直认为佛跟佛的能力都是一样的，基本无所不能，除了佛经说的三不能，但实际上是不是佛跟佛之间能力是有差别的？ 比如释迦佛传法能力上不如阿弥陀佛，然后有些佛可能因地就是人王，成佛后创造管理世界水平高一些，有些佛因地没做过人王，成佛后创造管理的世界水平就差点？",
           "answer_text": "然后第二个问题，佛与佛之间能力都是一样的。但是一旦投胎到下边的话，他带出来的性格、做事风格，这些都和他因地的，以前轮回内留下来习气都是可以被带出来的。所以我们讲一个人要下去，或者是推演，不能借别人的记忆来做。为什么？因为你只要把自己放进去的话，你就没有办法拿别人的记忆做推演，你得知道自己是什么人，所以你自己没有记忆的话，你就没有办法把自己放进去的情况下进行推演。\n\n比如怎么说呢？我们说的躬身入局，你编辑一个传法活动，写了一个设计，然后把自己放进去，自己会怎么做，你没有记忆的话你就没有办法推演出。所以在这个问题上每个佛都不一样，他表现的性格都不一样，每个人在因地的，在轮回当中做过的事都不一样。所以我也说了，我和释迦牟尼佛不一样，他先度仇人，我不先度仇人，这是我的性格。还有管理世界、管理宇宙，只要在佛的境界上进行管理，维持这个世界正常运作，所有佛都一样的。只有在入胎的时候，进入人间开始做事的时候，就每个人都不一样。",
-          "start": 364.33,
-          "end": 457.06,
-          "start_label": "00:06:04.330",
-          "end_label": "00:07:37.060",
+          "start": 364.43,
+          "end": 457.16,
+          "start_label": "00:06:04.430",
+          "end_label": "00:07:37.160",
           "confidence": 0.92,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 opus/mp3 364.47/364.45 | anchor:字級 opus/mp3 364.44/364.46 | anchor:字級 manual | 2026-11-30 golden-calib: 364.430→364.330（agree/head8；opus/mp3 364.5/364.48；lead≤0.15s）",
@@ -22658,16 +22684,20 @@
           "chapter_answer_ids": [
             "answer-fa634d2067ef"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:33",
+            "lastEdited": "2026-12-03 17:33"
+          }
         },
         {
           "questioner": "莫莫莫莫莫默",
           "question_time": "2024-03-18 21:39",
           "q_text": "皇帝大多是文殊菩萨再来吗？",
           "answer_text": "还有莫莫莫莫，皇帝大都是文殊菩萨再来的吗？不是。\n\n人家已经等觉菩萨了，就尽量不做。不过他也投胎过几次，他是作为配角来学习的。他是作为配角，有极乐世界人王职业的人来做，然后让他在旁边看着学习，好好学习。不过再怎么学也没有用，他自己都说了，发现做人王，自己的局限性很大，还是找凡夫从头开始练的那些好一点。",
-          "start": 457.06,
+          "start": 457.16,
           "end": 492.9,
-          "start_label": "00:07:37.060",
+          "start_label": "00:07:37.160",
           "end_label": "00:08:12.900",
           "confidence": 0.92,
           "status": "manual",
@@ -22687,7 +22717,11 @@
           "chapter_answer_ids": [
             "answer-d99217be8756"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:33",
+            "lastEdited": "2026-12-03 17:33"
+          }
         },
         {
           "questioner": "老郑",
@@ -22716,7 +22750,10 @@
           "chapter_answer_ids": [
             "answer-fd4ac2cacf8a"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:33"
+          }
         },
         {
           "questioner": "淡淡春",
@@ -22745,7 +22782,10 @@
           "chapter_answer_ids": [
             "answer-72c06f4fe53b"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:33"
+          }
         },
         {
           "questioner": "云朋",
@@ -22753,9 +22793,9 @@
           "q_text": "这世界的大事都有设计，那核泄露核战争之类的，就不用担心了吧？到时候自然有人管的，佛说末法时间有一万年，至少1万年之内不用担心，可以这样理解吗？",
           "answer_text": "云鹏，核泄漏，世界大战，这个普通人就不用管，大设计里边的事情，一两个人也管不了。末法时代1万年不可能的事情，人寿100岁，每100年减1岁，到1万年不就直接减到0岁了吗 ?末法时代也不可能那么长时间。我们只管3000年内的事——这未来100多年，后边可能几百年由人类这边的娑婆世界的菩萨罗汉们设计，然后管理，以前都讲过，大概这么个方向，灭亡是肯定会灭亡的，但是不会等到1万年那么长。\n\n人寿现在70多岁的话，我猜大概是50多岁左右——也就是最长也就2000年，也可能就1000多年，能不能走1000年也不好说，就又消失了。",
           "start": 608.19,
-          "end": 662.85,
+          "end": 663.35,
           "start_label": "00:10:08.190",
-          "end_label": "00:11:02.850",
+          "end_label": "00:11:03.350",
           "confidence": 0.92,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 opus/mp3 608.35/608.61 | anchor:字級 opus/mp3 608.38/608.38 | anchor:字級 opus/mp3 608.39/608.35 | anchor:字級 manual | 2026-11-30 golden-calib: 608.360→608.190（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -22774,17 +22814,20 @@
           "chapter_answer_ids": [
             "answer-d2ff2db3534f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:33"
+          }
         },
         {
           "questioner": "AuntSally (瑛)",
           "question_time": "",
           "q_text": "顶礼师父！1、作为独生子女，为父母养老送终始终是心头大事。几年前已安详送别老父亲，我希望日后能同样顺利送别母亲，但世事难料总会担心自己走在前。敬请师父开示，我该如何做才能如愿？",
           "answer_text": "AuntSally，给父母养老送终的问题，你怕自己先去世这个意思吗？你可以做功德之后向佛菩萨求个愿，希望你能把父母安全送走，然后再解决自己问题，这种属于是孝心的愿，你的功德到了，佛菩萨大概率会满足的吧。",
-          "start": 662.85,
-          "end": 692.85,
-          "start_label": "00:11:02.850",
-          "end_label": "00:11:32.850",
+          "start": 663.35,
+          "end": 692.65,
+          "start_label": "00:11:03.350",
+          "end_label": "00:11:32.650",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name | anchor:字級 opus/mp3 663.51/663.51 | anchor:字級 manual | 2026-11-30 golden-calib: 670.170→662.850（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -22803,7 +22846,11 @@
           "chapter_answer_ids": [
             "answer-bf6c7e78b982"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34",
+            "lastEdited": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "AuntSally (瑛)",
@@ -22823,16 +22870,20 @@
           "confidence": 0.92,
           "status": "manual",
           "notes": "ms-snapped:cue-boundary | anchor:字級 opus/mp3 692.91/692.89 | anchor:字級 opus/mp3 692.96/692.90 | anchor:字級 manual | anchor:字級 opus/mp3 693.51 prefix12 | anchor:字級 opus/mp3 692.94/692.90 | 2026-11-30 golden-calib: 692.870→692.850（agree/head8；opus/mp3 692.97/692.91；lead≤0.15s）",
-          "start": 692.85,
+          "start": 692.65,
           "end": 710.72,
-          "start_label": "00:11:32.850",
+          "start_label": "00:11:32.650",
           "end_label": "00:11:50.720",
           "index": 14,
           "question_id": "question-7b8378f4ee0c",
           "stable_key": "2024-03-19-main#14",
           "q_preview": "2、一个人生病都可视为一种业报吗？",
           "answer_preview": "一个人生病，也得看如果是冤亲债主来的病，肯定是业报，还有一些病是你这辈子生活习惯问题，你喝酒抽烟，然后得了病，那就另一回事，那不能算业报，是你自己这辈子做的习气问题。",
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34",
+            "lastEdited": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "AuntSally (瑛)",
@@ -22861,7 +22912,10 @@
           "stable_key": "2024-03-19-main#15",
           "q_preview": "医生为人治病是不是涉及介入别人因果？",
           "answer_preview": "然后医生治病，这也是在他命运里写好的，不是什么单纯地干涉因果。",
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "我在树下",
@@ -22890,7 +22944,10 @@
           "chapter_answer_ids": [
             "answer-6bcb1f824941"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "吉",
@@ -22919,7 +22976,10 @@
           "chapter_answer_ids": [
             "answer-5de26efdee89"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "苏小雅",
@@ -22927,9 +22987,9 @@
           "q_text": "1、顶礼师父，我们如果这一世能顺利去极乐世界，在极乐世界一直修行成阿罗汉，然后回来消业的话，是不是只要消恶业就行？请问哪些行为定义为恶业呢？比如说，有些人嗔心比较重，爱发火，发脾气吵架的。比如和亲人朋友发生不愉快了，吵架了，可能因此都不来往了。这算是恶业吗，以后要回来消这个业，要度这个人吗？想知道哪些不好的行为属于恶业。",
           "answer_text": "苏小雅，成为阿罗汉之后回来度人是先把恶业消掉，然后把那个人带出轮回，这样这一个人的事就算完了，不是单纯地恶业消完。什么叫恶业？大的来说，就是让别人产生不好的情绪就叫恶业。还有看时间长度上，你比如说给一个喜欢毒品的人毒品，他当下开心了，但是放到长的时间来看，这就是害人，所以这也算。但是各种事情它翻转过来之后，它都有各式各样的因果。比如说你作为父母打了孩子了，是希望孩子好吧，未来果报也会在你身上，也有人会为你好的方式来打你。你说亲人吵架不来往了，这个未来会有同样的恶业。但是和你有了缘，业消完之后，还得把他带出轮回，这样就算结束。",
           "start": 820.45,
-          "end": 884.25,
+          "end": 884.35,
           "start_label": "00:13:40.450",
-          "end_label": "00:14:44.250",
+          "end_label": "00:14:44.350",
           "confidence": 0.92,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 opus/mp3 820.58/820.54 | anchor:字級 opus/mp3 820.59/820.55 | anchor:字級 manual | 2026-11-30 golden-calib: 820.540→820.450（agree/body8+name；opus/mp3 820.6/820.65；lead≤0.15s）",
@@ -22948,16 +23008,19 @@
           "chapter_answer_ids": [
             "answer-a693de3a9ea0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "苏小雅",
           "question_time": "",
           "q_text": "2、还有消业的话，亲人肯定是要度的，那这一世所有认识的朋友也要全部度吗？如果都要度的话，岂不是很多。度一个人都很难，度那么多人不是难度更大吗？那是不是认识的有缘众生越少越好，不要去多结缘，是这样吗？",
           "answer_text": "对，这第二个问题你说的对，就是我们要度很多很多的人。所以你看佛经里给人授记的时候，就是说你未来要值多少亿的佛，多少亿不是多少个佛，多少亿的佛说明他得去不同的世界度很多很多人，可能要度成千上万亿的众生，肯定是这样的，你可以去看佛经，大乘经典里给人是授记的部分，他要度未来无量众生，这么说的，直接不给你数字，见多少佛还能给你多少个亿，但是度众生的时候就无量众生，所以很多的，要度很多人。所以你说结缘的众生越少越好，理论上是这样的，但是我们为什么对初学讲广结善缘？因为他已经造了很多的恶业，你得拿善业来对冲这些恶业，来赚出一点修行的时间，还有死的时候能让你正常见到阿弥陀佛，要不然这恶业可能多到可以把你拖入下三途。\n\n所以对再来人来说是尽量少结缘，不管善缘、恶缘都尽量少结——能不结就不结，这是再来人们的原则，和凡夫是不一样的。所以不要拿再来人的事一定要跟凡夫比，不要这样比。",
-          "start": 884.25,
+          "start": 884.35,
           "end": 969.01,
-          "start_label": "00:14:44.250",
+          "start_label": "00:14:44.350",
           "end_label": "00:16:09.010",
           "confidence": 0.92,
           "status": "manual",
@@ -22977,7 +23040,11 @@
           "chapter_answer_ids": [
             "answer-4307702fcb7d"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34",
+            "lastEdited": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "共度",
@@ -23006,7 +23073,10 @@
           "chapter_answer_ids": [
             "answer-f98311c9d688"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:34"
+          }
         },
         {
           "questioner": "Elaine",
@@ -23035,7 +23105,10 @@
           "chapter_answer_ids": [
             "answer-0dad2cd2eefe"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:35"
+          }
         },
         {
           "questioner": "Winnie",
@@ -23043,9 +23116,9 @@
           "q_text": "请问师父，三千年的传法活动是给娑婆世界的菩萨们留下一个消业的模板，那极乐世界的再来人们这3000年最后的成果是什么？不好意思不是质问师父，以前看希腊神话的时候觉得不可思议，原来都是真的发生过的，印度的佛法消灭也是设计好的，很多都是设计好的，那么这3000年的活动当初设计的一个目标是什么。就跟写小说一样，最初有一个心里的既定目标，然后构建结构人物等等。",
           "answer_text": "Winnie，3000年传法活动的目标是什么？成为阿罗汉，这是一个合格线。所以传法的第一目标是带出多少人，让多少人成为阿罗汉，这个是非常重要一点。然后其次是给多少人种下佛种，让他们在心里有个对佛法的基本认识，哪怕他在轮回当中一旦因缘成熟的时候还会修的，所以先把这个种子给种下。\n\n给多少人种下种子，然后又带出多少人，这个是一个传法活动的最后结果——就是结算画面。具体结果我们3000年还没结束，所以我就不知道了，还是比较成功的，因为只要能维持3000年下来就可以。\n\n最初3000年是怎么算的？人寿100岁，3000年就是30世，但是一个人能够修行的时间，我们就平均大概算30年就不错了。所以就是100世——轮着来100世，你能在100世内成为阿罗汉，这个是大概率是可以的。一个普通的凡夫，不是什么四禅天，无色界定的那些人，他们只要遇到佛几世之内，一两世或者是在遇佛的加持下一世就成了阿罗汉，他们是不一样的。\n\n我们就以普通的有淫欲的，文字妄想这些人，每世修30年100世大概率可以成为阿罗汉，我们开始的设计是这么算的，但是最后成不成那就不好说，因为每一世你只要不发大菩提心的话，每一世都是一个新的选择题，有可能修行，有可能又去搞别的什么事情了。",
           "start": 1045.64,
-          "end": 1152.98,
+          "end": 1153.18,
           "start_label": "00:17:25.640",
-          "end_label": "00:19:12.980",
+          "end_label": "00:19:13.180",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy-mid(0.61) | anchor:字級 manual | 2026-11-30 golden-calib: 1047.430→1045.640（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -23064,17 +23137,20 @@
           "chapter_answer_ids": [
             "answer-ce4c0e96bdbd"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:35"
+          }
         },
         {
           "questioner": "无名",
           "question_time": "",
           "q_text": "请问用“参疑情”的方法，将功德回向法界众生后发愿去极乐世界，没有“参思情”，这样可行吗？",
           "answer_text": "无名，参疑情功德回向法界，然后发愿去极乐世界。你为什么不参思情？因为去极乐世界要移民。去其他世界移民的话，你最好想的是那个世界的佛，这才能最方便地去。你偏要去修参疑情，然后又想去极乐世界。真是，我也不知道该怎么说你，我不是说参疑情不好，但是你要去极乐世界的话，为什么你要去选一个概率低的事儿，选一个概率高的事儿不好吗？",
-          "start": 1152.98,
-          "end": 1187.08,
-          "start_label": "00:19:12.980",
-          "end_label": "00:19:47.080",
+          "start": 1153.18,
+          "end": 1187.48,
+          "start_label": "00:19:13.180",
+          "end_label": "00:19:47.480",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:q_body | anchor:字級 opus/mp3 1153.22/1153.20 | anchor:字級 opus/mp3 1153.13/1153.17 | anchor:字級 manual | 2026-11-30 golden-calib: 1153.140→1152.980（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -23093,17 +23169,21 @@
           "chapter_answer_ids": [
             "answer-6f5806917915"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:35",
+            "lastEdited": "2026-12-03 17:35"
+          }
         },
         {
           "questioner": "SNZYLG",
           "question_time": "",
           "q_text": "师父，1、听了师父昨天的开示才知道站桩是气的外循环，师父一语点出了核心。站桩一些师兄感觉比双盘更容易产生气感，站桩可以和双盘同时进行吗？\n2、通过站桩打通任督二脉和通过双盘打通任督二脉有什么区别？站桩应该有通不到的地方吧？所以最终都需要双盘来完整打通大小周天？",
           "answer_text": "SNZYLG，站桩可以加速打通经脉，但是还得配合双盘。最后你的功夫还是拿双盘的时间来说的，站桩只是辅助的——一开始辅助让身体变好的过程，所以最后还得收功。还有站桩有一个不好的点，站桩必须得睁着眼，你要闭着眼的话，可能身体会开始打晃，进入懵的状态，所以这样不好的，注意力一直用着，而且大概率都用在外边。所以这种提高气的这种站桩方式有可能会打通某个穴位，然后开始漏气，所以一定要双盘来再把气给收回去，这个是一起练的。对初学来说，前期气不足的时候，可以短时间内练站桩，后面要一起练。",
-          "start": 1187.08,
-          "end": 1247.2,
-          "start_label": "00:19:47.080",
-          "end_label": "00:20:47.200",
+          "start": 1187.48,
+          "end": 1247.38,
+          "start_label": "00:19:47.480",
+          "end_label": "00:20:47.380",
           "confidence": 0.85,
           "status": "manual",
           "notes": "repaired:fuzzy-mid(0.60) | anchor:字級 manual | 2026-11-30 golden-calib: 1196.120→1187.080（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -23122,16 +23202,20 @@
           "chapter_answer_ids": [
             "answer-7b31c7cd4d17"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:35",
+            "lastEdited": "2026-12-03 17:35"
+          }
         },
         {
           "questioner": "Lingfei",
           "question_time": "",
           "q_text": "师父好！弟子被俗事困扰，妻子要负债买二套房（还未成交），执念很重。我人到中年贷款感觉压力很大，最近纠结的不了。想问师父，买房这个事情可以问您或者佛菩吗？能给指点么？",
           "answer_text": "Lingfei，买房这个事，这好像是我业务外的事情吧。你可以告诉她，现在上海已经进入了人口减少的阶段，人口已经过了增长的高峰点，应该是开始减少了。所以未来房价会降的，数值上可能高——因为货币贬值，但是实际上价格还是降下来的，先等等，不需要现在就买嘛，可能等个几年就下来。\n\n但是中心商圈的房子估计是下不来的，那边是谁钱多谁去的地方，但是旁边的那些地方应该是会下来的。你就劝她未来房价会下降，有个很厉害的人这么说的，你等个三五年看看吧，这么告诉她，这种事情她不修心的情况下，想让她改变想法是很难的，执念是很难减少的。",
-          "start": 1247.2,
+          "start": 1247.38,
           "end": 1305.16,
-          "start_label": "00:20:47.200",
+          "start_label": "00:20:47.380",
           "end_label": "00:21:45.160",
           "confidence": 0.92,
           "status": "manual",
@@ -23151,7 +23235,11 @@
           "chapter_answer_ids": [
             "answer-a34b0021397f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:36",
+            "lastEdited": "2026-12-03 17:36"
+          }
         },
         {
           "questioner": "炳麟",
@@ -23180,7 +23268,10 @@
           "chapter_answer_ids": [
             "answer-960248985439"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:37"
+          }
         },
         {
           "questioner": "炳麟",
@@ -23209,7 +23300,10 @@
           "chapter_answer_ids": [
             "answer-2999bf4a15c0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:37"
+          }
         },
         {
           "questioner": "三三",
@@ -23238,7 +23332,10 @@
           "chapter_answer_ids": [
             "answer-75b77ea94c56"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:37"
+          }
         },
         {
           "questioner": "三三",
@@ -23267,7 +23364,10 @@
           "chapter_answer_ids": [
             "answer-1b85ff1919ce"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:37"
+          }
         },
         {
           "questioner": "好像无话可说",
@@ -23296,7 +23396,10 @@
           "chapter_answer_ids": [
             "answer-9e2518ac2c1b"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:37"
+          }
         },
         {
           "questioner": "MoonLight",
@@ -23304,7 +23407,7 @@
           "q_text": "太师父，我有点气虚，地藏经分三次读每段间隔休息一个小时可以吗？",
           "answer_text": "moonlight、气虚，连地藏经也得分三次读，你得多虚，你多少岁了？你是老年人吗？气虚的话一开始磕不了头，就去散步、慢跑，然后主要是练腹式呼吸，氧气足了气就上来了，还有你是性生活过多吗？那就减少一点，气就回来了。",
           "start": 1423.19,
-          "end": 1452.55,
+          "end": 1452.65,
           "confidence": 0.85,
           "status": "manual",
           "srt_preview": "moon light 气虚地藏那地藏经也得分参次读，你得多虚啊，你多少岁了？你你是老老年人吗？啊，走路的时候啊，是旅行的时候，看到旁路边有个尸体啊，就给他安葬。安葬完了那个被安葬的那个人，后来就变成了他的下意识，就成了他的妻子来报恩了。所以…",
@@ -23315,7 +23418,7 @@
             7
           ],
           "start_label": "00:23:43.190",
-          "end_label": "00:24:12.550",
+          "end_label": "00:24:12.650",
           "notes": "ms-snapped:順序連續之問答邊界（ASR 局部間隙） | anchor:字級 opus/mp3 1423.80/1428.38 | anchor:字級 opus/mp3 1423.85/1423.77 | anchor:字級 manual | 2026-11-30 golden-calib: 1431.050→1423.190（manual-set；onset 人工判讀；lead≤0.15s）",
           "index": 31,
           "question_id": "question-6a7aff8a302c",
@@ -23325,14 +23428,17 @@
           "chapter_answer_ids": [
             "answer-48d8f5c364c0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:38"
+          }
         },
         {
           "questioner": "MoonLight",
           "question_time": "",
           "q_text": "另外我是做猫舍的，我养的猫有的一出生就没气了，有的养一个多月两个月就夭折了，去年还有只一岁多突然就死了，这种于我有因果吗，不是我杀的，但是我养的过程中就有小猫宝宝夭折了，这个算是我造的业吗？",
           "answer_text": "还有猫死了，这不能算是你的业。你就正常安葬或者烧掉，这就可以了。过去的一些因果故事里说，有人在走路旅行的时候，看到路边有个尸体就给他安葬，安葬完，被安葬的那个人后来下一世就成了他的妻子来报恩，所以好好安葬，这也是功德。",
-          "start": 1452.55,
+          "start": 1452.65,
           "end": 1479.5,
           "confidence": 0.85,
           "status": "manual",
@@ -23343,7 +23449,7 @@
           "chapter_indexes": [
             2
           ],
-          "start_label": "00:24:12.550",
+          "start_label": "00:24:12.650",
           "end_label": "00:24:39.500",
           "notes": "ms-snapped:順序連續之問答邊界（ASR 局部間隙） | anchor:字級 opus/mp3 1445.83/1445.83 | anchor:字級 opus/mp3 1445.84/1445.84 | anchor:字級 manual | 2026-11-30 golden-calib: 1452.610→1452.550（manual-set；onset 人工判讀；lead≤0.15s）",
           "index": 32,
@@ -23354,7 +23460,11 @@
           "chapter_answer_ids": [
             "answer-45a429cc3130"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:38",
+            "lastEdited": "2026-12-03 17:38"
+          }
         },
         {
           "questioner": "瑜蔚-Annapoorani",
@@ -23362,9 +23472,9 @@
           "q_text": "师父好！我父亲88岁，2月7日脑大面积出血进Icu，做了脑开孔取淤血手术保住生命，但至今仍昏迷不醒，医生认为苏醒的概率很小，我能为父亲做些什么呢？感恩师父！",
           "answer_text": "瑜蔚，88岁的老父亲昏迷不醒。你看地藏经，念地藏法门念地藏经回向上面说，如果是业报命终的可以去好的地方，如果是业障病会变好，不过我猜是88岁的已经差不多了，我不知道你父亲情况怎么样。还有一种求法是希望亲人——外人不行，必须是亲人，他处在非常痛苦当中的话，你可以求让他早点解脱，但是这个你要拿出来的功德比延长寿命还要多得多。因为减少寿命就是减少痛苦的时间段，痛苦的时间段就是受报的过程，但是你要让受报的过程减少的话，你得拿出比延长寿命还要多的功德——可能好几倍的功德。",
           "start": 1479.5,
-          "end": 1539.55,
+          "end": 1539.65,
           "start_label": "00:24:39.500",
-          "end_label": "00:25:39.550",
+          "end_label": "00:25:39.650",
           "confidence": 0.85,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 opus/mp3 1480.27 prefix12 | anchor:字級 opus/mp3 1480.28 prefix12 | anchor:字級 manual | 2026-11-30 golden-calib: 1497.150→1479.500（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -23383,14 +23493,17 @@
           "chapter_answer_ids": [
             "answer-ccdb53ece924"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:38"
+          }
         },
         {
           "questioner": "慧梨呀",
           "question_time": "",
           "q_text": "师父，我们福建这里拜神明的很多，比如海神妈祖就很火，每年都有很多神明上身和神明显灵的事在传，想问这些是真的吗，还是只是地方文化习俗的信仰寄托而已。还有您说南方比北方更容易造杀业的，确实，因为家家户户吃海鲜，这个量是不计其数的，如果妈祖和其他神明保佑他们出海打渔，养殖海鲜事事顺利，不就反向造业了么。",
           "answer_text": "慧梨，我认为海神、妈祖的确有神，龙王爷也存在的。但是人是必须要吃的，人不吃不行，他一定要吃，这也是业的轮转。所以我认为海神妈祖、龙王爷他们干的事是让这个事儿有个秩序。有秩序、比较平和地轮转，不是疯狂地干。你打鱼打多了，人家直接把你船给打翻了，把鱼该放的放，就是不能让你干得太过火。所以我认为这些海神明也是在做好事，反正你既然杀生肯定要干，有节制地让你干，这个可以吧？",
-          "start": 1539.55,
+          "start": 1539.65,
           "end": 1585.3,
           "confidence": 0.92,
           "status": "manual",
@@ -23401,7 +23514,7 @@
           "chapter_indexes": [
             4
           ],
-          "start_label": "00:25:39.550",
+          "start_label": "00:25:39.650",
           "end_label": "00:26:25.300",
           "notes": "ms-snapped:cue-boundary | anchor:字級 opus/mp3 1540.48 prefix8 | anchor:字級 opus/mp3 1540.19 prefix5 | anchor:字級 manual | anchor:字級 opus/mp3 1574.87 prefix5 | anchor:字級 opus/mp3 1574.88 prefix5 | 2026-11-30 golden-calib: 1536.610→1539.550（agree/body4+name；opus/mp3 1539.84/1539.7；lead≤0.15s）",
           "index": 34,
@@ -23412,7 +23525,11 @@
           "chapter_answer_ids": [
             "answer-4a13710c71bf"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:38",
+            "lastEdited": "2026-12-03 17:38"
+          }
         },
         {
           "questioner": "慧梨呀",
@@ -23420,7 +23537,7 @@
           "q_text": "您说的那四句偈子常念可以生起大愿心，就是后两句“众生拜我如真佛，我度众生共成佛”我念的时候就感觉有点不好意思，就是有点自大的感觉。请师父为我纠正一下。",
           "answer_text": "还有众生拜我如真佛这一句，你觉得不好意思，说明你很谦虚，是好事。就是一个心态，有一种心态是把自己放得越来越低，越来越低，低到比把别人都抬高了，这样产生恭敬心。\n\n还有一种心态是把自己放得越高越高，不是自己傲慢心的高，而是向佛菩萨靠拢，你就试着站在菩萨的那种立场去看，你看他们的痛苦，看他们的各种表现，你就会生起悲悯之心，然后生起慈悲心。你不要把自己当作一种和他平等的人来看，这样对你的很多攻击你就一笑而过了。人家是小孩，小孩跑过来撞你一下，你能怎么办？你能把他踢死吗？不能吧？你就说一句就完了呗。\n\n有这样的心态你可以选。",
           "start": 1585.3,
-          "end": 1644.42,
+          "end": 1644.52,
           "confidence": 0.9,
           "status": "manual",
           "srt_preview": "也龙王爷也存在的啊。但是人是必须要吃的嘛，肯定要吃的，人不吃他不行，他一定要吃，这也是猎子轮转嘛。所以我认为这些个海参啊、妈祖啊、龙王爷啊，他们干的事是让这个事儿还有这个众生拜我如真佛这一句，嗯，你觉得不好意思嗯嗯，你说明你很谦虚嘛啊，很是…",
@@ -23431,7 +23548,7 @@
             3
           ],
           "start_label": "00:26:25.300",
-          "end_label": "00:27:24.420",
+          "end_label": "00:27:24.520",
           "notes": "ms-snapped:cue-boundary | anchor:字級 manual | 2026-11-30 golden-calib: 1585.490→1585.300（manual-set；onset 人工判讀；lead≤0.15s）",
           "index": 35,
           "question_id": "question-0fe8f6ad44af",
@@ -23441,16 +23558,19 @@
           "chapter_answer_ids": [
             "answer-b1ec5a84ce4c"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:38"
+          }
         },
         {
           "questioner": "Lanlan 岚",
           "question_time": "",
           "q_text": "师父曾说过地藏经对鬼道众生有益，金刚经对天道众生有益，寺庙超度的佛事也有这两种经文可以选。如果亡人生前是吃素念经的修行人，往生时也有瑞相，49日间的佛事，是否念金刚经比较好？还是说49日超度都念地藏经？感谢开示！",
           "answer_text": "兰兰，你觉得去世的人真的已经往生善道了或者天道了，可以，金刚经也可以。但是一般咱们做事就是保底——最保险的方法，有可能他下去了，你怎么认为你的判断是准确的？所以为了保底就念地藏经。没有关系，你愿意选金刚经也可以。",
-          "start": 1644.42,
+          "start": 1644.52,
           "end": 1670.24,
-          "start_label": "00:27:24.420",
+          "start_label": "00:27:24.520",
           "end_label": "00:27:50.240",
           "confidence": 0.85,
           "status": "manual",
@@ -23470,7 +23590,11 @@
           "chapter_answer_ids": [
             "answer-468f5882d677"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:39",
+            "lastEdited": "2026-12-03 17:39"
+          }
         },
         {
           "questioner": "杨学辉",
@@ -23499,7 +23623,10 @@
           "chapter_answer_ids": [
             "answer-a1a3ce5c63d0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:39"
+          }
         },
         {
           "questioner": "莫莫",
@@ -23528,7 +23655,10 @@
           "chapter_answer_ids": [
             "answer-51fd9caf4bd5"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:39"
+          }
         },
         {
           "questioner": "小云",
@@ -23536,9 +23666,9 @@
           "q_text": "师父，我读地藏经突然想到一个问题，平时我们说的土地公公是不是就是经中的坚牢地神？",
           "answer_text": "小云，管地界的有土地神，基本上就管的面的确小，坚牢地神应该算是土地神中的领导吧，可以这么理解。还有土地神之外，还有城隍爷，城隍爷是管鬼道众生的，但是土地神就是管地界的一些自然物。",
           "start": 1786.64,
-          "end": 1811.46,
+          "end": 1811.26,
           "start_label": "00:29:46.640",
-          "end_label": "00:30:11.460",
+          "end_label": "00:30:11.260",
           "confidence": 0.85,
           "status": "manual",
           "notes": "音檔中找不到對應內容（） | 2026-11-30 golden-calib: null→1786.640（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -23557,17 +23687,20 @@
           "chapter_answer_ids": [
             "answer-ea75c13c1fed"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:39"
+          }
         },
         {
           "questioner": "紫水晶",
           "question_time": "",
           "q_text": "请教饿鬼道众生是鬼，地狱道众生是什么？是不是没有专属称号？",
           "answer_text": "紫水晶，地狱道众生是什么？地狱道众生就是地狱道众生呗，但是地狱道众生是和鬼道不一样的，地狱和我们这个是不一样的空间，而且被困在里边是上不来的，所以对我们造成不了任何影响。但是如果是地狱道众生被允许上来讨债的话，他是可以上来的，这个是地府管的事——阎王爷管的事，他有讨债的许可令，发出来就可以让地狱道的众生或者鬼道众生到人间来向人讨债。饿鬼道众生是和我们平行空间，他们是可以看得到我们的。",
-          "start": 1811.46,
-          "end": 1851.36,
-          "start_label": "00:30:11.460",
-          "end_label": "00:30:51.360",
+          "start": 1811.26,
+          "end": 1851.46,
+          "start_label": "00:30:11.260",
+          "end_label": "00:30:51.460",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name | anchor:字級 manual | 2026-11-30 golden-calib: 1811.330→1811.460（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -23586,16 +23719,20 @@
           "chapter_answer_ids": [
             "answer-9a1a31d1e639"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:39",
+            "lastEdited": "2026-12-03 17:39"
+          }
         },
         {
           "questioner": "神经蛙",
           "question_time": "",
           "q_text": "顶礼师父！师父说不建议在家做施食，施食与念地藏经都是给鬼道众生利益的，念经时也会来很多众生，在家念经没问题，施食就不太好，那二者区别在哪里了？感恩师父。",
           "answer_text": "神经蛙，在家念经和在家施食有什么不一样？念经是只会引来愿意听经的鬼，也算是鬼中的好鬼，但是施食是可以把所有鬼全给引来的——因为鬼都是饿的。所以这些鬼当中有些鬼是心态不好的鬼，他就吃了你的就赖着不走了。所以在寺庙里施食到最后都是有仪轨的，有一套流程，最后有送鬼的咒语的。而且这个鬼是可以读懂你脑子里的想法，所以你施食的时候想其他事情，食物就会有所变化，所以他就不开心了。\n\n所以说对一般修为不高的人是不建议做这些事情，尤其在家人就干脆不做最好，你要做施食就去庙里跟师父们一起做就可以了，别在家里做。",
-          "start": 1851.36,
+          "start": 1851.46,
           "end": 1908.2,
-          "start_label": "00:30:51.360",
+          "start_label": "00:30:51.460",
           "end_label": "00:31:48.200",
           "confidence": 0.85,
           "status": "manual",
@@ -23615,7 +23752,11 @@
           "chapter_answer_ids": [
             "answer-20ff8078e1dd"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:39",
+            "lastEdited": "2026-12-03 17:39"
+          }
         },
         {
           "questioner": "催眠师思华",
@@ -23644,7 +23785,10 @@
           "chapter_answer_ids": [
             "answer-fe81c209f7ba"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:39"
+          }
         }
       ],
       "closing": {
@@ -23657,7 +23801,10 @@
         "confidence": 0.7,
         "status": "manual",
         "notes": "",
-        "srt_preview": ""
+        "srt_preview": "",
+        "meta": {
+          "lastPlayed": "2026-12-03 17:40"
+        }
       }
     },
     {
@@ -23701,7 +23848,7 @@
           "q_text": "请问大士:那些没有身体上的障碍，参疑情也许多年的老修行开不了悟，到底卡在哪里了？",
           "answer_text": "随缘了shi，参疑情许多年的老修行为什么开不了悟？卡在哪里？你说的开悟如果四禅的话，我认为开悟是四禅，那首先得消业，还有愿力也得有。不能单纯地修，也得有愿、发愿才行。前面的修行想到四禅的话，基本也得有个愿，最起码也得有个出离心，这样才大概率能修出来，否则基本上可能就卡在前面了。一个是愿力，还有一个是业，这两个方面。",
           "start": 2.26,
-          "end": 43.74,
+          "end": 43.79,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "随缘聊事啊，参一情许多年的老寿精，为什么开不了哦，卡在哪里？嗯，这个是怎么说呢？你说的开户是如果四层的，我我我认为是四层的，开悟是四层，那首先得有夜宵夜，还有院里也得有啊，不能单纯的呃，修修要也也得有愿啊，发愿才行啊。前面那个修行到了思想到…",
@@ -23712,7 +23859,7 @@
             12
           ],
           "start_label": "00:00:02.260",
-          "end_label": "00:00:43.740",
+          "end_label": "00:00:43.790",
           "notes": "ms-snapped:cue-boundary | anchor:字級 opus/mp3 2.42/2.41 | 2026-11-30 golden-calib: 2.390→2.260（agree/body8+name；opus/mp3 2.42/2.41；lead≤0.15s）",
           "index": 1,
           "question_id": "question-457391b5dba1",
@@ -23722,14 +23869,17 @@
           "chapter_answer_ids": [
             "answer-2dd6ca73074b"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:12"
+          }
         },
         {
           "questioner": "随缘了shi",
           "question_time": "2024-03-20 20:54",
           "q_text": "初禅是不是一定要迈的一个门槛？",
           "answer_text": "初禅是不是一定要迈过一个门槛？初禅就是男的梦遗消失、女的月经消失，这个前面都讲过的，初禅那个音频听一下。",
-          "start": 43.74,
+          "start": 43.79,
           "end": 55.4,
           "confidence": 0.92,
           "status": "manual",
@@ -23740,7 +23890,7 @@
           "chapter_indexes": [
             11
           ],
-          "start_label": "00:00:43.740",
+          "start_label": "00:00:43.790",
           "end_label": "00:00:55.400",
           "notes": "ms-snapped:cue-boundary | anchor:字級 opus/mp3 43.79/43.77 | anchor:字級 opus/mp3 43.84/43.80 | anchor:字級 manual | anchor:字級 opus/mp3 46.31/46.53 | anchor:字級 opus/mp3 43.83/43.84 | 2026-11-30 golden-calib: 43.780→43.740（agree/head8；opus/mp3 43.81/43.81；lead≤0.15s）",
           "index": 2,
@@ -23751,7 +23901,11 @@
           "chapter_answer_ids": [
             "answer-d8a6953a8271"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:12",
+            "lastEdited": "2026-12-03 17:12"
+          }
         },
         {
           "questioner": "Skywatch",
@@ -23780,7 +23934,10 @@
           "chapter_answer_ids": [
             "answer-2849880b2c35"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:12"
+          }
         },
         {
           "questioner": "何鹏飞1994",
@@ -23809,7 +23966,10 @@
           "chapter_answer_ids": [
             "answer-758f8bb77616"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:12"
+          }
         },
         {
           "questioner": "先拜众生再拜佛",
@@ -23817,9 +23977,9 @@
           "q_text": "开始修行一年多，内心一直期望希望佛菩萨保佑，让我工作压力变小、并每天都能有时间修行。自己也不再像以前那样，空闲时间拿来学习工作用的知识，也就是世俗学问；而是把时间花在念经、持咒、磕头、打坐、看些佛法相关书籍，并放生、捐献印经，自己坚信方向是对的。\n实际上也真的是工作上更顺利，管理人数变少了，工作压力也比以前小，收入没变，积蓄也增加了。在工作上，很多事情都有人主动跳出来帮我接手处理。总之这感应真的不可思议，不论是工作或者生活上自由时间变多了、压力减少了，我坚信肯定是来自佛菩萨的加持与帮忙，所以更不敢懈怠。\n每日从一开始花一、两个小时修行，到现在每天三、四个小时修行，并持续发愿、戒行、善行、修行。工作上基本算是躺平，不太想付出太多努力，只想安稳地做好被指派的工作。但不知为何，内心总有一丝恐惧，因为怕花在工作上的知识学习时间不够多，跟不上时代脚步，要是某天公司出状况，或者被炒鱿鱼，家庭顿失经济来源、又找不到收入一样的工作，会自责没有在空闲时间花更多时间在工作专业技能上学习，才导致这样的结果。请问師父：\n1、像这样内心没来由不时会出现的恐惧情绪，有没有什么方法能控制或者疏导?\n2、这样的恐惧情绪会是因为过去造的恶业，让其他众生感受过这样的恐惧，所以自己才会不时有这样的恐惧吗?",
           "answer_text": "先拜众生再拜佛，你问怕失业的恐惧，是这个意思吧？如果单纯地从因果上来讲，反过来就是你曾经在某一世，给人当老板的时候经常威胁人家，要炒掉他、要辞掉他。这让对方产生这种恐惧，所以现在你身上有这样的。\n\n基本不好的情绪，不安、焦虑这前面几个之外，后边严重的不好的情绪都是有因果的。不是简单地你自己的情绪发展出来的。所以最好是先忏悔，不管你想不起来还是怎么样，先（向）曾经的那些冤亲债主们忏悔，然后发愿度他们，然后做功德回向，这样一步一步来就可以了。",
           "start": 121.98,
-          "end": 175.45,
+          "end": 175.55,
           "start_label": "00:02:01.980",
-          "end_label": "00:02:55.450",
+          "end_label": "00:02:55.550",
           "confidence": 0.92,
           "status": "manual",
           "notes": "squeeze-fix:fuzzy-mid(0.70) | anchor:字級 manual | 2026-11-30 golden-calib: 149.660→121.980（agree/head8；opus/mp3 122.13/122.15；lead≤0.15s）",
@@ -23838,16 +23998,19 @@
           "chapter_answer_ids": [
             "answer-d3d7686bb1d9"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:12"
+          }
         },
         {
           "questioner": "掌南飞",
           "question_time": "2024-03-20 18:17",
           "q_text": "顶礼tai师父！\n1、请问只有楞严咒能驱魔其他咒语无法驱魔吗？您之前说可能是楞严咒和我有缘才有效果，可是我之前念秽迹金刚咒淫欲和烂桃花的确减少了，感冒鼻子不通念了大悲咒就通了，以前鬼压床念这两个咒鬼都能被吓跑，难道我在寺庙念了楞严咒才赶走压我的那个是魔吗？",
           "answer_text": "掌南飞，你对咒语有点执着了。你对咒语越是有信心，它就效果越强。你觉得这个有效果吗？那个有效果吗？这样信心就没有了，效果反而会减弱的。\n\n你认为楞严咒是世界上、宇宙中最强的咒语。你这么坚信它，“只要念这个，什么问题都可以解决。”你这么相信，就可以做到所有效果，治病也行、打跑鬼也行，什么效果都可以有。\n\n你现在一会儿想这个，一会儿想那个，反而信心就没有了，然后效果会减弱的。",
-          "start": 175.45,
+          "start": 175.55,
           "end": 220.05,
-          "start_label": "00:02:55.450",
+          "start_label": "00:02:55.550",
           "end_label": "00:03:40.050",
           "confidence": 0.92,
           "status": "manual",
@@ -23867,7 +24030,11 @@
           "chapter_answer_ids": [
             "answer-49d81f3ca113"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:13",
+            "lastEdited": "2026-12-03 17:13"
+          }
         },
         {
           "questioner": "掌南飞",
@@ -23875,9 +24042,9 @@
           "q_text": "2、除了福报大、有同体大悲心，能当四大职业中的人王还需要具备哪些条件呢？感谢师父开示！",
           "answer_text": "四大职业，一个是福报大，一个同体大悲心。\n\n人王职业，同体大悲心加上福报大，这两个具足之后，下边重要的是戒律，对戒律非常注重的。",
           "start": 220.05,
-          "end": 234.95,
+          "end": 235.15,
           "start_label": "00:03:40.050",
-          "end_label": "00:03:54.950",
+          "end_label": "00:03:55.150",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:q_body | anchor:字級 opus/mp3 220.13/220.13 | anchor:字級 opus/mp3 220.24/220.10 | anchor:字級 manual | 2026-11-30 golden-calib: 224.210→220.050（agree/head8；opus/mp3 220.11/220.11；lead≤0.15s）",
@@ -23896,17 +24063,20 @@
           "chapter_answer_ids": [
             "answer-117b88e4333d"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:13"
+          }
         },
         {
           "questioner": "Skywatch",
           "question_time": "2024-03-20 15:41",
           "q_text": "太师父，最近看《楞严经》，深深为其思想深度所折服，但是经常看到有人说楞严经是伪经，这是为什么？《楞严经》是否真的是佛所讲的呢？顺便问一下，圆瑛法师也是再来人吗？",
           "answer_text": "Skywatch，《楞严经》是不是佛说的？我们认为是佛说的。这叫“伏藏”，佛去世之后从别的地方拿出来的叫伏藏。南传不承认大乘经典，很多大乘经典都是佛去世之后出现的，所以就不承认。但是从义理上看，义理更加圆融，可以包含南传，所以我们相信《楞严经》是真经。\n\n而且你也管不了那个佛经是谁说的，这个已经不重要。佛在世的时候，从佛口出的那是真经。后边出来的，不管谁说的都一样。只要拿出来能给你看，里边的义理是对的，那就行了。有可能佛说的，有可能哪个菩萨说的，有可能是弥勒菩萨说的，但是都以佛说这么开始。这个对普通人来说已经不是很重要，只要内容对就可以了。\n\n问圆瑛法师是不是再来人？我不知道，我也不愿意翻别人隐私。公开别人隐私不是好事，圆瑛法师是去世了还是活着我都不知道。这种别人的事情还是少问吧，万一把人的隐私给翻出来，然后就结了恶缘怎么办？",
-          "start": 234.95,
-          "end": 316.99,
-          "start_label": "00:03:54.950",
-          "end_label": "00:05:16.990",
+          "start": 235.15,
+          "end": 317.04,
+          "start_label": "00:03:55.150",
+          "end_label": "00:05:17.040",
           "confidence": 0.85,
           "status": "manual",
           "notes": "repaired:fuzzy-mid(0.63) | anchor:字級 manual | 2026-11-30 golden-calib: 236.070→234.950（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -23925,17 +24095,21 @@
           "chapter_answer_ids": [
             "answer-30e709ffbd7e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:13",
+            "lastEdited": "2026-12-03 17:13"
+          }
         },
         {
           "questioner": "太师关粉",
           "question_time": "2024-03-20 13:20",
           "q_text": "顶礼感恩师父！师父辛苦了！老公不信佛，他在厨房收拾活虾时，我在旁屋为虾默念阿弥陀佛，和虾有一些距离，请问这样念虾能减轻痛苦么？或者能得到利益么？",
           "answer_text": "太师关粉，给虾念咒，也算有利益。但是你不也是一起要吃的吗？你要一起吃了那还不一样吗？\n\n我相信你是不吃的，只是给它们念佛超度一下。那也有利益，你也有功德，你不吃就没事。起码你不去沾手、或者不吃，这事和你没有关系。\n\n给它的功德你也有，它能得到你念佛的功德。能不能往生这个不好说，但起码你是有功德的。",
-          "start": 316.99,
-          "end": 358.82,
-          "start_label": "00:05:16.990",
-          "end_label": "00:05:58.820",
+          "start": 317.04,
+          "end": 358.92,
+          "start_label": "00:05:17.040",
+          "end_label": "00:05:58.920",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.55x18) | anchor:字級 manual | 2026-11-30 golden-calib: 325.970→316.990（agree/body5+name；opus/mp3 317.14/317.14；lead≤0.15s）",
@@ -23954,16 +24128,20 @@
           "chapter_answer_ids": [
             "answer-74356e792a54"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:13",
+            "lastEdited": "2026-12-03 17:13"
+          }
         },
         {
           "questioner": "喝啰怛那哆啰夜",
           "question_time": "2024-03-20 11:21",
           "q_text": "顶礼太师父！弟子的父亲在6年前因为脑溢血约150毫升，虽然开颅手术成功，但医生说，高压溢出的血已经把脑髓挤压成为浆糊状态了，院方断定为植物人。6年来，吃饭靠人工从鼻孔灌流食，拉屎也是拉在床上，全身除了眼睛会无意识地转动之外，其余的都不能动。\n6年来，只有我二姐梦见过他几次，画面都是生活的场景，父亲没有提出任何要求。\n对此，我想请教师父，我爸这个状态算是什么？他的灵魂还在不在（灵魂就是师父说的阳神吧）？投胎没有？弟子叩谢！",
           "answer_text": "喝啰怛那哆啰夜，植物人状态，是这个意思吧？他意识是被困在里边的，并不是飘出身体乱跑的。有些人是五感还具在，他能听见；有些人是直接困得很死的，昏迷状态什么都听不见，像睡觉一样。虽然像是睡觉，但痛苦还是在的。灵魂肯定还在身体里，灵魂出来了，那人就死了。",
-          "start": 358.82,
+          "start": 358.92,
           "end": 400.17,
-          "start_label": "00:05:58.820",
+          "start_label": "00:05:58.920",
           "end_label": "00:06:40.170",
           "confidence": 0.92,
           "status": "manual",
@@ -23983,7 +24161,11 @@
           "chapter_answer_ids": [
             "answer-9df0d5498294"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:14",
+            "lastEdited": "2026-12-03 17:14"
+          }
         },
         {
           "questioner": "天才樱木花路",
@@ -24012,7 +24194,10 @@
           "chapter_answer_ids": [
             "answer-a8ea54a04766"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:14"
+          }
         },
         {
           "questioner": "天才樱木花路",
@@ -24041,7 +24226,10 @@
           "chapter_answer_ids": [
             "answer-9b46e3678667"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:14"
+          }
         },
         {
           "questioner": "洛迦",
@@ -24049,7 +24237,7 @@
           "q_text": "听您讲人类文明设计，战争、大灾难、大瘟疫我都能理解，就像封神演义所说每隔一段时间人间就要经历一场杀劫。但像二战的集中营，731活体实验，南京大屠杀，这种惨绝人寰杀人诛心的方式也是设计的吗？还是魔鬼出来捣乱，还是人心真的可以坏到无止境？ 还有脚盆鸡的核污水，海洋里的无数生命首当其冲，为啥人造的孽动物先受报？",
           "answer_text": "洛迦，集中营、731、南京大屠杀，这种事情是把地狱的一些景象拿到人间看一下，可以这么理解。\n\n都是业的轮转，并不是单纯地恐吓人类那么简单，都是有因果的。有一种说法，在人间受的业越多，到下边反而少受点业、少受点苦，能更快地解脱、更快地重新投胎到人间。\n\n互相之间杀来杀去，业的轮转是没有办法。就因为人有杀心，这个一直存在，不是什么惨绝人寰的事，你说的这几个事都是近代的。\n\n放核废水、无数生命首当其冲，你问的这些事都是因果当中的。我只能这么说：该死的都得死。不是什么“不可能”，“谁有多残忍”，人都是这样。这个世界就是互相杀来杀去的结果，有这个习气。",
           "start": 492.22,
-          "end": 580.12,
+          "end": 580.27,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "上面人是不赖不来带的哈洛嘉啊嗯集中营七三幺南京套的差。哎呀，这种事情吧，怎么说呢？是嗯可以说呃把地域的一些呃景象啊，拿拿到人家看一下吧啊，可以这么理解啊，都是业夜的轮转，就是业的轮转啊，并不是什么单纯的呃恐吓人类的那么简单的啊，他他哎呀这个…",
@@ -24060,7 +24248,7 @@
             4
           ],
           "start_label": "00:08:12.220",
-          "end_label": "00:09:40.120",
+          "end_label": "00:09:40.270",
           "notes": "ms-snapped:cue-boundary | anchor:字級 opus/mp3 492.43/492.39 | anchor:字級 opus/mp3 492.46/492.42 | anchor:字級 manual | 2026-11-30 golden-calib: 520.580→492.220（agree/head8；opus/mp3 492.49/492.37；lead≤0.15s）",
           "index": 13,
           "question_id": "question-984988a3f1c6",
@@ -24070,15 +24258,18 @@
           "chapter_answer_ids": [
             "answer-c923e9bb81d4"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:14"
+          }
         },
         {
           "questioner": "洛迦",
           "question_time": "",
           "q_text": "另外请问极乐世界的修法和这里差别大吗？是不是还要打坐诵经？",
           "answer_text": "极乐世界修法与这里差别大吗？极乐世界主要修的是念佛法门。尤其到别的世界要传法的人，这些人是非常注重这个念佛法门的，因为念佛思佛是能往回走的一个重要保障。所以极乐世界大体来说都是以念佛法门为主，其他法门也可以有，每个人都有自己的因缘吧。",
-          "start": 580.12,
-          "end": 606.41,
+          "start": 580.27,
+          "end": 606.61,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "上面人是不赖不来带的哈洛嘉啊嗯集中营七三幺南京套的差。哎呀，这种事情吧，怎么说呢？是嗯可以说呃把地域的一些呃景象啊，拿拿到人家看一下吧啊，可以这么理解啊，都是业夜的轮转，就是业的轮转啊，并不是什么单纯的呃恐吓人类的那么简单的啊，他他哎呀这个…",
@@ -24088,8 +24279,8 @@
           "chapter_indexes": [
             4
           ],
-          "start_label": "00:09:40.120",
-          "end_label": "00:10:06.410",
+          "start_label": "00:09:40.270",
+          "end_label": "00:10:06.610",
           "notes": "ms-snapped:cue-boundary | anchor:字級 opus/mp3 547.58/547.64 | anchor:字級 opus/mp3 547.51/547.48 | anchor:字級 manual | anchor:字級 opus/mp3 580.28/580.28 | anchor:字級 opus/mp3 580.27/580.27 | 2026-11-30 golden-calib: 580.270→580.120（agree/head8；opus/mp3 580.28/580.26；lead≤0.15s）",
           "index": 14,
           "question_id": "question-73b6be633a10",
@@ -24099,17 +24290,21 @@
           "chapter_answer_ids": [
             "answer-66c7a6788362"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:14",
+            "lastEdited": "2026-12-03 17:14"
+          }
         },
         {
           "questioner": "繁叶若星-妙莲思",
           "question_time": "",
           "q_text": "师父，您吃蔬菜水果有时候会觉得饿吗，吃饭还放盐吗？",
           "answer_text": "繁叶若星-妙莲思，饿是肯定会饿。吃蔬菜水果，晚上睡觉前有时候打坐就不饿。\n\n饿是饿，但是没有情绪就不会升起欲望。就算饿的时候，我拿手机看b站的视频、看美食博主，也不会生起想吃的欲望，这样就没有问题。饿是饿，但是没有欲望就没有痛苦。\n\n吃饭放盐吗？现在是放盐的，以前有一段时间专注修行的时候，没有吃过一段时间的盐，现在回家之后就管不了那么多了。",
-          "start": 606.41,
-          "end": 644.49,
-          "start_label": "00:10:06.410",
-          "end_label": "00:10:44.490",
+          "start": 606.61,
+          "end": 644.59,
+          "start_label": "00:10:06.610",
+          "end_label": "00:10:44.590",
           "confidence": 0.85,
           "status": "manual",
           "notes": "repaired:q_body | anchor:字級 opus/mp3 607.01 prefix16 | anchor:字級 opus/mp3 606.60/606.58 | anchor:字級 manual | 2026-11-30 golden-calib: 606.590→606.410（agree/body8+name；opus/mp3 606.56/606.56；lead≤0.15s）",
@@ -24128,17 +24323,21 @@
           "chapter_answer_ids": [
             "answer-ef1d9bfb61de"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:14",
+            "lastEdited": "2026-12-03 17:14"
+          }
         },
         {
           "questioner": "清沐",
           "question_time": "",
           "q_text": "师父，普贤行愿品，是哪个阶段的修行人，去发心修持的？ …悉以清净身、语、意业，常修礼敬；一一佛所，皆现不可说不可说佛刹极微尘数身，一一身遍礼不可说不可说佛刹极微尘数佛……",
           "answer_text": "清沐，普贤行愿品是哪个阶段的修行人？没有这么说法的。佛经的修持，当做灭文字妄想的一种修法来念佛经的话，任何佛经都可以修，没有“哪个阶段的修持”这个说法。\n\n但是你的修为越高，能读懂的佛经的级别就越高。刚学的人让他读大乘的高阶佛经，有可能读不出什么意思来，不能理解的话就感受不到兴趣。简单的从《阿含经》开始看，《阿含经》基本上都是故事，能看得懂。主要还是以灭文字妄想为主，所以没有你说的发心修持这些问题。",
-          "start": 644.49,
-          "end": 696.06,
-          "start_label": "00:10:44.490",
-          "end_label": "00:11:36.060",
+          "start": 644.59,
+          "end": 696.16,
+          "start_label": "00:10:44.590",
+          "end_label": "00:11:36.160",
           "confidence": 0.85,
           "status": "manual",
           "notes": "verified; 向相鄰段借時間（） | anchor:字級 opus/mp3 644.65/644.64 | anchor:字級 manual | 2026-11-30 golden-calib: 644.620→644.490（single/body8+name；opus/mp3 None/644.64；lead≤0.15s）",
@@ -24157,17 +24356,21 @@
           "chapter_answer_ids": [
             "answer-c6ecadff9b1f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:15",
+            "lastEdited": "2026-12-03 17:15"
+          }
         },
         {
           "questioner": "Ella",
           "question_time": "",
           "q_text": "Tai师父好，替别人请教师父。“昨晚看南师的书说，频呼小玉原无事，只要檀郎认得声，我很疑惑一直在想这句话，骑车在路上想着想着，忽然很想痛哭一场不知道为啥，刚准备痛哭，好像看到非常巨大的一片黑暗，看不清黑暗中有什么，我心中非常的恐惧害怕，还没哭出来就退出来了，一路上我就念佛，看到妖魔鬼怪我就念佛不理他，我就记住另一位师父说的”只有自性是真的，其他的都是假的”，过了一会快到家的时候，心里想起一句话说，只此一真实，余二则非真，我嘴巴突然不受控制一样大喊，假的，都是假的，喊的时候又感到非常强烈的恐惧，赶紧念佛坚持到家了。心中实在是太恐惧，太害怕，从来没有这样恐惧害怕过。“ 请问师父这是怎么回事呢？",
           "answer_text": "Ella，你说的这个事儿如果是真实的话，可能进入了鬼道的世界。这种案例有不少，哪怕是在城市当中，有时候走着走着，突然间感觉到周围环境都变了，进入不一样的世界里。那边天空是灰蒙蒙的，也可能黑的。\n\n甚至有人说他进入了鬼市，都是鬼道众生们把祭祀给自己的、甚至变质的食物拿来卖，还有人买。不是故事，是真实事件。我觉得你说的这个是真实的话，可能是这样的。但是平时多念佛就不会出现这种事情。",
-          "start": 696.06,
-          "end": 740.07,
-          "start_label": "00:11:36.060",
-          "end_label": "00:12:20.070",
+          "start": 696.16,
+          "end": 740.17,
+          "start_label": "00:11:36.160",
+          "end_label": "00:12:20.170",
           "confidence": 0.92,
           "status": "manual",
           "notes": "SRT 728.2–739.3 命中鬼道／真實事件／多念佛；自 #15 切開（已逐段校驗） | anchor:字級 manual | 2026-11-30 golden-calib: 697.220→696.060（agree/body8+burst；opus/mp3 696.24/696.21；lead≤0.15s）",
@@ -24186,16 +24389,20 @@
           "chapter_answer_ids": [
             "answer-bc9087b069ca"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:15",
+            "lastEdited": "2026-12-03 17:15"
+          }
         },
         {
           "questioner": "莫莫",
           "question_time": "",
           "q_text": "感恩Tai师为我指出金刚持诵法的错误，让我知道丹田闷痛的原因，只是我不是用它来持咒，是每天用它来持诵一部《地藏经》，请问一下经书后写着《地藏经》必须出声念，这样无形众生才能听到且利益他们，如果清晨起来只是嘴动不出声地默念，难道就利益不到他们没功效吗？（每次出声念我都得躲到单位休息室念，因为家有基督徒反对信佛）。另外我背诵《地藏经》时喜欢随文观想场景，不然注意力一分散就不知诵到哪了，但是我听你说要灭文字妄想，那是不是说不能随文观想，就是背熟到随口而来，啥也不想也能背完。",
           "answer_text": "莫莫，念经你随便念就可以，不用想那么多。有环境可以出声就出声念，稍微出点声，不要太大声。念经比较长，一个小时要高声念经的话有点累，稍微低点声念就可以了。如果不能出声再默念也可以。\n\n注意力，像你这样观想场景也可以。哪怕是打文字妄想，想着别的乱七八糟的事情，同时念经也可以。没有问题的，都是这么开始的。\n\n至于给其他众生有没有利益，鬼道众生是看你脑子里想什么的，所以和声音没有关系。但是在我们这个空间里，如果说你旁边有个猫猫狗狗、虫子之类的，你觉得对他们也想有帮助，那可以出声念。",
-          "start": 740.07,
+          "start": 740.17,
           "end": 791.97,
-          "start_label": "00:12:20.070",
+          "start_label": "00:12:20.170",
           "end_label": "00:13:11.970",
           "confidence": 0.92,
           "status": "manual",
@@ -24215,7 +24422,11 @@
           "chapter_answer_ids": [
             "answer-cd7889eb5249"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:15",
+            "lastEdited": "2026-12-03 17:15"
+          }
         },
         {
           "questioner": "晨曦1721",
@@ -24244,7 +24455,10 @@
           "chapter_answer_ids": [
             "answer-f8c7cfefedd9"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:15"
+          }
         },
         {
           "questioner": "晨曦1721",
@@ -24273,7 +24487,10 @@
           "chapter_answer_ids": [
             "answer-176c852399c4"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:15"
+          }
         },
         {
           "questioner": "三日空",
@@ -24302,7 +24519,10 @@
           "chapter_answer_ids": [
             "answer-095beeb88a03"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:15"
+          }
         },
         {
           "questioner": "三日空",
@@ -24331,7 +24551,10 @@
           "chapter_answer_ids": [
             "answer-d579b5b1c332"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:16"
+          }
         },
         {
           "questioner": "果慧",
@@ -24360,7 +24583,11 @@
           "chapter_answer_ids": [
             "answer-a27269c2678a"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:16",
+            "lastEdited": "2026-12-03 17:16"
+          }
         },
         {
           "questioner": "淡淡春",
@@ -24389,7 +24616,10 @@
           "chapter_answer_ids": [
             "answer-3a2f074d91aa"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:16"
+          }
         },
         {
           "questioner": "阿吉倪Bonny",
@@ -24418,7 +24648,10 @@
           "chapter_answer_ids": [
             "answer-2ad884bcfc1a"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:16"
+          }
         },
         {
           "questioner": "善敬",
@@ -24447,7 +24680,10 @@
           "chapter_answer_ids": [
             "answer-61d894bbebb9"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:16"
+          }
         },
         {
           "questioner": "慧 光",
@@ -24476,7 +24712,10 @@
           "chapter_answer_ids": [
             "answer-4cc72185fbb5"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:16"
+          }
         },
         {
           "questioner": "山摇娜",
@@ -24505,7 +24744,10 @@
           "chapter_answer_ids": [
             "answer-ae92bc3c899f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:16"
+          }
         },
         {
           "questioner": "明月",
@@ -24513,7 +24755,7 @@
           "q_text": "思佛时起了其他情绪，比如焦躁，这时放下思佛，观察其他升起的情绪，还是不管其他，只思佛？",
           "answer_text": "明月，思情一直抓着就行。其他烦躁起来了没关系，因为这个思情是最底层的情绪。后边出现的焦躁，这些不好的情绪都是在上边的。你只要能一直抓住这个思情，上边不好的情绪也会慢慢消失，不需要你放下思佛。当然，不好的情绪起得太炽盛的话，不是不想放，也得放的，太炽盛的话就没有办法。",
           "start": 1140.42,
-          "end": 1172.96,
+          "end": 1173.01,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "事情就一直抓着就行了，其他就反正起来了，没关系，还有下边这个",
@@ -24524,7 +24766,7 @@
             11
           ],
           "start_label": "00:19:00.420",
-          "end_label": "00:19:32.960",
+          "end_label": "00:19:33.010",
           "notes": "ms-snapped:順序連續之問答邊界（ASR 局部間隙） | anchor:字級 opus/mp3 1140.62/1140.58 | anchor:字級 opus/mp3 1140.61/1140.57 | anchor:字級 manual | anchor:字級 opus/mp3 1140.61/1140.55 | anchor:字級 opus/mp3 1140.60/1139.08 | 2026-11-30 golden-calib: 1140.580→1140.420（agree/head8；opus/mp3 1140.63/1140.57；lead≤0.15s）",
           "index": 29,
           "question_id": "question-f4358e974ff3",
@@ -24534,15 +24776,18 @@
           "chapter_answer_ids": [
             "answer-6e9147b9944a"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:17"
+          }
         },
         {
           "questioner": "明月",
           "question_time": "",
           "q_text": "感觉业障来了时，集中一段时间念地藏菩萨，《地藏经》，回向冤亲债主，暂时放下思佛，念观音菩萨可以吗？还是一半一半的做？感恩师父！",
           "answer_text": "感觉业障来了，那可以先念《地藏经》回向冤亲债主，先把业障送了。一般病的话，建议尽快解决；如果身体上不是病，那按照原来的修行继续走也行。",
-          "start": 1172.96,
-          "end": 1191.96,
+          "start": 1173.01,
+          "end": 1192.01,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "事情就一直抓着就行了，其他就反正起来了，没关系，还有下边这个",
@@ -24552,8 +24797,8 @@
           "chapter_indexes": [
             2
           ],
-          "start_label": "00:19:32.960",
-          "end_label": "00:19:51.960",
+          "start_label": "00:19:33.010",
+          "end_label": "00:19:52.010",
           "notes": "ms-snapped:順序連續之問答邊界（ASR 局部間隙） | anchor:字級 manual | 2026-11-30 golden-calib: 1184.340→1172.960（agree/head8；opus/mp3 1173.11/1173.11；lead≤0.15s）",
           "index": 30,
           "question_id": "question-c3fe4e3f740b",
@@ -24563,17 +24808,21 @@
           "chapter_answer_ids": [
             "answer-a477a491f284"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:17",
+            "lastEdited": "2026-12-03 17:17"
+          }
         },
         {
           "questioner": "链接爱",
           "question_time": "",
           "q_text": "师父！1、美洲印第安人也是中国人吗？几大种族来源不同吗?",
           "answer_text": "印第安人是不是中国人？按照现在人口迁徙的说法，非洲人先出来，来到亚洲，先来到中国，然后再顺着白令海峡去了美洲。是不是这样我也不知道，这个问题也不重要吧。",
-          "start": 1191.96,
-          "end": 1210.44,
-          "start_label": "00:19:51.960",
-          "end_label": "00:20:10.440",
+          "start": 1192.01,
+          "end": 1210.14,
+          "start_label": "00:19:52.010",
+          "end_label": "00:20:10.140",
           "confidence": 0.92,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 manual | 2026-11-30 golden-calib: 1192.080→1191.960（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -24592,17 +24841,21 @@
           "chapter_answer_ids": [
             "answer-ded5da523966"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:17",
+            "lastEdited": "2026-12-03 17:17"
+          }
         },
         {
           "questioner": "链接爱",
           "question_time": "",
           "q_text": "2、极乐世界也讲中文吗？不同语言怎么交流呢？遇到过有人有复制别人意识能力，类似借用神通，但是不能说英文就不能沟通外国人意识。",
           "answer_text": "极乐世界讲不讲中文，极乐世界是用意识交流的，没有语言。菩萨们也可以示现一些语言，但是在那里呆了一段时间之后，就都学会用意识交流，不是用语言交流的。",
-          "start": 1210.44,
-          "end": 1226.01,
-          "start_label": "00:20:10.440",
-          "end_label": "00:20:26.010",
+          "start": 1210.14,
+          "end": 1226.11,
+          "start_label": "00:20:10.140",
+          "end_label": "00:20:26.110",
           "confidence": 0.92,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 opus/mp3 1210.53/1210.47 | anchor:字級 opus/mp3 1210.50/1210.50 | anchor:字級 manual | 2026-11-30 golden-calib: 1210.480→1210.440（agree/head8；opus/mp3 1210.51/1210.51；lead≤0.15s）",
@@ -24621,16 +24874,20 @@
           "chapter_answer_ids": [
             "answer-7b3fcaee7e03"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:17",
+            "lastEdited": "2026-12-03 17:17"
+          }
         },
         {
           "questioner": "哈哈哈哈火真多摩尼(撮)",
           "question_time": "",
           "q_text": "顶礼师父！曾看到网上传法的书籍中讲，大意是沉心阅读这本传法的书，我们身边的冤亲债主都会顺着这本传法的书到达作者那边，被传法的人超度，读的人也会消除很多业，请问师父是真的吗？ 但是无论是真是假，一定珍惜，努力修行。",
           "answer_text": "哈哈哈哈火真，你说的对。前面讲过，任何咒语都是连接它后边的那个大神的——咒语相关的佛、菩萨、罗汉。\n\n佛经也是，大部分佛经都是释迦牟尼，以他的名字来的。也有一些佛经，像《地藏经》是地藏菩萨的、《瑜伽师地论》是弥勒菩萨的，一些特定的佛经，背后的那个大神不是释迦牟尼佛，但是都可以连接到他们身上。\n\n你说的念经人有功德，可以超度，这都对的。",
-          "start": 1226.01,
+          "start": 1226.11,
           "end": 1266.01,
-          "start_label": "00:20:26.010",
+          "start_label": "00:20:26.110",
           "end_label": "00:21:06.010",
           "confidence": 0.92,
           "status": "manual",
@@ -24650,7 +24907,11 @@
           "chapter_answer_ids": [
             "answer-19dcb5303e7f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:17",
+            "lastEdited": "2026-12-03 17:17"
+          }
         },
         {
           "questioner": "学缠悟禅",
@@ -24679,7 +24940,10 @@
           "chapter_answer_ids": [
             "answer-ab321840e851"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:17"
+          }
         },
         {
           "questioner": "李楠",
@@ -24687,9 +24951,9 @@
           "q_text": "师父好：看了您的书和讲法后，懂得了忏悔罪业的重要性。我开始念《地藏经》，磕大头，练腹式呼吸，放生。想问在磕大头的时候，头脑中用观想佛菩萨在自己面前吗？同时心里用想些什么吗？",
           "answer_text": "李楠，磕头的时候，我建议你在网上下一个大悲咒的音乐。有音乐对磕头还是有帮助的，按照音乐的节奏来磕就可以了。\n\n还有最好在前面放一个像，哪怕是小照片也行。实在不行，手机里调一个佛菩萨的像，放到前面磕头就行。找个佛菩萨的像，小的、大的都可以，小照片也行。放一下，然后再对着磕头，我建议是这样的。",
           "start": 1283.85,
-          "end": 1324.76,
+          "end": 1324.86,
           "start_label": "00:21:23.850",
-          "end_label": "00:22:04.760",
+          "end_label": "00:22:04.860",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.36x6) | anchor:字級 manual | anchor:字級 opus/mp3 1284.00/1284.00 | anchor:字級 opus/mp3 1284.02/1284.02 | 2026-11-30 golden-calib: 1284.000→1283.850（agree/head8；opus/mp3 1284.0/1284.0；lead≤0.15s）",
@@ -24708,16 +24972,19 @@
           "chapter_answer_ids": [
             "answer-775f3727d949"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:17"
+          }
         },
         {
           "questioner": "冰夏雪",
           "question_time": "",
           "q_text": "师父慈悲 “阿弥陀佛” 佛号怎么念更符合往生极乐世界的标准？ 师父有时间可以录制一段音频吗？",
           "answer_text": "冰夏雪，阿弥陀佛的佛号怎么念更符合往生极乐世界标准。不是念，而是思念。你能做到一直思念不断的话——抓住这个思情不放，一直思念，24小时不间断地思念。除了睡觉都可以思念的话，那肯定能去的。\n\n不是用嘴念的。用嘴念是最基础、最前面的。一开始是用嘴念，然后是高声念、默声念，然后是观佛，然后就思佛。到了思佛境界，基本上没什么太大难度，都可以去的。\n\n这个录制一段音频以后再说吧。",
-          "start": 1324.76,
+          "start": 1324.86,
           "end": 1363.57,
-          "start_label": "00:22:04.760",
+          "start_label": "00:22:04.860",
           "end_label": "00:22:43.570",
           "confidence": 0.92,
           "status": "manual",
@@ -24737,7 +25004,11 @@
           "chapter_answer_ids": [
             "answer-77c65e07eeb6"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:19",
+            "lastEdited": "2026-12-03 17:18"
+          }
         },
         {
           "questioner": "云朋",
@@ -24766,7 +25037,11 @@
           "chapter_answer_ids": [
             "answer-77e912de9439"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:19",
+            "lastEdited": "2026-12-03 17:19"
+          }
         },
         {
           "questioner": "无名",
@@ -24774,9 +25049,9 @@
           "q_text": "好奇一下，如果是苦情破灭从三禅进入四禅后，是靠故意勾起的思情来往生极乐世界吗？",
           "answer_text": "无名，要是真的修到了四禅，思情破灭了，后边是以愿力走的，不是单纯的思情。\n\n没有情绪的情况下发愿，前面讲过真正的发愿，是没有情绪情况下发的。之前有情绪的时候就是自己的执着，有情绪以后就有欲望，用欲望来发愿。没有欲望的时候，才是真正发的大菩提心。\n\n往生也一样，你到了没有欲望的时候，就一个念——只要想着那个极乐世界，不是思情，只要想着我想去极乐世界，这想法一直起着就可以去了。",
           "start": 1390.38,
-          "end": 1435.74,
+          "end": 1435.94,
           "start_label": "00:23:10.380",
-          "end_label": "00:23:55.740",
+          "end_label": "00:23:55.940",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name | anchor:字級 opus/mp3 1390.51/1390.53 | anchor:字級 opus/mp3 1390.48/1390.52 | anchor:字級 manual | 2026-11-30 golden-calib: 1390.480→1390.380（agree/body8+name；opus/mp3 1390.53/1390.55；lead≤0.15s）",
@@ -24795,17 +25070,21 @@
           "chapter_answer_ids": [
             "answer-72a240cf5a10"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:19",
+            "lastEdited": "2026-12-03 17:19"
+          }
         },
         {
           "questioner": "行者2023",
           "question_time": "",
           "q_text": "师父好，我以前只发了菩提心，只度跟自己有缘的众生，前几日一直在想师父说的发心和大乘师承，我开始慢慢发了平等普化心和同体大悲心。无缘的众生我也愿意度，哪怕结恶缘我也愿意度！此生的主线任务是，努力精进修行，往生西方极乐世界，拿到36万亿阿弥陀佛的加持力buff，然后再回到娑婆世界度苦难众生。\n昨晚在梦中见到妻子从高处坠亡，我抱着她拼命念：南无观世音菩萨！撕心裂肺地念，哭喊着念！念了一会，她竟然慢慢地睁开了血肉模糊的眼睛，死去活来。这个梦大概是在凌晨一两点的时候做的，醒来后特别清晰，第一反应是这个梦可能是观世音菩萨加持的吧。感恩菩萨加持！\n我想问师父，这个梦是因为我发了平等普化心和同体大悲心之后，观世音菩萨给我的一点启示和加持吗？感恩师父慈悲开示！",
           "answer_text": "行者2023，我认为是对的。发大愿之后多多少少会有点感应的，梦境也是一种感应。你和你的妻子可能前世有一些故事吧，不是太好的故事。你对她很明显是有爱意的，但是你妻子就不好说了，感觉是有这样的一个因果吧。",
-          "start": 1435.74,
-          "end": 1466.36,
-          "start_label": "00:23:55.740",
-          "end_label": "00:24:26.360",
+          "start": 1435.94,
+          "end": 1466.41,
+          "start_label": "00:23:55.940",
+          "end_label": "00:24:26.410",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.27x6) | anchor:字級 manual | 2026-11-30 golden-calib: 1435.890→1435.740（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -24824,17 +25103,21 @@
           "chapter_answer_ids": [
             "answer-ed184827401e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:19",
+            "lastEdited": "2026-12-03 17:19"
+          }
         },
         {
           "questioner": "青鸾大鹏鲲",
           "question_time": "",
           "q_text": "师父好： 有一次静坐+念佛时，忽然感觉看到自己的念头像一串数字一样，一条线流动，每个念头都很清楚，但当我提取其中一个时，（就是忘了把东西放冰箱），我想我坐的好好的不想下去把它放冰箱，然后念头就消失了，请问师父这是什么情况呢？",
           "answer_text": "青鸾大鹏鲲，修行到了一定程度，就可以观察到自己的妄想。就是调用第七识，是小乘的四念处修法。\n\n对当时的人来说，这是很普遍、普及的修法，但是对我们来说，这是一个相当高级的修法。你只要做到能观察自己的妄想、观察自己的情绪、观察自己所有感觉的话，说明修为已经相当高了。\n\n但是我觉得你这是一个短暂的、佛菩萨加持下的一种体验而已。一般人想做到这个程度，没个10年、20年的功夫是不行的。",
-          "start": 1466.36,
-          "end": 1511.8,
-          "start_label": "00:24:26.360",
-          "end_label": "00:25:11.800",
+          "start": 1466.41,
+          "end": 1511.9,
+          "start_label": "00:24:26.410",
+          "end_label": "00:25:11.900",
           "confidence": 0.91,
           "status": "manual",
           "notes": "recovered:原標記「音檔中找不到對應內容」為誤判，內容定位於 1475.40s（sc=0.88）後補上時間 | 2026-11-30 golden-calib: 1474.200→1466.360（agree/body8+name；opus/mp3 1466.51/1466.58；lead≤0.15s）",
@@ -24853,16 +25136,20 @@
           "chapter_answer_ids": [
             "answer-3bfb4b03b277"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20",
+            "lastEdited": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "我在树下",
           "question_time": "",
           "q_text": "鬼道的时间流速，和人间一样的吗？",
           "answer_text": "我在树下，鬼道众生和人间的时间流速是一样的。但是鬼道众生寿命很长，有的能达到上千年，超过千年的基本没有。普通的鬼能达到千年，鬼王级别的可以达到好几千年。\n\n他们那个时间，流逝速度和我们是一样，但是感受又不一样。因为他们是更痛苦的世界，所以感受是时间显得更慢一些吧。",
-          "start": 1511.8,
+          "start": 1511.9,
           "end": 1547.08,
-          "start_label": "00:25:11.800",
+          "start_label": "00:25:11.900",
           "end_label": "00:25:47.080",
           "confidence": 0.92,
           "status": "manual",
@@ -24882,7 +25169,11 @@
           "chapter_answer_ids": [
             "answer-e04c87409d67"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20",
+            "lastEdited": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "Dn",
@@ -24890,9 +25181,9 @@
           "q_text": "一个中年女人，不太识字，但长期念楞严咒后来念《楞严经》，有天她一个远房亲戚（鬼众生，长期钓鱼，后因肝癌去世已10年以上）找她，说自己很苦，希望被超度。她还能看到河边有很多鬼道排着队。请问师父，长期念楞严经咒，出现能看到鬼道的功能，是好是坏？",
           "answer_text": "Dn，长期念《楞严经》之后，出现能看到鬼道众生的功能。这就看你自己的情绪了：如果你是怕这种东西的话，对你来说未必是好事；但是你根本不怕，甚至想用这个咒语帮助他们超度的话，那对你来说是好事。未必什么事都是不好的事。\n\n我建议有这种能力的人，还是少用这个能力。有些人是要发动才能发动，有些人就一直处在这种状态。一直处在这种状态的事情让那些鬼道众生知道了，就有不停的找他麻烦，所以最好还是藏起来。",
           "start": 1547.08,
-          "end": 1592,
+          "end": 1592.1,
           "start_label": "00:25:47.080",
-          "end_label": "00:26:32.000",
+          "end_label": "00:26:32.100",
           "confidence": 0.85,
           "status": "manual",
           "notes": "recovered:原標記「音檔中找不到對應內容」為誤判，字級 onset Dn 唸成「第二呢」opus/mp3 1547.23/1547.23 後補上時間 | 2026-11-30 golden-calib: null→1547.080（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -24911,16 +25202,19 @@
           "chapter_answer_ids": [
             "answer-a8b07481957c"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "一页纸鸢、千念花",
           "question_time": "",
           "q_text": "师父！说是设计善业恶业的点各一半。我理解了。就是我不懂为什么好多人在娘胎里就出不来了。直接流产了。或者畸形被迫流产。或者生下来当时是健康的，在一两岁或者四五岁就检查出癌症或者别的大毛病的最终难以存活这种情况是上辈子坏事做多了这辈子在小时候就开始继续受报了么？",
           "answer_text": "一页纸鸢，这小孩流产、早夭这些，就是他们受报。你看人间是不是有人喜欢吃烤乳猪——刚出生不久的猪。既然有这样的事情，那也有刚出生的孩子死掉，这个是可以理解的吧？",
-          "start": 1592,
+          "start": 1592.1,
           "end": 1620.62,
-          "start_label": "00:26:32.000",
+          "start_label": "00:26:32.100",
           "end_label": "00:27:00.620",
           "confidence": 0.85,
           "status": "manual",
@@ -24940,7 +25234,11 @@
           "chapter_answer_ids": [
             "answer-5a8f2e4a1e95"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20",
+            "lastEdited": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "老郑",
@@ -24969,7 +25267,10 @@
           "chapter_answer_ids": [
             "answer-b22c21b0f026"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "杨学辉",
@@ -24998,7 +25299,10 @@
           "chapter_answer_ids": [
             "answer-dbe7a3dd95f8"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "一念",
@@ -25027,7 +25331,10 @@
           "chapter_answer_ids": [
             "answer-fd7f669012bc"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "Lzq",
@@ -25056,7 +25363,10 @@
           "chapter_answer_ids": [
             "answer-822f280e23ac"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "我在树下",
@@ -25085,7 +25395,10 @@
           "chapter_answer_ids": [
             "answer-9b19ced9764e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20"
+          }
         },
         {
           "questioner": "春雨",
@@ -25114,7 +25427,10 @@
           "chapter_answer_ids": [
             "answer-0aee38466c4b"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-03 17:20"
+          }
         }
       ],
       "closing": {
@@ -25127,7 +25443,10 @@
         "confidence": 0.7,
         "status": "manual",
         "notes": "",
-        "srt_preview": ""
+        "srt_preview": "",
+        "meta": {
+          "lastPlayed": "2026-12-03 17:20"
+        }
       }
     },
     {
