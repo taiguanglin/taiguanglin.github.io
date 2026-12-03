@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 12,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "dc285a1efe6593a9b1fbaf7a4f3241dfa03cccee771ee58a32a4d251f253cc48",
+    "sandbox_all_three_applies": "73774938cfba9764cd3e2addc4e65d250305e89688c5270df2662d1b705df966"
+  },
+  "apply": {
+    "first_changes": 170,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "70186f5a8618e276f3ec4bbd740f1b44504e646ba6bc1671c9c4150675ed0838",
+      "2": "df136b7aaa6f70f27079b9643ed2435add62df57fa1250be366d8714c51f3d2c",
+      "3": "df136b7aaa6f70f27079b9643ed2435add62df57fa1250be366d8714c51f3d2c"
+    }
+  },
+  "sandbox_path": "/tmp/lengyanjing_L12_sandbox_r2c/audio_map3/lengyanjing.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L12_structural_r2.json",
+    "sha256": "179b5145045af9d6174205c6fee03df3b9044d89d707ec13f7b5f51ca05fa605",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 2,
+    "read_count": 169
+  },
+  "metric": {
+    "before": {
+      "n": 16,
+      "within_0_3": "9/16 (56%)",
+      "within_0_7": "10/16 (62%)",
+      "median": -0.15,
+      "mean": -0.36,
+      "min": -1.88,
+      "max": 0.74
+    },
+    "after_sandbox": {
+      "n": 67,
+      "within_0_3": "24/67 (36%)",
+      "within_0_7": "45/67 (67%)",
+      "median": -0.44,
+      "mean": -0.69,
+      "min": -5.56,
+      "max": 1.22
+    },
+    "interpretation": "停頓轉場制下early增加是設計；所有after |d|>0.7逐筆裁定，pin bleed為0。",
+    "residuals": [
+      {
+        "i": 10,
+        "d": 0.9,
+        "t_first": 124.3,
+        "classification": "metric_previous_text_hit",
+        "adjudication": "t_first=124.300命中前段向向佛，本段和@125.340起，contact=125.200正確。"
+      },
+      {
+        "i": 15,
+        "d": -0.81,
+        "t_first": 218.85,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@218.850，start=218.045位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 20,
+        "d": -0.99,
+        "t_first": 268.72,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@268.720，start=267.728位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 21,
+        "d": -1.1,
+        "t_first": 288.12,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@288.120，start=287.021位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 22,
+        "d": -0.89,
+        "t_first": 318.7,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@318.700，start=317.806位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 33,
+        "d": -2.84,
+        "t_first": 443.53,
+        "classification": "contact_gap_no_physical_pause",
+        "adjudication": "前段尊END 440.690至他@443.530無實停，contact正確；不是漏掉他說身體最終會變滅。"
+      },
+      {
+        "i": 43,
+        "d": -1.05,
+        "t_first": 556.86,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@556.860，start=555.814位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 56,
+        "d": -2.28,
+        "t_first": 719.23,
+        "classification": "contact_gap_no_physical_pause",
+        "adjudication": "前段王END 716.950至你@719.230無實停，contact正確；本段外貌形貌面容白話歸本段。"
+      },
+      {
+        "i": 58,
+        "d": -0.97,
+        "t_first": 734.45,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@734.450，start=733.480位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 65,
+        "d": 1.22,
+        "t_first": 763.02,
+        "classification": "metric_previous_text_hit",
+        "adjudication": "t_first=763.020命中前段我到了二十歲的時候，本段雖@764.660起，contact=764.240正確。"
+      },
+      {
+        "i": 70,
+        "d": -2.2,
+        "t_first": 791.49,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@791.490，start=789.290位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 81,
+        "d": -0.75,
+        "t_first": 876.22,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@876.220，start=875.468位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 85,
+        "d": -1.53,
+        "t_first": 938.27,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@938.270，start=936.737位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 128,
+        "d": -1.65,
+        "t_first": 1312.41,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1312.410，start=1310.763位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 135,
+        "d": -0.77,
+        "t_first": 1399.83,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1399.830，start=1399.062位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 136,
+        "d": -1.51,
+        "t_first": 1442.06,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1442.060，start=1440.554位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 140,
+        "d": 0.77,
+        "t_first": 1457.679,
+        "classification": "metric_previous_text_hit",
+        "adjudication": "t_first=1457.679命中前段阿難起來又開始問，本段世@1459.020起，strict中點1458.454正確。"
+      },
+      {
+        "i": 144,
+        "d": -4.48,
+        "t_first": 1519.74,
+        "classification": "metric_later_repeated_phrase",
+        "adjudication": "t_first=1519.740是本段後面的希望佛說法句；本段內@1516.050起，合併strict中點1515.260正確。"
+      },
+      {
+        "i": 147,
+        "d": -5.56,
+        "t_first": 1541.55,
+        "classification": "metric_later_repeated_phrase",
+        "adjudication": "t_first=1541.550是本段後面的「這個時候」重述；本段我@1536.280起，strict中點1535.989正確。"
+      },
+      {
+        "i": 160,
+        "d": -1.78,
+        "t_first": 1655.26,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1655.260，start=1653.479位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 164,
+        "d": -2.65,
+        "t_first": 1726.43,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1726.430，start=1723.777位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 169,
+        "d": -1.19,
+        "t_first": 1878.32,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1878.320，start=1877.129位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 93,
+    "after_suspects": 14,
+    "residuals": [
+      {
+        "i": 9,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短經句願聞如來，strict中點123.572正確。"
+      },
+      {
+        "i": 16,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句@247.440，strict中點246.742正確。"
+      },
+      {
+        "i": 34,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句@449.470，strict中點448.505正確。"
+      },
+      {
+        "i": 39,
+        "issue": [
+          "early? -20.93s（echo／錨錯，列人工）"
+        ],
+        "adjudication": "t_first=494.940是本段後面的「我觀現前」重述；首句我@474.480起，strict中點474.006正確。"
+      },
+      {
+        "i": 57,
+        "issue": [
+          "fuzzy-early? -6.57s",
+          "引文瘦? 1.1080332409972258 字/s"
+        ],
+        "adjudication": "前段貌END 722.650至王@730.470無實停，contact正確；引文瘦與early是ASR候選偏差，不改邊界。"
+      },
+      {
+        "i": 59,
+        "issue": [
+          "引文瘦? 0.9607301549177377 字/s"
+        ],
+        "adjudication": "短經句寒暑遷流漸至於此，strict中點743.274正確；慢速宣讀不構成錯配。"
+      },
+      {
+        "i": 66,
+        "issue": [
+          "fuzzy-early? -11.2s",
+          "fat? 語速 0.476303881876638 字/s（可能吞鄰段）"
+        ],
+        "adjudication": "本段 spoken elaboration 從睫@766.840延續至三十之歲@778.910，遠超印字短句「到了三十之歲」；fat是印字長度與口語展開差異，非吞鄰段。"
+      },
+      {
+        "i": 69,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短經句ASR作关我是师宛然成壮，contact=788.600正確；無逐字證據不是錯配證據。"
+      },
+      {
+        "i": 80,
+        "issue": [
+          "impossible rate 12.563323201621213 字/s"
+        ],
+        "adjudication": "本段前部與i79經句同義重述的音流已呈現一次，最後新增「在這裡變化遷都指的是變化變遷」自870.680起，start=870.533；rate把共享經句文字也計入本段而虛高，不能重複分配i79音流。"
+      },
+      {
+        "i": 96,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場往下看@1098.580，合併strict中點1098.151正確。"
+      },
+      {
+        "i": 99,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場然後@1117.130，strict中點1116.658正確。"
+      },
+      {
+        "i": 126,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句@1306.210，strict中點1305.260正確。"
+      },
+      {
+        "i": 143,
+        "issue": [
+          "引文瘦? 0.9714632665452455 字/s"
+        ],
+        "adjudication": "短經句願興慈悲洗我塵垢，strict中點1507.025正確；慢速與停頓不構成錯配。"
+      },
+      {
+        "i": 147,
+        "issue": [
+          "fuzzy-early? -5.56s"
+        ],
+        "adjudication": "t_first=1541.550是本段後面的「這個時候」重述；首句我@1536.280起，strict中點1535.989正確。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 147,
+    "after_defects": 11,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首第二長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 9,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短經句願聞如來，strict中點123.572正確。"
+      },
+      {
+        "i": 16,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句@247.440，strict中點246.742正確。"
+      },
+      {
+        "i": 34,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句@449.470，strict中點448.505正確。"
+      },
+      {
+        "i": 66,
+        "issue": [
+          "fat"
+        ],
+        "adjudication": "本段 spoken elaboration 從睫@766.840延續至三十之歲@778.910，遠超印字短句「到了三十之歲」；fat是印字長度與口語展開差異，非吞鄰段。"
+      },
+      {
+        "i": 69,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短經句ASR作关我是师宛然成壮，contact=788.600正確；無逐字證據不是錯配證據。"
+      },
+      {
+        "i": 80,
+        "issue": [
+          "impossible rate"
+        ],
+        "adjudication": "本段前部與i79經句同義重述的音流已呈現一次，最後新增「在這裡變化遷都指的是變化變遷」自870.680起，start=870.533；rate把共享經句文字也計入本段而虛高，不能重複分配i79音流。"
+      },
+      {
+        "i": 96,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場往下看@1098.580，合併strict中點1098.151正確。"
+      },
+      {
+        "i": 99,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場然後@1117.130，strict中點1116.658正確。"
+      },
+      {
+        "i": 126,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句@1306.210，strict中點1305.260正確。"
+      }
+    ],
+    "note": "after 11=2個章首zero+6個短句no-evidence+1個口語展開fat+1個共享經句rate+1個短經句no-evidence，全部逐項裁定。"
+  },
+  "span_audit": {
+    "before_lecture_12": {
+      "skip_ok": 55,
+      "span_ok": 24,
+      "span_bad": 57,
+      "unknown": 31,
+      "tiny": 4
+    },
+    "after_lecture_12": {
+      "skip_ok": 2,
+      "span_ok": 142,
+      "span_bad": 3,
+      "unknown": 20,
+      "tiny": 4
+    },
+    "before_ok_rate": "83/171 = 48.5%",
+    "after_ok_rate": "148/171 = 86.5%",
+    "residuals": [
+      {
+        "i": 9,
+        "verdict": "unknown",
+        "adjudication": "向向佛對應願聞如來，strict中點123.572正確。"
+      },
+      {
+        "i": 32,
+        "verdict": "unknown",
+        "adjudication": "師尊我今取先中虫對應世尊我今此身終從變滅，contact=440.090正確。"
+      },
+      {
+        "i": 47,
+        "verdict": "unknown",
+        "adjudication": "這位波斯匿王說，strict中點610.955正確。"
+      },
+      {
+        "i": 55,
+        "verdict": "unknown",
+        "adjudication": "報社大王組織行動對應佛言大王汝之形容應不頓朽，strict中點714.226正確。"
+      },
+      {
+        "i": 56,
+        "verdict": "unknown",
+        "adjudication": "你的外貌形貌面容，contact=716.950正確。"
+      },
+      {
+        "i": 60,
+        "verdict": "span_bad",
+        "adjudication": "t_head=746.640命中前段寒暑遷流，當前段逐@752.020起，strict中點751.601正確，span_bad為前段命中。"
+      },
+      {
+        "i": 64,
+        "verdict": "unknown",
+        "adjudication": "我年二十雖號年少，contact=762.320正確。"
+      },
+      {
+        "i": 65,
+        "verdict": "unknown",
+        "adjudication": "到了三十之歲，contact=764.240正確。"
+      },
+      {
+        "i": 69,
+        "verdict": "span_bad",
+        "adjudication": "t_head=785.590命中前段又老了二十年，當前段關@789.070起，contact=788.600正確，span_bad為前段命中。"
+      },
+      {
+        "i": 76,
+        "verdict": "unknown",
+        "adjudication": "让我仔细推敲仔细想想的话，contact=837.860正確。"
+      },
+      {
+        "i": 77,
+        "verdict": "unknown",
+        "adjudication": "其變寧唯一紀二紀，contact=850.090正確。"
+      },
+      {
+        "i": 78,
+        "verdict": "unknown",
+        "adjudication": "這個變化不只是一季兩季，strict中點855.868正確。"
+      },
+      {
+        "i": 79,
+        "verdict": "unknown",
+        "adjudication": "實為年變豈唯年變亦兼月化，contact=859.620正確。"
+      },
+      {
+        "i": 80,
+        "verdict": "unknown",
+        "adjudication": "本段前部與i79經句同義重述的音流已呈現一次，最後新增「在這裡變化遷都指的是變化變遷」自870.680起，start=870.533；rate把共享經句文字也計入本段而虛高，不能重複分配i79音流。"
+      },
+      {
+        "i": 103,
+        "verdict": "unknown",
+        "adjudication": "佛言大王如汝所說，strict中點1158.753正確。"
+      },
+      {
+        "i": 106,
+        "verdict": "unknown",
+        "adjudication": "二十歲的時候比十歲已經衰老十年，strict中點1162.482正確。"
+      },
+      {
+        "i": 108,
+        "verdict": "unknown",
+        "adjudication": "現在到了六十歲與世界肉身攀緣心都變遷，strict中點1175.079正確。"
+      },
+      {
+        "i": 127,
+        "verdict": "unknown",
+        "adjudication": "變者受滅彼不變者元無生滅，strict中點1307.095正確。"
+      },
+      {
+        "i": 143,
+        "verdict": "unknown",
+        "adjudication": "願興慈悲洗我塵垢，strict中點1507.025正確。"
+      },
+      {
+        "i": 145,
+        "verdict": "unknown",
+        "adjudication": "然後下一句，strict中點1528.241正確。"
+      },
+      {
+        "i": 146,
+        "verdict": "span_bad",
+        "adjudication": "t_head=1525.470命中前段好下一題，當前段既@1531.970起，strict中點1531.788正確，span_bad為前段命中。"
+      },
+      {
+        "i": 157,
+        "verdict": "unknown",
+        "adjudication": "佛即豎臂，contact=1645.420正確。"
+      },
+      {
+        "i": 170,
+        "verdict": "unknown",
+        "adjudication": "好了這一期就講到這裡，contact=1920.680正確。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_L12_only": {
+      "verbatim": 6,
+      "pinned": 5,
+      "lead_in": 1,
+      "bleed": 0,
+      "no_verbatim_hit": 165
+    },
+    "after_L12_only": {
+      "verbatim": 31,
+      "pinned": 3,
+      "lead_in": 28,
+      "bleed": 0,
+      "no_verbatim_hit": 140
+    },
+    "whole_series_after": "verbatim 360; pinned 51; lead-in 309; bleed 0; no-verbatim-hit 1047",
+    "interpretation": "bleed 0→0；lead-in增加是停頓轉場設計。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 171,
+    "accept_count": 168,
+    "replace_count": 2,
+    "note_fix_count": 1,
+    "replace_indices": [
+      40,
+      153
+    ],
+    "note_fix_indices": [
+      29
+    ],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true,
+    "post_merge_recheck_indices": [],
+    "initial_amendment_indices": [
+      82,
+      83
+    ],
+    "post_validation_replace_indices": [
+      40,
+      153
+    ]
+  },
+  "post_validation_amendments": [
+    {
+      "i": 153,
+      "previous_start": 1625.063,
+      "new_start": 1615.56,
+      "issues": [
+        "short-fat span 0.347s"
+      ],
+      "raw_context_rechecked": true
+    },
+    {
+      "i": 40,
+      "previous_start": 477.521,
+      "new_start": 506.546,
+      "issues": [
+        "impossible rate 36.13",
+        "quoted phrase vs commentary ownership"
+      ],
+      "raw_context_rechecked": true
+    }
+  ],
+  "initial_amendments": [
+    {
+      "at": "2026-12-04T02:14:34.698981+08:00",
+      "i": 83,
+      "previous_start": 912.04,
+      "new_start": 931.693,
+      "reason": "Initial raw-stream ownership correction before any review/apply: i82 includes 關於剎那...念一遍, i83 begins 人王金融說是一彈指 at 931.990.",
+      "work_table_sha256": "7846e11f947145ad1f882f508d5df7a2f0a375970d5ef710530035f73eae2217"
+    },
+    {
+      "at": "2026-12-04T02:17:12.965271+08:00",
+      "i": [
+        82,
+        83
+      ],
+      "previous_start": [
+        910.375,
+        931.693
+      ],
+      "new_start": [
+        881.603,
+        910.375
+      ],
+      "reason": "Full text-to-raw ownership recheck before any review/apply: i82 begins 沉思谛观 at 881.880, i83 begins 在这里的刹那 at 910.900, i84 begins 仁王经中说是 at 931.990.",
+      "work_table_sha256": "090737ae2f190f437ba7487b967f29ef6c03a0823a3d2a0cd82534a734a93338"
+    }
+  ],
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck 171 unique indices: 168 accept, 2 replace, 1 note_fix.",
+    "Post-validation replacements: i40 commentary ownership and i153 short-fat.",
+    "confirmed/reviewed were not set by agent."
+  ],
+  "SoT_sha256": "73774938cfba9764cd3e2addc4e65d250305e89688c5270df2662d1b705df966"
+}

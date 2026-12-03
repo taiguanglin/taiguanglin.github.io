@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 11,
+  "passed": true,
+  "negative_spans": [],
+  "start_inversions": [],
+  "unlinked": [],
+  "short_fat_spans": [],
+  "zero_count": 2,
+  "zero_indices": [
+    0,
+    114
+  ],
+  "zero_flag_conflicts": [],
+  "read_count": 118,
+  "last_read_end": 1685.169,
+  "duration": 1685.169,
+  "pid_text_changes": [],
+  "non_target_canonical_identical": true,
+  "non_target_checked": 20,
+  "confirmed_true_before": 0,
+  "confirmed_true_after": 0,
+  "confirmed_protection_identical": true,
+  "reviewed_unchanged": true,
+  "table_coverage": 120,
+  "apply_changes": [
+    118,
+    0,
+    0
+  ],
+  "apply_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "baseline_sha256": "f522f40f40d78945b4ede03b2cf6b795c2fb7a3ba66f97b7b0d51babf9bbf049",
+  "sandbox_sha256_all_three": "dc285a1efe6593a9b1fbaf7a4f3241dfa03cccee771ee58a32a4d251f253cc48",
+  "log_sha256": {
+    "1": "cba0bea671b80a63d363501f0042f781945daf7df9f9b7d389917f8aa7d64141",
+    "2": "4c2f43abdf30049f35a6d5ee5f49a87817d87804cf0a010c344ae60737c13e1d",
+    "3": "4c2f43abdf30049f35a6d5ee5f49a87817d87804cf0a010c344ae60737c13e1d"
+  },
+  "replacements": {
+    "119": {
+      "previous_initial_start": 1673.588,
+      "new_start": 1673.05
+    }
+  }
+}
