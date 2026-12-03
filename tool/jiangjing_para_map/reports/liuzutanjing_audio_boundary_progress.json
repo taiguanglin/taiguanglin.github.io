@@ -348,8 +348,8 @@
     },
     {
       "lo": 75,
-      "hi": 79,
-      "count": 5,
+      "hi": 80,
+      "count": 6,
       "readback_valid": true,
       "high_risk": [
         75,
@@ -387,13 +387,13 @@
     "legacy_note": "Existing legacy adjudication has 3 rows; current lecture has 114 paragraphs. Use pid/text as clues only; never apply old indices."
   },
   "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L24_adjudication_r3_work.json",
-  "work_table_sha256": "dbd953d81df7ba4254d612736ff85ca354e5a176dca2c614f332612fcc6f513b",
+  "work_table_sha256": "b572768f0f7b76842c1d36e0292a17ad6aeb3aaa26fa6ccc65251d2502898c04",
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L24_review_r3_work.json",
   "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
   "adjustable_total": 113,
   "paragraph_count": 114,
-  "next_i": 80,
-  "next_action": "adjudicate_paragraph_80",
+  "next_i": 81,
+  "next_action": "adjudicate_paragraph_81",
   "evidence": {
     "asr_cache": "/tmp/funasr_cache/liuzutanjing/24.json",
     "asr_cache_sha256": "e954aec2794c5550541e36c867863f05f714586f72de4918b01280d136d257f2",
@@ -423,7 +423,7 @@
     "nonfinite_timestamp_pairs": 0,
     "timestamp_pairs": 7823
   },
-  "updated_at": "2026-12-03T17:32:46.186214+08:00",
+  "updated_at": "2026-12-03T17:41:11.353863+08:00",
   "completed_indices": [
     0,
     1,
@@ -503,11 +503,12 @@
     76,
     77,
     78,
-    79
+    79,
+    80
   ],
   "current_paragraph_count": 114,
-  "last_completed_i": 79,
-  "last_checkpoint_at": "2026-12-03T17:32:46.186214+08:00",
+  "last_completed_i": 80,
+  "last_checkpoint_at": "2026-12-03T17:41:11.353863+08:00",
   "readback_valid": true,
   "opening_structure": "full_sutra_block_zero_0_9_then_intro_10_then_recitation_11",
   "opening_correction": "[0]-[5] initial READ drafts were ownership-mismatched and reverted to zero before any SoT apply; [6]-[9] follow same full-block rule",

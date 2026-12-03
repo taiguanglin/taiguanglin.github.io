@@ -857,5 +857,89 @@
     "reason": "前段呢END 1498.750，本段阿乃回答說是的這@1498.870起，對應阿難回答說；呢END至阿onset無實停，contact=1498.750正確。",
     "raw_context_rechecked": true,
     "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "前段已END 1517.980，本段然後呢佛我又接著@1518.280起；已END至然onset無實停，contact=1517.980正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "前段的END 1528.940，本段因此這個見性能見@1528.940起；的END與因onset同刻且無實停，contact=1528.940正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "前段鍵END 1541.680，本段能對於我們現在那@1541.680起；鍵END與能onset同刻且無實停，contact=1541.680正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "前段現END 1578.080，本段完了我就接著展開@1578.340起；現END至完onset無實停，contact=1578.080正確，佛接著展開邏輯屬本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "前段別END 1599.750，本段然後佛說呢這個沒@1599.910起；別END至然onset無實停，contact=1599.750正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "前段的END 1621.090，本段如果是燈見的話燈@1621.090起；的END與如onset同刻且無實停，contact=1621.090正確，未改動段亦通過原始字流覆核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "reason": "前段呢END 1635.070，本段所以應該知道燈能@1635.270起；呢END至所onset無實停，contact=1635.070正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "前段觀END 1663.760，本段那麼再結合前面的@1663.900起；觀END至那onset無實停，contact=1663.760正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "前段心END 1687.800，本段那麼我還要證明有@1687.980起；心END至那onset無實停，contact=1687.800正確，舊值落前段心onset的問題已修。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "前段家END 1711.340，本段比如說這個我的房@1711.460起；家END至比onset無實停，contact=1711.340正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "reason": "前段據END 1728.240，本段同樣的道理在這裡@1728.360起；據END至同onset無實停，contact=1728.240正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "前段哈END 1747.360，本段那麼在這個第一段@1747.360起；哈END與那onset同刻且無實停，contact=1747.360正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]
