@@ -2,11 +2,11 @@
   "schema_version": 2,
   "series": "lengyanjing",
   "workflow": "audio-boundary-review",
-  "status": "lecture_13_initial_adjudication",
+  "status": "lecture_14_initial_adjudication",
   "lecture_order": "audio_date_ascending_then_lecture_numeric",
-  "current_lecture": 13,
-  "current_audio": "2026年2月5日Tai师父讲经·楞严经(13).opus",
-  "current_paragraph_count": 97,
+  "current_lecture": 14,
+  "current_audio": "2026年2月6日Tai师父讲经·楞严经(14).opus",
+  "current_paragraph_count": 132,
   "next_i": 54,
   "completed_indices": [
     0,
@@ -76,10 +76,10 @@
     9,
     10,
     11,
-    12
+    12,
+    13
   ],
   "pending_lectures": [
-    13,
     14,
     15,
     16,
@@ -221,7 +221,7 @@
   "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
   "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
   "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-04T05:21:39.103130+08:00",
+  "updated_at": "2026-12-04T07:18:29.030485+08:00",
   "lecture_history": [
     {
       "lecture": 1,
@@ -6363,39 +6363,869 @@
         "structural": "tool/jiangjing_para_map/reports/lengyanjing_L12_structural_r2.json",
         "structural_sha256": "179b5145045af9d6174205c6fee03df3b9044d89d707ec13f7b5f51ca05fa605"
       }
+    },
+    {
+      "lecture": 13,
+      "status": "completed",
+      "paragraphs": 97,
+      "baseline": {
+        "path": "/tmp/lengyanjing_before_L13_r2.json",
+        "sha256": "73774938cfba9764cd3e2addc4e65d250305e89688c5270df2662d1b705df966",
+        "pid_text_match_ebook": true,
+        "confirmed_indices": [],
+        "reviewed": false,
+        "duration": 1842.609,
+        "current_SoT_sha256": "73774938cfba9764cd3e2addc4e65d250305e89688c5270df2662d1b705df966"
+      },
+      "evidence": {
+        "asr_dump": "/tmp/funasr_cache/lengyanjing/13.json",
+        "asr_ready": true,
+        "physical_pauses": "/tmp/lengyanjing_L13_pauses.json",
+        "physical_pauses_sha256": "85e4df3ab71b5ab4a844287219a7714549c1e2015c4ecea041c9fcd949399396",
+        "strict_threshold": "-28dB:d=0.30",
+        "soft_threshold": "-22dB:d=0.20",
+        "strict_pause_count": 558,
+        "soft_pause_count": 955,
+        "mean_volume_db": -11.9,
+        "asr_sha256": "5f3a0546a0a8c93ec79e7c8adfd3a8f347c414f49e857c8589b2b0d630aa688b",
+        "asr_timestamp_pairs": 8498,
+        "asr_nonfinite_values": 0,
+        "asr_gaps": "/tmp/lengyanjing_L13_asr_gaps.json",
+        "asr_gaps_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "asr_gaps_over_2_5s": 0,
+        "asr_gap_time_unit": "seconds (normalized with load_dump; raw timestamp is milliseconds)"
+      },
+      "adjudication": "tool/jiangjing_para_map/reports/lengyanjing_L13_adjudication_r2.json",
+      "adjudication_sha256": "90ead02bdd38405b502111de3214da3872079a49e9811f162a14d64fe4176b9e",
+      "review": "tool/jiangjing_para_map/reports/lengyanjing_L13_review_r2.json",
+      "review_sha256": "5d3b5372229695eaa400e3974b73570db1b29884d39ec1e62dce1a1ca3202139",
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "review_summary": {
+        "mode": "root_only_recheck_not_independent_reviewer",
+        "total_reviewed": 97,
+        "accept_count": 95,
+        "replace_count": 2,
+        "note_fix_count": 0,
+        "replace_indices": [
+          80,
+          81
+        ],
+        "note_fix_indices": [],
+        "independent_reviewer_claimed": false,
+        "raw_context_rechecked": true,
+        "post_merge_recheck_indices": [],
+        "post_validation_replace_indices": [
+          80,
+          81
+        ]
+      },
+      "post_validation_amendments": [
+        {
+          "i": 80,
+          "previous_start": 1582.412,
+          "new_start": 1579.22,
+          "issues": [
+            "zero-width flag conflict",
+            "shared boundary with i81"
+          ],
+          "raw_context_rechecked": true
+        },
+        {
+          "i": 81,
+          "previous_start": 1606.086,
+          "new_start": 1582.412,
+          "issues": [
+            "zero-width flag conflict with i82"
+          ],
+          "raw_context_rechecked": true
+        }
+      ],
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L13_structural_r2.json",
+      "structural_sha256": "18706337ec5c8d180eca5f1c38ed0d1404e48f9b3261d3cce5d29e3c514ad817",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L13_sandbox_r2.json",
+      "sandbox_sha256": "5792b0e0e9da19f7a231018d64fc204c96008d787e4ee6906e96c050c244fa06",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L13_earcheck_r2.md",
+      "earcheck_sha256": "87d984149add96076078313c74b182cceea5bc576180a4645be25a04ef29665b",
+      "SoT_sha256": "7b5a793b466e889ff10a74e05d7e36d1c45d1f659fe776f40c7b1fc8e88dccf0",
+      "apply": {
+        "SoT_sha256": "7b5a793b466e889ff10a74e05d7e36d1c45d1f659fe776f40c7b1fc8e88dccf0",
+        "non_target_byte_identical": true,
+        "SoT_byte_identical_to_sandbox": true,
+        "apply_1_changes": 97,
+        "apply_2_changes": 0,
+        "apply_3_changes": 0,
+        "formal_apply_log_sha256": {
+          "1": "399002ac629ecc6de75999b864660b063ac3ee982066e76a39a712fd9ed4f911",
+          "2": "94321247018ebab728c14220d0cb4089397a2e9571dd054b49e2420088b6a0ed",
+          "3": "94321247018ebab728c14220d0cb4089397a2e9571dd054b49e2420088b6a0ed"
+        }
+      },
+      "batch_history": [
+        {
+          "lo": 0,
+          "hi": 5,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "lo": 6,
+          "hi": 11,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "lo": 12,
+          "hi": 17,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "lo": 18,
+          "hi": 23,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "lo": 24,
+          "hi": 29,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ]
+        },
+        {
+          "lo": 30,
+          "hi": 35,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            30,
+            31,
+            32,
+            33,
+            34,
+            35
+          ]
+        },
+        {
+          "lo": 36,
+          "hi": 41,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            36,
+            37,
+            38,
+            39,
+            40,
+            41
+          ]
+        },
+        {
+          "lo": 42,
+          "hi": 47,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "lo": 48,
+          "hi": 53,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            48,
+            49,
+            50,
+            51,
+            52,
+            53
+          ]
+        },
+        {
+          "lo": 54,
+          "hi": 59,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59
+          ]
+        },
+        {
+          "lo": 60,
+          "hi": 65,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ]
+        },
+        {
+          "lo": 66,
+          "hi": 71,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71
+          ]
+        },
+        {
+          "lo": 72,
+          "hi": 77,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ]
+        },
+        {
+          "lo": 78,
+          "hi": 83,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83
+          ]
+        },
+        {
+          "lo": 84,
+          "hi": 89,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            84,
+            85,
+            86,
+            87,
+            88,
+            89
+          ]
+        },
+        {
+          "lo": 90,
+          "hi": 95,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ]
+        },
+        {
+          "lo": 96,
+          "hi": 96,
+          "count": 1,
+          "readback_valid": true,
+          "high_risk": [
+            96
+          ]
+        }
+      ],
+      "top_level_checkpoint_fields": {
+        "amendments": [
+          {
+            "at": "2026-12-04T06:14:15.716050+08:00",
+            "i": 80,
+            "previous_start": 1582.412,
+            "new_start": 1579.22,
+            "source": "post_validation_root_review",
+            "reason": "zero-width flag conflict: i80 begins 這就是自己的意識 at 1579.300; i81 begins 在這裡語音上再補充 at 1583.680.",
+            "work_table_sha256": "fc97639bacf6210edf917bda9b16bb9ab93beab1da61fa70d1aa778c35888505"
+          },
+          {
+            "at": "2026-12-04T06:15:57.082172+08:00",
+            "i": 81,
+            "previous_start": 1606.086,
+            "new_start": 1582.412,
+            "source": "post_validation_root_review",
+            "reason": "zero-width flag conflict: i81 starts 在這裡語音上再補充 at 1583.680, i82 starts 一迷為心 at 1606.340.",
+            "work_table_sha256": "90ead02bdd38405b502111de3214da3872079a49e9811f162a14d64fe4176b9e"
+          }
+        ],
+        "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L13_earcheck_r2.md",
+        "final_review": "tool/jiangjing_para_map/reports/lengyanjing_L13_review_r2.json",
+        "final_review_sha256": "5d3b5372229695eaa400e3974b73570db1b29884d39ec1e62dce1a1ca3202139",
+        "final_table_sha256": "90ead02bdd38405b502111de3214da3872079a49e9811f162a14d64fe4176b9e",
+        "last_reviewed_i": 96,
+        "post_merge_recheck": [],
+        "post_validation_amendments": [
+          {
+            "i": 80,
+            "previous_start": 1582.412,
+            "new_start": 1579.22,
+            "issues": [
+              "zero-width flag conflict",
+              "shared boundary with i81"
+            ],
+            "raw_context_rechecked": true
+          },
+          {
+            "i": 81,
+            "previous_start": 1606.086,
+            "new_start": 1582.412,
+            "issues": [
+              "zero-width flag conflict with i82"
+            ],
+            "raw_context_rechecked": true
+          }
+        ],
+        "review_batch_history": [
+          {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              30,
+              31,
+              32,
+              33,
+              34,
+              35
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              36,
+              37,
+              38,
+              39,
+              40,
+              41
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              42,
+              43,
+              44,
+              45,
+              46,
+              47
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              48,
+              49,
+              50,
+              51,
+              52,
+              53
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              60,
+              61,
+              62,
+              63,
+              64,
+              65
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              66,
+              67,
+              68,
+              69,
+              70,
+              71
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              72,
+              73,
+              74,
+              75,
+              76,
+              77
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              78,
+              79,
+              80,
+              81,
+              82,
+              83
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              84,
+              85,
+              86,
+              87,
+              88,
+              89
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              90,
+              91,
+              92,
+              93,
+              94,
+              95
+            ],
+            "count": 6,
+            "accept": 6,
+            "readback_valid": true
+          },
+          {
+            "indices": [
+              96
+            ],
+            "count": 1,
+            "accept": 1,
+            "readback_valid": true
+          }
+        ],
+        "review_complete": true,
+        "review_completed_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        "review_criteria": {
+          "all_initial_rows_rechecked": true,
+          "reason": "All L13 rows were explicitly high-risk flagged during initial adjudication.",
+          "raw_context_required": true,
+          "independent_reviewer": false
+        },
+        "review_next_i": null,
+        "review_pending_indices": [],
+        "review_summary": {
+          "mode": "root_only_recheck_not_independent_reviewer",
+          "total_reviewed": 97,
+          "accept_count": 95,
+          "replace_count": 2,
+          "note_fix_count": 0,
+          "replace_indices": [
+            80,
+            81
+          ],
+          "note_fix_indices": [],
+          "independent_reviewer_claimed": false,
+          "raw_context_rechecked": true,
+          "post_merge_recheck_indices": [],
+          "post_validation_replace_indices": [
+            80,
+            81
+          ]
+        },
+        "review_union_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96
+        ],
+        "review_work_sha256": "5d3b5372229695eaa400e3974b73570db1b29884d39ec1e62dce1a1ca3202139",
+        "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L13_sandbox_r2.json",
+        "sandbox_sha256": "5792b0e0e9da19f7a231018d64fc204c96008d787e4ee6906e96c050c244fa06",
+        "structural": "tool/jiangjing_para_map/reports/lengyanjing_L13_structural_r2.json",
+        "structural_sha256": "18706337ec5c8d180eca5f1c38ed0d1404e48f9b3261d3cce5d29e3c514ad817"
+      }
     }
   ],
   "baseline": {
-    "path": "/tmp/lengyanjing_before_L13_r2.json",
-    "sha256": "73774938cfba9764cd3e2addc4e65d250305e89688c5270df2662d1b705df966",
+    "path": "/tmp/lengyanjing_before_L14_r2.json",
+    "sha256": "7b5a793b466e889ff10a74e05d7e36d1c45d1f659fe776f40c7b1fc8e88dccf0",
     "pid_text_match_ebook": true,
     "confirmed_indices": [],
     "reviewed": false,
-    "duration": 1842.609,
-    "current_SoT_sha256": "73774938cfba9764cd3e2addc4e65d250305e89688c5270df2662d1b705df966"
+    "duration": 1878.385,
+    "current_SoT_sha256": "7b5a793b466e889ff10a74e05d7e36d1c45d1f659fe776f40c7b1fc8e88dccf0"
   },
   "evidence": {
-    "asr_dump": "/tmp/funasr_cache/lengyanjing/13.json",
+    "asr_dump": "/tmp/funasr_cache/lengyanjing/14.json",
     "asr_ready": true,
-    "physical_pauses": "/tmp/lengyanjing_L13_pauses.json",
-    "physical_pauses_sha256": "85e4df3ab71b5ab4a844287219a7714549c1e2015c4ecea041c9fcd949399396",
+    "physical_pauses": "/tmp/lengyanjing_L14_pauses.json",
+    "physical_pauses_sha256": "7262c1c2e6e0119ee9040bcf7340807e24b8db88bbc36b41eb1b140f0147b689",
     "strict_threshold": "-28dB:d=0.30",
     "soft_threshold": "-22dB:d=0.20",
-    "strict_pause_count": 558,
-    "soft_pause_count": 955,
-    "mean_volume_db": -11.9,
-    "asr_sha256": "5f3a0546a0a8c93ec79e7c8adfd3a8f347c414f49e857c8589b2b0d630aa688b",
-    "asr_timestamp_pairs": 8498,
+    "strict_pause_count": 616,
+    "soft_pause_count": 1021,
+    "mean_volume_db": -11.8,
+    "asr_sha256": "7bf9e6ad191d5e4c4795a644390d7c66f7aa16746f66ac0f4795842ef90a7bb5",
+    "asr_timestamp_pairs": 8281,
     "asr_nonfinite_values": 0,
-    "asr_gaps": "/tmp/lengyanjing_L13_asr_gaps.json",
+    "asr_gaps": "/tmp/lengyanjing_L14_asr_gaps.json",
     "asr_gaps_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "asr_gaps_over_2_5s": 0,
     "asr_gap_time_unit": "seconds (normalized with load_dump; raw timestamp is milliseconds)"
   },
-  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L13_adjudication_r2_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L13_adjudication_r2.json",
+  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L14_adjudication_r2_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L14_adjudication_r2.json",
   "previous_reports_preserved": [
-    "tool/jiangjing_para_map/reports/lengyanjing_L13_earcheck.md"
+    "tool/jiangjing_para_map/reports/lengyanjing_L14_earcheck.md"
   ],
   "durable_work_table": true,
   "next_action": "adjudicate_paragraph_54",
@@ -6423,28 +7253,28 @@
     21
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "work_table_sha256": "5b660b90caf5e40f61c04974df9fb407f4ebb75c257e963553c7d47f7669ea5c",
-  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L13_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-04T05:21:39.103130+08:00",
+  "work_table_sha256": "38f8e6135e394827d0413eddc9c6ae86924244641509b2585d62f161debaf64b",
+  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L14_review_r2_work.json",
+  "last_checkpoint_at": "2026-12-04T07:18:29.030485+08:00",
   "readback_valid": true,
   "last_completed_i": 53,
-  "resumed_at": "2026-12-04T04:45:33.857069+08:00",
+  "resumed_at": "2026-12-04T06:43:41.082430+08:00",
   "resume_check": {
-    "SoT_sha256": "73774938cfba9764cd3e2addc4e65d250305e89688c5270df2662d1b705df966",
+    "SoT_sha256": "7b5a793b466e889ff10a74e05d7e36d1c45d1f659fe776f40c7b1fc8e88dccf0",
     "work_table_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "verified_entries": 0,
     "actual_resume_i": 0,
-    "actual_resume_pid": "p-s490a349b",
+    "actual_resume_pid": "p-sd48c1e6e",
     "sequential": true,
     "pid_match": true,
     "readback_valid": true,
-    "work_table_sha256_after": "478196e0d96a4c05a3a257ad6919bfb6c47d065d48291569801e724acf0c5681"
+    "work_table_sha256_after": "e74b216690dbf7d6a6a8c4dbe6b1361301af1af67a15039256c8baada6e05b04"
   },
   "post_merge_recheck_criteria": "abs(review replacement - initial start) > 2s; no new zero flips or new ASR-hole questions were introduced by review.",
-  "earcheck_sha256": "0b1a05544418de47b8f83b5c960fc90e162d8f5268cbf30901ed4d448236693b",
+  "earcheck_sha256": "87d984149add96076078313c74b182cceea5bc576180a4645be25a04ef29665b",
   "progress_repair": {
-    "at": "2026-12-04T04:40:05.238984+08:00",
-    "reason": "Archived completed L12 top-level review/stage fields into lecture_history[12].top_level_checkpoint_fields before L13; L12 final review/work/report files unchanged.",
+    "at": "2026-12-04T06:41:28.391909+08:00",
+    "reason": "Archived completed L13 top-level review/stage fields into lecture_history[13].top_level_checkpoint_fields before L14; L13 final review/work/report files unchanged.",
     "cleared_fields": [
       "amendments",
       "earcheck",
