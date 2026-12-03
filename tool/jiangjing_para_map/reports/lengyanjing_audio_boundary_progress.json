@@ -471,7 +471,7 @@
   "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
   "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
   "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-03T16:40:32.606351+08:00",
+  "updated_at": "2026-12-03T16:43:28.571879+08:00",
   "lecture_history": [
     {
       "lecture": 1,
@@ -2985,7 +2985,7 @@
     "tool/jiangjing_para_map/reports/lengyanjing_L10_earcheck.md"
   ],
   "durable_work_table": true,
-  "next_action": "root_review_i_60",
+  "next_action": "root_review_i_66",
   "ordered_lectures": [
     1,
     2,
@@ -3012,12 +3012,6 @@
   "source_json": "audio_map3/lengyanjing.json",
   "work_table_sha256": "eba486494b6c711adcc14880cda9f8044035a8f844407369c551486c171d6970",
   "review_pending_indices": [
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
     66,
     67,
     68,
@@ -3140,11 +3134,17 @@
     56,
     57,
     58,
-    59
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
   ],
-  "review_next_i": 60,
+  "review_next_i": 66,
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L10_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-03T16:40:32.606351+08:00",
+  "last_checkpoint_at": "2026-12-03T16:43:28.571879+08:00",
   "readback_valid": true,
   "last_completed_i": 126,
   "resumed_at": "2026-12-03T15:28:53.906281+08:00",
@@ -3289,14 +3289,14 @@
     126
   ],
   "review_complete": false,
-  "review_work_sha256": "b08695f0be876d3d33d9f429697e7a4bb871b5f36dbc95279ea1a2563cd9ec04",
+  "review_work_sha256": "86994119ecc323405195cde38426ff92f9054960ad93e6a58c4c9f0b903d83d1",
   "review_criteria": {
     "all_initial_rows_rechecked": true,
     "reason": "All L10 rows were explicitly high-risk flagged during initial adjudication; includes unchanged i=119 as an unchanged-row control.",
     "raw_context_required": true,
     "independent_reviewer": false
   },
-  "last_reviewed_i": 59,
+  "last_reviewed_i": 65,
   "review_batch_history": [
     {
       "indices": [
@@ -3437,6 +3437,19 @@
       "accept": 5,
       "readback_valid": true,
       "replace": 1
+    },
+    {
+      "indices": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
     }
   ],
   "amendments": [

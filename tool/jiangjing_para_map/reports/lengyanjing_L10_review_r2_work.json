@@ -450,5 +450,47 @@
     "reason": "前段的END 913.010，本段下一句阿蘭言@914.000起；strict 913.591979–914.035396中點913.813688，start=913.814正確，阿難言由佛全體從915.370屬i60。",
     "raw_context_rechecked": true,
     "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "前段言END 915.010，本段比如說全體人佛談@915.370起，對應阿難言由佛全體閻浮檀金；strict 915.025917–915.388479中點915.207198，start=915.207正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "前段明END 920.600，本段安排簽收這個我的@921.450起；strict 920.589750–921.178542中點920.884146，閻浮檀金與檀樹成金白話屬本段，start=920.884正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "前段色END 951.980，本段並將紫金方寸二放@952.670起；strict 952.255354–952.694875中點952.475115，赩如寶山清淨所生與佛身放光屬本段，start=952.475正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "前段光END 986.170，本段我是眼觀@986.590起，對應我實眼觀；strict 986.305375–986.719812中點986.512594，start=986.513正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "前段我END 987.710，本段是用眼睛看到的我@987.710起；我END與是onset同刻且無實停，contact=987.710正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "前段的END 988.970，本段我人指端虛卧屈卧@989.510起，對應五輪指端屈握示人；strict 989.106063–989.609250中點989.357657，start=989.358正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]
