@@ -1034,7 +1034,7 @@
     26,
     27
   ],
-  "status": "lecture_26_root_review",
+  "status": "lecture_26_apply_pending",
   "current_lecture": 26,
   "audio": "2025年12月9日Tai师父讲经·六祖坛经(26).opus",
   "baseline": {
@@ -1055,7 +1055,7 @@
   "adjustable_total": 105,
   "paragraph_count": 105,
   "next_i": null,
-  "next_action": "root_review_i_81",
+  "next_action": "apply_L26_adjudication_r3_to_SoT",
   "evidence": {
     "asr_cache": "/tmp/funasr_cache/liuzutanjing/26.json",
     "asr_cache_sha256": "dd1703ee6edcceaf91c8066008e15fe8df96f1063c1d7941db31d7b76c3c7600",
@@ -1069,7 +1069,7 @@
     "nonfinite_timestamp_pairs": 0,
     "timestamp_pairs": 7453
   },
-  "updated_at": "2026-12-04T07:22:35.917135+08:00",
+  "updated_at": "2026-12-04T07:41:09.193985+08:00",
   "completed_indices": [
     0,
     1,
@@ -1178,7 +1178,7 @@
     104
   ],
   "current_paragraph_count": 105,
-  "last_checkpoint_at": "2026-12-04T07:22:35.917135+08:00",
+  "last_checkpoint_at": "2026-12-04T07:41:09.193985+08:00",
   "readback_valid": true,
   "schema_version": 1,
   "workflow": "audio-boundary-review",
@@ -1204,30 +1204,7 @@
     27
   ],
   "review_mode": "root_only_recheck_not_independent_reviewer",
-  "review_pending_indices": [
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    97,
-    98,
-    99,
-    100,
-    101,
-    103,
-    104
-  ],
+  "review_pending_indices": [],
   "review_completed_indices": [
     0,
     1,
@@ -1294,9 +1271,31 @@
     77,
     78,
     79,
-    80
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    100,
+    101,
+    103,
+    104
   ],
-  "review_next_i": 81,
+  "review_next_i": null,
   "review_criteria": {
     "delta_gt_2s": [
       9,
@@ -1538,8 +1537,8 @@
     "root_recheck": "required_all_94_union_items",
     "clip_timestamps": "text/order reliable; cross-window timestamp conflicts remain earcheck"
   },
-  "earcheck_sha256": "77ad574a1dd90ff008d62e4b96f538875951c03a5c8148c4bd3bb2a605f54025",
-  "review_work_sha256": "a25a7a1d20daf19476b54fbf5c6c7f7b7de40470ef8bc10fa5469cae45daff5b",
+  "earcheck_sha256": "ad0304fc19c471e7b9ba6a3633685c4b0d0086fe817ac9d6a0066c72121efb30",
+  "review_work_sha256": "85aa6901fc322a006654bfd6533eca36ce93f85e4749431bca5995b84f2b94ba",
   "review_union_indices": [
     0,
     1,
@@ -1630,9 +1629,23 @@
     103,
     104
   ],
-  "review_complete": false,
+  "review_complete": true,
   "confirmed_zero_blockers": [],
-  "residual_rulings": {},
+  "residual_rulings": {
+    "metric": {
+      "12": "start在實停內，那@75.260為白話開頭，lead 0.816s。",
+      "15": "t_first=于@150.440屬[14]不要執著於這個項，[15]你@152.530為白話開頭，屬前段命中。",
+      "18": "t_first=這@222.260屬[17]這叫一相三昧，[18]這@224.240為新段白話。",
+      "37": "t_first=一@550.790屬[36]依吾行者，[37]依@553.350為白話開頭。",
+      "70": "start在實停內，大@1038.980為白話開頭，lead 0.715s。",
+      "78": "t_first=問@1133.560屬[77]又問後莫有難否，[78]或@1136.610為白話開頭。",
+      "95": "t_first=佛@1435.950屬[94]也就是佛經，[95]佛@1436.670為新段白話。",
+      "101": "t_first=釋@1547.810屬[100]今以釋迦文佛首傳，[101]釋@1549.450為白話開頭。"
+    },
+    "batch": {
+      "38": "短偈只有新武器／聽吾偈，後續由39/40/41承載，非吞段"
+    }
+  },
   "last_completed_i": 104,
   "resumed_at": "2026-12-04T04:28:34.479714+08:00",
   "resume_check": {
@@ -1650,7 +1663,7 @@
     "at": "2026-12-04T06:51:49.535743+08:00",
     "reason": "Initialized L26 review from current 105-row work table; no confirmed paragraphs."
   },
-  "last_reviewed_i": 80,
+  "last_reviewed_i": 104,
   "review_batch_history": [
     {
       "indices": [
@@ -1794,6 +1807,72 @@
       "count": 6,
       "accept": 6,
       "readback_valid": true
+    },
+    {
+      "indices": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        93,
+        94,
+        95,
+        97,
+        98,
+        99
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        100,
+        101,
+        103,
+        104
+      ],
+      "count": 4,
+      "accept": 4,
+      "readback_valid": true
     }
-  ]
+  ],
+  "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L26_review_r3.json",
+  "final_review_sha256": "85aa6901fc322a006654bfd6533eca36ce93f85e4749431bca5995b84f2b94ba",
+  "final_table_sha256": "a1ffaae37b47342a2521360a1df8f1d1abfb777ebe678bc12af92ebf959de09a",
+  "review_summary": {
+    "total": 88,
+    "accept": 88,
+    "replace": 0,
+    "note_fix": 0,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "replacement_indices": []
+  },
+  "sandbox": "tool/jiangjing_para_map/reports/liuzutanjing_L26_sandbox_r3.json",
+  "sandbox_sha256": "cf1c1bbebe1c07ab585722064b8180767ce34bba9120a6d0908722a37a736ccb",
+  "structural": "tool/jiangjing_para_map/reports/liuzutanjing_L26_structural_r3.json",
+  "structural_sha256": "5d6fd8f0f0c70b4bdd4bcdd6e2c433f4888ae347e274092930cb974b7e2a9211",
+  "earcheck": "tool/jiangjing_para_map/reports/liuzutanjing_L26_earcheck_r3.md"
 }
