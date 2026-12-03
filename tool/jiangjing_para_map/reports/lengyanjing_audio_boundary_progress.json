@@ -471,7 +471,7 @@
   "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
   "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
   "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-03T16:43:28.571879+08:00",
+  "updated_at": "2026-12-03T16:49:39.676295+08:00",
   "lecture_history": [
     {
       "lecture": 1,
@@ -2985,7 +2985,7 @@
     "tool/jiangjing_para_map/reports/lengyanjing_L10_earcheck.md"
   ],
   "durable_work_table": true,
-  "next_action": "root_review_i_66",
+  "next_action": "root_review_i_72",
   "ordered_lectures": [
     1,
     2,
@@ -3010,14 +3010,8 @@
     21
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "work_table_sha256": "eba486494b6c711adcc14880cda9f8044035a8f844407369c551486c171d6970",
+  "work_table_sha256": "bf51a4d42b0bfe635fe2bad44ab020d943020cde86a96b54e95deff16a998d12",
   "review_pending_indices": [
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
     72,
     73,
     74,
@@ -3140,11 +3134,17 @@
     62,
     63,
     64,
-    65
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
   ],
-  "review_next_i": 66,
+  "review_next_i": 72,
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L10_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-03T16:43:28.571879+08:00",
+  "last_checkpoint_at": "2026-12-03T16:49:39.676295+08:00",
   "readback_valid": true,
   "last_completed_i": 126,
   "resumed_at": "2026-12-03T15:28:53.906281+08:00",
@@ -3289,14 +3289,14 @@
     126
   ],
   "review_complete": false,
-  "review_work_sha256": "86994119ecc323405195cde38426ff92f9054960ad93e6a58c4c9f0b903d83d1",
+  "review_work_sha256": "de75ad4df3af54d6be0102564116bb42c41b826aee69fca6a7d5b0eacb724fdb",
   "review_criteria": {
     "all_initial_rows_rechecked": true,
     "reason": "All L10 rows were explicitly high-risk flagged during initial adjudication; includes unchanged i=119 as an unchanged-row control.",
     "raw_context_required": true,
     "independent_reviewer": false
   },
-  "last_reviewed_i": 65,
+  "last_reviewed_i": 71,
   "review_batch_history": [
     {
       "indices": [
@@ -3450,6 +3450,21 @@
       "count": 6,
       "accept": 6,
       "readback_valid": true
+    },
+    {
+      "indices": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "count": 6,
+      "replace": 4,
+      "readback_valid": true,
+      "accept": 1,
+      "note_fix": 1
     }
   ],
   "amendments": [
@@ -3532,6 +3547,38 @@
       "new_start": 868.707,
       "source": "root_review",
       "work_table_sha256": "eba486494b6c711adcc14880cda9f8044035a8f844407369c551486c171d6970"
+    },
+    {
+      "at": "2026-12-03T16:49:39.470700+08:00",
+      "i": 66,
+      "previous_start": 992.553,
+      "new_start": 993.698,
+      "source": "root_review",
+      "work_table_sha256": "29c52b7bab657af17e3ae83b7a57dc39953faf0bce06211017db6138a7287f22"
+    },
+    {
+      "at": "2026-12-03T16:49:39.551144+08:00",
+      "i": 68,
+      "previous_start": 1004.326,
+      "new_start": 1002.06,
+      "source": "root_review",
+      "work_table_sha256": "2122dddcf8a4a3d4eb0fae0a00db71d1c49d615f6d9a5e6322ffbde0aeb384c5"
+    },
+    {
+      "at": "2026-12-03T16:49:39.591247+08:00",
+      "i": 69,
+      "previous_start": 1007.58,
+      "new_start": 1005.96,
+      "source": "root_review",
+      "work_table_sha256": "e09a03b6489e4f8e6b81fee5dc3505abb6009dd2fd7b8ad2f8bc6a854494b5d1"
+    },
+    {
+      "at": "2026-12-03T16:49:39.632490+08:00",
+      "i": 70,
+      "previous_start": 1012.9,
+      "new_start": 1012.32,
+      "source": "root_review",
+      "work_table_sha256": "e8db600bbd9eb02f614253487f101ef08e49d52b74768a2250d360832ab9048c"
     }
   ]
 }
