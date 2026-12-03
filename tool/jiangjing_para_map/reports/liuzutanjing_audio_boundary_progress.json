@@ -1055,7 +1055,7 @@
   "adjustable_total": 105,
   "paragraph_count": 105,
   "next_i": null,
-  "next_action": "root_review_i_69",
+  "next_action": "root_review_i_81",
   "evidence": {
     "asr_cache": "/tmp/funasr_cache/liuzutanjing/26.json",
     "asr_cache_sha256": "dd1703ee6edcceaf91c8066008e15fe8df96f1063c1d7941db31d7b76c3c7600",
@@ -1069,7 +1069,7 @@
     "nonfinite_timestamp_pairs": 0,
     "timestamp_pairs": 7453
   },
-  "updated_at": "2026-12-04T07:18:40.784606+08:00",
+  "updated_at": "2026-12-04T07:22:35.917135+08:00",
   "completed_indices": [
     0,
     1,
@@ -1178,7 +1178,7 @@
     104
   ],
   "current_paragraph_count": 105,
-  "last_checkpoint_at": "2026-12-04T07:18:40.784606+08:00",
+  "last_checkpoint_at": "2026-12-04T07:22:35.917135+08:00",
   "readback_valid": true,
   "schema_version": 1,
   "workflow": "audio-boundary-review",
@@ -1205,18 +1205,6 @@
   ],
   "review_mode": "root_only_recheck_not_independent_reviewer",
   "review_pending_indices": [
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
     81,
     82,
     83,
@@ -1294,9 +1282,21 @@
     65,
     66,
     67,
-    68
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
   ],
-  "review_next_i": 69,
+  "review_next_i": 81,
   "review_criteria": {
     "delta_gt_2s": [
       9,
@@ -1539,7 +1539,7 @@
     "clip_timestamps": "text/order reliable; cross-window timestamp conflicts remain earcheck"
   },
   "earcheck_sha256": "77ad574a1dd90ff008d62e4b96f538875951c03a5c8148c4bd3bb2a605f54025",
-  "review_work_sha256": "b41c569636e3dac4731db4a90b9d3c6df71488b6babb03b54fb079baa1787de3",
+  "review_work_sha256": "a25a7a1d20daf19476b54fbf5c6c7f7b7de40470ef8bc10fa5469cae45daff5b",
   "review_union_indices": [
     0,
     1,
@@ -1650,7 +1650,7 @@
     "at": "2026-12-04T06:51:49.535743+08:00",
     "reason": "Initialized L26 review from current 105-row work table; no confirmed paragraphs."
   },
-  "last_reviewed_i": 68,
+  "last_reviewed_i": 80,
   "review_batch_history": [
     {
       "indices": [
@@ -1764,6 +1764,32 @@
         66,
         67,
         68
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
       ],
       "count": 6,
       "accept": 6,
