@@ -772,5 +772,90 @@
     "reason": "前段了END 1293.420，本段你若屋眼献血发展@1293.420起，對應阿難若無眼人全見前黑；了END與你onset同刻且無實停，contact=1293.420正確。",
     "raw_context_rechecked": true,
     "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "前段饺END 1305.470，本段或者說這個阿難呢如@1305.610起；饺END至或onset無實停，contact=1305.470正確，佛說阿難如果沒有眼睛的人屬本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "前段見END 1327.380，本段彼岸周忍全見全黑@1328.020起，對應彼暗中人全見前黑；soft僅0.237s且無strict，contact=1327.380正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "前段劍END 1335.550，本段如你引起同樣的道理@1335.750起，對應以此同樣的道理；劍END至如onset無實停，contact=1335.550正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "前段講END 1363.030，本段左登劍走功能有限@1363.770起，對應若燈見者燈能有見；dump雖有0.740s字隙但strict/soft無實停，contact=1363.030正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "前段事END 1369.250，本段如果是燈鍵呢@1369.450起；事END至如onset無實停，contact=1369.250正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "前段呢END 1395.140，本段下一句@1395.420起；呢END至下onset無實停，contact=1395.140正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "前段句END 1396.020，本段是故當知燈能顯色@1396.380起；dump雖有0.360s字隙但strict/soft無實停，contact=1396.020正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "前段也END 1404.840，本段所以你應該知道哈@1404.940起；也END至所onset無實停，contact=1404.840正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "note_fix",
+    "adjudication_note": "前段尾=i109已@1444.520–1444.700（工具而已）；own_first=那@1444.700、么@1444.860、看@1445.060、见@1445.160、眼@1445.320、前@1445.500、一@1445.700、片@1445.860，對應那麼看見眼前一片；COMM白話開頭=那麼看見眼前一片黑暗也是因為工具壞掉；strict/soft在已END至那onset無實停，依接觸型取已END=1444.700；淘汰=1443.468167–1443.886083在看的道具而已內，1446.260687–1446.662875在一片黑暗內；R所有權=i109工具而已，本段眼根壞掉看到黑暗而見的功用一直存在白話；舊值差=1594.910→1444.700（−150.210），zero旗=None→false；限制=root覆核修正原note把old_start=1594.910誤寫為1594.860的算術，start不變。",
+    "reason": "接觸邊界1444.700正確，但耐久工作表old_start=1594.910，原note卻寫1594.860→1444.700（−150.160）；應為1594.910→1444.700（−150.210），只修記錄、不改時間。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "accept",
+    "reason": "前段哈END 1460.060，本段那麼到這裡是是十@1460.060起；哈END與那onset同刻且無實停，contact=1460.060正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "前段呢END 1480.720，本段那麼我們梳理一下@1480.900起；呢END至那onset無實停，contact=1480.720正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "前段呢END 1498.750，本段阿乃回答說是的這@1498.870起，對應阿難回答說；呢END至阿onset無實停，contact=1498.750正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]
