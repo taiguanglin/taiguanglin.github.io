@@ -2,7 +2,7 @@
   "schema_version": 2,
   "series": "lengyanjing",
   "workflow": "audio-boundary-review",
-  "status": "lecture_10_root_review",
+  "status": "lecture_10_review_merge_pending",
   "lecture_order": "audio_date_ascending_then_lecture_numeric",
   "current_lecture": 10,
   "current_audio": "2026年2月2日Tai师父讲经·楞严经(10).opus",
@@ -471,7 +471,7 @@
   "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
   "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
   "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-03T17:42:52.884916+08:00",
+  "updated_at": "2026-12-03T17:44:57.629231+08:00",
   "lecture_history": [
     {
       "lecture": 1,
@@ -2985,7 +2985,7 @@
     "tool/jiangjing_para_map/reports/lengyanjing_L10_earcheck.md"
   ],
   "durable_work_table": true,
-  "next_action": "root_review_i_126",
+  "next_action": "finalize_review_and_adjudication_then_sandbox",
   "ordered_lectures": [
     1,
     2,
@@ -3011,9 +3011,7 @@
   ],
   "source_json": "audio_map3/lengyanjing.json",
   "work_table_sha256": "ad5676eebec176602eb684e4a2017d93a330c6fcce23744cded49ba761dde8f9",
-  "review_pending_indices": [
-    126
-  ],
+  "review_pending_indices": [],
   "review_completed_indices": [
     0,
     1,
@@ -3140,11 +3138,12 @@
     122,
     123,
     124,
-    125
+    125,
+    126
   ],
-  "review_next_i": 126,
+  "review_next_i": null,
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L10_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-03T17:42:52.884916+08:00",
+  "last_checkpoint_at": "2026-12-03T17:44:57.629231+08:00",
   "readback_valid": true,
   "last_completed_i": 126,
   "resumed_at": "2026-12-03T15:28:53.906281+08:00",
@@ -3288,15 +3287,15 @@
     125,
     126
   ],
-  "review_complete": false,
-  "review_work_sha256": "0634d54541c60d7b414914a5b4636ea4565695690d12ade9555273801eb27b93",
+  "review_complete": true,
+  "review_work_sha256": "c97b470ca3381c4d82ba13c2e8e8c51c8b6356780226240d2adc1f2f4ebc5c34",
   "review_criteria": {
     "all_initial_rows_rechecked": true,
     "reason": "All L10 rows were explicitly high-risk flagged during initial adjudication; includes unchanged i=119 as an unchanged-row control.",
     "raw_context_required": true,
     "independent_reviewer": false
   },
-  "last_reviewed_i": 125,
+  "last_reviewed_i": 126,
   "review_batch_history": [
     {
       "indices": [
@@ -3584,6 +3583,14 @@
       ],
       "count": 6,
       "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        126
+      ],
+      "count": 1,
+      "accept": 1,
       "readback_valid": true
     }
   ],

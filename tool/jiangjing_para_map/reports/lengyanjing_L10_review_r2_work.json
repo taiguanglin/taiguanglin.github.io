@@ -941,5 +941,12 @@
     "reason": "前段哈END 1747.360，本段那麼在這個第一段@1747.360起；哈END與那onset同刻且無實停，contact=1747.360正確。",
     "raw_context_rechecked": true,
     "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "前段哈END 1793.540，本段那麼好這是十番顯@1793.540起；哈END與那onset同刻且無實停，contact=1793.540正確。末READ維持duration=1800.476，尾端1796.793583–1800.469333為實體靜音，印字收尾未完整轉寫列earcheck，不影響本段start。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]
