@@ -1,0 +1,76 @@
+{
+  "lecture": 22,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "metric_after": {
+    "n": 48,
+    "within_03": 21,
+    "within_07": 39,
+    "late_07": 2,
+    "early_07": 7
+  },
+  "outlier_rulings": [
+    {
+      "i": 59,
+      "d": 1.28,
+      "ruling": "metric_false_hit_previous_sutra",
+      "evidence": "t_first=712.750是[58]首次經文「佛說」內容；[59]自己的COMM白話所@714.030、以@714.210、我@714.330，contact=714.030已在root review接受，不能向前改到712.750。"
+    },
+    {
+      "i": 67,
+      "d": -1.06,
+      "ruling": "intentional_pause_and_metric_second_char",
+      "evidence": "own_first我@891.210、理@891.310，strict=889.946937–890.489167依0.5–1s係數取890.247；t_first=891.310是段首第二字理，邊界在首字前實停屬設計，不改。"
+    },
+    {
+      "i": 68,
+      "d": -5.87,
+      "ruling": "metric_false_hit_second_restatement",
+      "evidence": "t_first=916.980是第二次「佛性的狀態是恆常的」重述；本段首次假設引子如@911.840、果@911.980及印字佛@912.860已在原字流確認，strict=910.747604–911.397229取911.107，不後移。"
+    },
+    {
+      "i": 71,
+      "d": 1.34,
+      "ruling": "metric_false_hit_previous_paragraph",
+      "evidence": "t_first=969.250是[69]收尾的重複「所以」；[70]故吾說無常至970.590後，[71]自己的COMM所@970.590、以@970.790，contact=970.590正確，不前移。"
+    },
+    {
+      "i": 72,
+      "d": -1.7,
+      "ruling": "intentional_unprinted_lead_in",
+      "evidence": "前段思END=989.750後無達標實停，本段指接這@989.750、個@990.140，印字白話我@991.450；contact=989.750保留指接語，t_first只覆蓋印字我，不改。"
+    },
+    {
+      "i": 89,
+      "d": -1.44,
+      "ruling": "intentional_unprinted_lead_in",
+      "evidence": "前段的END=1356.370後strict=1356.303792–1357.143521，本段這個這個@1357.450起、印字你@1358.210；start=1356.769在實停內，t_first只覆蓋較晚印字，不改。"
+    },
+    {
+      "i": 93,
+      "d": -0.94,
+      "ruling": "intentional_unprinted_pronoun_lead_in",
+      "evidence": "本段實際開頭你@1470.840，印字在@1471.540；strict=1470.465438–1470.768896取1470.604，t_first只覆蓋在，未吞你，故不改。"
+    },
+    {
+      "i": 100,
+      "d": -1.23,
+      "ruling": "intentional_unprinted_demonstrative_lead_in",
+      "evidence": "前段敬END=1657.680，本段這@1657.680、個@1658.450，印字正(真)@1658.910；contact=1657.680保留這個，t_first只覆蓋真，不改。"
+    },
+    {
+      "i": 122,
+      "d": -1.21,
+      "ruling": "intentional_long_physical_pause",
+      "evidence": "前段退END=1971.620後strict=1971.564729–1973.101875，依≥1.5s係數0.804取1972.801；本段到@1974.010在停頓右側，lead-in為實停設計，不改。"
+    }
+  ],
+  "batch_rulings": [
+    {
+      "i": 99,
+      "suspect": "fuzzy-early? -17.88s",
+      "ruling": "false_fuzzy_match_inside_same_paragraph",
+      "evidence": "fuzzy t=1628.460命中[99]長段內「真常真樂…」附近，不是段首。原字流不(故)@1611.140、飲(于)@1611.360、一(涅)@1611.480、旁(槃)@1611.720，前段的END=1609.960；strict=1610.074687–1610.989625取1610.582，不能後移17.88s。保留conf=0.75，無需改時間。"
+    }
+  ],
+  "conclusion": "9個metric離群與1個batch嫌疑均逐項裁定；無新時間改動。metric未覆蓋段不視為自動正確，仍由114段初裁與98項root高風險覆核提供證據。"
+}

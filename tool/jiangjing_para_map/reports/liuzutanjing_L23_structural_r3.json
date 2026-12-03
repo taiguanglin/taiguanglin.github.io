@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "lecture": 23,
+  "paragraph_count": 128,
+  "adjustable_rows": 111,
+  "changed_paragraphs": 111,
+  "confirmed_false_removed": 111,
+  "confirmed_protected": true,
+  "non_target_byte_identical": true,
+  "pid_text_unchanged": true,
+  "start_monotonic": true,
+  "negative_spans": 0,
+  "chain_breaks_before": 1,
+  "chain_breaks_after": 0,
+  "last_READ_end": 2536.692,
+  "duration": 2536.692,
+  "zero_anchor_valid": true,
+  "second_third_apply_zero_changes": true,
+  "sandbox_sha256": "2d79c08a73cf789cb4954d54b223847aaddcc6083cf9420b075bd3f5f9c247b0",
+  "VERDICT": "PASS — claims verified"
+}

@@ -1,62 +1,337 @@
 {
-  "schema_version": 2,
-  "series": "liuzutanjing",
-  "workflow": "audio-boundary-review",
-  "status": "lecture_22_initial_adjudication",
-  "order_rule": "audio filename date ascending, then numeric lecture ascending; paragraphs ascending",
-  "lecture_order": [
+  "batch_history": [
     {
-      "lecture": 21,
-      "audio": "2025年11月12日Tai师父讲经·六祖坛经(21).opus",
-      "paragraphs": 122,
-      "duration": 1713.617
+      "lo": 7,
+      "hi": 12,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        8,
+        9,
+        12
+      ]
     },
     {
-      "lecture": 22,
-      "audio": "2025年11月13日Tai师父讲经·六祖坛经(22).opus",
-      "paragraphs": 124,
-      "duration": 2002.699
+      "lo": 13,
+      "hi": 18,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        15,
+        17,
+        18
+      ]
+    },
+    {
+      "lo": 19,
+      "hi": 24,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        22,
+        23,
+        24
+      ]
+    },
+    {
+      "lo": 25,
+      "hi": 30,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        25,
+        26,
+        27,
+        30
+      ]
+    },
+    {
+      "lo": 31,
+      "hi": 36,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        31,
+        34
+      ]
+    },
+    {
+      "lo": 37,
+      "hi": 42,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        37,
+        41,
+        42
+      ]
+    },
+    {
+      "lo": 43,
+      "hi": 48,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        44,
+        45,
+        47
+      ]
+    },
+    {
+      "lo": 49,
+      "hi": 52,
+      "count": 4,
+      "readback_valid": true
+    },
+    {
+      "lo": 63,
+      "hi": 68,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        64,
+        66
+      ]
+    },
+    {
+      "lo": 69,
+      "hi": 74,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "lo": 75,
+      "hi": 80,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        75,
+        77,
+        78
+      ]
+    },
+    {
+      "lo": 81,
+      "hi": 86,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 87,
+      "hi": 92,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 93,
+      "hi": 98,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        95,
+        96
+      ]
+    },
+    {
+      "lo": 99,
+      "hi": 104,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        99,
+        101,
+        102
+      ]
+    },
+    {
+      "lo": 105,
+      "hi": 110,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 111,
+      "hi": 116,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        112
+      ]
+    },
+    {
+      "lo": 117,
+      "hi": 122,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        117,
+        118
+      ]
+    },
+    {
+      "lo": 123,
+      "hi": 127,
+      "count": 5,
+      "readback_valid": true,
+      "high_risk": [
+        126,
+        127
+      ]
     },
     {
       "lecture": 23,
-      "audio": "2025年11月14日Tai师父讲经·六祖坛经(23).opus",
-      "paragraphs": 128,
-      "duration": 2536.692
+      "status": "applied_structural_pass",
+      "adjudication_sha256": "2fdd4b26c04ccd5699fcb2b81446ad26b3fca0f47e46f8d448475ebaf7742685",
+      "review_table_sha256": "58ab43d870e2b963f116b9c292b203674e6981754de154ac6ed6a1534c538dd2",
+      "SoT_sha256_after_apply": "2d79c08a73cf789cb4954d54b223847aaddcc6083cf9420b075bd3f5f9c247b0",
+      "review_items": 89,
+      "confirmed_zero_blockers": [
+        {
+          "i": 63,
+          "anchor": 1093.49,
+          "confirmed_indices": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ],
+          "action": "revert_to_old_start_1093.49",
+          "reason": "milli_refine abort new start inversion"
+        }
+      ],
+      "completed_at": "2026-12-03T11:50:34.782953+08:00"
     },
     {
-      "lecture": 24,
-      "audio": "2025年11月15日Tai师父讲经·六祖坛经(24).opus",
-      "paragraphs": 114,
-      "duration": 1871.61
+      "lo": 0,
+      "hi": 5,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
     },
     {
-      "lecture": 25,
-      "audio": "2025年12月8日Tai师父讲经·六祖坛经(25).opus",
-      "paragraphs": 128,
-      "duration": 1806.137
+      "lo": 6,
+      "hi": 11,
+      "count": 6,
+      "readback_valid": true
     },
     {
-      "lecture": 26,
-      "audio": "2025年12月9日Tai师父讲经·六祖坛经(26).opus",
-      "paragraphs": 105,
-      "duration": 1743.445
+      "lo": 12,
+      "hi": 17,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        17
+      ]
     },
     {
-      "lecture": 27,
-      "audio": "2025年12月10日Tai师父讲经·六祖坛经(27).opus",
-      "paragraphs": 130,
-      "duration": 1988.746
+      "lo": 18,
+      "hi": 23,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        18
+      ]
+    },
+    {
+      "lo": 24,
+      "hi": 29,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        25,
+        26
+      ]
+    },
+    {
+      "lo": 30,
+      "hi": 35,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 36,
+      "hi": 40,
+      "count": 5,
+      "readback_valid": true,
+      "high_risk": [
+        40
+      ]
     }
   ],
-  "current_lecture": 22,
-  "current_audio": "2025年11月13日Tai师父讲经·六祖坛经(22).opus",
-  "current_paragraph_count": 124,
-  "adjustable_range": {
-    "first": 10,
-    "last": 123,
-    "count": 114
+  "series": "liuzutanjing",
+  "target_lectures": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "status": "lecture_24_initial_adjudication",
+  "current_lecture": 24,
+  "audio": "2025年11月15日Tai师父讲经·六祖坛经(24).opus",
+  "baseline": {
+    "path": "/tmp/liuzutanjing_before_L24_audio_boundary_r3_20261203.json",
+    "sha256": "2d79c08a73cf789cb4954d54b223847aaddcc6083cf9420b075bd3f5f9c247b0",
+    "current_SoT_sha256": "2d79c08a73cf789cb4954d54b223847aaddcc6083cf9420b075bd3f5f9c247b0",
+    "pid_text_match_ebook": "deferred_until_all_targets",
+    "ebook": "ebook/09.html",
+    "reviewed": false,
+    "duration": 1871.61,
+    "confirmed_indices": [
+      44
+    ],
+    "legacy_r2_index_compatible": false,
+    "legacy_note": "Existing legacy adjudication has 3 rows; current lecture has 114 paragraphs. Use pid/text as clues only; never apply old indices."
   },
-  "protected_indices": [
+  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L24_adjudication_r3_work.json",
+  "work_table_sha256": "35728ddae40bf09d38874bc9c57629ae8c449a8136d4dc9f0365c8ec42341765",
+  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L24_review_r3_work.json",
+  "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "adjustable_total": 113,
+  "paragraph_count": 114,
+  "next_i": 41,
+  "next_action": "adjudicate_paragraph_41",
+  "evidence": {
+    "asr_cache": "/tmp/funasr_cache/liuzutanjing/24.json",
+    "asr_cache_sha256": "e954aec2794c5550541e36c867863f05f714586f72de4918b01280d136d257f2",
+    "pauses": "/tmp/liuzutanjing_L24_pauses.json",
+    "clip_logs": [],
+    "pauses_sha256": "084c8940dda4f36565c879e17664bb34924caadae9fe0937c982042d030cb09b",
+    "strict_count": 511,
+    "soft_count": 875,
+    "mean_volume": -11.1,
+    "asr_gaps_ge_2_5s": [
+      {
+        "start": 208.565,
+        "end": 211.37,
+        "duration": 2.805
+      }
+    ],
+    "nonfinite_timestamp_pairs": 0,
+    "timestamp_pairs": 7823
+  },
+  "updated_at": "2026-12-03T14:24:00.787321+08:00",
+  "completed_indices": [
     0,
     1,
     2,
@@ -66,10 +341,7 @@
     6,
     7,
     8,
-    9
-  ],
-  "next_i": 105,
-  "completed_indices": [
+    9,
     10,
     11,
     12,
@@ -100,445 +372,12 @@
     37,
     38,
     39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104
+    40
   ],
-  "completed_lectures": [
-    21
-  ],
-  "pending_lectures": [
-    22,
-    23,
-    24,
-    25,
-    26,
-    27
-  ],
-  "batch_history": [
-    {
-      "lo": 10,
-      "hi": 15,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 16,
-      "hi": 21,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 22,
-      "hi": 27,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 28,
-      "hi": 33,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 34,
-      "hi": 39,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 40,
-      "hi": 45,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 46,
-      "hi": 51,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 52,
-      "hi": 57,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 58,
-      "hi": 63,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 64,
-      "hi": 69,
-      "count": 6,
-      "readback_valid": true
-    },
-    {
-      "lo": 70,
-      "hi": 75,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        70,
-        71,
-        72,
-        73,
-        74,
-        75
-      ]
-    },
-    {
-      "lo": 76,
-      "hi": 81,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        77,
-        78,
-        79,
-        81
-      ]
-    },
-    {
-      "lo": 82,
-      "hi": 87,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        82,
-        83,
-        84,
-        85,
-        86,
-        87
-      ]
-    },
-    {
-      "lo": 88,
-      "hi": 93,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        90,
-        91,
-        92,
-        93
-      ]
-    },
-    {
-      "lo": 94,
-      "hi": 99,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        95,
-        96,
-        98,
-        99
-      ]
-    },
-    {
-      "lo": 100,
-      "hi": 104,
-      "count": 5,
-      "readback_valid": true,
-      "high_risk": [
-        100,
-        101,
-        102,
-        103,
-        104
-      ]
-    }
-  ],
-  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L22_adjudication_r3_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L22_adjudication_r3.json",
-  "baseline": {
-    "path": "/tmp/liuzutanjing_before_L22_audio_boundary_r3_20261201.json",
-    "sha256": "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5",
-    "current_SoT_sha256": "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5",
-    "pid_text_match_ebook": true,
-    "ebook": "ebook/09.html",
-    "reviewed": false,
-    "duration": 2002.699,
-    "confirmed_indices": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9
-    ],
-    "legacy_r2_index_compatible": false,
-    "legacy_note": "Existing r2 has 159 pre-resegmentation rows; current lecture has 124 paragraphs. Use pid/text as clues only; never apply old indices."
-  },
-  "evidence": {
-    "audio": "audio/jiangjing/2025年11月13日Tai师父讲经·六祖坛经(22).opus",
-    "audio_duration_ffprobe": 2002.699396,
-    "asr_dump": "/tmp/funasr_cache/liuzutanjing/22.json",
-    "asr_sha256": "4c4284500181b9f01675f1ff7c30b40b23b091e945cad1af93f620096b320b34",
-    "physical_pauses": "/tmp/liuzutanjing_L22_pauses.json",
-    "physical_pauses_status": "complete",
-    "asr_timestamp_pairs": 8298,
-    "asr_nonfinite_values": 0,
-    "physical_pauses_sha256": "23598310e2de4de14635bf5e86b93eef71fb244b4be221bce97a31deec1a92d2",
-    "strict_threshold": "-28dB:d=0.30",
-    "strict_pause_count": 503,
-    "soft_threshold": "-22dB:d=0.20",
-    "soft_pause_count": 942,
-    "mean_volume_db": -11.3,
-    "asr_gaps_over_2_5s": [
-      {
-        "start": 117.945,
-        "end": 122.79,
-        "duration": 4.845
-      },
-      {
-        "start": 1950.225,
-        "end": 1953.68,
-        "duration": 3.455
-      }
-    ],
-    "source_logs": [
-      "/tmp/liuzutanjing_L22_volumedetect.log",
-      "/tmp/liuzutanjing_L22_strict.log",
-      "/tmp/liuzutanjing_L22_soft.log"
-    ],
-    "clip_logs": [
-      "/tmp/liuzutanjing_L22_clip_110_148.log",
-      "/tmp/liuzutanjing_L22_clip_114_132.log"
-    ],
-    "clip_log_sha256": {
-      "/tmp/liuzutanjing_L22_clip_110_148.log": "50f9ecd64e019c2f50c76608ef4532ea923043aea0129cb3a998f32e2d5c5531",
-      "/tmp/liuzutanjing_L22_clip_114_132.log": "2e99e49334cc385efdb66857cb47dfe585495db34407638f614402b731749281"
-    },
-    "gap_117_945_122_790": {
-      "volume_mean_db": -22.4,
-      "volume_max_db": -0.5,
-      "boundary_index": 17,
-      "method": "clip text + main dump + last strict physical pause",
-      "clip_timestamps_used": false
-    }
-  },
-  "updated_at": "2026-12-02T17:33:26.590595+08:00",
-  "lecture_history": [
-    {
-      "work_table": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_adjudication_r3_work.json",
-        "sha256": "102cfe37da2ed75400a269b0acd6850c5b4da31678c4bf4faf0504f7c64c3529"
-      },
-      "final_table": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_adjudication_r3.json",
-        "sha256": "102cfe37da2ed75400a269b0acd6850c5b4da31678c4bf4faf0504f7c64c3529"
-      },
-      "review_final": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_review_r3.json",
-        "sha256": "031585b3768551636b15826ad2a16f2b0d182d075079c17d1f61025a68edddc0"
-      },
-      "structural": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_structural_r3.json",
-        "sha256": "ef9c3d3781439b6405a81cf328dda8757fb6c460d6e020c8856d7ffdd0ddebbc"
-      },
-      "sandbox": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_sandbox_r3.json",
-        "sha256": "60781e85be427be2a7f033c95be28a5ccf53094283e732d189865becc70faecc"
-      },
-      "earcheck": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_earcheck_r3.md",
-        "sha256": "ff2cf342107c7f8e72bf611520d4d1c6efe6989cc6a0f635f2ae22b3ad70473f"
-      },
-      "span_pin_rulings": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_span_pin_rulings_r3.json",
-        "sha256": "a40e7468f40e82612b94e630fce1373acadc05c31e893a52b2d953dbd16303e6"
-      },
-      "review_work": {
-        "path": "tool/jiangjing_para_map/reports/liuzutanjing_L21_review_r3_work.json",
-        "sha256": "031585b3768551636b15826ad2a16f2b0d182d075079c17d1f61025a68edddc0"
-      },
-      "applied_sot_sha256": "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5",
-      "lecture": 21,
-      "completed_at": "2026-12-01T20:46:46.273451+08:00",
-      "apply_idempotence": {
-        "first_changed": 109,
-        "second_changed": 0,
-        "third_changed": 0,
-        "sha256": [
-          "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5",
-          "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5",
-          "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5"
-        ],
-        "sandbox_byte_identical": true
-      },
-      "structural_ok": true,
-      "span_rulings": 23,
-      "L21_pin_bleed": 0
-    }
-  ],
-  "review_mode": "root_only_recheck_not_independent_reviewer",
-  "review_limitation": "User explicitly forbids subagents; independent-reviewer completion cannot be claimed. Root will recheck high-risk rows from original evidence after the full initial table.",
-  "confirmed_reviewed_untouched": true,
-  "non_target_limitation": "Only unrelated lengyanjing progress/work files were modified by another session; they must not be overwritten.",
-  "legacy_progress": "tool/jiangjing_para_map/reports/liuzutanjing_L21_onward_progress.json",
-  "resume_check": {
-    "SoT_sha256": "a762a42b3f4b36ed0f269bc6a5b50fda5a7c57ce8acff274a605440d644851d5",
-    "work_table_sha256_before": "8719fbcee0e108b721c0f899ebce898d2e188be61b827eb557c789ca0ef45287",
-    "verified_entries": 71,
-    "actual_resume_i": 81,
-    "actual_resume_pid": "p-sfd2cd8e6",
-    "sequential": true,
-    "pid_match": true,
-    "readback_valid": true,
-    "work_table_sha256_after": "95544d4e7503ae4a39617bd9653e6649d147def6e1896dc1331c6382f425e156"
-  },
-  "limitations": [
-    "Agent never sets confirmed/reviewed.",
-    "ASR and physical-pause evidence guide candidates; weak evidence remains in earcheck.",
-    "Ebook rebuild is deferred until all target lectures are complete; reviewed=false prevents public injection."
-  ],
-  "work_table_sha256": "fcec25627e83f7e86af51811b5680179c9d480bc652c911eb4a6c6b2cb63a060",
-  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r3_work.json",
-  "review_completed_indices": [],
-  "review_pending_indices": [],
-  "review_next_i": null,
-  "review_target_indices": [],
-  "resume_history": [
-    {
-      "resumed_at": "2026-12-01T16:43:29.230345+08:00",
-      "current_SoT_sha256": "99d8b773db4ad8620135cf8e8475d8392210ba598724112b4c29c9391bba027a",
-      "work_table_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "verified_contiguous_adjustable_count": 0,
-      "actual_resume_index": 13,
-      "pid_text_verified": true,
-      "note": "Initialized new durable audio-boundary-review r3 from current 122-paragraph SoT; did not apply legacy 185-row r2."
-    },
-    {
-      "resumed_at": "2026-12-01T20:10:51.873950+08:00",
-      "current_SoT_sha256": "99d8b773db4ad8620135cf8e8475d8392210ba598724112b4c29c9391bba027a",
-      "work_table_sha256": "102cfe37da2ed75400a269b0acd6850c5b4da31678c4bf4faf0504f7c64c3529",
-      "review_work_sha256": "031585b3768551636b15826ad2a16f2b0d182d075079c17d1f61025a68edddc0",
-      "verified_contiguous_adjustable_count": 109,
-      "verified_adjustable_range": [
-        13,
-        121
-      ],
-      "actual_resume_index": null,
-      "actual_resume_stage": "lecture_21_apply_pending",
-      "pid_text_verified": true,
-      "old_start_verified": true,
-      "baseline_sha256_matches": true,
-      "note": "Verified all 109 durable rows and all delivery hashes; resume at formal apply, not initial adjudication."
-    }
-  ],
-  "lecture_initialization": {
-    "lecture": 22,
-    "initialized_at": "2026-12-01T20:46:46.273451+08:00",
-    "work_table_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "first_unfinished_index": 10,
-    "pid_text_verified": true,
-    "note": "L21 closed with all artifacts and applied SoT hash; L22 starts at paragraph 10 after ten protected head-zero anchors."
-  },
-  "last_checkpoint": {
-    "lo": 64,
-    "hi": 69,
-    "next_i": 70,
-    "work_table_sha256": "34fe570d58380fa6606ff885b1909103c9192bb578eafa04b4679c92e4e39355",
-    "readback_valid": true
-  },
-  "last_completed_i": 104,
-  "last_checkpoint_at": "2026-12-02T17:33:26.590595+08:00",
+  "current_paragraph_count": 114,
+  "last_completed_i": 40,
+  "last_checkpoint_at": "2026-12-03T14:24:00.787321+08:00",
   "readback_valid": true,
-  "next_action": "adjudicate_paragraph_105",
-  "resumed_at": "2026-12-02T16:33:34.108755+08:00",
-  "progress_repair": {
-    "at": "2026-12-02T16:33:34.107276+08:00",
-    "reason": "Removed previous lecture's stale top-level review fields; lecture_history is unchanged.",
-    "cleared_fields": [
-      "review_work_sha256",
-      "review_batch_history",
-      "review_summary",
-      "amendments",
-      "review_complete",
-      "final_review",
-      "final_review_sha256",
-      "final_table_sha256",
-      "structural",
-      "sandbox",
-      "earcheck",
-      "sandbox_rejections",
-      "sandbox_sha256",
-      "structural_sha256",
-      "review_union_indices",
-      "last_reviewed_i",
-      "review_criteria"
-    ]
-  }
+  "opening_structure": "full_sutra_block_zero_0_9_then_intro_10_then_recitation_11",
+  "opening_correction": "[0]-[5] initial READ drafts were ownership-mismatched and reverted to zero before any SoT apply; [6]-[9] follow same full-block rule"
 }

@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 9,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "53c174d6bad8f67a2dd34f6a4aa64ba03c8731781c3be0d83ada9549ca5a17ab",
+    "sandbox_all_three_applies": "664399532a33923ffe6dcb69311a22070b0c11e8587da77d6bdfe0c479a0850e"
+  },
+  "apply": {
+    "first_changes": 132,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "75a2d90b7094b61c9c5eb61defd202dfce26b44e04412aecd5080d6a850afae0",
+      "2": "4099df79677e3211e53500f48fde5ef36dda06d52a2d6589679f34934b04dc9d",
+      "3": "4099df79677e3211e53500f48fde5ef36dda06d52a2d6589679f34934b04dc9d"
+    }
+  },
+  "sandbox_path": "/tmp/lengyanjing_L9_sandbox_r2c/lengyanjing.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L9_structural_r2.json",
+    "sha256": "1b04ff8ac50e58dc1fc4498782ce6475f340fbf5f501d6c32b4a0b9232b4ea4a",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 3,
+    "read_count": 129
+  },
+  "metric": {
+    "before": {
+      "n": 60,
+      "within_0_3": "36/60 (60%)",
+      "within_0_7": "47/60 (78%)",
+      "median": -0.15,
+      "mean": -0.36,
+      "min": -6.0,
+      "max": 0.86
+    },
+    "after_sandbox": {
+      "n": 64,
+      "within_0_3": "36/64 (56%)",
+      "within_0_7": "54/64 (84%)",
+      "median": -0.16,
+      "mean": -0.082,
+      "min": -1.32,
+      "max": 1.68
+    },
+    "interpretation": "停頓轉場制下early/lead-in增加是設計；所有after |d|>0.7均逐筆裁定。",
+    "residuals": [
+      {
+        "i": 5,
+        "d": -0.84,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=56.238位於本段own_first前的實停／lead-in；t_first=57.08，逐段裁決維持。"
+      },
+      {
+        "i": 24,
+        "d": 1.58,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=274.35是前段此非不信格那不是你信号；本段同@276.900起呵斥聲，strict中點275.932正確。"
+      },
+      {
+        "i": 52,
+        "d": -1.26,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=719.75命中本段後面的有人有覺；本段我@718.490起，contact正確。"
+      },
+      {
+        "i": 74,
+        "d": -1.32,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=935.16位於本段own_first前的實停／lead-in；t_first=936.48，逐段裁決維持。"
+      },
+      {
+        "i": 84,
+        "d": 0.81,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=1137.08是前段所了知性；本段也@1138.140起，strict中點1137.889正確。"
+      },
+      {
+        "i": 94,
+        "d": 1.68,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=1329.67是前段斯則前塵；本段這@1331.530起，contact正確。"
+      },
+      {
+        "i": 107,
+        "d": 0.95,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=1549.74是前段再往上初禅二禅；本段抽@1550.850起，contact正確。"
+      },
+      {
+        "i": 108,
+        "d": 0.8,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=1575.82是前段那麼二長短；本段二@1576.660起，contact正確。"
+      },
+      {
+        "i": 113,
+        "d": 1.28,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=1681.21是前段注意力破滅；本段你@1682.690起，contact正確。"
+      },
+      {
+        "i": 125,
+        "d": 0.74,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=1889.33是前段反腐境界；本段天@1890.350起，contact正確。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 8,
+    "after_suspects": 5,
+    "residuals": [
+      {
+        "i": 13,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句沒有獨立逐字命中，但原字流下一句與後段起點連續，維持contact／strict裁決。"
+      },
+      {
+        "i": 25,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句沒有獨立逐字命中，但原字流下一句與後段起點連續，維持contact／strict裁決。"
+      },
+      {
+        "i": 37,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "惑汝真性有完整四字實音（ASR作雇主堅信），strict支持READ，不是zero。"
+      },
+      {
+        "i": 77,
+        "issue": [
+          "early? -18.53s（echo／錨錯，列人工）"
+        ],
+        "adjudication": "t_first=1024.44是下一段重引；本段何@1005.950起，contact=1005.910正確。"
+      },
+      {
+        "i": 85,
+        "issue": [
+          "引文瘦? 1.3852813852813908 字/s"
+        ],
+        "adjudication": "如汝今者承聽我法段長但原字流完整，引文瘦是速度／覆蓋線索，非段界錯位。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 10,
+    "after_defects": 6,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 13,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句無逐字命中，原字流與後段鏈支持，不是未裁定。"
+      },
+      {
+        "i": 25,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句無逐字命中，原字流與後段鏈支持，不是未裁定。"
+      },
+      {
+        "i": 37,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "惑汝真性有實念，no-evidence是ASR全失真，strict與前後鏈支持READ。"
+      }
+    ],
+    "note": "章首zero與短過場／短經文no-evidence均已裁定。"
+  },
+  "span_audit": {
+    "before_lecture_9": {
+      "skip_ok": 7,
+      "span_ok": 114,
+      "unknown": 7,
+      "span_bad": 4
+    },
+    "after_lecture_9": {
+      "skip_ok": 3,
+      "span_ok": 122,
+      "unknown": 6,
+      "span_bad": 1
+    },
+    "before_ok_rate": "121/132 = 91.7%",
+    "after_ok_rate": "125/132 = 94.7%",
+    "residuals": [
+      {
+        "i": 21,
+        "verdict": "unknown",
+        "adjudication": "咄的短喝斥與前後呵斥责解已由切片證明，contact=269.030正確。"
+      },
+      {
+        "i": 22,
+        "verdict": "unknown",
+        "adjudication": "咄是錯的意思由切片恢復，strict中點270.486正確。"
+      },
+      {
+        "i": 37,
+        "verdict": "unknown",
+        "adjudication": "惑汝真性完整四字實音，strict中點508.341，READ非zero。"
+      },
+      {
+        "i": 66,
+        "verdict": "unknown",
+        "adjudication": "爾時世尊開示由雙窗切片證明有實念，strict中點805.568。"
+      },
+      {
+        "i": 86,
+        "verdict": "unknown",
+        "adjudication": "就像你現在聽我講法緊接前段，contact=1180.560，READ非zero。"
+      },
+      {
+        "i": 87,
+        "verdict": "span_bad",
+        "adjudication": "t_head=1195.5是前段耳识白話；本段有@1203.090起，strict中點1202.144，READ非zero。"
+      },
+      {
+        "i": 97,
+        "verdict": "unknown",
+        "adjudication": "則汝法身同于断灭有實念，strict中點1388.119正確。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_L9_only": "verbatim 28; pinned 23 (82%); lead-in 5; bleed 0; no-verbatim-hit 104",
+    "after_L9_only": "verbatim 29; pinned 5 (17%); lead-in 24; bleed 0; no-verbatim-hit 103",
+    "interpretation": "pinned比例下降是停頓轉場設計；bleed 0→0，lead-in沿用逐段裁決。"
+  },
+  "review": {
+    "total_reviewed": 105,
+    "accept_count": 103,
+    "replace_count": 2,
+    "replace_indices": [
+      18,
+      128
+    ],
+    "i18": "191.818→205.066，誤取i17句首改正",
+    "i128": "1944.350→1936.650，誤取後段如果改正"
+  },
+  "clip_probes": [
+    {
+      "indices": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "path": "/tmp/lengyanjing_L9_clip_260_300.txt"
+    },
+    {
+      "indices": [
+        66,
+        67,
+        68
+      ],
+      "path": "/tmp/lengyanjing_L9_clip_800_840.txt"
+    }
+  ],
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck 105 unique indices: 103 accept, 2 replace, 0 note_fix.",
+    "confirmed/reviewed were not set by agent.",
+    "Span after 94.7% has 1 span_bad and 6 unknown explicitly adjudicated."
+  ],
+  "SoT_sha256": "664399532a33923ffe6dcb69311a22070b0c11e8587da77d6bdfe0c479a0850e"
+}

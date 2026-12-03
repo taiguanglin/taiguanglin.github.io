@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "lecture": 23,
+  "scope": "full_series",
+  "baseline": {
+    "log": "/tmp/liuzutanjing_L23_baseline_pin_r3.log",
+    "sha256": "3cd3c5a62349f3caea139f1b1a2deff137193a02b3d0e961f8dda817327126e0",
+    "verbatim_verifiable": 172,
+    "pinned": 84,
+    "lead_in": 87,
+    "bleed": 1,
+    "no_verbatim_hit": 773
+  },
+  "current": {
+    "log": "/tmp/liuzutanjing_L23_pin_r3.log",
+    "sha256": "283d98f74b9126172242b639ddc9abdf08d05a8d53383b95c7bdd9b4a4fa074b",
+    "verbatim_verifiable": 172,
+    "pinned": 84,
+    "lead_in": 87,
+    "bleed": 1,
+    "no_verbatim_hit": 773
+  },
+  "new_bleed": 0,
+  "ruling": "baseline and current aggregates are identical; printed worst examples are L19/L20, not L23; no L23 timing change required",
+  "VERDICT": "PASS — zero new pin bleed"
+}

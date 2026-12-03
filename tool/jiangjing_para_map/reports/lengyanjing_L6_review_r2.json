@@ -1,0 +1,518 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "原字流在17.770前的內容只有i6第六期與上一期回顧，沒有i0整段長文的連續首次宣讀；17.770起是i7「佛告阿難汝今現坐」的獨立經文，不能倒填章首。leading zero@0.0正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "重讀開頭0–65秒字流，未出現i1從如汝所言至無有是處的一次完整R；相關句子之後分段出現，所有權各歸其段。初始strict/soft靜音至0.870479/0.873021，維持leading zero@0.0，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "i2長篇章首全文在開頭沒有連續宣讀，原字流首個內容是i6用(楞)@0.870、言@1.110、經@1.310，之後是i7分段經文。不得以零散重引拼成i2的R，zero@0.0正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "開頭至65秒只有第六期導言、接著看、i7佛告阿難與i8白話等內容，沒有i3是諸比丘至食飽邏輯的一次全文R。該章首全文維持zero@0.0，後續真正宣讀位置另行歸段，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "原字流沒有i4從阿難白佛言至知在一處的完整章首宣讀；i6導言與i7以後的段落各自成R，不能回填到章首。與i0–i3共用leading zero@0.0符合鏈規則，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "i5章首長文不是音檔開頭的連續話語；後來i96起的阿難白佛言是另一處分段宣讀，不能倒移到0秒拼湊本章全文。zero@0.0與R所有權正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "原字流首個內容為用(楞)@0.870、言@1.110、經@1.310、第@1.710、六@1.970、期@2.270，後續上一期回顧完整；初始實靜音到0.870479，依講首規則取首字onset−0.200＝0.670，未吞導言，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "前段看@16.150–16.310，本段首次經文佛@17.770、告@17.930、阿@18.190、南@18.290；strict=16.767563–17.583500，中點17.175532正確。21.890後停已在今何所在句尾，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "強證據抽樣重核：前段外@45.520–45.760，本段他@46.380、呢@46.540、回@46.680、答@46.800、說@47.080；strict=45.925271–46.342979，中點46.134125在內容字之間，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "雙切片52–62／54–64均恢復堂外→嗯57.77→接58.01著看，主dump接著看與後段阿難逐字吻合；strict=57.351104–57.773438，中點57.562271正確，無洞中其他段，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "前段建(見)@98.230–98.530，本段然@99.430、后@99.650、问@99.830、这@100.170，對應然後問這個；strict=98.500125–99.352437，中點98.926281正確，95.053917／96.334896仍在前段經文，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "前段者@123.200–123.440，本段佛@125.020、问@125.180、阿@125.380；三件strict僅隔0.002062／0.000021秒，合併中點124.073833正確，不吞佛問，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "前段說@147.620–147.860，本段安(阿)@148.080、大(難)@148.280、答@148.480、言@148.640；strict=147.914667–148.228187，中點148.071427正確，舊值確實吞經文，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "前段處@152.670–152.910，本段他@153.870、说@154.030、这@154.290；最後strict=153.546583–154.002000，中點153.774292正確，較早停不是最後轉場，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "note_fix",
+    "reason": "原字流是我(佛)@180.460、说@180.660，印字為佛說；初裁note把語義寫成我說，時間與strict中點179.315542仍正確。僅修own_first語義標註，不改秒數。",
+    "raw_context_rechecked": true,
+    "adjudication_note": "前段尾=i25身@178.450–178.690（先合了知內身）；own_first=我(佛)@180.460、说@180.660、你@181.720、的@181.860、心@182.020、灵@182.260，對應佛說你的心靈；COMM白話開頭=佛說你的心靈明了知曉；strict=178.735646–179.895437（1.160s）、soft=178.722083–179.896437，取strict中點179.315542；淘汰=180.991417已在佛說你之後，舊176.890切在爾是onset前並吞先合了知內身；R所有權=i25經文至內身，本段心靈功用白話；舊值差=176.890→179.316（+2.426）；限制=>2s自晚型，root review已修own_first佛說語義標註，時間維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "前段知@194.360–194.540，本段COMM開頭重引若@195.720、主(汝)@195.980、现@196.200、前@196.400；strict=194.653250–195.841104，中點195.247177正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "雙切片218–228／220–230均為事物的嗎→長停→縱不能見心肝脾胃，無夾藏話語；strict=221.371938–224.122208，中點222.747073早於縱@224.110且不插值洞中，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "前段外@233.890–234.130，本段不@236.730、能@236.950、见@237.190、到@237.370；最後strict=235.314708–236.908854，中點236.111781正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "前段呢@279.040–279.310，本段事(是)@281.680、故@282.000、应@282.240、知@282.440；兩strict僅隔0.000583秒，合併中點280.266917正確，舊值深入前段討論，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "前段外@312.070–312.370，本段他@313.280、了@313.380、听@313.520、完@313.620；最後strict=312.849437–313.267063，中點313.058250正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "前段喻@326.790–327.030，本段所@327.700、以@327.840、这@327.940，接譬@328.720、如@328.900、灯@329.100；strict中點327.517375正確，未切室onset，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "強證據抽樣重核：前段院@350.860–351.100，本段一@351.890、切@352.050、众@352.250、生@352.390；soft僅0.251秒不足，接觸型取院END=351.100正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "前段外@366.270–366.510，本段不@366.550、能@366.690、就@366.870、是@367.030，對應不能照室；段界strict/soft無實停，contact=366.510正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "前段錯@389.590–389.830，本段报(佛)@392.420、告@392.620、阿@392.740、楠(難)@392.880；strict=390.092688–392.040708，中點391.066698正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "前段斋@402.150–402.480，本段报(佛)@405.160、告@405.280、说@405.480、完@405.620；strict長停=402.468708–404.862271，中點403.665490在內容轉場，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "前段哈@476.590–476.830，實音现@477.150、在@477.290、就@477.410承接下一句；strict無停而soft=476.707083–477.008250達0.301秒，中點476.857667正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "前段就@477.410–477.530，本段我(汝)@478.230、官(觀)@478.450、比@478.650、出(丘)@478.850，後接一人食時諸人飽不；strict中點477.954000正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "前段工(不)@481.020–481.290，本段你@482.410、看@482.550、这@482.790、些@482.890、笔(比)@483.010、数(丘)@483.170；strict中點481.877886正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "四切片恢復那麼這個這裡→佛駁斥→兩點→吃飯邏輯，主dump知@537.650–538.005與那@539.570相符；strict=537.992562–539.226688，中點538.609625正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "強證據抽樣重核：前段外@578.340–578.580，本段所@578.980、有@579.180、众@579.300、生@579.420；strict=578.599729–579.070917，中點578.835323正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "note_fix",
+    "reason": "原字流是我(佛)@618.830、说@618.950，印字與語義都是佛說；初裁note誤寫我說。strict中點618.666906與前段知END、後接如果均正確，僅修語義標註，不改秒數。",
+    "raw_context_rechecked": true,
+    "adjudication_note": "前段尾=i60知@617.940–618.180（心不能知）；own_first=我(佛)@618.830、说@618.950、如@619.650、果@619.750、你@619.930、说@620.050，對應佛說如果你說；COMM白話開頭=佛說如果你說能知見的心在外；strict=618.497208–618.836604（0.339s）、soft=618.486875–618.838479，取strict中點618.666906；淘汰=616.0215停頓在身不能覺句中，619.355229已在佛說如果之間，舊616.620切在深气onset並吞心不能知；R所有權=i60心不能知，本段身心相外白話解釋；舊值差=616.620→618.667（+2.047）；限制=>2s自晚型，root review已修own_first佛說語義標註，時間維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "強證據抽樣重核：前段白@693.070–693.170，本段咱@694.190、们@694.330、就@694.670、继@694.870、续@694.950；strict=693.803187–694.264396，中點694.033792正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "強證據抽樣重核：前段處@804.430–804.730，本段我@805.030、按@805.210、照@805.310、对@805.490、播(佛)@805.650；strict無停而soft=804.724438–805.029083達0.305秒，中點804.876761正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "前段呢@879.350–879.530，本段犹@880.490、如@880.670、有@880.850、人@881.070、取@881.310、琉@881.610；strict=879.853000–880.539125，中點880.196063正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "雙切片957–968／959–970均恢復根裡啊@962.04→伯(佛)@962.760、克(告)@963.020、阿@963.220，無夾藏段；最後strict=962.463854–962.905188，中點962.684521正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "前段颜(眼)@1017.360–1017.650，本段如@1018.180、果@1018.280、你@1018.380、担(心)@1018.560；strict=1017.660771–1018.023333，中點1017.842052正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "前段河(合)@1062.010–1062.240，本段如@1064.450、果@1064.610、真@1064.790、的@1065.010；strict=1062.254688–1064.263688，中點1063.259188正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "前段哈@1101.720–1101.950，本段事(是)@1103.860、故@1104.100、应@1104.300、知@1104.460；strict=1101.917396–1103.591375，中點1102.754386正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "前段处(處)@1108.620–1108.880，本段所@1109.820、以@1109.980、应@1110.180、该@1110.260；strict=1109.559188–1109.883021，中點1109.721105正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "前段的@1145.240–1145.440與本段如@1145.440、果@1145.540同刻接觸；strict/soft無可用實停，contact=1145.440正確，不吞前段說法錯的，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "原字流法@1170.700–1171.030後，本段到@1173.310、这@1173.490、里@1173.650、算@1173.950；strict=1170.959938–1173.044875，中點1172.002407正確，舊值吞前段兩邊駁斥，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "原字流的@1199.450–1199.650後，本段但@1200.080、是@1200.220、呢@1200.340、如@1200.460、果@1200.560；strict中點1199.865979正確，舊值吞知道答案長收尾，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "i96維(惟)@1225.420–1225.760後，COMM自己的我@1225.780、現@1225.940、在@1226.120；與i96我@1224.180的首次經文分列。段界無實停，contact=1225.760正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "前段了@1227.320–1227.560，本段是@1228.220、眾@1228.540、生@1228.700；strict無停而soft=1227.851583–1228.342042達0.490秒，中點1228.096813正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "前段明@1233.690–1233.930，本段COMM我@1234.930、們@1235.070、眾@1235.270、生@1235.430；strict=1233.842042–1234.827354，中點1234.334698正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "前段臟@1272.080–1272.300，本段接@1275.120、下@1275.300、來@1275.480、看@1275.600；最後strict=1274.521417–1275.197083，中點1274.859250正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "前段和(何)@1283.420–1283.660，本段COMM阿@1286.920、娜(難)@1287.060、說@1287.180；最後strict=1285.050250–1286.557542，中點1285.803896正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "前段我(問)@1325.240–1325.540，本段我(佛)@1326.220、和(告)@1326.380、我(阿)@1326.540，後接汝當閉眼；strict中點1325.947344正確，弱ASR限制已保留，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "前段里(內)@1337.140–1337.380，本段COMM這@1338.240、個@1338.340、是@1338.500；strict剛達0.303秒=1337.360417–1337.663292，中點1337.511855正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "前段呢@1370.140–1370.380，本段我(若)@1371.920、從(成)@1372.100、那(內)@1372.340、走(者)@1372.540；兩strict僅隔0.004874秒，合併中點1371.275730正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "i105首次經文至建(見)@1379.580–1379.850，本段COMM自己的重引我(若)@1382.570、成@1382.810、立(內)@1382.950；兩strict僅隔0.004146秒，合併中點1380.920990正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "前段臟@1405.270–1405.570，本段引文左(若)@1406.470、不@1406.690、對@1406.910、角(者)@1407.150；最後strict=1406.118771–1406.497708，中點1406.308240正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "前段應@1426.660–1426.820，本段在@1429.190、這@1429.410、里@1429.510、交(焦)@1429.830；strict=1427.141125–1428.920375，中點1428.030750正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "前段局(句)@1448.500–1448.600，本段果(若)@1449.260、另(離)@1449.460、外@1449.600；strict/soft無實停，dump gap是假間隙，contact=1448.600正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "前段面@1455.240–1455.540，本段COMM重引武(若)@1457.040、力(離)@1457.240、外@1457.420；最後strict=1456.597937–1457.102792，中點1456.850365正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "強證據抽樣重核：前段睛@1513.710–1513.950與本段你@1513.950、你@1514.190、說@1514.290同刻接觸，無實停；contact=1513.950保留本段打結且不切前段，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "前段充(成)@1535.040–1535.310，本段反@1535.680、過@1535.880、來@1535.980、說@1536.080；strict=1535.286479–1535.728042，中點1535.507261正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "前段呢@1555.860–1556.100，本段COMM如@1556.620、果@1556.840，接見面若成重引；strict=1556.007687–1556.593646，中點1556.300667正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "前段呢@1579.280–1579.550，本段下@1581.810、一@1582.050、句@1582.170；最後strict=1579.994250–1581.845750，中點1580.920000正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "前段句@1582.170–1582.270，本段我(若)@1582.570、在@1582.750、虛@1582.990、空@1583.150；無實體停頓，contact=1582.270正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "前段身@1587.340–1587.630，本段COMM如@1589.090、果@1589.210、這@1589.430、個@1589.530；最後strict=1588.352792–1589.140333，中點1588.746563正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "前段絕(覺)@1623.290–1623.590，本段COMM前@1624.480、面@1624.680、這@1624.860；strict=1623.563396–1624.102354，中點1623.832875正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "前段哈@1628.160–1628.450，本段自己的讀(汝)@1628.890、眼@1629.050、已@1629.230、知@1629.370；與i120較早宣讀分開，strict中點1628.675552正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "前段人(覺)@1633.180–1633.440，本段COMM那@1635.640、麼@1635.780、如@1635.920、果@1636.020；strict長停中點1634.557406正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "前段佛@1651.550–1651.850，本段COMM如@1652.530、果@1652.650、你@1652.810、有@1652.930；strict=1651.822333–1652.191562，中點1652.006948正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "前段了@1669.050–1669.320，本段事(是)@1669.830、故@1670.030、應@1670.150、知@1670.350；strict中點1669.548667正確，工具無HEAD候選不改變原字流證據，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "accept",
+    "reason": "前段處@1674.360–1674.650，停後語氣應@1675.050再接所@1675.430、以@1675.570；strict無停而soft=1674.563771–1675.072813達0.509秒，中點1674.818292正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 131,
+    "verdict": "accept",
+    "reason": "前段輯@1762.110–1762.350，本段那@1763.210、麼@1763.370、先@1763.490、說@1763.690；兩strict僅隔0.000292秒，合併中點1762.807865正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 133,
+    "verdict": "accept",
+    "reason": "前段了@1812.090–1812.330，本段如@1812.640、果@1812.800、你@1812.900、一@1813.080；strict=1812.206542–1812.705958，中點1812.456250正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 139,
+    "verdict": "accept",
+    "reason": "前段的@1950.410–1950.570，本段我@1952.900、覺@1953.100、得@1953.260；最後strict=1952.154125–1952.601250，中點1952.377688正確，不與較早停任意合併，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 141,
+    "verdict": "accept",
+    "reason": "前段看@2004.540–2004.780，本段但@2005.080、你@2005.300、的@2005.440、眼@2005.580；strict=2004.762542–2005.233750，中點2004.998146正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 143,
+    "verdict": "accept",
+    "reason": "前段了@2037.250–2037.370，本段可驗首字今@2038.650、天@2038.810、就@2038.890；strict=2037.538187–2038.497625，中點2038.017906正確。印字好了未轉寫的限制與人工耳核保留，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "replace",
+    "start": 577.36,
+    "conf": 0.9,
+    "reason": "殘餘 metric +1.48s 回到原字流確認：i57 最後起@577.260–577.360，i58 開頭不@577.360、知(止)@577.560、我@577.760、的@577.860、心@577.980、在@578.180、外@578.340，兩者同刻接觸且無實體停頓。先前 578.835 是外之後、所有眾生之前的停頓，吞掉不止我的心在外；replace 為 contact 577.360。",
+    "raw_context_rechecked": true,
+    "adjudication_note": "前段尾=i57起@577.260–577.360（心都混在一起）；own_first=不@577.360、知(止)@577.560、我@577.760、的@577.860、心@577.980、在@578.180、外@578.340，對應不止我的心在外；COMM白話開頭=不止我的心在外，之後所有眾生的心都在身體外；strict/soft在起END至不onset無實停，依接觸型取前段起END=577.360；淘汰=578.599729–579.070917已在不止我的心在外之後，會吞本段開頭，舊SoT 578.980切在有onset且初裁578.835仍晚1.475秒；R所有權=i57心都混在一起，本段不止我的心在外與所有眾生混心感知；舊值差=578.980→577.360（−1.620）；限制=root residual review由metric +1.48s重開，證實先前accept需replace，時間已修，無其他不確定性。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

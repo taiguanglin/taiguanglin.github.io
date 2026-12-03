@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 7,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "fc5a0f5e44e4d17b1b1ee1cb835033111284f1496ca6723b4cf1ac2972302612",
+    "sandbox_all_three_applies": "33a0a65339f75aa481f8df23f9e22f7f8a7a1473c4834b5425851a8c90ee423a"
+  },
+  "apply": {
+    "first_changes": 128,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "c882332202452016f120e384c32ae90e7157970a0ed87618c95275a760f0c13c",
+      "2": "2a0a67a6c596d2ef817828aeb05546b7ac3d55758b97d0d1fa85ef1bc843b2d0",
+      "3": "2a0a67a6c596d2ef817828aeb05546b7ac3d55758b97d0d1fa85ef1bc843b2d0"
+    }
+  },
+  "sandbox_path": "/tmp/lengyanjing_L7_sandbox_r2/lengyanjing.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L7_structural_r2.json",
+    "sha256": "7508058fb1b75917933d23d1a12dda7ca2b614c24c65bae721339853d8b04d63",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 3,
+    "read_count": 125
+  },
+  "metric": {
+    "before": {
+      "n": 65,
+      "within_0_3": "25/65 (38%)",
+      "within_0_7": "36/65 (55%)",
+      "median": -0.48,
+      "mean": -0.65,
+      "min": -4.58,
+      "max": 2.97
+    },
+    "after_sandbox": {
+      "n": 65,
+      "within_0_3": "23/65 (35%)",
+      "within_0_7": "45/65 (69%)",
+      "median": -0.33,
+      "mean": -0.294,
+      "min": -1.54,
+      "max": 1.86
+    },
+    "interpretation": "停頓轉場制下early/lead-in增加是設計；所有after |d|>0.7均逐筆裁定，未覆蓋不視為正確。",
+    "residuals": [
+      {
+        "i": 16,
+        "d": -0.74,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=234.492位於本段own_first前的實停／lead-in；t_first=235.23，d=-0.74，逐段裁決維持。"
+      },
+      {
+        "i": 19,
+        "d": -1.54,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=279.551位於本段own_first前的實停／lead-in；t_first=281.09，d=-1.54，逐段裁決維持。"
+      },
+      {
+        "i": 31,
+        "d": -0.81,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=433.775位於本段own_first前的實停／lead-in；t_first=434.58，d=-0.81，逐段裁決維持。"
+      },
+      {
+        "i": 36,
+        "d": 1.86,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=492.24是前段可以這麼說見是錯誤的可；本段那@494.260這是什麼意思，strict中點494.096正確。"
+      },
+      {
+        "i": 50,
+        "d": 1.74,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=645.31是前段為有多體的有；本段lead-in這@647.600，最後strict中點647.048正確。"
+      },
+      {
+        "i": 53,
+        "d": -0.78,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=693.479位於本段own_first前的實停／lead-in；t_first=694.26，d=-0.78，逐段裁決維持。"
+      },
+      {
+        "i": 56,
+        "d": -1.07,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=767.764位於本段own_first前的實停／lead-in；t_first=768.83，d=-1.07，逐段裁決維持。"
+      },
+      {
+        "i": 66,
+        "d": -1.29,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=921.64位於本段own_first前的實停／lead-in；t_first=922.93，d=-1.29，逐段裁決維持。"
+      },
+      {
+        "i": 77,
+        "d": 1.64,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=1053.77是前段經文者所；本段所@1055.840，strict中點1055.411正確。"
+      },
+      {
+        "i": 78,
+        "d": -0.92,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1068.623位於本段own_first前的實停／lead-in；t_first=1069.54，d=-0.92，逐段裁決維持。"
+      },
+      {
+        "i": 81,
+        "d": -0.96,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1160.163位於本段own_first前的實停／lead-in；t_first=1161.12，d=-0.96，逐段裁決維持。"
+      },
+      {
+        "i": 82,
+        "d": -0.79,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1185.105位於本段own_first前的實停／lead-in；t_first=1185.89，d=-0.79，逐段裁決維持。"
+      },
+      {
+        "i": 83,
+        "d": -1.02,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1201.944位於本段own_first前的實停／lead-in；t_first=1202.96，d=-1.02，逐段裁決維持。"
+      },
+      {
+        "i": 85,
+        "d": -1.33,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1241.013位於本段own_first前的實停／lead-in；t_first=1242.34，d=-1.33，逐段裁決維持。"
+      },
+      {
+        "i": 89,
+        "d": -1.03,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1322.285位於本段own_first前的實停／lead-in；t_first=1323.32，d=-1.03，逐段裁決維持。"
+      },
+      {
+        "i": 93,
+        "d": -1.09,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1417.837位於本段own_first前的實停／lead-in；t_first=1418.93，d=-1.09，逐段裁決維持。"
+      },
+      {
+        "i": 104,
+        "d": -0.85,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1669.13位於本段own_first前的實停／lead-in；t_first=1669.98，d=-0.85，逐段裁決維持。"
+      },
+      {
+        "i": 113,
+        "d": 1.76,
+        "classification": "metric_previous_text_false_hit",
+        "adjudication": "t_first=1829.52是前段佛又開始驳斥的佛；本段如@1831.990，strict中點1831.280正確。"
+      },
+      {
+        "i": 123,
+        "d": 0.71,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1977.681位於本段own_first前的實停／lead-in；t_first=1976.97，d=0.71，逐段裁決維持。"
+      },
+      {
+        "i": 124,
+        "d": -1.05,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "start=1985.232位於本段own_first前的實停／lead-in；t_first=1986.28，d=-1.05，逐段裁決維持。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 8,
+    "after_suspects": 2,
+    "residuals": [
+      {
+        "i": 38,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短導言無逐字拼音命中；原字流與實停已確認start=537.195，不是未裁定。"
+      },
+      {
+        "i": 70,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短導言無逐字拼音命中；原字流與實停已確認start=985.824，不是未裁定。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 4,
+    "after_defects": 5,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 38,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短導言no-evidence；原字流與實停支持start=537.195。"
+      },
+      {
+        "i": 70,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短導言no-evidence；原字流與實停支持start=985.824。"
+      }
+    ],
+    "note": "zero 0–2為章首長文判定；短導言no-evidence均有原字流證據。"
+  },
+  "span_audit": {
+    "before_lecture_7": {
+      "span_ok": 122,
+      "unknown": 5,
+      "span_bad": 1
+    },
+    "after_lecture_7": {
+      "skip_ok": 3,
+      "span_ok": 125
+    },
+    "before_ok_rate": "122/128 = 95.3%",
+    "after_ok_rate": "128/128 = 100.0%",
+    "residuals": []
+  },
+  "pin_check": {
+    "before_L7_only": "verbatim 31; pinned 27 (87%); lead-in 4; bleed 0; no-verbatim-hit 97",
+    "after_L7_only": "verbatim 29; pinned 0 (0%); lead-in 29; bleed 0; no-verbatim-hit 99",
+    "interpretation": "pinned比例下降是停頓轉場設計；bleed 0→0，所有lead-in沿用逐段裁決。"
+  },
+  "ASR_gaps": {
+    "boundary": [
+      15,
+      22
+    ],
+    "clip_proof": "i15/i22分別以雙窗恢復段序；長停與主dump可用字定界，未以插值猜秒。"
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck 53 unique indices: 53 accept, 0 replace, 0 note_fix.",
+    "confirmed/reviewed were not set by agent.",
+    "Span improves to 100%; metric and batch residuals remain explicitly adjudicated rather than hidden."
+  ],
+  "SoT_sha256": "33a0a65339f75aa481f8df23f9e22f7f8a7a1473c4834b5425851a8c90ee423a"
+}

@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "lecture": 23,
+  "adjudication_rows": 111,
+  "review_items": 89,
+  "adjustable_total": 111,
+  "zero_note_indices": [
+    24,
+    30,
+    64,
+    95,
+    101
+  ],
+  "baseline_sha256": "6a18ba46a2d079cfa4b6e011e78f2eba50f9dcb6860d3bbb3c3dd4dfe222db2f",
+  "work_table_sha256": "2fdd4b26c04ccd5699fcb2b81446ad26b3fca0f47e46f8d448475ebaf7742685",
+  "adjudication_sha256": "2fdd4b26c04ccd5699fcb2b81446ad26b3fca0f47e46f8d448475ebaf7742685",
+  "review_table_sha256": "58ab43d870e2b963f116b9c292b203674e6981754de154ac6ed6a1534c538dd2",
+  "SoT_sha256_after_apply": "2d79c08a73cf789cb4954d54b223847aaddcc6083cf9420b075bd3f5f9c247b0",
+  "sandbox_sha256": "2d79c08a73cf789cb4954d54b223847aaddcc6083cf9420b075bd3f5f9c247b0",
+  "confirmed_zero_blockers": [
+    {
+      "i": 63,
+      "anchor": 1093.49,
+      "confirmed_indices": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "action": "revert_to_old_start_1093.49",
+      "reason": "milli_refine abort new start inversion"
+    }
+  ],
+  "errors": [],
+  "independent_reviewer_used": false,
+  "checks": [
+    "complete adjustable set",
+    "unique i/pid",
+    "confirmed protected",
+    "finite starts",
+    "zero_note on flips",
+    "monotonic starts",
+    "zero anchor chain",
+    "review order and verdict",
+    "non-target byte-identical",
+    "SoT=sandbox byte-identical",
+    "three-pass idempotence",
+    "residual metric/span/pin rulings"
+  ],
+  "VERDICT": "PASS — claims verified"
+}
