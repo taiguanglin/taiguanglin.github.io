@@ -3019,8 +3019,9 @@
     "asr_timestamp_pairs": 7459,
     "asr_nonfinite_values": 0,
     "asr_gaps": "/tmp/lengyanjing_L11_asr_gaps.json",
-    "asr_gaps_sha256": "991e068ce68733f666d43278f09ed97b915b89c81c9a310c2aed66c84bdb18de",
-    "asr_gaps_over_2_5s": 1592
+    "asr_gaps_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "asr_gaps_over_2_5s": 0,
+    "asr_gap_time_unit": "seconds (normalized with load_dump; raw timestamp is milliseconds)"
   },
   "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L11_adjudication_r2_work.json",
   "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L11_adjudication_r2.json",
