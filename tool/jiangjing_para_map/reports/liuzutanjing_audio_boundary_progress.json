@@ -268,11 +268,80 @@
     },
     {
       "lo": 36,
-      "hi": 40,
-      "count": 5,
+      "hi": 41,
+      "count": 6,
       "readback_valid": true,
       "high_risk": [
         40
+      ]
+    },
+    {
+      "lo": 42,
+      "hi": 43,
+      "count": 2,
+      "readback_valid": true
+    },
+    {
+      "lo": 45,
+      "hi": 50,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        45,
+        46,
+        47,
+        49,
+        50
+      ]
+    },
+    {
+      "lo": 51,
+      "hi": 56,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        51,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "lo": 57,
+      "hi": 62,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        58,
+        59,
+        61,
+        62
+      ]
+    },
+    {
+      "lo": 63,
+      "hi": 68,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ]
+    },
+    {
+      "lo": 69,
+      "hi": 72,
+      "count": 4,
+      "readback_valid": true,
+      "high_risk": [
+        69,
+        70,
+        71,
+        72
       ]
     }
   ],
@@ -304,13 +373,13 @@
     "legacy_note": "Existing legacy adjudication has 3 rows; current lecture has 114 paragraphs. Use pid/text as clues only; never apply old indices."
   },
   "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L24_adjudication_r3_work.json",
-  "work_table_sha256": "35728ddae40bf09d38874bc9c57629ae8c449a8136d4dc9f0365c8ec42341765",
+  "work_table_sha256": "bbf8d980db120500d5df2109ac7638ae29cccbefd8a32a4583b0d798479b8cdb",
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L24_review_r3_work.json",
   "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
   "adjustable_total": 113,
   "paragraph_count": 114,
-  "next_i": 41,
-  "next_action": "adjudicate_paragraph_41",
+  "next_i": 73,
+  "next_action": "adjudicate_paragraph_73",
   "evidence": {
     "asr_cache": "/tmp/funasr_cache/liuzutanjing/24.json",
     "asr_cache_sha256": "e954aec2794c5550541e36c867863f05f714586f72de4918b01280d136d257f2",
@@ -330,7 +399,7 @@
     "nonfinite_timestamp_pairs": 0,
     "timestamp_pairs": 7823
   },
-  "updated_at": "2026-12-03T14:24:00.787321+08:00",
+  "updated_at": "2026-12-03T16:40:53.078545+08:00",
   "completed_indices": [
     0,
     1,
@@ -372,12 +441,55 @@
     37,
     38,
     39,
-    40
+    40,
+    41,
+    42,
+    43,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
   ],
   "current_paragraph_count": 114,
-  "last_completed_i": 40,
-  "last_checkpoint_at": "2026-12-03T14:24:00.787321+08:00",
+  "last_completed_i": 72,
+  "last_checkpoint_at": "2026-12-03T16:40:53.078545+08:00",
   "readback_valid": true,
   "opening_structure": "full_sutra_block_zero_0_9_then_intro_10_then_recitation_11",
-  "opening_correction": "[0]-[5] initial READ drafts were ownership-mismatched and reverted to zero before any SoT apply; [6]-[9] follow same full-block rule"
+  "opening_correction": "[0]-[5] initial READ drafts were ownership-mismatched and reverted to zero before any SoT apply; [6]-[9] follow same full-block rule",
+  "resumed_at": "2026-12-03T15:15:41.125031+08:00",
+  "resume_check": {
+    "SoT_sha256": "2d79c08a73cf789cb4954d54b223847aaddcc6083cf9420b075bd3f5f9c247b0",
+    "work_table_sha256_before": "addbf73dde37d2a5f5d18913a7fc3806c70b124aeeae4053f3041f310d1c586c",
+    "verified_entries": 45,
+    "actual_resume_i": 46,
+    "actual_resume_pid": "p-s5cc2c9f7",
+    "sequential": true,
+    "pid_match": true,
+    "readback_valid": true,
+    "work_table_sha256_after": "07999ddc0dd3508472d76f8f3054162f95d90534cfba1bf141d7ae5610765230"
+  }
 }

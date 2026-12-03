@@ -1,0 +1,454 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "重聽字流結構：音檔首個內容為i2孟元經第十期@1.140起，i3僅短句他呢我已重複卑淚@12.940起，沒有i0整段長文的連續首次宣讀；leading zero錨0.0可保留。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "原始字流在i2導言之前無任何i1經文，後續各句分屬各SUTRA段而非i1整章一次宣讀；i1與i0同為leading zero@0.0，未侵占i2 start=0.940。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "首字孟@1.140、元@1.400、经@1.640、第@2.100、十@2.460、期@2.820確為本段導言；初始實靜0–1.139250，start=0.940是首字onset−0.200，前兩個zero保持0.0，順序成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "前段文@12.160–12.340，本段他呢我已重複卑淚@12.940起且五體投地長跪合掌接續；strict 12.537104–13.080146中點12.808625位於看原文與本段首次宣讀之間，start=12.809正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "前段掌@16.640–16.640／實際END 16.880，本段按這個聽到之後呢@18.140起；最後實停strict 17.593667–18.268646中點17.931157，未切進長跪合掌或聽到，start=17.931可保留。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "前段掌END 25.070，本段像白佛達而白佛言@27.210起並續自我從佛發心；strict 25.028167–27.026771中點26.027469為完整轉場，start=26.027未吞前段也未切本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "前段三妹END 36.450，本段自從發心跟跟着佛@37.190起；strict 36.407063–37.298250中點36.852657，後續出家仰仗威神與常自思惟皆屬COMM，start=36.853正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "replace",
+    "start": 54.77,
+    "conf": 0.9,
+    "adjudication_note": "前段尾=i6的@54.530–54.770（相信這個佛一定會賜我定力的）；own_first=三@55.210、妹@55.430、这@55.970、个@56.210、成@56.430、对@56.510、想@56.960、也@57.480，對應三昧這個成對想也，印字三昧禅的意思也翻譯成三摩地；COMM白話開頭=三昧禅的意思也翻譯成三摩地三摩耶與大乘三昧；strict在的END至三onset無≥0.3s實停（soft 54.689792–54.981146僅0.291s），依接觸型取的END=54.770；淘汰=初裁strict 55.701896–56.100625位於本段三昧與這個成對想之間，會把三昧留給i6，必須否決，58.709396–59.221125已在翻譯成三畝地之後；R所有權=i6賜我定力，本段三昧三摩地與大乘禅定白話；舊值差=初裁55.901→54.770（−1.131），舊SoT 54.850→54.770（−0.080）；限制=root覆核修正吞本段段頭三昧。",
+    "reason": "原字流顯示三@55.210、妹@55.430就是本段段頭「三昧」，初裁55.901卻取三昧之後的strict 55.701896–56.100625中點，直接把段頭留給i6；前一個內容轉場無≥0.3s實停，故回i6末字的END 54.770。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "replace",
+    "start": 74.842,
+    "conf": 0.9,
+    "adjudication_note": "前段尾=i7位@73.480–73.720（在大乘里讲三昧，ASR作三位）；own_first=帮@75.840、我@76.040、下@76.160、一@76.320、句@76.440，對應帮我下一句，印字然後下一句；COMM白話開頭=然後下一句導言；strict 73.784021–75.324354與75.324417–75.899229僅隔0.000063s，屬同一實體停頓的碎段，soft亦合併為73.775271–75.903271，依合併strict 73.784021–75.899229取中點74.841625；淘汰=初裁只取後半停頓中點75.612，76.792312–77.572187已在不知身心之前；R所有權=i7大乘三昧，本段然後下一句；舊值差=初裁75.612→74.842（−0.770），舊SoT 73.240→74.842（+1.602）；限制=root覆核合併0.000063s碎裂實停。",
+    "reason": "兩段strict 73.784021–75.324354與75.324417–75.899229只隔63微秒，soft同區是一個連續停頓73.775271–75.903271，不能拆成「較早停／較晚停」；合併後中點為74.841625，仍在前段位END 73.720與本段帮@75.840之間。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "前段句END 76.600，本段不知身心本不相待@77.560起，後面失我本心雖身出家心不入道連貫；strict 76.792312–77.572187中點77.182250，start=77.182正確且舊zero→READ有明確原字流。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "前段道END 84.140，本段不知道身心本不相@85.320起；strict 84.997604–85.345687中點85.171646，後文不能代替與不能把修行境界給他皆屬本段COMM，start=85.172正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "前段待END 104.860，本段因此是我本身随身之家宣布入道@105.810起，對應失我本心雖身出家心不入道；strict 104.964937–105.563625中點105.264281，start=105.264未吞前段相待。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "前段去END 122.080，本段譬如窮子舍护陶氏@122.990起；strict 122.209958–123.022437中點122.616198，後接這是法華經比喻的COMM分界也合理，start=122.616正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "前段氏END 124.890，本段這是這是返还经理@125.470起；兩者間無strict/soft實停，contact=124.890不切本段白話開頭，保留。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "replace",
+    "start": 151.882,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i13哈@149.900–150.130（在輪迴當中受苦是這個比喻哈）；own_first=下@152.840、一@153.020、句@153.120、话@153.260，對應下一句話；COMM白話開頭=下一句導言；strict 150.913354–151.469833與151.469854–152.850583僅隔0.000021s，屬同一實體停頓的碎段，soft亦合併為150.043521–152.858229，依合併strict 150.913354–152.850583取中點151.881969；淘汰=初裁只取後半停頓中點152.160，157.422271已在不聞等之前；R所有權=i13比喻，本段下一句；舊值差=初裁152.160→151.882（−0.278），舊SoT 913.850→151.882（−761.968），zero旗=True→false；限制=root覆核合併0.000021s碎裂實停，舊zero恢復READ。",
+    "reason": "strict 150.913354–151.469833與151.469854–152.850583只隔21微秒，soft同區是一個連續停頓150.043521–152.858229；初裁把同一停頓拆成兩個並只取後半中點，應改合併strict中點151.881969。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "前段話END 153.490，本段今日乃至行有多聞@153.950起並續若不修行與不聞等；話與今之間無實停，contact=153.490正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "前段等END 157.470，本段今天才知道@158.100起；strict 157.422271–157.878729中點157.650500，多聞不修行與不聞一樣的白話歸本段，start=157.651正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "前段忘END 181.340，本段昨@182.480起至正@185.180–185.320，依語義對應如人說食終不能飽；strict 181.783917–182.531771中點182.157844在忘與本段首次宣讀之間，start=182.158可保留。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "replace",
+    "start": 185.32,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i17正@185.180–185.320（如人說食終不能飽，ASR作正）；own_first=相@185.320、一@185.500、个@185.600、来@185.680、说@185.820、一@186.490、天@186.590、天@186.770，對應相一个来说一天天，印字就像一個人一天天在嘴上說吃飯；SUTRA首次=i17昨@182.480起，COMM白話開頭=就像一個人一天天嘴上說吃飯但始終不吃強調真實修行；strict/soft在正END至相onset無實停，依接觸型取正END=185.320；淘汰=初裁strict 184.653833–184.983083位於前段末字正之前，會把終不能飽末字留給本段，181.783917–182.531771在昨天修使中國朗之前，186.101438已在天在嘴用嘴之前；R所有權=i17終不能飽，本段吃飯比喻與真實修行白話；舊值差=初裁184.818→185.320（+0.502），舊SoT 1005.070→185.320（−819.750），zero旗=True→false；限制=root覆核修正吞前段末字，舊zero恢復READ。",
+    "reason": "初裁note自己已標前段尾正@185.180–185.320，卻把start放在正之前的strict 184.653833–184.983083中點，讓i17末字正落入i18；正END與本段相onset同為185.320且無後續實停，應改contact=185.320。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "前段醒END 195.190，本段我看那個網上@195.780起；strict 195.367833–195.816312中點195.592073，之後切片評論與真實修行經驗語義連貫，start=195.592正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "前段病END 212.790，本段你比如說@213.530起並續我說呼吸無法真正入初禪；strict 213.157792–213.604312中點213.381052，start=213.381正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "前段了END 229.320，本段那他們有人就是秋@230.140起；strict 229.522250–230.091562中點229.806906，書上佛經觀呼吸與真實修行經驗寶貴屬本段，start=229.807正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "前段的END 250.170，本段那麼這種話用邏輯@252.680起；strict 252.337521–252.718375中點252.527948，佛的加持力推成阿羅漢屬本段，start=252.528正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "前段汉END 264.860，本段那麼在在這個書上@265.660起；strict 264.764271–265.772104中點265.268188，觀呼吸入初禪與乘法口訣比喻屬本段，start=265.268正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "replace",
+    "start": 281.44,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i23吗@281.260–281.440（背诵乘法口诀可以上大学这话有毛病吗）；own_first=他@281.440、你@282.470、想@282.610、想@282.730、看@282.930、用@283.090、逻@283.190、辑@283.290，對應他你想想看用邏輯，印字大家想想看用逻辑来想想看；COMM白話開頭=大家想想看用逻辑来想想看与乘法口诀最初级阶段；strict/soft在吗END至他onset無實停，依接觸型取吗END=281.440；淘汰=初裁strict 281.550667–282.247563位於本段他字之後且與其音節交疊，會把他留給i23，279.970396–280.724896在话有毛病吗之前，286.130833已在按照我们现在逻辑之前；R所有權=i23有毛病吗，本段乘法口诀是最初级阶段而非只学口诀白話；舊值差=初裁281.899→281.440（−0.459），舊SoT 1005.070→281.440（−723.630），zero旗=True→false；限制=root覆核修正吞本段段頭他，舊zero恢復READ。",
+    "reason": "初裁own_first已記他@281.440，卻取他之後的strict 281.550667–282.247563中點281.899；前段嗎END與他onset同為281.440，且「有毛病吗，他」不構成前段語義，應contact=281.440保留本段段頭。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "前段脱END 327.730，本段還有那個有忘發了@329.510起；strict 327.738479–329.342854中點328.540667，師兄懺悔故事與只要心裡放下屬本段，start=328.541正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "前段思END 350.350，本段還有一個意見呢是@350.620起；strict 350.280917–350.640125中點350.460521，自私懺悔與業的真相屬本段，start=350.461正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "前段上END 374.630，本段在這裡沒有什麼慈@375.700起；strict 374.582479–375.023833中點374.803156，慈悲自私與業障白話歸本段，start=374.803正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "前段以END 410.440，本段從這個邏輯發展出@412.390起；strict 410.354458–412.414854中點411.384656，即身成佛與業運作邏輯屬本段，start=411.385正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "前段辑END 432.350，本段還有自己去主動消業@434.160起；strict 432.624333–433.604125中點433.114229，主動消業與凡夫執著屬本段，start=433.114正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "前段己END 451.960，本段在菩薩的境界裡是@452.900起；strict 451.909063–452.819187中點452.364125，凡夫執著與發心屬本段，start=452.364正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "前段生END 483.620，本段所以我看一些人抬@485.200起；strict 483.617354–484.975562中點484.296458，不修行抬杠與專注自己修行屬本段，start=484.296正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "note_fix",
+    "adjudication_note": "前段尾=i31了@522.530–522.790（我們就專注於自己的修行就好了）；own_first=下@523.920、一@524.080、句@524.200–524.320，對應下一句；COMM白話開頭=下一句導言；strict=522.704354–523.722854（1.019s）、soft=522.691042–523.726312，取strict中點523.213604；淘汰=518.556333–519.073229在口舌之肠短咱们之前，是@524.620屬i33世尊開頭、不是本段下一句的文字，525.183625已在真我等惊蛰之前；R所有權=i31專注自己的修行，本段只含下一句過場；舊值差=1005.070→523.214（−481.856），zero旗=True→false；限制=root覆核修正note把i33首字是誤列為本段own_first，start不變。",
+    "reason": "時間與strict 522.704354–523.722854中點正確，但原note把是@524.620列作i32「下一句是」；印字i32只有下一句，是真@524.620–525.140其實是i33世尊，故只修證據文字、不改start。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "前段句END 524.320，本段是真@524.620起對應世尊，後續我等今者二障所缠良由不知寂常心性至開我道眼有連續宣讀；句與是之間無實停，contact=524.320正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "replace",
+    "start": 537.31,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i33影@536.420–536.650（開我道眼，ASR尾句作拍我倒影）；own_first=二@538.000、脏(障)@538.300、这@538.760、个@538.960、通@539.120、常@539.300、我@539.500、们@539.660，對應二障這個通常我們，印字二障通常我們都說是煩惱障所知障；SUTRA首次=i33是@524.620起，COMM白話開頭=二障通常我們都說是煩惱障所知障在圓覺經裡是事障理障；strict=536.636771–537.983542（1.347s）、soft同區，取strict中點537.310157；淘汰=初裁538.540把本段段頭二障留給i33，545.257687–545.882042已在事障理障之後；R所有權=i33開我道眼，本段二障煩惱障所知障與圓覺經事障理障白話；舊值差=初裁538.540→537.310（−1.230），舊SoT 793.330→537.310（−256.020），zero旗=True→false；限制=root覆核修正吞本段段頭二障，舊zero恢復READ。",
+    "reason": "原字流二@538.000、脏@538.300就是本段段頭「二障」，初裁538.540取二障END，直接切掉段頭；前一個內容是i33開我道眼尾句影END 536.650，strict 536.636771–537.983542正好在二障首次白話重引之前，應取中點537.310157。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "note_fix",
+    "adjudication_note": "前段尾=i34仗(障)@544.970–545.290（圓覺經裡是事障理障，完整白話尾在理障）；own_first=所@546.380、知@546.680、证(障)@546.900、你@547.400、可@547.560、以@547.720、理@547.860、解@548.000，對應所知障你可以理解，印字所知障也可以理解為理障；COMM白話開頭=所知障也可以理解為理障就是義理不通與外道理論障礙；strict=546.107313–546.418312（0.311s）、soft=546.096396–546.478667，取strict中點546.262813；淘汰=545.257687–545.882042為理障後較早停，548.424833已在为你这样就意力之前；R所有權=i34事障理障，本段所知障理障與外道理論排斥正見白話；舊值差=793.330→546.263（−247.067），zero旗=True→false；限制=root覆核把原note誤標的較早症@541.420–541.660改為完整前段尾理障END 545.290，start不變。",
+    "reason": "start=546.263確為所知障前最後strict中點，但原note把前段尾寫成症@541.420–541.660，漏掉後面那个圆觉经你说是事障理障@542.730–545.290；修正前段尾為仗END 545.290，時間不變。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "前段長END 571.700，本段煩惱上呢在繁復的@572.200起；strict 571.640479–572.029292中點571.834886，煩惱障凡夫痛苦與執著根源屬本段，start=571.835正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "replace",
+    "start": 589.59,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i36楚@589.370–589.590（在這裡不需要分得很清楚）；own_first=总@589.590、之@589.730、烦@591.200、恼@591.360、战(障)@591.540、但@591.800、是@591.880、烦@592.060，對應總之煩惱障但是煩，印字總之煩惱障但煩惱障這個意思裡很難聯想到業障；COMM白話開頭=總之煩惱障很難聯想到業障與圓覺經事障就是業障；strict/soft在楚END至總onset無實停，依接觸型取楚END=589.590；淘汰=初裁strict 590.002562–590.466208位於本段總之之後，會把總之留給i36，587.374646–587.792604在可以这么说在这不之前，590.858104已在但是烦恼战这个之前；R所有權=i36分得很清楚，本段煩惱障與事障业障白話；舊值差=初裁590.234→589.590（−0.644），舊SoT 793.330→589.590（−203.740），zero旗=True→false；限制=root覆核修正吞本段段頭總之，舊zero恢復READ。",
+    "reason": "原字流總@589.590、之@589.730就是本段段頭「總之」，初裁590.234取總之後strict 590.002562–590.466208中點，讓總之落入i36；前段楚END與總onset同為589.590且無實停，應contact=589.590。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "前段碍END 625.520，本段陷你回远头来@627.220起，對應下一句啊；strict 625.675354–627.285583中點626.480469，start=626.480正確，i39安敏穹廬從628.900另起。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "前段來END 628.520，本段安敏穹廬發鳥明星@628.900起，對應惟願如來哀愍窮露發妙明心開我道眼；來與安之間無實停，contact=628.520正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "前段星星END 637.650，本段這一句是應該知道@637.670起；星END與這onset僅0.020s且無實停，contact=637.650正確，不知道有不生不滅自性屬本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "前段些END 644.160，本段然後下一句@644.890起；strict 644.073729–644.945062中點644.509396，start=644.509正確，希望如來從646.760屬下一段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "前段句END 645.570，本段希望如來安敏窮路@646.760起；strict 645.544562–645.980479中點645.762521，start=645.763正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "前段路END 648.340，本段好窮路窮就是貧窮@650.140起；strict 648.552187–650.243250中點649.397719，露宿無處安心立命屬本段，start=649.398正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "前段方END 668.010，本段然後下一句@670.150起；strict 667.975625–669.644104中點668.809865，start=668.810正確，發妙明心從671.030屬i45。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "前段句END 670.850，本段發妙內心開我道遠@671.030起，對應發妙明心開我道眼；句與發之間無實停，contact=670.850正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "前段遠END 673.610，本段希望活開始讓我們@674.190起；strict 673.515958–673.964042中點673.740000，佛開示與道眼智慧之眼屬本段，start=673.740正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "replace",
+    "start": 687.27,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i46心@687.170–687.270（讓我們找回我們的真心）；own_first=让@687.510、下@689.150、下@689.430、句@689.550–689.670，對應好下下句，印字好下一句；COMM白話開頭=好下一句導言；strict/soft在心END至讓onset無實停，依接觸型取心END=687.270；淘汰=初裁strict 687.667021–689.278292位於本段讓字之後且與其音節交疊，會把段頭留給i46，685.921187–686.302021在让我们走回我们之前；是這是如來@689.670起屬i48即時如來，不是本段文字；R所有權=i46找回真心，本段好下一句；舊值差=初裁688.473→687.270（−1.203），舊SoT 1206.100→687.270（−518.830），zero旗=True→false；限制=root覆核修正吞本段段頭與note誤納i48字流，舊zero恢復READ。",
+    "reason": "初裁own_first已記讓@687.510，卻取讓之後strict 687.667021–689.278292中點688.473；前段心END 687.270與讓之間無實停，應contact=687.270。原note還把是這是如來@689.670起混入i47，那些字實為i48即時如來開頭。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "replace",
+    "start": 689.67,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i47句@689.550–689.670（好下一句）；own_first=是(即)@689.670、这(时)@690.180、是@690.380、如@690.660、来@690.800、从@691.240、胸@691.720、万@692.080，對應即時是如來從胸萬，印字即時如來從胸卍字湧出寶光；SUTRA首次宣讀=是@689.670，COMM不適用；strict/soft在句END至是onset無實停，依接觸型取句END=689.670；淘汰=初裁690.380切掉是這是等即時開頭，687.667021–689.278292在好下一句之前，694.933167已在有百千色之前；R所有權=i47下一句，本段即時如來從胸卍字涌出寶光其光晃昱有百千色十方微塵普佛世界一時周遍有實念，非zero；舊值差=初裁690.380→689.670（−0.710），舊SoT 1207.630→689.670（−517.960），zero旗=True→false；限制=root覆核修正即時段頭與前段note所有權，舊zero恢復READ。",
+    "reason": "前段好下一句止於句END 689.670，原字流隨即是這是如來@689.670–691.040，對應本段即時如來；初裁690.380把即時的是這是切給i47，且前段尾誤寫成這，應contact=689.670。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "前段眾END 705.160，本段前面是如來從這個@707.420起；strict 705.139000–706.607188中點705.873094，面門放光與胸中卍字意義屬本段，start=705.873正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "前段以END 721.150，本段但是咱們就不說這@721.370起；以與但之間無實停，contact=721.150正確，核心義理與卍字智慧屬本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "前段哈END 752.800，本段遍觀石方所有寶刹@753.580起；strict 752.681104–753.623146中點753.152125，遍灌十方與旋至阿難大眾屬本段，start=753.152正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "前段的END 788.700至下@791.750雖有3.055s ASR洞，strict 788.781458–791.825958證實為3.044s實體停頓，且既有780–805／785–810雙窗未見夾藏話語；中點790.303708與下一句內容轉場一致，start=790.304正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "前段句END 792.070，本段告阿蘭言五經為主@792.970起，對應告阿難言吾今為汝建大法幢；句與告之間無實停，contact=792.070正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "前段也END 804.230，本段我告訴阿蘭我今天@805.070起；strict 804.825896–805.223313中點805.024605，建大法幢與清净眼白話屬本段，start=805.025正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "前段思END 837.100，本段這個我要威逆信敬@838.360起；strict 837.037979–838.080979中點837.559479，妙微密性淨明心拆解與找回自性屬本段，start=837.559正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "前段了END 857.250，本段他們祖先打我見光@858.530起，對應阿難汝先答我見光明拳；strict 857.148563–858.444625中點857.796594，start=857.797正確，後續此拳光明至汝將誰見仍屬本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "replace",
+    "start": 868.707,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i56剑(見)@867.780–868.110（汝將誰見，ASR作江庐神剑）；own_first=从@869.620、这@869.880、里@870.140、这@870.400、一@870.560、句@870.740、开@870.980、始@871.140，對應從這裡這一句開始，印字從這一句開始是十番顯見的第一個見叫見性唯心；SUTRA首次=i56他@858.530起，COMM白話開頭=從這一句開始是十番顯見的第一個見與能見功用屬於心；strict 868.082875–868.806875與868.809875–869.330708僅隔0.003000s，屬同一實體停頓碎段，soft合併為868.072937–869.334000，依合併strict 868.082875–869.330708取中點868.706792；淘汰=初裁strict 865.003917–867.063354在汝將誰見之前，會吞掉前段江庐神剑，863.752792–864.175375在云何成拳內；R所有權=i56汝將誰見，本段十番顯見第一見與能見的功用屬於心白話；舊值差=初裁866.034→868.707（+2.673），舊SoT 1396.620→868.707（−527.913），zero旗=True→false；限制=root覆核修正吞前段汝將誰見並合併0.003s碎裂實停。",
+    "reason": "初裁start=866.034落在i56江庐神剑（汝將誰見）之前，且把神剑誤列i57 own_first；實際COMM從@869.620才開始。劍END 868.110後strict兩段僅隔0.003s、soft合併為868.072937–869.334000，應取合併strict 868.082875–869.330708中點868.706792。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "前段新END 883.020，本段那我們看這一句哈@884.110起；strict 883.502833–884.163833中點883.833333，佛先拿手晃與光明拳云何成拳白話屬本段，start=883.833正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "前段的END 913.010，本段下一句阿蘭言@914.000起；strict 913.591979–914.035396中點913.813688，start=913.814正確，阿難言由佛全體從915.370屬i60。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]
