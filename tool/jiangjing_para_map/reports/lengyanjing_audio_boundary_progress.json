@@ -471,7 +471,7 @@
   "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
   "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
   "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-03T17:06:00.383476+08:00",
+  "updated_at": "2026-12-03T17:09:19.878189+08:00",
   "lecture_history": [
     {
       "lecture": 1,
@@ -2985,7 +2985,7 @@
     "tool/jiangjing_para_map/reports/lengyanjing_L10_earcheck.md"
   ],
   "durable_work_table": true,
-  "next_action": "root_review_i_90",
+  "next_action": "root_review_i_102",
   "ordered_lectures": [
     1,
     2,
@@ -3012,18 +3012,6 @@
   "source_json": "audio_map3/lengyanjing.json",
   "work_table_sha256": "e2ba571b7629b61859ac64bfe2faec1968123ef1f44aa3baff42281662b19686",
   "review_pending_indices": [
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
     102,
     103,
     104,
@@ -3140,11 +3128,23 @@
     86,
     87,
     88,
-    89
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101
   ],
-  "review_next_i": 90,
+  "review_next_i": 102,
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L10_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-03T17:06:00.383476+08:00",
+  "last_checkpoint_at": "2026-12-03T17:09:19.878189+08:00",
   "readback_valid": true,
   "last_completed_i": 126,
   "resumed_at": "2026-12-03T15:28:53.906281+08:00",
@@ -3289,14 +3289,14 @@
     126
   ],
   "review_complete": false,
-  "review_work_sha256": "ddba36cc6fb1c6dc811e3cb26188fce91f9e81ea38319c77760177efa839a341",
+  "review_work_sha256": "db6084ffbf8bcfda705af23a49ee50b3ccb7861a882f080fe06dd8bf204f8bd1",
   "review_criteria": {
     "all_initial_rows_rechecked": true,
     "reason": "All L10 rows were explicitly high-risk flagged during initial adjudication; includes unchanged i=119 as an unchanged-row control.",
     "raw_context_required": true,
     "independent_reviewer": false
   },
-  "last_reviewed_i": 89,
+  "last_reviewed_i": 101,
   "review_batch_history": [
     {
       "indices": [
@@ -3502,6 +3502,32 @@
         87,
         88,
         89
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
       ],
       "count": 6,
       "accept": 6,

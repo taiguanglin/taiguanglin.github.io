@@ -688,5 +688,89 @@
     "reason": "前段塵END 1194.220，本段見和虧損@1194.460起，對應見何虧損；strict 1194.201458–1194.507687中點1194.354573，start=1194.355正確。",
     "raw_context_rechecked": true,
     "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "前段損END 1195.240，本段那麼我們的見性有@1195.240起；損END與那onset同刻且無實停，contact=1195.240正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "前段的END 1205.200，本段下一句@1206.430起；strict 1205.200250–1206.308167中點1205.754209，start=1205.754正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "前段句END 1206.870，本段發那人充滿眼前@1207.350起，對應阿難言諸盲眼前；strict 1206.901208–1207.381292中點1207.141250，start=1207.141正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "前段建END 1211.830，本段按照反過來問了@1211.830起，對應阿難反過來問；建END與按onset同刻且無實停，contact=1211.830正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "原字流民和誠信@1220.430–1221.030是i93云何成見重念，本段我們這是從從反復@1221.230起；信END至我僅0.200s且無實停，contact=1221.030保留重引所有權，conf=0.80合理。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "前段說END 1243.750，本段播報完了珠馬無眼@1244.400起，對應佛告阿難諸盲無眼；strict 1244.043396–1244.436604中點1244.240000，start=1244.240正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "前段題END 1254.450，本段他然呢這個盲者呢@1255.330起；strict 1254.578604–1255.349625中點1254.964115，盲人與暗室正常人比較屬本段，start=1254.964正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "前段別END 1272.640，本段班長回答說@1272.920起，對應阿難回答說；別與班之間無實停，contact=1272.640正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "前段說END 1274.100，本段如來是證此案中人@1274.480起，對應如是世尊此暗中人；dump雖有0.380s字隙但strict/soft無實停，contact=1274.100正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "前段意END 1278.800，本段當然說了這個暗中@1279.200起，對應阿難說這個暗中人；strict 1278.727250–1279.230125中點1278.978688，start=1278.979正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "前段的END 1292.210，本段我发了@1292.800位於下段阿難若無眼人前，依位置與過場語義判下一句；strict 1292.455229–1292.823521中點1292.639375，start=1292.639可保留，ASR弱證據conf=0.75不提高。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "前段了END 1293.420，本段你若屋眼献血发展@1293.420起，對應阿難若無眼人全見前黑；了END與你onset同刻且無實停，contact=1293.420正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]
