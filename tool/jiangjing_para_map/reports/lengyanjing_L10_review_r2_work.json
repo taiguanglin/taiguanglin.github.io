@@ -467,10 +467,14 @@
   },
   {
     "i": 62,
-    "verdict": "accept",
-    "reason": "前段色END 951.980，本段並將紫金方寸二放@952.670起；strict 952.255354–952.694875中點952.475115，赩如寶山清淨所生與佛身放光屬本段，start=952.475正確。",
+    "verdict": "replace",
+    "start": 972.121,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i61光@970.970–971.150（佛的身體自己會放光）；own_first=艳@972.850、如@973.130、宝@973.310、山@973.470、清@973.830、净@974.010、所@974.210、生@974.370，對應赩如寶山清淨所生；COMM白話開頭=赩如寶山清淨所生這個佛的身體豔如寶山會放光；strict=971.257208–972.983937（1.727s）、soft=971.250125–972.986646，取strict中點972.120573；淘汰=初裁952.475與root首輪接受值把i61印字「又將此金方寸安放在暗室…自己會放光」整段誤歸i62，batch fuzzy t=963.610亦只是i61後段比喻、不是本段開頭，974.623187–974.949521已在清淨所生後；R所有權=i61暗室放光與夜明珠比喻，本段赩如寶山清淨所生與故有光明白話；舊值差=初裁952.475→972.121（+19.646），舊SoT 1484.250→972.121（−512.129），zero旗=True→false；限制=post-validation依pid/text對帳修正整段內容歸屬，batch fuzzy殘餘同時排除。",
+    "reason": "pid/text對帳顯示并將此金方寸…自己會放光全部印在i61，i62實際從艳如寶山清淨所生@972.850起；前段光END 971.150後strict 971.257208–972.983937中點972.120573才是本段轉場。",
     "raw_context_rechecked": true,
-    "mode": "root_only_recheck_not_independent_reviewer"
+    "post_validation": true,
+    "previous_verdict": "accept"
   },
   {
     "i": 63,
@@ -481,10 +485,14 @@
   },
   {
     "i": 64,
-    "verdict": "accept",
-    "reason": "前段我END 987.710，本段是用眼睛看到的我@987.710起；我END與是onset同刻且無實停，contact=987.710正確。",
+    "verdict": "replace",
+    "start": 987.41,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i63观@987.170–987.410（我實眼觀，ASR作我是眼觀）；own_first=我@987.570、是@987.710、用@987.910、眼@988.090、睛@988.250、看@988.490、到@988.670、的@988.790，對應我是用眼睛看到的；SUTRA首次=i63我@986.590起，COMM白話開頭=我是用眼睛看到的；strict/soft在觀END至我onset無實停，依接觸型取觀END=987.410；淘汰=初裁與root首輪987.710誤把本段首字我當前段尾，造成pin bleed −0.140且batch late 0.14，986.305375–986.719812在我是眼观之前，989.106063已在五輪指端之前；R所有權=i63我實眼觀，本段我是用眼睛看到的；舊值差=初裁987.710→987.410（−0.300），舊SoT 1593.630→987.410（−606.220），zero旗=True→false；限制=post-validation metric／batch／pin聯合發現段頭我誤屬，root覆核改回前段觀END。",
+    "reason": "metric／batch／pin殘餘聯合複核：i63我實眼觀已止於觀END 987.410，我@987.570是本段我是用眼睛看到的首字，不是前段尾；原987.710造成pin bleed −0.140與batch late 0.14，故改contact=987.410。",
     "raw_context_rechecked": true,
-    "mode": "root_only_recheck_not_independent_reviewer"
+    "post_validation": true,
+    "previous_verdict": "accept"
   },
   {
     "i": 65,
@@ -604,10 +612,14 @@
   },
   {
     "i": 78,
-    "verdict": "accept",
-    "reason": "前段失END 1133.520，本段這個鍵也就是說你@1135.240起；strict 1133.431729–1135.283104中點1134.357417，下一句你的見還在屬本段，start=1134.357正確。",
+    "verdict": "replace",
+    "start": 1141.55,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i77思@1141.310–1141.550（你的見還在是這個意思）；own_first=下@1141.570、一@1141.730、句@1141.930，對應下一句；COMM白話開頭=下一句；strict/soft在思END至下onset無≥0.3s實停（soft 1141.382417–1141.634188僅0.252s），依接觸型取思END=1141.550；淘汰=初裁1134.357與root首輪接受值把i77印字「也就是說你就算沒有了眼根你的見還在是這個意思」誤歸i78，造成0.37字/s胖span與fuzzy t=1141.570殘餘，1139.395729–1140.902625在前段見還在解釋內；R所有權=i77見還在的完整解釋，本段僅下一句過場；舊值差=初裁1134.357→1141.550（+7.193），舊SoT 1594.860→1141.550（−453.310），zero旗=None→false；限制=post-validation依pid/text對帳修正前段解釋與過場所有權。",
+    "reason": "i77印字明確包含「也就是說你就算沒有了眼根，你的見還在，是這個意思」，i78只有下一句；初裁1134.357把這7.2秒解釋切給i78，形成0.37字/s胖span。思END 1141.550與下@1141.570相接且無≥0.3s實停，應contact=1141.550。",
     "raw_context_rechecked": true,
-    "mode": "root_only_recheck_not_independent_reviewer"
+    "post_validation": true,
+    "previous_verdict": "accept"
   },
   {
     "i": 79,

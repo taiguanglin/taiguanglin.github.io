@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 10,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "664399532a33923ffe6dcb69311a22070b0c11e8587da77d6bdfe0c479a0850e",
+    "sandbox_all_three_applies": "f522f40f40d78945b4ede03b2cf6b795c2fb7a3ba66f97b7b0d51babf9bbf049"
+  },
+  "apply": {
+    "first_changes": 126,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "0e908b12ff18d06d8d55a15a75aec0a445f5cb3b1f83c47f366f071351d42149",
+      "2": "88cf04edbac2f3d39a380b969be0b3c6a1330d16f6b486e87061e193edaf7db7",
+      "3": "88cf04edbac2f3d39a380b969be0b3c6a1330d16f6b486e87061e193edaf7db7"
+    }
+  },
+  "sandbox_path": "/tmp/lengyanjing_L10_sandbox_r2c/audio_map3/lengyanjing.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L10_structural_r2.json",
+    "sha256": "1455af62060e862affa868066d2e33eb1a205a64b456f0ff21b48205b2665b66",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 2,
+    "read_count": 125
+  },
+  "metric": {
+    "before": {
+      "n": 11,
+      "within_0_3": "7/11 (64%)",
+      "within_0_7": "8/11 (73%)",
+      "median": -0.15,
+      "mean": -0.32,
+      "min": -3.44,
+      "max": 1.85
+    },
+    "after_sandbox": {
+      "n": 57,
+      "within_0_3": "30/57 (53%)",
+      "within_0_7": "45/57 (79%)",
+      "median": -0.22,
+      "mean": -0.33,
+      "min": -2.08,
+      "max": 2.08
+    },
+    "interpretation": "停頓轉場制下early增加是設計；所有after |d|>0.7逐筆裁定，i64 pin bleed修復後為0。",
+    "residuals": [
+      {
+        "i": 5,
+        "d": -2.08,
+        "t_first": 28.11,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "t_first=28.110是像白佛達後的而白佛言；本段像@27.210起，strict 25.028167–27.026771中點26.027為刻意停頓lead-in。"
+      },
+      {
+        "i": 24,
+        "d": 2.08,
+        "t_first": 279.36,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=279.360命中前段以以大學；本段他@281.440、你想想看@282.470起，contact=281.440正確。"
+      },
+      {
+        "i": 25,
+        "d": -0.97,
+        "t_first": 329.51,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段還@329.510起，start=328.541在strict 327.738479–329.342854內，屬刻意停頓lead-in。"
+      },
+      {
+        "i": 27,
+        "d": -0.9,
+        "t_first": 375.7,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段在@375.700起，start=374.803在strict 374.582479–375.023833內，屬刻意停頓lead-in。"
+      },
+      {
+        "i": 28,
+        "d": -1.0,
+        "t_first": 412.39,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段從@412.390起，start=411.385在strict 410.354458–412.414854內，屬刻意停頓lead-in。"
+      },
+      {
+        "i": 29,
+        "d": -1.05,
+        "t_first": 434.16,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段還@434.160起，start=433.114在strict 432.624333–433.604125內，屬刻意停頓lead-in。"
+      },
+      {
+        "i": 31,
+        "d": -0.9,
+        "t_first": 485.2,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段所@485.200起，start=484.296在strict 483.617354–484.975562內，屬刻意停頓lead-in。"
+      },
+      {
+        "i": 43,
+        "d": -1.17,
+        "t_first": 650.57,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=650.570是窮路重引；本段好@650.140起，strict 648.552187–650.243250中點649.398正確。"
+      },
+      {
+        "i": 49,
+        "d": -1.55,
+        "t_first": 707.42,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段前@707.420起，start=705.873在strict 705.139000–706.607188內，屬刻意停頓lead-in。"
+      },
+      {
+        "i": 53,
+        "d": -0.9,
+        "t_first": 792.97,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段告@792.970起，start=792.070為下一句END接觸邊界，屬刻意lead-in。"
+      },
+      {
+        "i": 71,
+        "d": -0.89,
+        "t_first": 1026.27,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段從@1025.990、下@1026.270起，start=1025.379在strict 1024.720312–1026.037208內，屬刻意停頓lead-in。"
+      },
+      {
+        "i": 77,
+        "d": 1.1,
+        "t_first": 1109.34,
+        "classification": "metric_previous_text_or_repeated_hit",
+        "adjudication": "t_first=1109.340命中前段軍箭全無附近；本段這@1110.620時@1110.780起，contact=1110.440正確。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 79,
+    "after_suspects": 5,
+    "residuals": [
+      {
+        "i": 14,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句@152.840，合併strict中點151.882；no-evidence是短句工具盲點。"
+      },
+      {
+        "i": 52,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句@791.750，3.044s實體停頓中點790.304；no-evidence是短句工具盲點。"
+      },
+      {
+        "i": 63,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "我實眼觀有實念：我@986.590、是@986.830、眼@987.010、觀@987.170–987.410，strict中點986.513正確。"
+      },
+      {
+        "i": 91,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句@1206.430，strict 1205.200250–1206.308167中點1205.754正確。"
+      },
+      {
+        "i": 100,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句ASR作我发了@1292.800，位置與後段阿難若無眼人連貫，conf=0.75保留人工耳核。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 111,
+    "after_defects": 7,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 14,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句@152.840，合併strict中點151.882；no-evidence是短句工具盲點。"
+      },
+      {
+        "i": 52,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句@791.750，3.044s實體停頓中點790.304；no-evidence是短句工具盲點。"
+      },
+      {
+        "i": 63,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "我實眼觀有實念：我@986.590、是@986.830、眼@987.010、觀@987.170–987.410，strict中點986.513正確。"
+      },
+      {
+        "i": 91,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句@1206.430，strict 1205.200250–1206.308167中點1205.754正確。"
+      },
+      {
+        "i": 100,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句ASR作我发了@1292.800，位置與後段阿難若無眼人連貫，conf=0.75保留人工耳核。"
+      }
+    ],
+    "note": "after 7=2個章首zero+5個短句no-evidence，全部逐項裁定。"
+  },
+  "span_audit": {
+    "before_lecture_10": {
+      "skip_ok": 34,
+      "span_ok": 21,
+      "unknown": 30,
+      "span_bad": 42
+    },
+    "after_lecture_10": {
+      "skip_ok": 2,
+      "span_ok": 120,
+      "unknown": 5,
+      "span_bad": 0
+    },
+    "before_ok_rate": "55/127 = 43.3%",
+    "after_ok_rate": "122/127 = 96.1%",
+    "residuals": [
+      {
+        "i": 17,
+        "verdict": "unknown",
+        "adjudication": "如人說食終不能飽由昨@182.480起至正END 185.320，strict中點182.158正確；ASR失真造成unknown。"
+      },
+      {
+        "i": 38,
+        "verdict": "unknown",
+        "adjudication": "下一句啊由陷@627.220起，strict 625.675354–627.285583中點626.480正確。"
+      },
+      {
+        "i": 47,
+        "verdict": "unknown",
+        "adjudication": "好下一句由讓@687.510起，前段心END 687.270接觸正確；短過場造成unknown。"
+      },
+      {
+        "i": 100,
+        "verdict": "unknown",
+        "adjudication": "下一句ASR作我发了@1292.800，strict中點1292.639正確，保留conf=0.75耳核。"
+      },
+      {
+        "i": 126,
+        "verdict": "unknown",
+        "adjudication": "那麼好了這是十番顯見@1793.540起，contact正確；收尾未完整轉寫與尾端實靜音造成unknown。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_L10_only": {
+      "verbatim": 6,
+      "pinned": 4,
+      "lead_in": 2,
+      "bleed": 0,
+      "no_verbatim_hit": 121,
+      "bleed_rows": []
+    },
+    "after_L10_only": {
+      "verbatim": 26,
+      "pinned": 4,
+      "lead_in": 22,
+      "bleed": 0,
+      "no_verbatim_hit": 101,
+      "bleed_rows": []
+    },
+    "whole_series_after": "verbatim 300; pinned 48; lead-in 252; bleed 0; no-verbatim-hit 816",
+    "interpretation": "bleed 0→0；lead-in增加是停頓轉場設計。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 127,
+    "accept_count": 101,
+    "replace_count": 22,
+    "note_fix_count": 4,
+    "replace_indices": [
+      7,
+      8,
+      14,
+      18,
+      24,
+      34,
+      37,
+      47,
+      48,
+      57,
+      62,
+      64,
+      66,
+      68,
+      69,
+      70,
+      72,
+      73,
+      75,
+      77,
+      78,
+      80
+    ],
+    "note_fix_indices": [
+      32,
+      35,
+      71,
+      110
+    ],
+    "post_merge_recheck_indices": [
+      57,
+      68,
+      72
+    ],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true,
+    "post_validation_replace_indices": [
+      62,
+      64,
+      78
+    ]
+  },
+  "clip_probes": [
+    {
+      "path": "/tmp/lengyanjing_L10_clip_1035_1047.json",
+      "sha256": "fe45970cac670fa8b8157053610989a5b612c9a39a8a35f6769bf26332c70433",
+      "boundary_i": 72,
+      "windows": [
+        "1035-1045",
+        "1037-1047"
+      ]
+    }
+  ],
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck 127 unique indices: 101 accept, 22 replace, 4 note_fix.",
+    "Post-validation replacements i62/i64/i78 repaired ownership and pin bleed.",
+    "confirmed/reviewed were not set by agent."
+  ],
+  "SoT_sha256": "f522f40f40d78945b4ede03b2cf6b795c2fb7a3ba66f97b7b0d51babf9bbf049"
+}

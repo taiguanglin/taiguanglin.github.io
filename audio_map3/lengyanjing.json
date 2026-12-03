@@ -8033,1102 +8033,962 @@
         {
           "pid": "p-se1587b12",
           "text": "阿难闻已，重复悲泪，五体投地，长跪合掌而白佛言：“自我从佛发心出家，恃佛威神，常自思惟，无劳我修将谓如来惠我三昧，不知身心本不相代，失我本心。虽身出家，心不入道。譬如穷子舍父逃逝，今日乃知虽有多闻，若不修行，与不闻等。如人说食，终不能饱。世尊，我等今者二障所缠，良由不知寂常心性。惟愿如来哀愍穷露，发妙明心，开我道眼。”即时，如来从胸卍字涌出宝光，其光晃昱有百千色。十方微尘普佛世界一时周遍，遍灌十方所有宝刹诸如来顶，旋至阿难及诸大众。告阿难言：“吾今为汝建大法幢，亦令十方一切众生，获妙微密性净明心，得清净眼。”",
-          "start": 12.94,
-          "end": 12.94,
-          "conf": 0.98,
-          "method": "dtw-frag",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-se4124bde",
           "text": "“阿难，汝先答我，见光明拳。此拳光明，因何所有？云何成拳？汝将谁见？”阿难言：“由佛全体阎浮檀金，赩如宝山，清净所生，故有光明。我实眼观五轮指端，屈握示人，故有拳相。”佛告阿难：“如来今日实言告汝，诸有智者要以譬喻而得开悟。阿难，譬如我拳，若无我手，不成我拳。若无汝眼，不成汝见。以汝眼根，例我拳理，其义均不？”阿难言：“唯然，世尊。既无我眼，不成见。以我眼根，例如来拳，事义相类。”佛告阿难：“汝言相类，是义不然。何以故？如无手，人拳毕竟灭。彼无眼者，非见全无。所以者何？汝试于途询问盲人：‘汝何所见？’彼诸盲人必来答汝：‘我今眼前唯见黑暗，更无他瞩。’以是义观，前尘自暗，见何亏损？”阿难言：“诸盲眼前，唯睹黑暗，云何成见？”佛告阿难：“诸盲无眼，唯观黑暗。与有眼人处于暗室，二黑有别？为无有别？”“如是，世尊，此暗中人与彼群盲，二黑校量，曾无有异。”“阿难，若无眼人全见前黑，忽得眼光还于前尘，见种种色，名眼见者；彼暗中人全见前黑，忽获灯光，亦于前尘见种种色，应名灯见。若灯见者，灯能有见，自不名灯。又则灯观，何关汝 事？是故当知，灯能显色。如是见者，是眼非灯。眼能显色，如是见性，是心非眼。",
-          "start": 12.94,
-          "end": 15.4,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-s5d9e8ba7",
           "text": "《楞严经》第十期。我们从这本书的四十二页开始看，从这里开始叫十番显见，我们看原文。",
-          "start": 15.4,
-          "end": 19.58,
-          "conf": 0.997,
-          "method": "dtw",
-          "confirmed": false
+          "start": 0.94,
+          "end": 12.809,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb2ef8de0",
           "text": "阿难闻已，重复悲泪，五体投地，长跪合掌，",
-          "start": 19.58,
-          "end": 19.58,
+          "start": 12.809,
+          "end": 17.931,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdbf4b324",
           "text": "阿难听到之后哭着，又悲伤的哭泣，然后五体投地，长跪合掌。",
-          "start": 19.58,
-          "end": 27.21,
-          "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 17.931,
+          "end": 26.027,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s404c544d",
           "text": "而白佛言：“自我从佛发心出家，恃佛威神，常自思惟，无劳我修将谓如来惠我三昧，",
-          "start": 27.21,
-          "end": 33.75,
-          "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 26.027,
+          "end": 36.853,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sec79c68e",
           "text": "自从发心跟着佛出家之后，仰仗着佛的威神。“常自思惟”，经常自己想。“无劳我修”，就算不用我辛苦修行，“将谓如来惠我三昧”，相信这个佛一定会赐我定力的。",
-          "start": 33.75,
-          "end": 54.85,
-          "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 36.853,
+          "end": 54.77,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8a93bb1b",
           "text": "三昧——禅的意思，也翻译成三摩地，后来翻译成三摩耶。三昧和三摩地，在这里是通着的，但是有时候是分开来讲。通常我们认为，这个三昧就是指禅定，但是是菩萨境界的禅定，所以在大乘里讲三昧。",
-          "start": 54.85,
-          "end": 73.24,
-          "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 54.77,
+          "end": 74.842,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2e2b9a00",
           "text": "然后下一句，",
-          "start": 73.24,
-          "end": 644.89,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false
+          "start": 74.842,
+          "end": 77.182,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s52751eb5",
           "text": "不知身心本不相代，失我本心。虽身出家，心不入道。",
-          "start": 644.89,
-          "end": 913.85,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false,
-          "zero": true
+          "start": 77.182,
+          "end": 85.172,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se57da7b9",
           "text": "不知道身心本不相待，这里指的是——和佛的身心和我的身心，本不相待，是不能代替的。因为他前面说是以为佛会把三昧力给他，也就是把修行的境界给他，那实际上做不到的，所以他说佛和我的心是不能相待的。",
-          "start": 913.85,
-          "end": 913.85,
+          "start": 85.172,
+          "end": 105.264,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6774cac6",
           "text": "因此“失我本心。虽身出家，心不入道”。虽然失了本心，就是忘记了自己本来是，本来面目。“虽身出家，心不入道”，虽然身体是出家的，但是心还没有出家，还没有进入到修行当中去。",
-          "start": 913.85,
-          "end": 913.85,
+          "start": 105.264,
+          "end": 122.616,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s38ee0543",
           "text": "譬如穷子舍父逃逝，",
-          "start": 913.85,
-          "end": 913.85,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false,
-          "zero": true
+          "start": 122.616,
+          "end": 124.89,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s56766e51",
           "text": "这是《法华经》里的一个比喻。一个穷人在外面流浪，他不知道自己本来是富二代，本来自己的爸爸是个有钱人，是这样的一个比喻。这就是这比喻，一个凡夫，像我们这些凡夫不知道，我们本来就有一个不生不灭的自性，把虚妄的心当作自己来在轮回当中受苦，是这个比喻。",
-          "start": 913.85,
-          "end": 913.85,
+          "start": 124.89,
+          "end": 151.882,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s34f981e0",
           "text": "下一句，",
-          "start": 913.85,
-          "end": 913.85,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false
+          "start": 151.882,
+          "end": 153.49,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saa6243cc",
           "text": "今日乃知虽有多闻，若不修行，与不闻等。",
-          "start": 913.85,
-          "end": 913.85,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false,
-          "zero": true
+          "start": 153.49,
+          "end": 157.651,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb88397c6",
           "text": "今天才知道，虽然我多闻，知道很多知识，但是不修行的话，与不闻的，不知道的人是一样的。如果没有真实的修行，那就和什么都不知道的人实际上是一样的。反正死了肯定会继续轮回，而且每一次重新投胎的时候会失去记忆，以前学过的大概率都会慢慢都会遗忘。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 157.651,
+          "end": 182.158,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7636c14f",
           "text": "如人说食，终不能饱。",
-          "start": 1005.07,
-          "end": 1005.07,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false,
-          "zero": true
+          "start": 182.158,
+          "end": 185.32,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf8e8c8e8",
           "text": "就像一个人一天天在嘴上说吃饭吃饭，但是始终不吃，那肯定是饱不了的，所以在这里强调的是真实的修行。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 185.32,
+          "end": 195.592,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf97e00d4",
           "text": "我看网上有人做我的切片，发到网上。看下面评论，有些真实修行的人，他们觉得这个经验很宝贵。不修行的人，就拿书上的那种佛经也好，其他某些大师说的，拿这个话来找毛病。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 195.592,
+          "end": 213.381,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sffe1c8e4",
           "text": "就像说我说呼吸是没有办法真正的入到初禅，因为初禅对肉身的感觉是要灭掉的。但是你观着呼吸，呼吸就是肉身的变化过程。你一直抓着这个，那肯定是灭不了的。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 213.381,
+          "end": 229.807,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1ba6d3dd",
           "text": "他们有人就说，书上，佛经里说了，以前的佛经说，初禅可以观呼吸修，就能可以进入初禅、二禅、三禅、四禅。那么你这么想也可以，反正你不修行，不修行别人怎么说都可以。对于真实修行的人来说，那肯定这样的经验应该是很宝贵的。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 229.807,
+          "end": 252.528,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s395247d0",
           "text": "那么这种话用逻辑来讲，佛从这本书上，佛后期的书上看，佛的加持力极其强大，他会随便推一下，就可以把一个还有淫欲的人推成阿罗汉。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 252.528,
+          "end": 265.268,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb7c614fd",
           "text": "那么在这个书上说，观呼吸就可以入初禅。他可没说后边二禅、三禅、四禅怎么修法。我也可以说，打个比喻，我说背诵乘法口诀可以上大学，这话有毛病吗？",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 265.268,
+          "end": 281.44,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scf0a2ab5",
           "text": "大家想想看，用逻辑来想想看，背诵乘法口诀可以上大学。按照我们现在逻辑来听着，它好像是很扯淡的话。但是你实际上听一听，研究一下，背诵乘法口诀的确是学习的最初级阶段。我没说后面不学习，我没说只学乘法口诀就可以上大学，这样的话。我只是说背诵乘法口诀可以上大学，后面继续学的我都没说嘛，这样也……佛也是可以，很多事情也可以这么说的。所以很多人在文字上咬文嚼字，研究这些文字，不实修的话，你很难理解佛法在后面讲的很多内容，也更不可能是走向解脱。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 281.44,
+          "end": 328.541,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36690144",
           "text": "还有有人发了我讲的故事，就是我的一位师兄主动去向人忏悔，用板砖砸自己来忏悔的故事。有人又在下面又说，我知道他的意思就是，你只要自己心里放下就可以了，有一些人是这样的意思。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 328.541,
+          "end": 350.461,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1e40e48d",
           "text": "还有一些人是，你这也是自私的，是为了自己忏悔去主动去干这些事。这些人也都是不知道这世界业的真相，这个业怎么说，就是因为自性全部重叠在一起，所以理解别人产生的这种不好的情绪，这种痛苦都会反映到自己身上。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 350.461,
+          "end": 374.803,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4829319a",
           "text": "在这里没有什么慈悲不慈悲的问题，也不是自私不自私的问题，客观事实就是这样。所以你不消除影响的话，他就会成为业障一直障碍你。因为很多人都不知道，很多人学了佛法，也不知道自性重叠在一起的真相。所以总觉得自己只要好好修行，自己心里放下了，什么业都好，都和我自己无关一样。自己伤害的，对别人造成的伤害和自己都无关了，反正那是他的痛苦。我只要自己放下，我不介意了，那就可以。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 374.803,
+          "end": 411.385,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9ebdddeb",
           "text": "从这个逻辑发展出来，才有了那种“即身成佛”的说法。甚至有些宗派会做一些对其他众生比较残忍的事情，他们只要认为对自己修行有帮助的事情，哪怕就不惜伤害其他众生，因为他们不知道业的真实的运作的逻辑。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 411.385,
+          "end": 433.114,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saa7695b4",
           "text": "还有，自己去主动消业，把它看作是为了自己的行为。在凡夫的阶段，我们带着执着生活，所有的执着都可以是为自己。哪怕为自己，你去做一些事情，一旦利及到别人，那咱们也不能再说他这是为自己。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 433.114,
+          "end": 452.364,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s352c6901",
           "text": "在菩萨的境界里是没有我相人相的，所以可以说他完全不为自己。但是在凡夫的阶段，既然有我相，你所做的一切行为都是带有利己性的成分的。但是我们发心，发愿普度众生，这也是需要从有执着的状态里，尤其是有情绪和欲望的状态里发起来，才能后面把大愿带过去，带到后面的境界当中。如果前面你根本就不用执着心发心的话，后面也不可能产生。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 452.364,
+          "end": 484.296,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s014e561e",
           "text": "所以我看这些人，很多人抬杠啊，这是。基本怎么说呢，都是一些不修行的人，每天只是看书，看多了书就以为自己什么都知道。就算哪怕真的，别人修到了脱离身体的程度，就算我们境界里可以理解的二禅、三禅，可以出阳神的境界，他这种人也会说，这外道也可以修这样的，神通也不那么了不起，反正也不能解脱，这种说法。所以咱们修行就不和这些不实修的人，争口舌之长短，咱们就专注于自己的修行就好了。",
-          "start": 1005.07,
-          "end": 1005.07,
+          "start": 484.296,
+          "end": 523.214,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false,
-          "zero": true
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s504e0021",
           "text": "下一句，",
-          "start": 1005.07,
-          "end": 1005.07,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false,
-          "zero": true
+          "start": 523.214,
+          "end": 524.32,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5573ece8",
           "text": "世尊，我等今者二障所缠，良由不知寂常心性。惟愿如来哀愍穷露，发妙明心，开我道眼。”“",
-          "start": 793.33,
-          "end": 793.33,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 524.32,
+          "end": 537.31,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0e5c2746",
           "text": "二障”通常我们都说是烦恼障，所知障。在《圆觉经》里说是事障，理障。",
-          "start": 793.33,
-          "end": 793.33,
+          "start": 537.31,
+          "end": 546.263,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s52f48221",
           "text": "所知障也可以理解为理障，就是义理上不通。在这里所知就是专门强调，很多学了外道说法或者一些别的理论之后，被那些理论给障碍住了。就是相信了，对其他说法产生了我见，然后就开始排斥正见。这种叫所知障。",
-          "start": 793.33,
-          "end": 793.33,
+          "start": 546.263,
+          "end": 571.835,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s245e6f9a",
           "text": "烦恼障在凡夫的阶段里，你只要有痛苦都可以称之为烦恼，在情绪上的痛苦。那么三禅以下都是有烦恼，也可以这么说。到阿罗汉的境界里，也可以说所有的执着都是烦恼的根源，都是烦恼，也可以这么说，所以在这里不需要分得很清楚。",
-          "start": 793.33,
-          "end": 793.33,
+          "start": 571.835,
+          "end": 589.59,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7cff1880",
           "text": "总之，烦恼障……但是烦恼障这个意思里，很难让人联想到业障。烦恼障好像都是我们内心的烦恼和痛苦，身心的痛苦一样。但是在圆觉经里说是一个是事障，这个事障就是业障。和其他众生互动当中，让其他众生产生痛苦，产生了烦恼，然后对我产生了执着，这些都是称之为烦恼障。对于这个是事障、理障还是烦恼障、所知障，大家自己理解就可以了，对于核心义理的理解没有障碍。",
-          "start": 793.33,
-          "end": 793.33,
+          "start": 589.59,
+          "end": 626.48,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s148ad022",
           "text": "下一句，",
-          "start": 913.85,
-          "end": 1005.07,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false
+          "start": 626.48,
+          "end": 628.52,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7849d993",
           "text": "惟愿如来哀愍穷露，发妙明心，开我道眼。”“良由不知寂常心性”",
-          "start": 914.56,
-          "end": 914.56,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 628.52,
+          "end": 637.65,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbea2d61c",
           "text": "这一句应该指的是——不知道我们自己有不生不灭的自性，这样的意思。",
-          "start": 914.56,
-          "end": 914.56,
+          "start": 637.65,
+          "end": 644.509,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8608685e",
           "text": "好，下一句，",
-          "start": 1005.07,
-          "end": 1140.98,
+          "start": 644.509,
+          "end": 645.763,
           "conf": 0.85,
-          "method": "dtw",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s715bbc1e",
           "text": "希望如来哀悯穷路。",
-          "start": 1006.58,
-          "end": 1006.58,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 645.763,
+          "end": 649.398,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s630e641b",
           "text": "穷路，穷就是贫穷的意思，没有钱，就穷。路是就当做露宿街头，无所栖处，没有地方可以住的，叫做路。即无以安心立命，无法安心，让我们心没有可以安的地方。",
-          "start": 1006.58,
-          "end": 1006.58,
+          "start": 649.398,
+          "end": 668.81,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc0cbf01e",
           "text": "然后下一句，",
-          "start": 1140.98,
-          "end": 1206.1,
+          "start": 668.81,
+          "end": 670.85,
           "conf": 0.85,
-          "method": "dtw",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb73b890c",
           "text": "发妙明心，开我道眼，",
-          "start": 1141.93,
-          "end": 1141.93,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 670.85,
+          "end": 673.74,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3de2674a",
           "text": "希望佛开示，让我们找到我们的常住真心。“开我道眼”，道眼就是可以知道实相的智慧之眼，让我们开启智慧之眼，知道这个世界的真相，让我们找回我们的真心。",
-          "start": 1141.93,
-          "end": 1141.93,
+          "start": 673.74,
+          "end": 687.27,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2b371f33",
           "text": "好，下一句。",
-          "start": 1206.1,
-          "end": 1395.27,
+          "start": 687.27,
+          "end": 689.67,
           "conf": 0.85,
-          "method": "dtw",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s60003889",
           "text": "即时，如来从胸卍字涌出宝光，其光晃昱有百千色。十方微尘普佛世界一时周遍，遍灌十方所有宝刹诸如来顶，旋至阿难及诸大众。",
-          "start": 1207.63,
-          "end": 1207.63,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 689.67,
+          "end": 705.873,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s40566692",
           "text": "前面是如来从面门上放光，现在又开始从胸中卍字放光。这些你一定要给它找理由，说面门放光有什么意义，胸中卍字放光有什么意义，这样也可以。",
-          "start": 1207.63,
-          "end": 1207.63,
+          "start": 705.873,
+          "end": 721.15,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4f5f1927",
           "text": "但是咱们就不说这些个和核心义理不太、没有直接关联的话。总之佛从胸中卍字放光，代表智慧。胸中的卍字，在佛法上代表智慧。放出宝光，“其光晃昱”刚才好像读错了，就在这里看是念Huangyu，其光非常明耀，有百千色，有这么多种的颜色。“十方微尘普佛世界一时周遍”，佛的光，照遍所有法界，所有佛的世界。",
-          "start": 1207.63,
-          "end": 1207.63,
+          "start": 721.15,
+          "end": 753.152,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s53ddca6d",
           "text": "“遍灌十方所有宝刹诸如来顶”，所有十方，所有宝刹。也就是所有的佛的世界全部照到，还照到了所有其他世界的如来们的顶。“旋至阿难及诸大众”，直到这里，这个法会上的阿难以及法会上的大众们都照耀到。也就是说佛在他的法身境界里开始放光，一下子照遍所有法界。因为所有的自性都重叠在一起，在没有分别心的境界下，佛讲法都是可以直接普及到其他佛法、佛的世界的。",
-          "start": 1207.63,
-          "end": 1207.63,
+          "start": 753.152,
+          "end": 790.304,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf26b7f07",
           "text": "下一句，",
-          "start": 1395.27,
-          "end": 1481.85,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false
+          "start": 790.304,
+          "end": 792.07,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf7d8755a",
           "text": "告阿难言：“吾今为汝建大法幢，亦令十方一切众生，获妙微密性净明心，得清净眼。”",
-          "start": 1396.62,
-          "end": 1396.62,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 792.07,
+          "end": 805.025,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s39697988",
           "text": "佛说阿难，我今天为了你建个大法幢，幢是幢幡的幢，像旗子一样，立起来的。“亦令十方一切众生，获妙微密性净明心”，让十方所有的众生都看到自己的真性，“得清净眼”，获得可以看到实相的道眼。大概就可以理解为，让你们知道，你们都有不生不灭的自性，这个意思。",
-          "start": 1396.62,
-          "end": 1396.62,
+          "start": 805.025,
+          "end": 837.559,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9d8adafa",
           "text": "“妙微密性净明心”，每一个都拆解开来可以讲很多，有些书上是这样拆的，但是我们讲这个就没有必要了。大家都只要知道，佛让你找回你的不生不灭的自性。让你知道，我们每个人都有不生不灭的自性，这样就可以了。",
-          "start": 1396.62,
-          "end": 1396.62,
+          "start": 837.559,
+          "end": 857.797,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9cdaec57",
           "text": "“阿难，汝先答我，见光明拳。此拳光明，因何所有？云何成拳？汝将谁见？”",
-          "start": 1396.62,
-          "end": 1396.62,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 857.797,
+          "end": 868.707,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa7cdeabb",
           "text": "从这一句开始是十番显见的第一个见，叫见性唯心。说的是这个，见性——能见的功用，这个功能，是属于心。",
-          "start": 1396.62,
-          "end": 1396.62,
+          "start": 868.707,
+          "end": 883.833,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa20b6701",
           "text": "我们看这一句，佛先拿手晃了一下，然后问他，你看到光明拳了吗？你先答我这个光明拳。这个光明拳放着光，“因何所有”，它是怎么产生的？“云何成拳？”它是怎么变成拳的？“汝将谁见”，你是怎么看到的？或者说你用什么工具看到的，道具看到的，都是一样的意思，因为后面他说是用他的眼睛看到的。",
-          "start": 1396.62,
-          "end": 1396.62,
+          "start": 883.833,
+          "end": 913.814,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2653130a",
           "text": "下一句，",
-          "start": 1481.85,
-          "end": 1593.63,
+          "start": 913.814,
+          "end": 915.207,
           "conf": 0.85,
-          "method": "dtw2",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6f123fad",
           "text": "阿难言：“由佛全体阎浮檀金，赩如宝山，清净所生，故有光明。",
-          "start": 1484.25,
-          "end": 1484.25,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 915.207,
+          "end": 920.884,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfa45c74d",
           "text": "阿难先说，这个佛的身体是阎浮檀金色。阎浮檀这是梵语，译为“胜金”。据说是在须弥山南面，有这样的一种檀树，在这树上产生的水或者沙石就会成金。果汁入水，沙石成金，此金一粒至长金中悉皆失色，这种金放到了普通的金当中，其他金都会失去颜色。又将此金方寸安放在暗室，其光照耀如白昼。这个金放到了暗室里，它自己会放光，就像夜明珠一样，所以以这个金来比喻佛的身体，因为佛的身体自己会放光。",
-          "start": 1484.25,
-          "end": 1484.25,
+          "start": 920.884,
+          "end": 972.121,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0273d9f4",
           "text": "“赩如宝山，清净所生，”这个佛的身体艳如宝光，明艳如宝山。“清净所生”是因为清净所生的，不是凡夫的欲望所生。“故有光明”，所以它有光明，会放光。",
-          "start": 1484.25,
-          "end": 1484.25,
+          "start": 972.121,
+          "end": 986.513,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa1a846e1",
           "text": "我实眼观，",
-          "start": 1484.25,
-          "end": 1484.25,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 986.513,
+          "end": 987.41,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4cca6f0f",
           "text": "我是用眼睛看到的。",
-          "start": 1593.63,
-          "end": 1594.86,
+          "start": 987.41,
+          "end": 989.358,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saa322235",
           "text": "五轮指端，屈握示人，",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 989.358,
+          "end": 993.698,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf47ccab6",
           "text": "五轮指，佛的叫五轮指。手指屈握，变成拳，然后示给人看。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 993.698,
+          "end": 1001.24,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2886d003",
           "text": "“故有拳相",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1001.24,
+          "end": 1002.06,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb56ea4fd",
           "text": "”所以它有拳相。下一句，",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1002.06,
+          "end": 1005.96,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0a44ef40",
           "text": "佛告阿难：“如来今日实言告汝，诸有智者要以譬喻而得开悟。",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1005.96,
+          "end": 1012.32,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s75cebfdf",
           "text": "佛告诉阿难，我今天实话告诉你，所有的智者是以譬喻而得开悟的。要用这个比喻来让人理解义理。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1012.32,
+          "end": 1025.379,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd7eb2b3a",
           "text": "下面开始佛要拆解这个，用逻辑来证明，这个见是我们的心，而不是眼根。那么我们看这个话。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1025.379,
+          "end": 1037.578,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfbad0433",
           "text": "阿难，譬如我拳，若无我手，不成我拳。若无汝眼，不成汝见。以汝眼根，例我拳理，其义均不？”",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1037.578,
+          "end": 1050.61,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3bac7d55",
           "text": "佛说，就像我的拳，如果没有我的手的话，就成不了我这个拳。同样的道理，如果没有你的眼睛的话，就不能成为见，不能看见。所以，引用这两者进行比较，这样比较的话，其意，这道理是一样的吗？这样反问。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1050.61,
+          "end": 1071.917,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdf0c85f3",
           "text": "阿难言：“唯然，世尊。既无我眼，不成我见。以我眼根，例如来拳，事义相类。”",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1071.917,
+          "end": 1079.36,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6fcff117",
           "text": "阿难说，就像佛说的一样，用我的眼根，没有我的眼根的话，就不能成为我见，就看不见。“以我眼根，例如来拳”，就像这个如来拳，没有手，就不能成为拳。这个事实，这两个道理是一样的，阿难说。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1079.36,
+          "end": 1099.318,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb25f9781",
           "text": "佛告阿难：“汝言相类，是义不然。何以故？如无手人，拳毕竟灭。彼无眼者，非见全无。",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1099.318,
+          "end": 1110.44,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1c000fd3",
           "text": "这时候佛说，“汝言相类”，你说这两个道理是一样的，但是“是义不然”，其实义理是不一样的。“何以故？”为什么？“如无手人。拳毕竟灭？”如果一个人没有手，那么拳就不会有，所以拳是毕竟灭，毕竟消失的。但，“彼无眼者，非见全无”，但是没有眼睛的人，并不是完全消失这个见。也就是说你就算没有了眼根，你的见还在，是这个意思。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1110.44,
+          "end": 1141.55,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s75d4be6a",
           "text": "下一句，",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 1.0,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 1141.55,
+          "end": 1142.491,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa92ade04",
           "text": "所以者何？汝试于途询问盲人：‘汝何所见？’",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1142.491,
+          "end": 1147.83,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s79a41cce",
           "text": "这是什么缘故？你如果不相信的话，在路上，“试于途”，路途中，在路上随便找个盲人，询问盲人。“汝何所见”，你眼前看到的什么，你看到什么？这么问。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1147.83,
+          "end": 1162.61,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2fc8f734",
           "text": "彼诸盲人必来答汝：‘我今眼前唯见黑暗，更无他瞩。’",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1162.61,
+          "end": 1168.11,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbec938c1",
           "text": "这些盲人们肯定会告诉你，他的眼前只有黑暗，“",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1168.11,
+          "end": 1172.34,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s031aaf88",
           "text": "更无他瞩",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1172.34,
+          "end": 1173.24,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd55d40e6",
           "text": "”，就是没有其他任何东西了，眼前只有一片黑暗。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1173.24,
+          "end": 1176.53,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s38cb6f58",
           "text": "以是义观，前尘自暗，见何亏损？”",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1176.53,
+          "end": 1180.92,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s76e1b2a4",
           "text": "以这个道理来看，“",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1180.92,
+          "end": 1183.413,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sad960dfe",
           "text": "前尘自暗",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1183.413,
+          "end": 1184.5,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s70fbbfe9",
           "text": "”，在眼睛的面前有黑暗的尘，也叫暗尘，这个黑暗也是尘。眼前只有一片黑暗，这也叫尘。“",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1184.5,
+          "end": 1194.355,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1fe85439",
           "text": "见何亏损”？",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1194.355,
+          "end": 1195.24,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa793a864",
           "text": "那么我们的见性有亏损吗？见——我们能见的能力还有亏损吗？一直存在的，见是一直存在的。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1195.24,
+          "end": 1205.754,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2dba19db",
           "text": "下一句，",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 1.0,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 1205.754,
+          "end": 1207.141,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s760ba7ae",
           "text": "阿难言：“诸盲眼前，唯睹黑暗，云何成见？”",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1207.141,
+          "end": 1211.83,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s55194c54",
           "text": "阿难反过来问，反问。这些盲人的眼前只有黑暗，他怎么能称之为见？“云何成见？”",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1211.83,
+          "end": 1221.03,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sae3cb31e",
           "text": "我们这些从凡夫的逻辑和语言习惯来说，我们睁着眼睛看到事物的时候，我们称之为看见，闭着眼睛什么都看不见，我们称之为看不见。闭着眼睛眼前一片黑暗的时候是看不见，但是实际上是看见了黑暗，那么在这里见性还是存在的。那么我们继续看佛怎么说。",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 1221.03,
+          "end": 1244.24,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7fea0a53",
           "text": "佛告阿难：“诸盲无眼，唯观黑暗。与有眼人处于暗室，二黑有别？为无有别？”",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1244.24,
+          "end": 1254.964,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s12210fb3",
           "text": "佛问阿难，盲人们无眼，他们只能看见黑暗，这个和正常人，有眼的正常人，在黑暗的房间里，黑暗的房间里，什么都看不见的黑暗房间里，睁着眼睛看着这个黑暗，这两个黑暗有没有区别？",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1254.964,
+          "end": 1272.64,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s35e528ad",
           "text": "阿难回答说，",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1272.64,
+          "end": 1274.1,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se506c6f2",
           "text": "“如是，世尊，此暗中人与彼群盲，二黑校量，曾无有异。”",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1274.1,
+          "end": 1278.979,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc51ac128",
           "text": "阿难说这个暗中人，也就是处在黑暗房间里的正常人，“与彼群盲”，和那些个盲人们相比，“二黑较量，曾无有异”都是一样的，他们看见的都是一样的。",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1278.979,
+          "end": 1292.639,
           "conf": 0.85,
-          "method": "interp",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s215f55c3",
           "text": "下一句，",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 1292.639,
+          "end": 1293.42,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7ae0e2ea",
           "text": "“阿难，若无眼人全见前黑，忽得眼光还于前尘，见种种色，名眼见者；",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1293.42,
+          "end": 1305.47,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd829102a",
           "text": "佛说阿难，如果一个没有眼睛的人，是个盲人。在眼前全部黑暗的情况下，忽然恢复了视力，“忽得眼光”就是忽然恢复了视力。“还于前尘，见种种色，”在眼前看到了种种颜色，这个世界，这叫“名眼见者”，这叫眼见。",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "interp",
-          "confirmed": false
+          "start": 1305.47,
+          "end": 1327.38,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s32398ee8",
           "text": "彼暗中人全见前黑，忽获灯光，亦于前尘见种种色，应名灯见。",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1327.38,
+          "end": 1335.55,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5df9e1f2",
           "text": "以此同样的道理，如果在黑暗中的人，突然开了灯光，然后，“前尘见种种色”，看见了房间的事物，这应该叫灯见，应名叫灯见。因为前面是恢复了视力，所以应该叫眼见。那么在这里，下一个处在黑暗室的人恢复了灯光，恢复了照明，应该叫灯见。然后按照这个逻辑来继续讲。",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "interp",
-          "confirmed": false
+          "start": 1335.55,
+          "end": 1363.03,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s280f29ef",
           "text": "若灯见者，灯能有见，自不名灯。又则灯观，何关汝事？",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1363.03,
+          "end": 1369.25,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4ef48c91",
           "text": "如果是灯见，“灯能有见，自不名灯”，那么如果这个灯都可以看见的话，那就不能称之为灯了。它能看见，看见是属于意识的功能。灯是没有意识的，如果灯都能看见就不能称之为灯了，它也是个生命，有意识的生命。“又则灯观，何关汝事？”，那么灯的观和你有什么关系呢？",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "interp",
-          "confirmed": false
+          "start": 1369.25,
+          "end": 1395.14,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s14dcb7f3",
           "text": "下一句，",
-          "start": 1594.86,
-          "end": 1594.86,
+          "start": 1395.14,
+          "end": 1396.02,
           "conf": 0.85,
-          "method": "interp",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s707ae0d1",
           "text": "是故当知，灯能显色。如是见者，是眼非灯。眼能显色，如是见性，是心非眼。",
-          "start": 1594.86,
-          "end": 1594.86,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1396.02,
+          "end": 1404.84,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7d62acdb",
           "text": "所以你应该知道，灯能显色，灯只是让色彩显现出来。“如是见者，是眼非灯。”这样见到的，有见的功用的是眼睛，不是灯，灯只是帮助让你看见东西而已。“眼能显色，如是见性，是心非眼。”眼睛是可以显色，可以看见外部的世界，但是看见的功用，这个见性“是心非眼”，是你的心，而不是眼睛。也就是说真正看见的是你的心，眼睛只是看的道具而已，工具而已。",
-          "start": 1594.86,
-          "end": 1594.91,
-          "conf": 0.8,
-          "method": "interp",
-          "confirmed": false
+          "start": 1404.84,
+          "end": 1444.7,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3fc6d15d",
           "text": "那么看见眼前一片黑暗，那也是因为这个工具坏掉了，看事物的工具，眼根坏掉了，所以看到了一片黑暗。而见的功用，心的见性，功用，它一直存在。",
-          "start": 1594.91,
-          "end": 1595.159,
-          "conf": 0.8,
-          "method": "interp",
-          "confirmed": false
+          "start": 1444.7,
+          "end": 1460.06,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4ccb740d",
           "text": "那么到这里是十番显见中的第一番显见，就是告诉你，我们的见性功能是在心，而不在眼。这个能看见的能力，是在心，是心的功能，而不是眼，眼睛只是看事物的工具而已，道具而已。",
-          "start": 1595.159,
-          "end": 1595.264,
-          "conf": 0.8,
-          "method": "interp",
-          "confirmed": false
+          "start": 1460.06,
+          "end": 1480.72,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdc12b1d1",
           "text": "那么我们梳理一下这个逻辑，这一段的逻辑。一开始佛说，拿自己的手来做比喻。如果我没有手的话，就成不了我的拳。对于你，没有你的眼睛，就成不了你的眼见，是不是这样的一个道理？",
-          "start": 1595.264,
-          "end": 1595.264,
+          "start": 1480.72,
+          "end": 1498.75,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se59cc5ee",
           "text": "阿难回答说，是的，这个是一样的道理的。但是佛说，实际上不一样的。如果我真没有手的话，这个拳的确成不了。但是你没有眼睛，但就算没有眼睛，你也并不是完全无见，他还是有见，你只是看到了黑暗而已。",
-          "start": 1595.264,
-          "end": 1595.264,
+          "start": 1498.75,
+          "end": 1517.98,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8ea8edd6",
           "text": "然后佛又接着说，你可以去问那些个盲人们，他们肯定会告诉你，他们眼前是一片黑暗的。",
-          "start": 1595.264,
-          "end": 1595.264,
+          "start": 1517.98,
+          "end": 1528.94,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s877d6395",
           "text": "因此见性，能见的能力一直存在。然后阿难反过来问，那些盲人们眼前一片黑暗，怎么能称之为看见？“云何成见”呢？",
-          "start": 1595.264,
-          "end": 1595.264,
+          "start": 1528.94,
+          "end": 1541.68,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4dff54d4",
           "text": "对于我们现代的大部分普通人来说，这个道理还是可以理解的。你睁眼看到世界，闭眼看着眼睛，哪怕是眼睛坏掉了，变成瞎了，瞎子也能看到一片黑暗。这个能看见的功用，心的能力，一直在的。我们大部分普通人，现代人都是可以理解的。但是在这里，好像阿难并没有完全理解透。他认为黑暗，看见黑暗是看不见的。所以反过来又问，看见黑暗怎么能称之为见？所以佛下面又有一段逻辑来证明，看见黑暗也可以成见。",
-          "start": 1595.264,
-          "end": 1595.264,
+          "start": 1541.68,
+          "end": 1578.08,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa6875122",
           "text": "佛接着展开他的逻辑，首先提这个前提条件，一个盲人也有眼睛，他只能看见黑暗，这样的状态和一个健康人，有眼睛的人在完全黑暗的房间里睁着眼睛看到的黑暗有什么区别？阿难说这两个没有区别。",
-          "start": 1595.264,
-          "end": 1599.57,
+          "start": 1578.08,
+          "end": 1599.75,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s68b316d2",
           "text": "然后佛说没有眼睛的人，突然恢复了视力，看见了东西，那应该叫眼见。一个眼睛正常的人，在黑暗的房间中突然打开了灯光，所以看到了东西应该称之为灯见，这两个逻辑是不是一样？应该算是一样的，在这里是一样的。",
-          "start": 1599.57,
+          "start": 1599.75,
           "end": 1621.09,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s16a690f4",
           "text": "如果是灯见的话，灯能有见，如果灯都能看见的话，这个灯就不能名之为灯了，它就是有意识的东西了，应该叫灯观，那么和你的眼睛，和你又有什么关系？",
           "start": 1621.09,
-          "end": 1635.27,
+          "end": 1635.07,
           "conf": 0.85,
           "method": "dtw-evid",
           "confirmed": false
@@ -9136,65 +8996,58 @@
         {
           "pid": "p-s72ab7463",
           "text": "所以应该知道，“灯能显色，如是见者，是眼非灯”。灯只能显示出颜色来，事物的颜色来。所以你能看见的是你的眼睛，而不是灯。“眼能显色，如是见性，是心非眼”，同样眼睛能可以显出色来，能看见东西，但是真正能看见的是你的见性，是你的心。见性在于你的心，而不是你的眼根。",
-          "start": 1635.27,
-          "end": 1663.9,
+          "start": 1635.07,
+          "end": 1663.76,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s82f4ebfb",
           "text": "那么再结合前面的七处征心来整套的，到现在为止所有的内容，逻辑上梳理一下的话，前面七处征心是要证明，阿难所说的心是错误的，阿难所认为的心是错误的心。所以有七处不一样的逻辑上的推理，所以证明阿难所认为的心是错误的心。",
-          "start": 1663.9,
-          "end": 1687.56,
+          "start": 1663.76,
+          "end": 1687.8,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se017b5db",
           "text": "那么佛还要证明有一个常住真心，就是我们的阿赖耶识或者自性它一直存在的。那么怎么给大家证明常住真心一直存在？阿赖耶识一直存在？自性我们是看不见的，那么我们怎么证明这一个看不见的东西一直存在。那么我们就要用它的功用，它的作用来证明给大家。",
-          "start": 1687.56,
-          "end": 1711.2,
+          "start": 1687.8,
+          "end": 1711.34,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s474c1d15",
           "text": "比如我的房间里现在有WiFi，但WiFi是我看不见，那么怎么证明WiFi存在？我打开手机，连上网络，下载一些东西出来，大家就知道，这个是房间里的确有我们看不见的东西可以传输数据。",
-          "start": 1711.2,
-          "end": 1728.36,
+          "start": 1711.34,
+          "end": 1728.24,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5f2bc573",
           "text": "同样的道理，在这里我们看不见心的情况下，佛在看不见自性的情况下，咱们就用展示一下心的功用的方式来证明给你看，这个心一直存在，逻辑上是这样的。所以十番显见后面都是在证明心的功用。",
-          "start": 1728.36,
-          "end": 1747.08,
+          "start": 1728.24,
+          "end": 1747.36,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se16c9738",
           "text": "那么在第一段里要证明的是见性功能在于心，心的功用是可以看见的，看见的能力。这个看见并不是用眼睛看，而是心可以了知一切事物，这个能力。在佛的境界里，自性可以了解，可以知晓所有一切众生的所有妄想。那么在这里没谈到佛的境界，只是在我们凡夫能理解的地方告诉你，心有可以见的功能。而这个功能是超越眼睛的，眼睛只是见的道具而已，眼睛只是看事物的道具而已，而真正能看见的是你的心。到这里为止，要证明的是这一点。",
-          "start": 1747.08,
-          "end": 1793.39,
+          "start": 1747.36,
+          "end": 1793.54,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se8040d90",
           "text": "那么好了，这是十番显见中的第一番显见，到咱们今天就讲到这里。",
-          "start": 1793.39,
+          "start": 1793.54,
           "end": 1800.476,
-          "conf": 0.859,
-          "method": "dtw",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         }
       ]
     },
