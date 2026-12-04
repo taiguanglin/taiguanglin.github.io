@@ -1,0 +1,204 @@
+{
+  "lecture": 27,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L27_adjudication_r3.json",
+  "baseline": "/tmp/liuzutanjing_before_L27_audio_boundary_r3_20261204.json",
+  "entries": 117,
+  "changed": 46,
+  "over_2s": [
+    {
+      "i": 61,
+      "old": 711.627,
+      "new": 719.894
+    },
+    {
+      "i": 95,
+      "old": 1243.861,
+      "new": 1259.612
+    }
+  ],
+  "zero_flips": [],
+  "apply_sha256": [
+    "fa4a91459652a9e7680485d0837103c3a3576b71f70232136d47df91343ecec6",
+    "fa4a91459652a9e7680485d0837103c3a3576b71f70232136d47df91343ecec6",
+    "fa4a91459652a9e7680485d0837103c3a3576b71f70232136d47df91343ecec6"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 52,
+    "median": -0.16,
+    "mean": -0.228,
+    "within_03": 39,
+    "within_05": 44,
+    "within_07": 47,
+    "late_07": 0,
+    "early_07": 5,
+    "outliers": [
+      {
+        "i": 20,
+        "start": 253.605,
+        "t_first": 254.4,
+        "d": -0.8,
+        "cov": 0.83
+      },
+      {
+        "i": 30,
+        "start": 334.245,
+        "t_first": 335.82,
+        "d": -1.57,
+        "cov": 0.88
+      },
+      {
+        "i": 32,
+        "start": 355.698,
+        "t_first": 356.64,
+        "d": -0.94,
+        "cov": 0.795
+      },
+      {
+        "i": 55,
+        "start": 648.699,
+        "t_first": 649.7,
+        "d": -1.0,
+        "cov": 0.77
+      },
+      {
+        "i": 67,
+        "start": 766.952,
+        "t_first": 768.13,
+        "d": -1.18,
+        "cov": 0.81
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 52,
+    "median": -0.2,
+    "mean": -0.219,
+    "within_03": 37,
+    "within_05": 43,
+    "within_07": 49,
+    "late_07": 0,
+    "early_07": 3,
+    "outliers": [
+      {
+        "i": 20,
+        "start": 253.605,
+        "t_first": 254.4,
+        "d": -0.8,
+        "cov": 0.83
+      },
+      {
+        "i": 55,
+        "start": 648.699,
+        "t_first": 649.7,
+        "d": -1.0,
+        "cov": 0.77
+      },
+      {
+        "i": 67,
+        "start": 766.952,
+        "t_first": 768.13,
+        "d": -1.18,
+        "cov": 0.81
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 29,
+      "cls": "SUTRA",
+      "pid": "p-sa42ea67f",
+      "start": 334.246,
+      "end": 335.268,
+      "conf": 0.85,
+      "zero": false,
+      "text": "故经云：心生种种法生，心灭种种法灭。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 14.68
+    },
+    {
+      "i": 58,
+      "cls": "SUTRA",
+      "pid": "p-sc86be6be",
+      "start": 692.214,
+      "end": 697.226,
+      "conf": 0.85,
+      "zero": false,
+      "text": "今生若遇顿教门，忽悟自性见世尊。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.79
+    },
+    {
+      "i": 59,
+      "cls": "COMM",
+      "pid": "p-se1df2cd2",
+      "start": 697.226,
+      "end": 708.327,
+      "conf": 0.85,
+      "zero": false,
+      "text": "今生如果遇到顿教法门，忽然悟到自性，忽然悟到我们有不生不灭的自性，那么就是亲见世",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 4.14
+    },
+    {
+      "i": 60,
+      "cls": "SUTRA",
+      "pid": "p-s4a82f170",
+      "start": 708.327,
+      "end": 719.894,
+      "conf": 0.85,
+      "zero": false,
+      "text": "若欲修行觅作佛，不知何处拟求真？",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）",
+        "引文瘦? 1.210339759661104 字/s"
+      ],
+      "fix": null,
+      "rate": 1.21
+    },
+    {
+      "i": 69,
+      "cls": "SUTRA",
+      "pid": "p-s20f361a9",
+      "start": 815.683,
+      "end": 818.006,
+      "conf": 0.85,
+      "zero": false,
+      "text": "师说偈已，告曰：汝等好住，吾灭度后，莫作世情悲泣雨泪，受人吊问，身著孝服，非吾弟",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 16.36
+    },
+    {
+      "i": 95,
+      "cls": "COMM",
+      "pid": "p-s9dfe4f90",
+      "start": 1259.612,
+      "end": 1270.18,
+      "conf": 0.85,
+      "zero": false,
+      "text": "要不然你和普通人完全啥都一样，虽然教的是一套一套的，但是行为最后的结果还有行为上",
+      "d": [
+        "fuzzy-early? -4.74s"
+      ],
+      "fix": null,
+      "rate": 10.5,
+      "fuzzy": {
+        "score": 0.121,
+        "t": 1264.35
+      }
+    }
+  ],
+  "ok": true
+}

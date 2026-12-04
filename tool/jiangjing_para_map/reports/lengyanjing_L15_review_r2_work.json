@@ -1,0 +1,847 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "音檔首個內容是i5楞嚴經第十五期@0.870起，章首阿難言我雖識此見性無還長文沒有一次連續宣讀；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "阿難且吾與汝觀四天王所住宮殿長文沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "若見是物則汝亦可見吾之見長文同樣沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "又則汝今見物之時長文同樣沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "阿難白佛言世尊若此見性必我非餘長文同樣沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "初始實靜至0.871667，首字孟@0.870、元@1.170、经@1.410，start=0.670為onset−0.200，與章首五個zero鏈相容。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "前段看END 41.540，本段阿@44.450起，strict 41.829563–44.112708中點42.971136正確；阿難言我雖識此見性無還云何得知是我真性完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "前段哈END 50.250，本段我@50.950起，strict 50.203562–50.666500中點50.435031正確；怎么知道它是我的真性与见性是不是只属于我白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "前段哈END 76.920，本段那@77.240起，strict 77.767250–78.207917中點77.987584正確；我們接著往下看過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "前段哈END 79.670，本段播@80.200起，strict 79.899917–80.247917中點80.073917正確；佛告阿難吾今問汝今汝未得無漏清淨承佛神力見於初禪得無障礙完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "前段礙END 87.330，本段我@89.300起，strict 87.308917–88.073396中點87.691157正確；无漏清净阿罗汉与承佛神力见于初禅得无障碍白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "前段看END 116.900，本段拜@118.170起，strict 117.331187–117.862250中點117.596719正確；而阿那律見閻浮提如觀掌中庵摩羅果完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "前段国END 122.500，本段這@123.000起，strict 122.470875–122.706146中點122.588511正確；阿那律弟子见阎浮提像掌中果实一样清晰白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "前段晰END 132.680，本段幫@134.530起，strict 132.649604–134.581146中點133.615375正確；阿那律天眼第一与名字翻译无贫不灭白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "前段灭END 149.410，本段據@150.640起，strict 149.349437–150.347750中點149.848594正確；贫穷农夫与稗饭杂草当饲料白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "前段式END 190.480，本段而@189.270起，strict 190.851604–191.189000中點191.020302正確；农田后边山上修行人与辟支佛缘觉独觉白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "前段字END 222.240，本段那@223.980起，strict 222.237583–222.837917中點222.537750正確；辟支佛修行人化缘七家与饥荒空钵而回白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "前段了END 269.310，本段後@270.600起，strict 269.200479–269.897625中點269.549052正確；黄金兔子卖了赚钱与九十一劫受福不灭白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "前段灭END 299.620，本段那@300.690起，strict 299.674896–300.741938中點300.208417正確；天眼第一小故事与瞌睡喜欢睡觉不闻佛名字白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "前段字END 341.980，本段這@343.500起，strict 342.781313–343.609312中點343.195313正確；勤勉修行与七天不睡觉金刚照明三昧开天眼白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "前段界END 386.670，本段接@389.100起，strict 386.646854–388.951583中點387.799219正確；我們接著看下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "前段哈END 390.390，本段諸@390.830起，strict 390.258354–390.849250中點390.553802正確；諸菩薩等見百千界完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "前段界END 392.700，本段前@393.350起，strict 392.667833–393.012625中點392.840229正確；阿那律阿罗汉看到一个世界与菩萨见百千界同时观察白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "前段论END 410.310，本段但@410.910起，strict 407.115271–407.874771中點407.495021正確；菩萨等级差别与原则上灭分别心看到所有佛世界白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "前段了END 453.750，本段那@455.840起，strict 454.352104–455.873271中點455.112688正確；那麼下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "前段句END 456.620，本段十@456.620起，無實停，contact=456.620正確；十方如來窮盡微塵清淨國土無所不矚眾生洞視不過分寸完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "前段寸END 463.000，本段那@463.730起，strict 463.399958–463.773500中點463.586729正確；穷尽微尘所有佛世界与圆觉经乱起乱灭从意识产生白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "前段点END 503.130，本段那@505.450起，strict 503.101729–505.468792中點504.285261正確；下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "前段句END 506.070，本段當@506.920起，strict 506.242062–506.842062中點506.542062正確；阿難且吾與汝觀四天王所住宮殿完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "前段殿END 511.130，本段這@511.860起，strict 511.114979–511.649979中點511.382479正確；佛带阿难看四天王与禅定阳神切换频率到更高维白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "前段看END 581.910，本段看@583.300起，strict 582.172937–583.309500中點582.741219正確；阳神切换光子层面观察物象与看到四天王所住宫殿白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "前段殿END 585.000，本段中@585.570起，strict 585.153000–585.571208中點585.362104正確；中間遍覽水陸空行完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "前段行END 587.340，本段看@588.070起，strict 587.371104–587.831000中點587.601052正確；看到很多景物水陸空行都看到了白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "前段好END 591.900，本段只@592.490起，strict 592.153417–592.499417中點592.326417正確；雖有昏明種種形像完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "前段迷END 593.210，本段看@594.470起，strict 594.064729–594.448542中點594.256636正確；昏明兩種形象狀態与昏是暗明是明亮白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "前段了END 606.030，本段我@606.470起，strict 605.941646–606.520125中點606.230886正確；佛說這些都是過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "前段是END 610.000，本段這@609.430起，strict 609.045958–609.438958中點609.242458正確；無非前塵分別留礙完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "前段是END 610.000，本段你@610.410起，strict 610.040771–610.423479中點610.232125正確；前塵影像色相色塵与分别留碍意识障碍白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "前段碍END 623.680，本段導@626.010起，strict 624.150146–626.022187中點625.086167正確；再往下看過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "前段看END 627.340，本段主@628.420起，strict 627.513312–628.025250中點627.769281正確；汝應於此分別自他今吾將汝擇於見中誰是我體誰為物象完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "前段响END 634.680，本段你@635.190起，strict 634.874708–635.192458中點635.033583正確；分别自己的体性见性和物象与今吾将汝择于见中白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "前段来END 641.90，本段這@642.510起，strict 642.821646–643.449208中點643.135427正確；下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "前段物END 654.850，本段見@656.830起，strict 655.083083–655.776813中點655.429948正確；阿難極汝見源從日月宮是物非汝至七金山周遍諦觀雖種種光亦物非汝完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "前段渡END 673.110，本段他@673.870起，strict 673.029417–673.578083中點673.303750正確；看到的都不是你与极汝见源极尽眺望从你这往远处看白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "前段哈END 697.870，本段從@698.280起，strict 697.810583–698.322729中點698.066656正確；七金山周遍谛观与种种光亦物非汝渐渐更观白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "前段雾END 734.270，本段再@736.250起，strict 734.224125–735.005937中點734.615031正確；再往下看過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "前段按END 737.030，本段是@737.670起，strict 737.310625–737.662750中點737.486688正確；阿難是諸近遠諸有物性雖復差殊同汝見精清淨所矚完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "前段悟END 739.670，本段朱@753.040起，strict 752.360958–752.713562中點752.537260正確；諸近遠諸有物性虽复差殊与不同的物不同差别白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "前段差END 801.650，本段但@800.130起，strict 801.619896–801.980271中點801.800084正確；同汝見精清淨所矚与物类本身有差别见性无殊平等观察白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "前段察END 806.790，本段這@801.920起，strict 806.776396–807.922833中點807.349615正確；此精妙明誠汝見性与事物有差别但见性本身没有差别白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "前段察END 806.790，本段那@807.870起，strict 806.776396–807.922833中點807.349615正確；第六个见性不杂与最难用逻辑解释跟着佛的逻辑推演白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "前段杂END 817.650，本段所@819.290起，strict 817.634771–818.203729中點817.919250正確；最难用逻辑解释与我们的逻辑和佛那个时代不一样白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "前段践END 859.780，本段那@864.160起，strict 863.439146–864.200771中點863.819959正確；见性和见性之间与见性和物不杂与见性不是物白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "前段讲END 893.350，本段那@895.100起，strict 893.659812–895.152250中點894.406031正確；见性不是物与看得见的是物看不见就不是物两种状态白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "前段我END 915.180，本段再@916.650起，strict 918.668812–919.116875中點918.892844正確；见性和物不混杂与见到物的时候物也会见到我白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "前段杂END 942.180，本段在@943.840起，strict 942.126917–942.694167中點942.410542正確；见性和见性不混杂与感官互通你看到什么我也看到什么叫杂白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "前段哈END 979.840，本段我@980.080起，strict 981.878458–982.831312中點982.354885正確；接着往下看这个书首先第一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "前段哈END 984.100，本段若@984.180起，無實停，contact=984.100正確；若見是物則汝亦可見吾之見完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "前段见END 987.000，本段如@987.990起，strict 987.650688–987.967437中點987.809063正確；看见吾之见与看不见了所以见性不是物白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "前段点END 999.890，本段第@999.390起，strict 1000.216021–1001.042854中點1000.629438正確；第二句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "前段句END 1001.700，本段我@1002.240起，strict 1003.648958–1004.186312中點1003.917635正確；若同見者名為見吾完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "前段母END 1003.730，本段那@1005.070起，strict 1004.521625–1005.063583中點1004.792604正確；怎么定义见到我的见性与感官互通同见不是站在一起白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "前段哈END 1036.790，本段如@1037.160起，strict 1036.713417–1037.210917中點1036.962167正確；共通的观察能力名为见吾如果这样假设白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "前段话END 1045.670，本段五@1046.140起，strict 1045.579000–1046.136708中點1045.857854正確；吾不見時何不見吾不見之處完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "前段处END 1048.320，本段不@1051.680起，strict 1048.253937–1048.955625中點1048.604781正確；为什么看不见我不见的境界与感官互通前提是见性和见性之间是杂的白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "前段界END 1071.980，本段那@1070.360起，strict 1072.453729–1072.756229中點1072.604979正確；我闭着眼睛你眼前也应该一片黑与不是这样的状态白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "前段态END 1086.220，本段所@1086.840起，strict 1086.338313–1086.882208中點1086.610261正確；所以說下面一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "前段哈END 1088.050，本段所@1088.570起，strict 1087.996500–1088.583583中點1088.290042正確；若見不見自然非彼不見之相完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "前段相END 1091.220，本段那@1092.190起，strict 1091.214521–1092.237437中點1091.725979正確；和上一句联系起来看与如果你真的见到了我不见的状态白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "前段思END 1115.190，本段就@1116.100起，strict 1115.196563–1115.907833中點1115.552198正確；你也应该跟着不见与如果你真的见到不见之相说明你还有见白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "前段样END 1139.000，本段那@1141.230起，strict 1140.147854–1141.073771中點1140.610813正確；证明见不是物与如果见是个物你应该能看见我的见但看不见白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "前段说END 1146.560，本段所@1146.080起，strict 1146.581563–1146.919375中點1146.750469正確；见吾定义同见感官互通与我不看的时候你也应该看不见白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "前段我END 1201.730，本段這@1201.830起，strict 1203.223229–1203.697229中點1203.460229正確；自然非彼不见之相与看见我不见的状态就不是完全看不见白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "前段态END 1203.250，本段所@1203.620起，strict 1205.232875–1205.576188中點1205.404532正確；你看见和我看见区别开来与我不见的时候你也能看见白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "前段来END 1215.310，本段然@1215.870起，strict 1215.442667–1215.922625中點1215.682646正確；最後一句之後在最後來了一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "前段下END 1218.360，本段如@1223.860起，strict 1221.818625–1222.314437中點1222.066531正確；若不見吾不見之地自然非物云何非汝完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "前段地END 1220.160，本段最@1222.960起，無實停，contact=1220.160正確；最后一句与若见是物联系起来与不见当作物来看白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "前段见END 1225.420，本段所@1225.000起，strict 1227.630021–1228.917563中點1228.273792正確；见性两种状态与这两个状态我们都看不见因为他不是物象白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "前段性END 1246.530，本段這@1242.520起，strict 1244.619958–1245.019125中點1244.819542正確；云何非汝見性就是你的見性与见性之间纷杂同见感官互通白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "前段哈END 1292.670，本段那@1294.590起，strict 1292.583562–1294.606937中點1293.595250正確；我們接著看下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "前段话END 1296.260，本段又@1296.660起，strict 1296.160271–1296.663458中點1296.411865正確；又則汝今見物之時汝既見物物亦見汝體性紛雜完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "前段杂END 1302.840，本段也@1304.340起，strict 1303.499625–1304.403854中點1303.951740正確；看见物体时物也能看见你与体性纷杂物体见性混乱白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "前段求END 1324.100，本段則@1333.100起，strict 1328.185021–1328.694667中點1328.439844正確；則汝與我并諸世間不成安立完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "前段界END 1345.700，本段這@1348.700起，strict 1347.419667–1347.892312中點1347.655990正確；器世界无法安立与物也有见性变成有情众生不符合客观真实白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "前段杂END 1358.010，本段最@1359.310起，strict 1358.506167–1359.391896中點1358.949032正確；最後一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "前段呢END 1361.170，本段如@1361.530起，strict 1360.114167–1360.593375中點1360.353771正確；阿難若汝見時是汝非我見性周遍非汝而誰完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "前段谁END 1365.490，本段還@1366.030起，strict 1365.511833–1365.883375中點1365.697604正確；你见的时候是你的见性与不是你又是谁呢白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "前段呢END 1378.910，本段在@1380.120起，strict 1379.222562–1379.681458中點1379.452010正確；我的见性和你的见性有区别与我不看的时候你看不见我不看的状态白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "前段理END 1406.500，本段最@1408.880起，strict 1406.586458–1408.420417中點1407.503438正確；最後一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "前段句END 1409.400，本段云@1410.050起，strict 1412.665375–1413.167750中點1412.916563正確；云何自疑汝之真性是汝不真取我求实完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "前段室END 1415.300，本段你@1417.480起，strict 1415.237521–1417.229938中點1416.233730正確；自己怀疑自己的真性与取我求实证明它是真的白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "前段呢END 1429.940，本段那@1431.440起，strict 1430.927437–1431.563104中點1431.245271正確；见性不杂暂时完了下一句开始见性无碍白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "前段想END 1465.370，本段雖@1465.930起，strict 1465.580896–1465.928688中點1465.754792正確；自性重叠相互影响与独立性独立意志独立妄想不能互通白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "前段点END 1469.430，本段我@1470.040起，strict 1471.040604–1471.464333中點1471.252469正確；世界唯有一个佛或大圣灵分身与众生共用一个自性从底层逻辑已经错了白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "前段说END 1526.100，本段總@1527.680起，strict 1526.720167–1527.474896中點1527.097532正確；每个人都有独立自性是众生平等根基与往下看见性无碍白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "前段看END 1544.030，本段阿@1544.950起，strict 1543.864125–1544.888250中點1544.376188正確；阿難白佛言世尊若此見性必我非餘我与如来观四天王胜藏宝殿居日月宫此见周圆遍娑婆国完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "前段武END 1564.310，本段那@1596.100起，strict 1562.217958–1562.586229中點1562.402094正確；阿難說我的見性肯定是我的与我和如来一起看了四天王天的宝殿白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "前段武END 1564.310，本段那@1596.100起，strict 1564.260354–1566.277896中點1565.269125正確；此见周圆遍娑婆国与退归精舍回到身体只见伽蓝清心户堂但瞻檐庑白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "前段象END 1614.620，本段師@1615.180起，strict 1614.646562–1615.073229中點1614.859896正確；世尊此見如是其體本來周遍一界今在室中唯滿一室完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "前段世END 1620.490，本段那@1621.090起，strict 1620.445917–1621.056792中點1620.751355正確；其体本来周遍一界与今在室中唯满一室回到房间只能看到房间景象白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "前段议END 1645.330，本段為@1643.470起，strict 1643.164750–1643.529771中點1643.347261正確；為復此見縮大為小為當牆宇夾令斷絕我今不知斯義所在願垂弘慈為我敷演完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "前段演END 1648.620，本段那@1650.100起，strict 1648.658771–1649.351875中點1649.005323正確；我的见能缩大缩小与被墙宇断绝与我今不知斯义所在愿垂弘慈白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "前段么END 1669.540，本段為@1670.390起，strict 1670.018375–1670.365625中點1670.192000正確；看到外边广阔世界与放到房间只能看到房间缩大缩小白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "前段哈END 1690.280，本段好@1698.200起，strict 1696.794021–1697.105021中點1696.949521正確；末READ end=duration=1703.964，這一期就講到這裡後面的答案下一期來講收尾完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "replace",
+    "start": 799.93,
+    "adjudication_note": "前段尾=i47差@799.770–799.930（不同的物有不同的差別）；own_first=但@800.130、是@800.290、我@800.390、们@800.470、能@800.570、看@800.770、出@800.930、它@801.090，對應但是我們能看出它，印字但是同汝見精清淨所矚都是你的見精看到的清淨的影像而已；strict/soft在差END至但onset無實停，依接觸型取差END=799.930；淘汰=801.619896–801.980271已落在我們能看出它的差別之後，會吞掉本段開頭；R所有權=i47很多差別，本段同汝見精清淨所矚与物类本身有差别；舊值差=801.800→799.930（−1.870），zero旗=False不變；限制=post-merge鏈驗收修正段頭所有權，列root覆核。",
+    "reason": "post-merge raw-context recheck corrected paragraph ownership and monotonicity; previous start belonged to the following boundary or produced a negative span.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "replace",
+    "start": 801.8,
+    "adjudication_note": "前段尾=i48别@801.450–801.650（這些物類本身有很多差別）；own_first=这@801.920、说@802.100、明@802.200、我@802.380、们@802.480、眼@802.740、睛@802.880、我@803.610，對應這說明我們眼睛我，印字此精妙明誠汝見性見精妙明是你的見性它就是你的見性；strict=801.619896–801.980271（0.360s）、soft=801.613562–801.983167，取strict中點801.800084；淘汰=807.350屬下一段那@807.870的停頓，會把本段整段推遲；R所有權=i48很多差別，本段此精妙明誠汝見性与事物有差别但见性本身没有差别；舊值差=807.350→801.800（−5.550），zero旗=False不變；限制=post-merge鏈驗收修正段頭所有權，列root覆核。",
+    "reason": "post-merge raw-context recheck corrected paragraph ownership and monotonicity; previous start belonged to the following boundary or produced a negative span.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "replace",
+    "start": 807.35,
+    "adjudication_note": "前段尾=i49察@806.530–806.790（平等觀察）；own_first=那@807.870、么@808.010、下@808.210、面@808.430、一@808.610、段@808.710、开@808.910、始@809.070，對應那麼下面一段開始，印字那麼下面一段開始是到目前為止十番顯見中前面已經講五個現在是第六個叫見性不雜；strict=806.776396–807.922833（1.146s）、soft=806.763687–807.923063，取strict中點807.349615；淘汰=817.919屬下一段所@819.290的停頓，會吞掉本段開頭；R所有權=i49平等观察，本段第六个见性不杂与最难用逻辑解释跟着佛的逻辑推演；舊值差=817.919→807.350（−10.569），zero旗=False不變；限制=post-merge鏈驗收修正段頭所有權，列root覆核。",
+    "reason": "post-merge raw-context recheck corrected paragraph ownership and monotonicity; previous start belonged to the following boundary or produced a negative span.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "replace",
+    "start": 1218.542,
+    "adjudication_note": "前段尾=i74下@1218.090–1218.360（在最後來了一句）；own_first=我@1218.720、不@1218.880、见@1219.060、我@1219.280、不@1219.400、见@1219.580、之@1219.760、地@1219.920，對應我不見我不見之地，印字若不見吾不見之地自然非物云何非汝；strict=1218.349333–1218.734458（0.385s）、soft=1218.337417–1218.738792，取strict中點1218.541896；淘汰=1222.066531落在我不見之地自然非物之後且大於下一段start=1222.067，會造成負長度；R所有權=i74最後來了一句，本段若不見吾不見之地自然非物云何非汝有實念，非zero；舊值差=1222.067→1218.542（−3.525），zero旗=False不變；限制=post-merge鏈驗收修正段頭所有權與單調，列root覆核。",
+    "reason": "post-merge raw-context recheck corrected paragraph ownership and monotonicity; previous start belonged to the following boundary or produced a negative span.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "replace",
+    "start": 837.898,
+    "adjudication_note": "前段尾=i50解@837.370–837.610（跟著佛的邏輯往下推演才能理解）；own_first=所@839.020、以@839.180、为@839.440、了@839.520、了@839.660、解@839.820、这@840.000、一@840.120，對應所以為了了解這一，印字所以為了了解這一段我們還是先把它拆解開來先給大家用我們的語言解釋一下；strict=837.590521–838.204813（0.614s）、soft=837.579187–838.208062，取strict中點837.897667；淘汰=817.919落在第六個見性不雜附近，會把i50整段說明併入本段；R所有權=i50跟著佛的邏輯推演，本段為了了解這一段先拆解用我們的語言解釋；舊值差=817.919→837.898（+19.979），zero旗=False不變；限制=post-validation metric early與原字流覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "replace",
+    "start": 975.999,
+    "adjudication_note": "前段尾=i55哈@979.660–979.840（這麼說就好理解哈）；own_first=我@980.080、们@980.200、接@980.340、着@980.500、往@980.640、下@980.800、看@980.980、这@981.220，對應我們接著往下看這，印字那麼我們接著往下看這個書首先第一句；strict=975.184354–976.813354（1.629s）、soft=975.173063–976.813646，取strict中點975.998854；淘汰=982.355落在首先第一句內且晚於own_first，不是轉場起點；R所有權=i55好理解哈，本段接着往下看这个书首先第一句過場；舊值差=982.355→975.999（−6.356），zero旗=False不變；限制=post-validation own_first覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "replace",
+    "start": 1069.243,
+    "adjudication_note": "前段尾=i64界@1071.780–1071.980（看不見的境界）；own_first=那@1070.360、么@1070.500、我@1070.500、既@1070.740、看@1070.760、不@1070.860、到@1070.980、你@1071.080，對應那麼我既看不到你，印字那麼我既看不到你看到境界同時我不看的時候你為什麼看不見我看不見的境界；strict=1068.995292–1069.491000（0.496s）、soft=1068.989896–1069.494521，取strict中點1069.243146；淘汰=1072.605落在整句之後且晚於own_first，會漏掉本段開頭；R所有權=i64看不見的境界，本段我闭着眼睛你眼前也应该一片黑与不是这样的状态；舊值差=1072.605→1069.243（−3.362），zero旗=False不變；限制=post-validation own_first覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "replace",
+    "start": 1198.804,
+    "adjudication_note": "前段尾=i71我@1201.530–1201.730（完全看不見的狀態）；own_first=这@1201.830、个@1202.010、完@1202.010、全@1202.110、看@1202.350、不@1202.470、见@1202.590、的@1202.710，對應這個完全看不見的，印字這個見就不是我完全看不見的狀態了不見之相了自然非彼不見之相；strict=1198.509792–1199.098208（0.588s）、soft=1198.499021–1199.098542，取strict中點1198.804000；淘汰=1203.460落在本段首句之後且晚於own_first，會漏掉本段開頭；R所有權=i71完全看不見的狀態，本段自然非彼不见之相与看见我不见的状态就不是完全看不见；舊值差=1203.460→1198.804（−4.656），zero旗=False不變；限制=post-validation own_first覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "replace",
+    "start": 1244.82,
+    "adjudication_note": "前段尾=i76态@1241.310–1241.520（這個看不見的狀態）；own_first=确@1245.520、定@1245.780、建@1246.230、信@1246.390、有@1246.530、两@1246.730、两@1246.990、种@1247.150，對應確定建信有兩兩種，印字所以見性有兩種狀態前面是見吾見的時候狀態後面在這裡說的是不見的時候狀態；strict=1244.619958–1245.019125（0.399s）、soft=1244.608812–1245.021083，取strict中點1244.819542；淘汰=1228.274落在把見當作物來看附近，屬i76內容且會吞掉前段；R所有權=i76看不見的狀態，本段见性两种状态与这两个状态我们都看不见因为他不是物象；舊值差=1228.274→1244.820（+16.546），zero旗=False不變；限制=post-validation batch fuzzy-early與原字流覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "replace",
+    "start": 1268.106,
+    "adjudication_note": "前段尾=i77物@1267.490–1267.850（見性不管是處在什麼狀態它都不是物）；own_first=所@1268.540、以@1268.680、银@1269.730、河@1269.870、贝@1270.070、鲁@1270.230、他@1270.410、为@1270.530，對應所以銀河貝魯他為，印字所以云何非汝它為什麼不是你呢見性就是你的見性；strict=1267.750250–1268.461937（0.712s）、soft=1267.713000–1268.515417，取strict中點1268.106094；淘汰=1244.820屬i77兩種狀態的停頓，會把i77整段併入本段；R所有權=i77不是物，本段云何非汝見性就是你的見性与见性之间纷杂同见感官互通；舊值差=1244.820→1268.106（+23.286），zero旗=False不變；限制=post-validation batch fuzzy-early與原字流覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "replace",
+    "start": 1494.109,
+    "adjudication_note": "前段尾=i92点@1493.250–1493.490（大乘佛法裡非常重要的一點）；own_first=我@1494.250、看@1494.330、有@1494.510、的@1494.650、人@1494.710、说@1494.810、这@1494.990、个@1495.070，對應我看有的人說這個，印字我看有人說這個世界唯有一個佛或者從一個大聖靈裡分出了很多小分身；strict=1493.952396–1494.266125（0.314s）、soft=1493.946542–1494.270042，取strict中點1494.109261；淘汰=1471.252落在可以影響附近，屬i92開頭，會把i92長段併入本段；R所有權=i92非常重要的一点，本段世界唯有一个佛或大圣灵分身与众生共用一个自性从底层逻辑已经错了；舊值差=1471.252→1494.109（+22.857），zero旗=False不變；限制=post-validation impossible rate與原字流覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "replace",
+    "start": 1565.269,
+    "adjudication_note": "前段尾=i95武@1563.950–1564.310（此見周圓遍娑婆國，ASR作戰武）；own_first=那@1596.100之前的阿難說段落內容在1564.310後接續，ASR於1564.310–1596.100有31.795s空窗，後續恢復那@1596.100、么@1596.180、现@1596.280、在@1596.400、退@1596.620、归@1596.820、精@1597.040、色@1597.160；strict=1564.260354–1566.277896（2.018s）、soft=1564.251292–1566.281937，取strict中點1565.269125；淘汰=1562.402落在前段經文末尾且早於前段末字，不能作本段起點；R所有權=i95此見周圓遍娑婆國，本段阿難說我的見性肯定是我的与我和如来一起看了四天王天的宝殿；舊值差=1562.402→1565.269（+2.867），zero旗=False不變；限制=ASR長空窗只用于缺口警示，段界仍依前段末字與實停，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "replace",
+    "start": 1595.728,
+    "adjudication_note": "前段尾=i96長段說明在ASR 1564.310–1596.100空窗後結束；own_first=那@1596.100、么@1596.180、现@1596.280、在@1596.400、退@1596.620、归@1596.820、精@1597.040、色@1597.160，對應那麼現在退歸精舍又，印字此見周圓遍娑婆國整個娑婆世界都可以囊括我們見性的是這樣周遍法界的与退归精舍回到身体当下讲法环境；strict=1595.455187–1596.000875（0.546s）、soft=1595.438042–1596.004292，取strict中點1595.728031；淘汰=1565.269屬i96起點，若用作本段會把i96壓成2.9s短胖段；R所有權=i96周圓的見性，本段此见周圆遍娑婆国与退归精舍回到身体只见伽蓝清心户堂但瞻檐庑；舊值差=1565.269→1595.728（+30.459），zero旗=False不變；限制=post-validation span_bad與ASR長空窗覆核修正，列root覆核。",
+    "reason": "post-validation raw-context recheck corrected ownership, lead-in or short-fat span; no SoT change had occurred.",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

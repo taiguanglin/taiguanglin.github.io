@@ -1,12 +1,5 @@
 [
   {
-    "i": 13,
-    "verdict": "accept",
-    "raw_context_rechecked": true,
-    "reason": "重看原始字流：[12]confirmed「在外覓佛萬劫你都成不了佛」尾光@158.570–158.870，[13]五金教炉／吾今教汝@160.510、是自心眾生@161.820起；strict=159.373625–160.083896成立，取159.767未吞confirmed尾，SUTRA首次宣讀與[14]白話分開。",
-    "mode": "root_only_recheck_not_independent_reviewer"
-  },
-  {
     "i": 14,
     "verdict": "accept",
     "raw_context_rechecked": true,
@@ -333,6 +326,555 @@
     "verdict": "accept",
     "raw_context_rechecked": true,
     "reason": "強證據且未改動段抽查：[59]的@700.420–700.660，[60]意@710.660為若欲修行覓作佛不知何處擬求真；strict=708.125895–708.564083取708.327，SUTRA首次宣讀成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重看長洞：[60]意@710.660–710.900，[61]可@720.080、能@720.240、心@720.420、中@720.580起；最後strict=719.611438–720.121771取719.894，舊711.627早8.267s，白話歸屬正確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[61]真@721.320–721.670，[62]有@722.030、間@722.190、繼@722.430、續@722.590起；strict=721.670459–721.987521取721.816，若能心中自見真有真即是成佛因成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[62]音@723.150–723.410，[63]如@723.890、果@724.010、你@724.190、在@724.310起；strict=723.621479–723.895729取723.747，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[63]行@733.060–733.330，[64]不@733.920、見@734.060、自@734.380、信@734.540起；strict=733.256042–733.963521取733.648，不見自性外覓佛有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[65]了@761.060–761.330，[66]遁@762.630、角@762.850、關@763.090、門@763.250起；strict=761.328063–762.106688取761.759，頓教法門今已留有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[66]凶@766.080–766.400，[67]這@767.550、個@767.750、頓@768.130、教@768.290起；strict=766.412084–767.386188取766.952，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[68]了@814.770–815.030，[69]世@815.840、說@816.020、記@816.260、告@816.620起；最後strict=815.555354–815.833562取815.683，師說偈已告曰有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[69]人@816.760–817.050，[70]我@818.480、說@818.680、完@818.800、這@819.020起；strict=817.620625–818.316042取818.006，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[70]哈@852.660–852.890，[71]戰@853.380、神@853.620、自@853.820、本@854.080起；strict=852.866250–853.412083取853.169，但識自本心見自本性有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[71]性@855.240–855.530，[72]有@856.890、識@857.070、字@857.150、本@857.410起；最後strict=856.594313–856.815167取856.695，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[72]的@900.380–900.670，[73]不@901.180、如@901.320、等@901.580、細@901.720起；最後strict=900.881396–901.235854取901.044，恐汝等心迷有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[73]行@905.920–906.160，[74]就@907.430、怕@907.630、你@907.810、們@907.910起；最後strict=906.978000–907.457229取907.197，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[74]上@930.210–930.530，[75]若@931.530、為@931.790、武@932.030、將@932.230起；最後strict=930.906187–931.282375取931.079，若違吾教縱吾在世有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[75]意@934.260–934.500，[76]如@935.370、果@935.510、違@935.690、背@935.850起；最後strict=935.067208–935.385396取935.213，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[76]處@939.350–939.530，[77]復@940.870、說@941.070、既@941.250、元@941.550起；最後strict=940.402479–940.623312取940.503，復說偈曰有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[77]元@941.550–941.790，[78]又@941.910、說@942.110、了@942.230、一@942.350起；contact=元END 941.790，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[78]見@942.690–942.930，[79]物@944.300、惡@944.560、不@944.940、修@945.180起；strict=943.150375–944.309125取943.792，兀兀不修善騰騰不造惡有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[79]惡@946.740–946.980，[80]物@947.460、物@947.620、是@947.860、人@948.100起；strict=946.998062–947.210062取947.095，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[80]思@985.200–985.280，[81]就@986.180、是@986.280、你@986.400、心@986.520起；strict=985.442438–986.120417取985.818，前段不幫忙不是這個意思完整保留。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[81]思@1035.070–1035.310，[82]世@1035.530、說@1035.850、記@1036.030、端@1036.250起；contact=思END 1035.310，師說偈已端坐至三更成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[82]語@1039.190–1039.350，[83]師@1039.550、傅@1039.710、說@1039.830、完@1039.990起；contact=語END 1039.350，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[83]了@1056.480–1056.720，[84]你@1056.760、是@1056.940、一@1057.600、生@1057.820起；contact=了END 1056.720，于時異香滿室有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[85]我@1086.840–1087.080，[86]麼@1087.520、下@1087.700、一@1087.900、段@1088.060起；strict=1087.261167–1087.595375取1087.414，前段禽獸哀鳴完整保留。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[86]情@1095.540–1095.780，[87]十@1095.900、一@1096.280、月@1096.500、廣@1096.780起；contact=情END 1095.780，十一月廣韶新三郡官僚成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[87]知@1103.640–1103.840，[88]後@1103.980、面@1104.120、這@1104.280、三@1104.460起；contact=知END 1103.840，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[88]置@1135.890–1136.070，[89]焚@1136.710、鄉@1136.890、到@1137.150、人@1137.310起；strict=1136.387875–1136.738437取1136.548，乃焚香禱曰成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[90]嗎@1153.690–1153.890，[91]使@1153.890、香@1154.170、煙@1154.350、直@1154.670起；contact=嗎END 1153.890，時香煙直貫曹溪成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[91]心@1155.230–1155.350，[92]結@1156.080、果@1156.340、這@1156.500、個@1156.640起；strict=1155.886542–1156.098167取1155.983，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重看30.110s長洞：[94]家@1229.710，[95]相@1259.820、信@1260.080、信@1260.220起；strict=1259.460146–1259.792354取1259.612，舊1243.861早15.751s，信念與留下肉身解說歸屬正確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[96]嗎@1293.590–1293.790，[97]門@1294.070、人@1294.270、一@1294.530、念@1294.670起；contact=嗎END 1293.790，門人憶念取首之記成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[98]去@1337.220–1337.460，[99]說@1338.700、說@1338.980、作@1339.340、文@1339.540起；strict=1338.134875–1338.745167取1338.415，韶州奏聞奉敕立碑成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[104]出@1488.229，[105]法@1489.070、四@1489.670、十@1489.910、三@1490.070起；strict=1488.092062–1488.390958取1488.229，嗣法四十三人成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[105]人@1490.210–1490.370，[106]就@1491.050、是@1491.330、這@1491.450、個@1491.590起；strict=1490.598979–1491.146896取1490.903，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[106]間@1524.550，[107]滾@1525.230、著@1525.410、的@1525.570、達@1525.990起；strict=1524.505000–1525.255083取1524.921，達磨所傳信衣成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[108]相@1560.330–1560.430，[109]這@1560.430、個@1560.670、是@1560.790、前@1560.930起；contact=相END 1560.430，前段弟子塑真像完整保留。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[109]場@1578.910–1579.150，[110]當@1580.190、中@1580.310、然@1580.630、後@1580.770起；最後strict=1579.973291–1580.300333取1580.123，留傳壇經以顯宗旨成立，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[123]的@1861.670–1861.910，[124]好@1864.500、拜@1864.860、拜@1865.000、今@1865.220起；strict=1863.717459–1864.529396取1864.167，收尾段成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "replace",
+    "start": 159.595,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "Sandbox rejected because confirmed [12].end=159.595 would be changed by the chain. Re-open raw pause evidence: 159.595 lies inside the same strict pause 159.373625–160.083896 and before own_first 五@160.510, so it is a valid boundary and preserves the confirmed paragraph byte-for-byte. Replace candidate 159.767 with 159.595 rather than modifying confirmed data.",
+    "adjudication_note": "前段尾=[12]找@157.460、嗎@157.680、你@158.030、這@158.130、成@158.250、不@158.350、了@158.470、光@158.570–158.870（在外覓佛萬劫你都成不了佛）；own_first=五@160.510、金@160.670、教@160.930、爐@161.170、是@161.820、自@162.060、心@162.280、眾@162.540、生@162.700、見@163.120、自@163.420、心@163.640、佛@163.960、性@164.100，對應「吾今教汝識自心眾生，見自心佛性」；SUTRA首次獨立宣讀=五@160.510，[14]白話我@164.480另計；strict=159.373625–160.083896（0.710271s），soft=159.318313–160.087625，前段光尾在左、本段五onset在右；confirmed [12].end=159.595 同在此strict停頓內且早於own_first，故取159.595保留confirmed邊界，不改confirmed start/end；淘汰=158.911291–159.307833為較早strict，161.527771–161.749833已在本段是自心眾生之前；R所有權=[12]在外覓佛萬劫你都成不了佛完整保留，本段吾今教汝識自心眾生見自心佛性欲求見佛但識眾生只為眾生迷佛非是佛迷眾生確有實念，READ；舊值差=159.595→159.595（0.000）；限制=吾今教汝／五金教爐同音，confirmed邊界與SUTRA首次宣讀列高風險覆核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "replace",
+    "start": 736.93,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選737.244所依停頓無效：737.697125–737.951500在本段如onset之後。重新核對前段尾與own_first後，contact=736.930不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=然@736.640–736.930（起心總是大痴人）；own_first=如@737.310、果@737.430、你@737.570（如果沒有見到自性）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：737.697125–737.951500在本段如onset之後，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 736.930；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=737.238→736.930（-0.308）；本次root-review替換原候選737.244；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "replace",
+    "start": 1062.31,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1062.037所依停頓無效：1061.932416–1062.160708在前段民之前。重新核對前段尾與own_first後，contact=1062.310不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=民@1062.190–1062.310（清秀安民）；own_first=當@1062.490、時@1062.710、一@1062.990（當時異香滿室）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1061.932416–1062.160708在前段民之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1062.310；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1062.310→1062.310（+0.000）；本次root-review替換原候選1062.037；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "replace",
+    "start": 1139.89,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1139.512所依停頓無效：1139.408604–1139.634333在前段言之前。重新核對前段尾與own_first後，contact=1139.890不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=言@1139.710–1139.890（師所歸焉）；own_first=然@1140.010、後@1140.130、呢@1140.270（然後他們就沒有辦法）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1139.408604–1139.634333在前段言之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1139.890；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1139.890→1139.890（+0.000）；本次root-review替換原候選1139.512；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "replace",
+    "start": 1195.38,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1194.328所依停頓無效：1194.139959–1194.549917在前段一段時間之前。重新核對前段尾與own_first後，contact=1195.380不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=間@1195.180–1195.380（等一段時間）；own_first=如@1195.580、果@1195.740、身@1196.000（如果身體不腐）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1194.139959–1194.549917在前段一段時間之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1195.380；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1195.380→1195.380（+0.000）；本次root-review替換原候選1194.328；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "replace",
+    "start": 1219.32,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1218.963所依停頓無效：1218.597812–1218.848479在前段法之前。重新核對前段尾與own_first後，contact=1219.320不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=法@1219.100–1219.320（有這樣的說法）；own_first=所@1219.640、以@1219.840、通@1220.000（所以通常是那些修行的人）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1218.597812–1218.848479在前段法之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1219.320；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1219.320→1219.320（+0.000）；本次root-review替換原候選1218.963；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "replace",
+    "start": 1270.18,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1261.519所依停頓無效：1261.420917–1261.634167仍在前段大量解說之前。重新核對前段尾與own_first後，contact=1270.180不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=式@1269.940–1270.180（留下異象的方式）；own_first=那@1270.400、麼@1270.640、在@1270.800（那麼在次年七月出龕）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1261.420917–1261.634167仍在前段大量解說之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1270.180；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1270.180→1270.180（+0.000）；本次root-review替換原候選1261.519；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "replace",
+    "start": 1306.09,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1305.716所依停頓無效：1305.116354–1305.527687在前段三月十三之前。重新核對前段尾與own_first後，contact=1306.090不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=三@1305.930–1306.090（直上沖天三日始散）；own_first=這@1306.210、個@1306.390、地@1306.590（弟子們又想起這個事）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1305.116354–1305.527687在前段三月十三之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1306.090；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1306.090→1306.090（+0.000）；本次root-review替換原候選1305.716；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "replace",
+    "start": 1342.83,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1344.107所依停頓無效：1343.963146–1344.276750在本段這onset之後。重新核對前段尾與own_first後，contact=1342.830不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=了@1342.830（紀師道行裝了）；own_first=這@1343.030、個@1343.130、燒@1343.250（韶州這個地方）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1343.963146–1344.276750在本段這onset之後，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1342.830；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1342.550→1342.830（+0.280）；本次root-review替換原候選1344.107；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "replace",
+    "start": 1367.56,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1365.775所依停頓無效：1365.296688–1366.160667在前段一生經歷下一句之前。重新核對前段尾與own_first後，contact=1367.560不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=句@1367.320–1367.560（經歷下一句）；own_first=唐@1367.680、詩@1367.860、春@1368.040（師春秋）；SUTRA首次獨立宣讀已核對前／本／後段文字；淘汰原選停頓：1365.296688–1366.160667在前段一生經歷下一句之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1367.560；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1367.560→1367.560（+0.000）；本次root-review替換原候選1365.775；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "replace",
+    "start": 1371.02,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1369.880所依停頓無效：1369.289875–1370.355667在前段七十有六之前。重新核對前段尾與own_first後，contact=1371.020不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=六@1370.780–1371.020（七十有六）；own_first=董@1371.200、慧@1371.340、能@1371.480（惠能活了）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1369.289875–1370.355667在前段七十有六之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1371.020；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1371.020→1371.020（+0.000）；本次root-review替換原候選1369.880；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "replace",
+    "start": 1401.84,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1403.377所依停頓無效：1402.708791–1403.916937在本段那麼我們之後。重新核對前段尾與own_first後，contact=1401.840不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=思@1401.760–1401.840（弱化這個意思）；own_first=那@1402.000、麼@1402.100、我@1402.320（那麼我們往前看）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1402.708791–1403.916937在本段那麼我們之後，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1401.840；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1401.840→1401.840（+0.000）；本次root-review替換原候選1403.377；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "replace",
+    "start": 1438.94,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1438.218所依停頓無效：1438.117854–1438.337146在前段供奉好之前。重新核對前段尾與own_first後，contact=1438.940不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=好@1438.780–1438.940（和供奉好）；own_first=從@1438.940、這@1440.090、里@1440.290（從這裡開始）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1438.117854–1438.337146在前段供奉好之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1438.940；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1438.780→1438.940（+0.160）；本次root-review替換原候選1438.218；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "replace",
+    "start": 1535.09,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1535.090所依停頓無效：1536.668229–1536.982458在本段這onset之後。重新核對前段尾與own_first後，contact=1535.090不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=成@1534.970–1535.090（永鎮寶林道場）；own_first=這@1535.190、所@1535.310、有@1535.730（所有的東西）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1536.668229–1536.982458在本段這onset之後，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1535.090；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1535.090→1535.090（+0.000）；本次root-review替換原候選1535.090；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "replace",
+    "start": 1582.61,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1582.638所依停頓無效：1581.489604–1581.814958在前段傳唐琴之前。重新核對前段尾與own_first後，contact=1582.610不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=琴@1582.370–1582.610（留傳壇經）；own_first=把@1583.030、這@1584.170、個@1584.350（把惠能手寫的）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1581.489604–1581.814958在前段傳唐琴之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1582.610；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1582.731→1582.610（-0.121）；本次root-review替換原候選1582.638；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "replace",
+    "start": 1615.95,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1615.427所依停頓無效：1614.888000–1615.861062在前段束了之前。重新核對前段尾與own_first後，contact=1615.950不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=了@1615.950（整部壇經都結束了）；own_first=那@1616.650、麼@1616.830、進@1617.030（那麼進行總結）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1614.888000–1615.861062在前段束了之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1615.950；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1616.190→1615.950（-0.240）；本次root-review替換原候選1615.427；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "replace",
+    "start": 1643.18,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1642.698所依停頓無效：1642.533959–1642.891542在前段一點之前。重新核對前段尾與own_first後，contact=1643.180不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=點@1643.180（修才是對的這個是一點）；own_first=然@1643.380、後@1643.580、呢@1643.760（然後在修行方面）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1642.533959–1642.891542在前段一點之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1643.180；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1643.380→1643.180（-0.200）；本次root-review替換原候選1642.698；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "replace",
+    "start": 1668.23,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1667.392所依停頓無效：1667.277251–1667.526813在前段屏蔽掉了之前。重新核對前段尾與own_first後，contact=1668.230不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=了@1668.070–1668.230（六識給屏蔽掉了）；own_first=六@1668.430、觀@1668.610、境@1668.710（六根境界）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1667.277251–1667.526813在前段屏蔽掉了之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1668.230；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1668.230→1668.230（+0.000）；本次root-review替換原候選1667.392；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "replace",
+    "start": 1685.12,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1684.555所依停頓無效：1684.234042–1684.454604在前段狀態上之前。重新核對前段尾與own_first後，contact=1685.120不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=上@1684.980–1685.120（進入這樣的狀態上）；own_first=惠@1685.280、靈@1685.440、所@1685.580（惠能所主張的修行方法）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1684.234042–1684.454604在前段狀態上之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1685.120；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1685.120→1685.120（+0.000）；本次root-review替換原候選1684.555；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "replace",
+    "start": 1705.09,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1697.538所依停頓無效：1697.082521–1697.904917仍在前段長篇解說之前。重新核對前段尾與own_first後，contact=1705.090不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=起@1704.930–1705.090（從下邊開始滅起）；own_first=那@1706.340、個@1706.440、時@1706.560（惠能之後的時代）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1697.082521–1697.904917仍在前段長篇解說之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1705.090；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1705.090→1705.090（+0.000）；本次root-review替換原候選1697.538；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "replace",
+    "start": 1728.63,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1727.666所依停頓無效：1727.337708–1727.930625在前段智慧的人之前。重新核對前段尾與own_first後，contact=1728.630不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=人@1728.530–1728.630（同時又有福報智慧的人）；own_first=所@1728.870、以@1729.090、能@1729.190（所以能夠在那個時代修）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1727.337708–1727.930625在前段智慧的人之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1728.630；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1728.630→1728.630（+0.000）；本次root-review替換原候選1727.666；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "replace",
+    "start": 1780.0,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1779.304所依停頓無效：1779.006813–1779.543042在前段提都不提之前。重新核對前段尾與own_first後，contact=1780.000不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=提@1779.880–1780.000（習氣這些提都不提）；own_first=因@1780.100、為@1780.280、你@1780.460（因為可能在那個時代）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1779.006813–1779.543042在前段提都不提之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1780.000；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1780.000→1780.000（+0.000）；本次root-review替換原候選1779.304；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "replace",
+    "start": 1790.18,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1789.098所依停頓無效：1789.000896–1789.212417在前段可能是那之前。重新核對前段尾與own_first後，contact=1790.180不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=那@1790.080–1790.180（有這樣的習氣有可能是那）；own_first=我@1790.180、們@1790.360、在@1790.580（我們在這裡）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1789.000896–1789.212417在前段可能是那之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1790.180；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1790.180→1790.180（+0.000）；本次root-review替換原候選1789.098；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "replace",
+    "start": 1812.17,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1811.112所依停頓無效：1810.820500–1811.346292在前段善根之人來講之前。重新核對前段尾與own_first後，contact=1812.170不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=講@1811.970–1812.170（於那些善根之人來講）；own_first=惠@1812.170、能@1812.490、的@1812.650（惠能的法）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1810.820500–1811.346292在前段善根之人來講之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1812.170；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1812.170→1812.170（+0.000）；本次root-review替換原候選1811.112；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "replace",
+    "start": 1834.34,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1833.594所依停頓無效：1833.410604–1833.810562在前段人嗎之前。重新核對前段尾與own_first後，contact=1834.340不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=嗎@1834.220–1834.340（針對這些來求法的人嗎）；own_first=但@1834.340、是@1834.500、我@1834.600（但是我在網絡上講）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1833.410604–1833.810562在前段人嗎之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1834.340；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1834.340→1834.340（+0.000）；本次root-review替換原候選1833.594；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "replace",
+    "start": 1849.88,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1849.158所依停頓無效：1849.028145–1849.311812在前段發行之前。重新核對前段尾與own_first後，contact=1849.880不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=行@1849.720–1849.880（大眾化的發行）；own_first=理@1850.000、解@1850.100、這@1850.300（理解這一點之後）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1849.028145–1849.311812在前段發行之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1849.880；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1849.880→1849.880（+0.000）；本次root-review替換原候選1849.158；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "replace",
+    "start": 1905.2,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1903.563所依停頓無效：1903.402292–1903.753042在前段增長善根性根之前。重新核對前段尾與own_first後，contact=1905.200不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=根@1905.100–1905.200（增長了善根性根）；own_first=修@1905.340、行@1905.850、境@1905.970（修行境界方面）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1903.402292–1903.753042在前段增長善根性根之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1905.200；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1905.200→1905.200（+0.000）；本次root-review替換原候選1903.563；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "replace",
+    "start": 1923.87,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1922.318所依停頓無效：1921.837791–1922.705312在前段最起碼的好處之前。重新核對前段尾與own_first後，contact=1923.870不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=處@1923.750–1923.870（最起碼的好處）；own_first=如@1923.870、果@1923.970、你@1924.110（如果你不學法）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1921.837791–1922.705312在前段最起碼的好處之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1923.870；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1923.870→1923.870（+0.000）；本次root-review替換原候選1922.318；限制=段首依原字流與contact明確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 128,
+    "verdict": "replace",
+    "start": 1951.98,
+    "conf": 0.87,
+    "raw_context_rechecked": true,
+    "reason": "原候選1949.461所依停頓無效：1948.848062–1949.955104在前段一輩子沒有虛過之前。重新核對前段尾與own_first後，contact=1951.980不切前段也不吞本段首字。",
+    "adjudication_note": "前段尾=哈@1951.840–1951.980（這一輩子沒有虛過哈）；own_first=好@1951.980、了@1952.120、今@1952.400（好了今天的講法）；COMM白話開頭已核對前／本／後段文字；淘汰原選停頓：1948.848062–1949.955104在前段一輩子沒有虛過之前，會吞前段內容或切過本段首字，strict/soft在前段末字END至本段own_first之間無可用實體轉場，改取contact=前段末字END 1951.980；R所有權=前段完整保留，本段從own_first起，zero:false READ；舊SoT值差=1951.980→1951.980（+0.000）；本次root-review替換原候選1949.461；限制=段首依原字流與contact明確。",
     "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]

@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 15,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "3139847ad76291ac6ce029957d4ce6d8fe98baed13e4cfe022d409ca94ebb45e",
+    "sandbox_all_three_applies": "8ed933fa93a82a091f562534304878aad1d9f424c35b03e385480238f254f518"
+  },
+  "apply": {
+    "first_changes": 104,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "7c6d54fe29bcea06e10409127220f1465ffdfce0405a775f4f7a75c24be72d6c",
+      "2": "94470df53ef39cefa58e12eca4ee977f25f4474b83a9da465cec29b2f2d41685",
+      "3": "94470df53ef39cefa58e12eca4ee977f25f4474b83a9da465cec29b2f2d41685"
+    }
+  },
+  "sandbox_path": "/tmp/lengyanjing_L15_sandbox_r2c/audio_map3/lengyanjing.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L15_structural_r2.json",
+    "sha256": "2f59b0de66613ac50cd28655f997a6e825cb524944b768c63a968be4c582c1f1",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 5,
+    "read_count": 99
+  },
+  "metric": {
+    "before": {
+      "n": 15,
+      "within_0_3": "8/15 (53%)",
+      "within_0_7": "10/15 (67%)",
+      "median": -0.15,
+      "mean": -0.72,
+      "min": -3.97,
+      "max": 0.54
+    },
+    "after_sandbox": {
+      "n": 44,
+      "within_0_3": "10/44 (23%)",
+      "within_0_7": "27/44 (61%)",
+      "median": -0.34,
+      "mean": -0.4,
+      "min": -5.5,
+      "max": 2.35
+    },
+    "interpretation": "停頓轉場制下early增加是設計；所有after |d|>0.7逐筆裁定，pin bleed為0。",
+    "residuals": [
+      {
+        "i": 7,
+        "d": 1.03,
+        "t_first": 49.41,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=49.410命中前段文字；本段已按原字流與實停定界，不是本段錯位。"
+      },
+      {
+        "i": 14,
+        "d": -0.79,
+        "t_first": 150.64,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@150.640，start=149.849位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 16,
+        "d": -1.44,
+        "t_first": 223.98,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@223.980，start=222.538位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 17,
+        "d": -1.05,
+        "t_first": 270.6,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@270.600，start=269.549位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 23,
+        "d": -3.42,
+        "t_first": 410.91,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@410.910，start=407.495位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 51,
+        "d": -1.12,
+        "t_first": 839.02,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@839.020，start=837.898位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 54,
+        "d": 2.24,
+        "t_first": 916.65,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@916.650，start=918.893位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 55,
+        "d": -1.43,
+        "t_first": 943.84,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@943.840，start=942.411位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 58,
+        "d": 2.35,
+        "t_first": 985.46,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=985.460命中前段文字；本段已按原字流與實停定界，不是本段錯位。"
+      },
+      {
+        "i": 64,
+        "d": -0.82,
+        "t_first": 1049.42,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1049.420，start=1048.605位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 73,
+        "d": 1.79,
+        "t_first": 1203.62,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1203.620，start=1205.405位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 76,
+        "d": -2.8,
+        "t_first": 1222.96,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1222.960，start=1220.160位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 90,
+        "d": -1.25,
+        "t_first": 1417.48,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1417.480，start=1416.234位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 91,
+        "d": -5.5,
+        "t_first": 1436.74,
+        "classification": "metric_later_repeated_phrase",
+        "adjudication": "t_first=1436.740是本段後面的那么会回去我们总结一下；首句那@1431.440起，strict中點1431.245正確。"
+      },
+      {
+        "i": 94,
+        "d": 0.8,
+        "t_first": 1526.3,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=1526.300命中前段文字；本段已按原字流與實停定界，不是本段錯位。"
+      },
+      {
+        "i": 101,
+        "d": 1.12,
+        "t_first": 1647.88,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=1647.880命中前段文字；本段已按原字流與實停定界，不是本段錯位。"
+      },
+      {
+        "i": 102,
+        "d": 1.05,
+        "t_first": 1669.14,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=1669.140命中前段文字；本段已按原字流與實停定界，不是本段錯位。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 56,
+    "after_suspects": 10,
+    "residuals": [
+      {
+        "i": 27,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句，strict中點504.285正確；no-evidence不是錯配。"
+      },
+      {
+        "i": 36,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短經句無非前塵分別留礙，strict中點609.242正確；ASR無逐字命中不是錯配。"
+      },
+      {
+        "i": 41,
+        "issue": [
+          "fat? 語速 0.244001626677512 字/s（可能吞鄰段）"
+        ],
+        "adjudication": "下一句過場含未印出的重引與解釋，start=643.135、下一個SUTRA見@656.83前的strict中點655.430正確，fat不是吞鄰段。"
+      },
+      {
+        "i": 49,
+        "issue": [
+          "impossible rate 15.315315315315127 字/s"
+        ],
+        "adjudication": "印字含未逐字念出的重引／摘要，實念從這@801.92到平等觀察@806.53，strict中點801.800正確，impossible rate為印字長度假象。"
+      },
+      {
+        "i": 60,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短經句若同見者名為見吾，strict中點1003.918正確；no-evidence不是錯配。"
+      },
+      {
+        "i": 70,
+        "issue": [
+          "impossible rate 13.683010262257929 字/s"
+        ],
+        "adjudication": "印字含未逐字念出的重引／摘要，實念那@1141.23起，strict中點1140.611正確，impossible rate為印字長度假象。"
+      },
+      {
+        "i": 71,
+        "issue": [
+          "early? -14.93s（echo／錨錯，列人工）"
+        ],
+        "adjudication": "t=1161.680是本段後面的如果感官互通句；首句所@1146.08起，strict中點1146.750正確，early不是漏段。"
+      },
+      {
+        "i": 82,
+        "issue": [
+          "引文瘦? 0.6244796003330593 字/s"
+        ],
+        "adjudication": "短經句則汝與我并諸世間不成安立，後接長停頓，下一個COMM這@1348.70起；引文瘦為短文字與長停頓造成，不是吞段。"
+      },
+      {
+        "i": 96,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "ASR於1564.310–1596.100有31.795s空窗，start=1565.269在前段末字後實停，next=1595.728在恢復字流前實停，no-evidence是已知限制。"
+      },
+      {
+        "i": 97,
+        "issue": [
+          "fuzzy-early? -6.45s"
+        ],
+        "adjudication": "t=1602.180是本段後面的只見伽藍句；首句那@1596.100起，strict中點1595.728正確，fuzzy-early不是漏段。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 76,
+    "after_defects": 13,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 3,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 4,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 27,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句，strict中點504.285正確；no-evidence不是錯配。"
+      },
+      {
+        "i": 36,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短經句無非前塵分別留礙，strict中點609.242正確；ASR無逐字命中不是錯配。"
+      },
+      {
+        "i": 41,
+        "issue": [
+          "fat"
+        ],
+        "adjudication": "下一句過場含未印出的重引與解釋，start=643.135、下一個SUTRA見@656.83前的strict中點655.430正確，fat不是吞鄰段。"
+      },
+      {
+        "i": 49,
+        "issue": [
+          "impossible_rate"
+        ],
+        "adjudication": "印字含未逐字念出的重引／摘要，實念從這@801.92到平等觀察@806.53，strict中點801.800正確，impossible rate為印字長度假象。"
+      },
+      {
+        "i": 60,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短經句若同見者名為見吾，strict中點1003.918正確；no-evidence不是錯配。"
+      },
+      {
+        "i": 70,
+        "issue": [
+          "impossible_rate"
+        ],
+        "adjudication": "印字含未逐字念出的重引／摘要，實念那@1141.23起，strict中點1140.611正確，impossible rate為印字長度假象。"
+      },
+      {
+        "i": 71,
+        "issue": [
+          "early"
+        ],
+        "adjudication": "t=1161.680是本段後面的如果感官互通句；首句所@1146.08起，strict中點1146.750正確，early不是漏段。"
+      },
+      {
+        "i": 96,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "ASR於1564.310–1596.100有31.795s空窗，start=1565.269在前段末字後實停，next=1595.728在恢復字流前實停，no-evidence是已知限制。"
+      }
+    ],
+    "note": "after 13=5個章首zero+短句no-evidence+fat/impossible rate+early+ASR長空窗，全部逐項裁定。"
+  },
+  "span_audit": {
+    "before_lecture_15": {
+      "skip_ok": 21,
+      "span_ok": 31,
+      "span_bad": 37,
+      "unknown": 15
+    },
+    "after_lecture_15": {
+      "skip_ok": 5,
+      "span_ok": 85,
+      "span_bad": 2,
+      "unknown": 12
+    },
+    "before_ok_rate": "52/104 = 50.0%",
+    "after_ok_rate": "90/104 = 86.5%",
+    "residuals": [
+      {
+        "i": 30,
+        "verdict": "span_bad",
+        "adjudication": "t_head=578.550命中前段能量等級越往上越小的內容；本段看@583.300起，strict 582.172937–583.309500中點582.741正確。"
+      },
+      {
+        "i": 96,
+        "verdict": "span_bad",
+        "adjudication": "t_head=1596.180命中下一段那@1596.100起的內容；本段處於ASR長空窗，start=1565.269、next=1595.728均依實停與前後段所有權，span_bad是空窗／鄰段命中假象。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_L15_only": {
+      "verbatim": 7,
+      "pinned": 5,
+      "lead_in": 2,
+      "bleed": 0,
+      "no_verbatim_hit": 97
+    },
+    "after_L15_only": {
+      "verbatim": 29,
+      "pinned": 1,
+      "lead_in": 28,
+      "bleed": 0,
+      "no_verbatim_hit": 75
+    },
+    "whole_series_after": "verbatim 433; pinned 53; lead-in 380; bleed 0; no-verbatim-hit 1307",
+    "interpretation": "bleed 0→0；lead-in增加是停頓轉場設計。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 117,
+    "unique_paragraphs": 104,
+    "accept_count": 91,
+    "replace_count": 13,
+    "note_fix_count": 0,
+    "replace_indices": [
+      48,
+      49,
+      50,
+      51,
+      56,
+      65,
+      72,
+      75,
+      77,
+      78,
+      93,
+      96,
+      97
+    ],
+    "note_fix_indices": [],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true,
+    "post_merge_recheck_indices": [
+      48,
+      49,
+      50,
+      75
+    ],
+    "post_validation_recheck_indices": [
+      51,
+      56,
+      65,
+      72,
+      77,
+      78,
+      93,
+      96,
+      97
+    ]
+  },
+  "post_merge_recheck": {
+    "indices": [
+      48,
+      49,
+      50,
+      75
+    ],
+    "reason": "First isolated apply aborted on negative span [75]; corrected four ownership starts before any SoT change."
+  },
+  "post_validation_recheck": {
+    "indices": [
+      51,
+      56,
+      65,
+      72,
+      77,
+      78,
+      93,
+      96,
+      97
+    ],
+    "reason": "Metric/batch/span residuals and second raw-context pass corrected nine additional ownership/lead-in errors before any SoT change."
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck 117 records over 104 unique indices: 91 accept, 13 replace, 0 note_fix.",
+    "confirmed/reviewed were not set by agent.",
+    "ASR gap 1564.305–1596.100 is an evidence limitation, not a silent audio interval."
+  ],
+  "SoT_sha256": "8ed933fa93a82a091f562534304878aad1d9f424c35b03e385480238f254f518"
+}
