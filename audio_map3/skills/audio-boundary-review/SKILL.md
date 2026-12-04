@@ -90,7 +90,9 @@ description: >-
    `review_completed_indices / review_pending_indices / review_next_i / review_work` 與 SHA。
    `replace` 必須同步修訂 adjudication 工作表、記 amended 原因並重驗 pid／索引／鏈；未完成覆核
    不得只靠 `status` 推測完成度。新 session 以 review 工作表第一個未裁索引續做，完成後才另存
-   去 `_work` 的正式 review。後續合併、sandbox、正式套用若分批，也沿用同樣的耐久索引欄位。
+   去 `_work` 的正式 review。若新證據只推翻最後一筆已存 review，用
+   `review_checkpoint.py amend` 同步修兩表並記 `post_validation_amendments`，不得悄悄改歷史；
+   較早段不得用此捷徑。後續合併、sandbox、正式套用若分批，也沿用同樣的耐久索引欄位。
 
 ### 新 session 接手程序
 
@@ -102,8 +104,10 @@ description: >-
 4. `/tmp` evidence 遺失時，可依原音與既有工具重建；repo 工作表存在時不得重做自己完成的段落。
    若工作表也遺失，標記資料缺口並從該講第一個無耐久裁決的段落重建，不得假稱無縫接手。
 5. 接手後的第一個 checkpoint 要記 `resumed_at` 與 `resume_check`，列出 SoT SHA、工作表 SHA、
-   已驗證段數與實際接手索引。使用者只須要求「依 audio-boundary-review skill 從
-   `<series>_audio_boundary_progress.json` 繼續未完成部分」。
+   已驗證段數與實際接手索引。初裁用 `progress_checkpoint.py commit --resume`，覆核用
+   `review_checkpoint.py commit --resume`；review 工具同樣會驗證聯集前綴、pending/next、pid 與 SoT SHA。
+   使用者只須要求「依 audio-boundary-review skill 從 `<series>_audio_boundary_progress.json`
+   繼續未完成部分」。
 
 ## 1. 備齊獨立證據
 

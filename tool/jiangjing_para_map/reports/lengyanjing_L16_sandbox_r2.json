@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 16,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "8ed933fa93a82a091f562534304878aad1d9f424c35b03e385480238f254f518",
+    "sandbox_all_three_applies": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f"
+  },
+  "apply": {
+    "first_changes": 132,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "5badb2b62f1e0ce4b631da7844c3d10207fb531a8e36a89f8d26f879daca36b6",
+      "2": "325493c5d8fdd6929c8f890a1899e163b553925fb632382fd31aa065365beb26",
+      "3": "325493c5d8fdd6929c8f890a1899e163b553925fb632382fd31aa065365beb26"
+    }
+  },
+  "sandbox_path": "/Users/paul/tai/taiguanglin.github.io/audio_map3/lengyanjing_sandbox.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L16_structural_r2.json",
+    "sha256": "83912367083cd199c695008f3ff94b711273cf04a3efedbd76e7db3b5a975e6c",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 7,
+    "read_count": 126
+  },
+  "metric": {
+    "before": {
+      "n": 3,
+      "within_0_3": "1/3 (33%)",
+      "within_0_7": "1/3 (33%)",
+      "median": 0.0,
+      "mean": -0.113,
+      "min": -1.36,
+      "max": 1.02
+    },
+    "after_sandbox": {
+      "n": 55,
+      "within_0_3": "22/55 (40%)",
+      "within_0_7": "42/55 (76%)",
+      "median": -0.32,
+      "mean": -0.33,
+      "min": -1.69,
+      "max": 2.26
+    },
+    "interpretation": "停頓轉場lead-in為設計；4個late均證明為前段或共用過場命中。",
+    "residuals": [
+      {
+        "i": 10,
+        "start": 55.92,
+        "t_first": 57.56,
+        "d": -1.64,
+        "cov": 0.815,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段書END 55.920，本段佛@57.560起，contact=55.920正確；各属前尘四大和合六尘景象与不能说见有舒缩白話歸本段。"
+      },
+      {
+        "i": 13,
+        "start": 88.254,
+        "t_first": 89.94,
+        "d": -1.69,
+        "cov": 0.78,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段方END 88.030，本段就@88.810起，strict 88.014979–88.492167中點88.253573正確；方形器皿中间方空与吾复问汝为复定方为不定方白話歸本段。"
+      },
+      {
+        "i": 34,
+        "start": 461.776,
+        "t_first": 462.78,
+        "d": -1.0,
+        "cov": 0.8,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段界END 461.600，本段就@462.780起，strict 461.559937–461.991917中點461.775927正確；做梦清明梦与在梦里知道自己在做梦再训练可以改变事物白話歸本段。"
+      },
+      {
+        "i": 35,
+        "start": 489.143,
+        "t_first": 490.31,
+        "d": -1.17,
+        "cov": 0.87,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段议END 488.240，本段因@490.310起，strict 488.847417–489.437667中點489.142542正確；世界本来就是假的与违背修行大方向把梦境现实世界破掉回到原来境界白話歸本段。"
+      },
+      {
+        "i": 37,
+        "start": 559.295,
+        "t_first": 560.02,
+        "d": -0.73,
+        "cov": 0.755,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段土END 558.640，本段那@560.020起，strict 558.730354–559.858896中點559.294625正確；第七个见性无碍下面第八个见性不分与和第六个见性不杂相联系白話歸本段。"
+      },
+      {
+        "i": 48,
+        "start": 772.823,
+        "t_first": 772.06,
+        "d": 0.76,
+        "cov": 0.86,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段身END 772.540，本段那@773.060起，strict 772.538667–773.107333中點772.823000正確；分别有实是实体与虽然摸不着但还是存在身也是真实存在白話歸本段。"
+      },
+      {
+        "i": 53,
+        "start": 846.83,
+        "t_first": 847.8,
+        "d": -0.97,
+        "cov": 0.85,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段武END 846.630，本段這@847.000起，strict 846.582146–847.078312中點846.830229正確；肉身变成物不能有见与和前面讲见性不杂里的物不能有见相违背白話歸本段。"
+      },
+      {
+        "i": 54,
+        "start": 889.513,
+        "t_first": 890.55,
+        "d": -1.04,
+        "cov": 0.82,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段哈END 889.130，本段那@890.550起，strict 889.114854–889.910167中點889.512511正確；佛抓住阿难说的见性现在我前这个点来开始说白話歸本段。"
+      },
+      {
+        "i": 78,
+        "start": 1117.378,
+        "t_first": 1116.66,
+        "d": 0.72,
+        "cov": 0.795,
+        "classification": "metric_shared_prior_transition_anan",
+        "adjudication": "原1117.378可保留：阿難言這一遍由i77過場攜帶，i78從我@1117.530、今@1117.750、于@1117.970的獨有經文開始；初裁note卻寫own_first=阿@1116.660，與自身落點矛盾，須修正所有權與證據文字。"
+      },
+      {
+        "i": 82,
+        "start": 1165.232,
+        "t_first": 1166.18,
+        "d": -0.95,
+        "cov": 0.76,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段信(性)END 1164.950，本段就@1166.180、像@1166.340、我@1166.640、所@1166.760、說@1166.940；strict 1164.961625–1165.502417中點1165.232021正確，白話就像佛所說的一樣歸本段。"
+      },
+      {
+        "i": 84,
+        "start": 1204.199,
+        "t_first": 1203.07,
+        "d": 1.13,
+        "cov": 0.785,
+        "classification": "metric_previous_sutra_hit",
+        "adjudication": "前段是END 1204.150，本段哥(佛)@1204.570、說@1204.730、你@1204.990、說@1205.110、的@1205.250、對@1205.370；strict無轉場覆蓋、soft 1204.086188–1204.311896中點1204.199042正確。初裁1205.751吞掉佛說你說的對。"
+      },
+      {
+        "i": 120,
+        "start": 1637.65,
+        "t_first": 1635.39,
+        "d": 2.26,
+        "cov": 0.785,
+        "classification": "metric_previous_paragraph_tail_hit",
+        "adjudication": "i119必須講完找不到哪個是正確答案，案END 1637.650；本段那@1637.650、么@1637.830、他@1637.950、們@1638.030緊接開始，strict/soft在案END與那onset間無實停，應取contact=1637.650。初裁1636.751落在正確答案之前，吞掉前段尾句。"
+      },
+      {
+        "i": 128,
+        "start": 1774.99,
+        "t_first": 1776.3,
+        "d": -1.31,
+        "cov": 0.79,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "1766–1778與1768–1780短窗顯示i127至不說妄語／妄言後，才進入非末伽梨四種不死矯亂論議；strict 1774.500937–1775.479396中點1774.990167可作轉場，主dump非@1776.300在實停後。秒數維持初裁，但conf由0.85降至0.65並重寫證據。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 80,
+    "after_suspects": 4,
+    "residuals": [
+      {
+        "i": 44,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段来END 754.500，本段那@754.930起，strict 754.422771–754.648375中點754.535573正確；那麼過場完整。"
+      },
+      {
+        "i": 71,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段哈END 1042.950，本段下@1043.780、去(句)@1043.960–1044.200；strict 1043.108854–1043.806604中點1043.457729位於指出來哈與下一句過場之間，初裁1043.458正確。"
+      },
+      {
+        "i": 96,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段程(見)END 1351.870，本段再@1352.960、講@1353.180為下一句過場；strict 1351.868000–1353.000208中點1352.434104正確，後接阿難言由i97處理。"
+      },
+      {
+        "i": 126,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "新增1750–1766與1754–1768短窗證明本段諸善男子無上法王…位於i125收尾之後、i127善男子們…之前；strict 1752.901312–1753.597000中點1753.249156才是該轉場。先前1769.190誤把i127白話區當本段起點，撤回。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 123,
+    "after_defects": 11,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 3,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 4,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 5,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 6,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 44,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段来END 754.500，本段那@754.930起，strict 754.422771–754.648375中點754.535573正確；那麼過場完整。"
+      },
+      {
+        "i": 71,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段哈END 1042.950，本段下@1043.780、去(句)@1043.960–1044.200；strict 1043.108854–1043.806604中點1043.457729位於指出來哈與下一句過場之間，初裁1043.458正確。"
+      },
+      {
+        "i": 96,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段程(見)END 1351.870，本段再@1352.960、講@1353.180為下一句過場；strict 1351.868000–1353.000208中點1352.434104正確，後接阿難言由i97處理。"
+      },
+      {
+        "i": 126,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "新增1750–1766與1754–1768短窗證明本段諸善男子無上法王…位於i125收尾之後、i127善男子們…之前；strict 1752.901312–1753.597000中點1753.249156才是該轉場。先前1769.190誤把i127白話區當本段起點，撤回。"
+      }
+    ]
+  },
+  "span_audit": {
+    "before_lecture_16": {
+      "unknown": 25,
+      "skip_ok": 47,
+      "span_ok": 15,
+      "span_bad": 45,
+      "tiny": 1
+    },
+    "after_lecture_16": {
+      "skip_ok": 7,
+      "span_ok": 115,
+      "unknown": 9,
+      "tiny": 1,
+      "span_bad": 1
+    },
+    "before_ok_rate": "63/133 = 47.4%",
+    "after_ok_rate": "123/133 = 92.5%",
+    "residuals": [
+      {
+        "i": 11,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.15,
+          "t_head": 77.03,
+          "d_blk": 0.15
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "前段哈END 78.090，本段就@79.300起，strict 78.044021–79.000229中點78.522125正確；接著佛說過場完整。"
+      },
+      {
+        "i": 57,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.333,
+          "t_head": 910.06,
+          "d_blk": 0.333
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "前段皱END 908.330，本段就@910.060起，strict 908.687292–909.783917中點909.235605正確；接著說過場完整。"
+      },
+      {
+        "i": 66,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.225,
+          "t_head": 975.27,
+          "d_blk": 0.061
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "前段哈END 976.630，本段經文首次宣讀隱(陰)@976.910、者@977.110、是@977.270、鄰(林)@977.370；strict無覆蓋、soft 976.562937–976.916896中點976.739917正是前段尾至本段首次宣讀的轉場。初裁979.164已念到經文後段，吞掉陰者是林明者是日礙者是壁通者是空。"
+      },
+      {
+        "i": 71,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.333,
+          "t_head": 1043.78,
+          "d_blk": 0.333
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "前段哈END 1042.950，本段下@1043.780、去(句)@1043.960–1044.200；strict 1043.108854–1043.806604中點1043.457729位於指出來哈與下一句過場之間，初裁1043.458正確。"
+      },
+      {
+        "i": 77,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.4,
+          "t_head": 1115.47,
+          "d_blk": 0.4
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "前段哈END 1115.860，本段到@1116.340、了@1116.480、阿@1116.660、那(難)@1116.760、言@1116.920；strict 1116.042937–1116.364687中點1116.203812正確，到了阿難言過場歸本段。"
+      },
+      {
+        "i": 96,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.0,
+          "t_head": 1350.99,
+          "d_blk": 0.0
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "前段程(見)END 1351.870，本段再@1352.960、講@1353.180為下一句過場；strict 1351.868000–1353.000208中點1352.434104正確，後接阿難言由i97處理。"
+      },
+      {
+        "i": 103,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.412,
+          "t_head": 1453.28,
+          "d_blk": 0.412
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "原1453.914正確，strict 1453.680375–1454.148083中點在首次宣讀之前；初裁note誤把1484.990的後方重引當首次，主dump首次是魔(若)@1454.420、獸(樹)@1454.700、飛(非)@1454.960、劍(見)@1455.200。"
+      },
+      {
+        "i": 125,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.358,
+          "t_head": 1749.53,
+          "d_blk": 0.358
+        },
+        "classification": "insufficient_verbatim_coverage_previously_adjudicated",
+        "adjudication": "前段眾END 1750.970，本段安@1750.970、慰@1751.350、他@1751.530、們@1751.770、說@1752.050；strict/soft在眾END至安onset無實停，contact=1750.970正確，後續阿難和大眾們說的所有權於i126另查。"
+      },
+      {
+        "i": 126,
+        "verdict": "span_bad",
+        "evidence": {
+          "d_head": 0.355,
+          "t_head": 1749.91,
+          "d_blk": 0.355,
+          "probe": 0.325
+        },
+        "classification": "asr_hole_low_confidence",
+        "adjudication": "新增1750–1766與1754–1768短窗證明本段諸善男子無上法王…位於i125收尾之後、i127善男子們…之前；strict 1752.901312–1753.597000中點1753.249156才是該轉場。先前1769.190誤把i127白話區當本段起點，撤回。"
+      },
+      {
+        "i": 127,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.162,
+          "t_head": 1759.79,
+          "d_blk": 0.229
+        },
+        "classification": "asr_hole_low_confidence",
+        "adjudication": "短窗顯示i126不誑不妄後，本段以善男子們無上法王就是在指自己開始；strict 1756.954500–1758.303125中點1757.628813正是該轉場，切片善@1758.470在實停末端。初裁1767.882已落在本段如所如說白話中。"
+      }
+    ]
+  },
+  "pin_check": {
+    "whole_series_before": "lengyanjing: verbatim-verifiable=438, pinned<=0.05s=56 (13%), lead-in=382, bleed=0, no-verbatim-hit=1435",
+    "whole_series_after": "lengyanjing_sandbox: verbatim-verifiable=468, pinned<=0.05s=58 (12%), lead-in=410, bleed=0, no-verbatim-hit=1405",
+    "interpretation": "bleed 0→0；lead-in增加是停頓轉場設計。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 133,
+    "unique_paragraphs": 133,
+    "accept_count": 94,
+    "replace_count": 32,
+    "note_fix_count": 7,
+    "replace_indices": [
+      61,
+      64,
+      66,
+      67,
+      70,
+      72,
+      73,
+      75,
+      80,
+      81,
+      84,
+      85,
+      87,
+      89,
+      90,
+      92,
+      97,
+      99,
+      104,
+      109,
+      111,
+      112,
+      120,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      130,
+      131,
+      132
+    ],
+    "note_fix_indices": [
+      74,
+      78,
+      91,
+      93,
+      102,
+      103,
+      107
+    ],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true,
+    "post_validation_amendment_indices": [
+      126
+    ]
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "confirmed/reviewed were not set by agent.",
+    "i126–i128 ASR洞以短窗文字定內容順序、實停定界；切片timestamp不作全域真值，列最高優先耳核。",
+    "i126先誤置1769.190，經更短雙窗後以amend回正1753.249，已保留post_validation_amendments。"
+  ],
+  "SoT_sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
+  "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L16_earcheck_r2.md"
+}

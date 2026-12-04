@@ -177,9 +177,17 @@ python3 "$P" commit --series lengyanjing --record /tmp/lengyanjing_row.json --hi
 ```bash
 R=audio_map3/skills/audio-boundary-review/scripts/review_checkpoint.py
 python3 "$R" inspect --series lengyanjing
+# 新 session 的第一筆覆核額外加 --resume，記錄對帳與實際接手段。
+python3 "$R" commit --series lengyanjing --record /tmp/lengyanjing_review_row.json --resume
+# 同 session 後續每一筆：
 python3 "$R" commit --series lengyanjing --record /tmp/lengyanjing_review_row.json
+# 若新證據只推翻「最後一筆已存 review」，用 amend 修正並保留 amended_at／原因／雙 SHA；
+# 不允許藉此跳改較早段，較早段須另走完整對帳與重驗流程。
+python3 "$R" amend --series lengyanjing --record /tmp/lengyanjing_review_amend.json
 ```
 
+`inspect` 會驗證 review 是聯集的連續前綴、pending/next 指標、下一段 pid 與目前 SoT SHA，
+並列出下一段 `pid/text/start/end`；任何一項不符都先修復對帳，不可直接 commit。
 每筆 review 要有 `i / verdict / reason / raw_context_rechecked:true`。`replace` 另須 `start` 與完整
 `adjudication_note`；`note_fix` 只修證據文字、不改秒數。工具逐筆同步 review 工作表、adjudication
 工作表與總進度 SHA，完成 60 筆等全部聯集後才進正式表與 sandbox，不得只憑聊天摘要宣稱覆核完成。
