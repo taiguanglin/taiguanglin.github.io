@@ -1,0 +1,338 @@
+[
+  {
+    "i": 13,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重看原始字流：[12]confirmed「在外覓佛萬劫你都成不了佛」尾光@158.570–158.870，[13]五金教炉／吾今教汝@160.510、是自心眾生@161.820起；strict=159.373625–160.083896成立，取159.767未吞confirmed尾，SUTRA首次宣讀與[14]白話分開。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[13]見自心佛性@164.100–164.340與[14]我@164.480、現@164.740、在@164.880、教@165.020連讀，contact=性END 164.340正確；[13]SUTRA與[14]COMM各自內容完整，未把白話提前併入經文。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[14]的@204.190–204.310為前段「佛和眾生都是一樣的」尾，[15]自@205.840、信@206.000、何@206.260、物@206.460為「自性若悟」；strict=204.534125–205.617146成立，取205.134，未把前段解說切給經文。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[15]眾生是國／眾生是佛@207.380–207.740，[16]如@208.350、果@208.450、自@208.650、行@208.730起白話；strict=207.732687–208.187458取207.941，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[16]了@224.600–224.900為前段尾，[17]自@225.980、信@226.220、平@226.480、等@226.700為「自性平等」；strict=224.794438–225.474542取225.171，經文首次宣讀成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[17]眾生取佛@227.220–227.820，[18]在@228.260、這@228.460、里@228.580起白話；contact=佛END 227.820正確，未把前段自性平等切給本段。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[18]生@250.220–250.460與[19]那@250.660、麼@250.820、怎@250.940、麼@251.060、心@251.180起連讀，contact=生END 250.460正確；汝等心若險曲即佛在眾生中與[20]白話如@254.400分列。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[19]中@253.140–253.380在左，[20]如@254.400、果@254.580、你@254.760、們@254.880在右；strict=253.453104–253.784896取253.605，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[20]生@266.600–266.840，[21]一@267.100、念@267.300、平@267.500、止@267.720起；strict=267.044979–267.253979取267.142，未將前段佛跌落成眾生吞入本段。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[21]佛@268.860–269.100，[22]心@269.680、是@269.940、平@270.120起白話；strict=269.388250–269.774771取269.565，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[22]呢@281.930–282.170，[23]我@282.430、心@282.650、我@283.130、心@283.310起；strict=281.995480–282.497917取282.274，我心自有佛自佛是真佛與[24]白話分列。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[23]佛@285.450–285.690，[24]我@286.070、心@286.310、中@286.470、本@286.770起；strict=285.724062–286.001500取285.851，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[24]佛@290.910–291.150，[25]自@292.690、若@293.010、無@293.250、佛@293.430、性@293.650起；strict=291.758792–292.783042取292.326，前段自我佛才是真正的佛完整保留。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[25]佛@295.090–295.330，[26]如@295.830、果@295.990、我@296.230起；最後strict=295.611041–295.933437取295.759，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[26]中@301.740–301.920，[27]古@303.330、董@303.470、自@303.730、新@303.930起；strict=302.125750–303.170333取302.704，汝等自心是佛更莫狐疑有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[27]已@306.310–306.550與[28]你@306.790、們@306.950、的@307.070、心@307.190連讀，contact=已END 306.550正確；前段汝等自心是佛更莫狐疑完整保留。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[28]想@333.520–333.790，[29]顧@334.340、金@334.520、云@334.740起；strict=334.119125–334.395208取334.246，故經云心生種種法生心滅種種法滅有R，未標零寬→READ成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[29]云@334.740–335.010，[30]所@335.820、以@335.960、這@336.160、個@336.300、經@336.560起；strict=335.056687–335.517729取335.268，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[30]容@350.320–350.580，[31]五@351.130、斤@351.250、留@351.490、一@351.710、記@351.810起；strict=350.595896–350.972792取350.769，吾今留一偈與汝等別有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[31]記@355.140–355.460，[32]我@356.640、現@356.780、在@356.960、最@357.120起；最後strict=356.386687–356.661229取356.512，前段偈名自性真佛偈完整保留。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[32]記@362.870–363.170，[33]後@363.840、代@364.060、既@364.320、然@364.480起；最後strict=363.624500–363.885542取363.744，後代之人識此偈意有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[33]動@367.300–367.600，[34]後@368.230、代@368.410、的@368.590、人@368.710起；strict=367.544625–368.247333取367.934，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[34]者@380.170–380.460，[35]鯽@381.430、魚@381.650為偈曰；strict=380.894084–381.294667取381.078，偈曰有R，未把前段生活者切給本段。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[35]個@383.050–383.130與[36]然@383.650、後@383.710、跟@383.790連讀，contact=個END 383.130正確；偈曰與然後開始講偈了白話分列。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[36]能@384.570–384.830，[37]真@386.060、如@386.260、自@386.500、信@386.660起；strict=384.781750–386.058521取385.489，真如自性是真佛與[38]白話分列。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[37]王@390.320–390.680，[38]真@391.120、如@391.280、和@391.640、自@391.840起；strict=390.612146–390.843417取390.718，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[38]王@430.920–431.270，[39]絕@432.440、迷@432.780、之@433.020、使@433.240起；strict=431.583708–432.432583取432.054，邪迷之時魔在舍有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[39]旁@436.380–436.680，[40]咸@437.330、寧@437.590、就@438.330、是@438.470起；strict=436.719062–437.329333取437.057，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[40]里@455.440–455.710，[41]清@456.620、風@456.880、誰@457.180、見@457.340起；最後strict=455.939833–456.589708取456.300，性中邪見三毒生有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[41]事@459.880–460.180，[42]信@460.660、中@460.920、邪@461.180、見@461.340起；strict=460.160251–460.680813取460.449，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[42]中@478.440–478.620，[43]自@479.470、薦@479.750、自@480.050、是@480.780起；最後strict=479.252208–479.479500取479.356，正見自除三毒心有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[43]俠@484.310–484.610，[44]正@485.360、經@485.520、的@485.680、除@486.180起；strict=484.550750–485.101708取484.856，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[44]析@495.660–495.780，[45]打@497.600、聲@497.780、報@498.040、聲@498.200起；strict=496.105354–497.631021取496.951，法身報身及化身有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[45]聲@500.300–500.620，[46]法@501.440、生@501.600、告@501.860、生@502.020起；strict=500.625833–501.137833取500.909，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[46]的@526.470–526.730，[47]我@528.330、向@528.490、信@528.750、功@528.970起；最後strict=528.070104–528.329500取528.189，若向性中能自見有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[47]提@530.950–531.250，[48]如@531.740、果@531.860、都@532.040、能@532.220起；最後strict=531.525646–531.772000取531.638，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[48]的@556.480–556.770，[49]假@557.420、如@557.600、一@557.780、個@557.860起；最後strict=557.118145–557.436333取557.264，前段發心什麼的完整保留。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[49]氣@583.090–583.370，[50]本@583.670、中@583.830、化@584.050、身@584.350起；strict=583.353916–583.673708取583.500，本從化身生淨性有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[50]中@589.010–589.300，[51]本@590.320、來@590.480、是@590.780、從@590.940起；strict=589.317729–590.087812取589.744，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[51]體@615.070–615.230，[52]信@616.020、使@616.280、化@616.440、身@616.680起；strict=615.334417–615.871896取615.632，性使化身行正道有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[52]窮@619.970–620.260，[53]信@620.620、我@620.980、們@621.120、的@621.220起；strict=620.338063–620.595396取620.456，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[53]局@643.620–643.870，[54]銀@644.190、杏@644.390、本@644.710、是@644.910起；strict=643.869666–644.170333取644.007，淫性本是淨性因有R，ASR失真保留耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[54]身@647.990–648.320，[55]這@649.360、個@649.480、銀@649.700、玉@649.900起；strict=648.393541–648.944437取648.699，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[55]中@672.750–672.930，[56]信@674.530、中@674.850、各@675.210、自@675.450起；最後strict=673.802521–674.578667取674.233，性中各自離五欲有R。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[56]真@678.330–678.570，[57]在@679.050、自@679.510、信@679.710、當@679.910起；strict=678.621959–678.881667取678.741，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[57]性@689.610–689.890，[58]真@693.540為今生若遇頓教門忽悟自性見世尊；strict=691.650479–692.668354取692.214，長洞區仍以主dump與實停定界，未把前段剎那見性切給本段。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "[58]真@693.540–693.780，[59]實@698.020為白話開頭；最後strict=697.129708–697.340458取697.226，SUTRA→COMM成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "強證據且未改動段抽查：[59]的@700.420–700.660，[60]意@710.660為若欲修行覓作佛不知何處擬求真；strict=708.125895–708.564083取708.327，SUTRA首次宣讀成立。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

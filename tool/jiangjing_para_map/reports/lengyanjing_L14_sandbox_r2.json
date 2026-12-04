@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 14,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "7b5a793b466e889ff10a74e05d7e36d1c45d1f659fe776f40c7b1fc8e88dccf0",
+    "sandbox_all_three_applies": "3139847ad76291ac6ce029957d4ce6d8fe98baed13e4cfe022d409ca94ebb45e"
+  },
+  "apply": {
+    "first_changes": 132,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "9f414b7269337cd2a73cbb1a3f34d6089ea6048ed2c93a50bb6e2e17bd7af54e",
+      "2": "4099df79677e3211e53500f48fde5ef36dda06d52a2d6589679f34934b04dc9d",
+      "3": "4099df79677e3211e53500f48fde5ef36dda06d52a2d6589679f34934b04dc9d"
+    }
+  },
+  "sandbox_path": "/tmp/lengyanjing_L14_sandbox_r2/audio_map3/lengyanjing.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L14_structural_r2.json",
+    "sha256": "c77e8f747de218d6d215da8d815fe49c5080a4497e44d895009718c4a19ad401",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 6,
+    "read_count": 126
+  },
+  "metric": {
+    "before": {
+      "n": 37,
+      "within_0_3": "19/37 (51%)",
+      "within_0_7": "27/37 (73%)",
+      "median": -0.18,
+      "mean": -0.6,
+      "min": -5.25,
+      "max": 0.64
+    },
+    "after_sandbox": {
+      "n": 55,
+      "within_0_3": "14/55 (25%)",
+      "within_0_7": "25/55 (45%)",
+      "median": -0.42,
+      "mean": -0.67,
+      "min": -5.1,
+      "max": 2.05
+    },
+    "interpretation": "停頓轉場制下early增加是設計；所有after |d|>0.7逐筆裁定，pin bleed為0。",
+    "residuals": [
+      {
+        "i": 12,
+        "d": -0.99,
+        "t_first": 157.34,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@157.340，start=156.349位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 19,
+        "d": -1.12,
+        "t_first": 254.76,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@254.760，start=253.637位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 25,
+        "d": -1.96,
+        "t_first": 286.88,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@286.880，start=284.920位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 27,
+        "d": -2.31,
+        "t_first": 334.74,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@334.740，start=332.433位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 31,
+        "d": -1.94,
+        "t_first": 408.04,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@408.040，start=406.095位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 34,
+        "d": 0.72,
+        "t_first": 446.07,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@446.070，start=446.785位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 35,
+        "d": -1.85,
+        "t_first": 485.74,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@485.740，start=483.887位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 43,
+        "d": -5.1,
+        "t_first": 535.63,
+        "classification": "metric_later_repeated_phrase",
+        "adjudication": "t_first=535.630是本段後面的記憶指體句；首句記@529.850起，strict中點530.534正確，不是漏段。"
+      },
+      {
+        "i": 45,
+        "d": -2.5,
+        "t_first": 577.55,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@577.550，start=575.051位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 52,
+        "d": -1.3,
+        "t_first": 726.67,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@726.670，start=725.374位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 54,
+        "d": -0.98,
+        "t_first": 756.83,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@756.830，start=755.848位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 56,
+        "d": -0.84,
+        "t_first": 786.64,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@786.640，start=785.800位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 58,
+        "d": -2.55,
+        "t_first": 811.23,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@811.230，start=808.680位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 59,
+        "d": -0.79,
+        "t_first": 845.42,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@845.420，start=844.626位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 60,
+        "d": -1.73,
+        "t_first": 851.94,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@851.940，start=850.215位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 65,
+        "d": 0.8,
+        "t_first": 923.46,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@923.460，start=924.261位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 77,
+        "d": 1.48,
+        "t_first": 1194.18,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1194.180，start=1195.659位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 84,
+        "d": -0.8,
+        "t_first": 1295.95,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1295.950，start=1295.146位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 87,
+        "d": -2.03,
+        "t_first": 1333.22,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1333.220，start=1331.193位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 89,
+        "d": 1.55,
+        "t_first": 1371.47,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1371.470，start=1373.020位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 92,
+        "d": -2.62,
+        "t_first": 1415.9,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1415.900，start=1413.277位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 93,
+        "d": -3.48,
+        "t_first": 1426.8,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1426.800，start=1423.321位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 94,
+        "d": -1.31,
+        "t_first": 1458.38,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1458.380，start=1457.068位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 98,
+        "d": 0.79,
+        "t_first": 1518.58,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1518.580，start=1519.371位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 115,
+        "d": 1.83,
+        "t_first": 1622.59,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1622.590，start=1624.417位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 121,
+        "d": -1.63,
+        "t_first": 1683.06,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1683.060，start=1681.430位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 125,
+        "d": -2.02,
+        "t_first": 1724.14,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1724.140，start=1722.120位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 127,
+        "d": -0.84,
+        "t_first": 1780.18,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1780.180，start=1779.343位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 128,
+        "d": 0.98,
+        "t_first": 1789.09,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1789.090，start=1790.071位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      },
+      {
+        "i": 130,
+        "d": 2.05,
+        "t_first": 1850.71,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "本段首字@1850.710，start=1852.756位於已核對的實體停頓或contact邊界，屬刻意lead-in，未見錯配。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 30,
+    "after_suspects": 10,
+    "residuals": [
+      {
+        "i": 20,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短經句徒獲此心，strict中點270.015正確；ASR作這個，無逐字命中不是錯配。"
+      },
+      {
+        "i": 43,
+        "issue": [
+          "fuzzy-early? -5.1s"
+        ],
+        "adjudication": "t_first=535.630是本段後面的記憶指體句；首句記@529.850起，strict中點530.534正確。"
+      },
+      {
+        "i": 85,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "單字郁，ASR作碧，strict中點1326.967正確。"
+      },
+      {
+        "i": 103,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短白話同樣的道理把暗相還給黑月，strict中點1570.811正確。"
+      },
+      {
+        "i": 110,
+        "issue": [
+          "fat? 語速 0.17587055926838088 字/s（可能吞鄰段）"
+        ],
+        "adjudication": "單字段落郁，start=1603.769至還@1611.680的實停中點1609.455，短文字與口語停頓造成的fat不是吞鄰段。"
+      },
+      {
+        "i": 112,
+        "issue": [
+          "fat? 語速 0.26759432700027813 字/s（可能吞鄰段）"
+        ],
+        "adjudication": "單字段落郁，start=1613.056至後續解釋句的實停中點1616.793，短文字與口語停頓造成的fat不是吞鄰段。"
+      },
+      {
+        "i": 120,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短經句雖明暗等種種差別見無差別，strict中點1680.668正確。"
+      },
+      {
+        "i": 122,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場下一句@1703.430，strict中點1703.982正確。"
+      },
+      {
+        "i": 130,
+        "issue": [
+          "fuzzy-early? -12.02s"
+        ],
+        "adjudication": "t_first=1864.780是本段後面的也可以把句；首句佛@1850.710起，strict中點1852.756正確，不是漏段。"
+      },
+      {
+        "i": 131,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "末句ASR字流不完整，contact=1877.860、end=duration=1878.385正確，不宣稱完整逐字命中。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 54,
+    "after_defects": 14,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 3,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 4,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 5,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 20,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短經句徒獲此心，strict中點270.015正確；ASR作這個，無逐字命中不是錯配。"
+      },
+      {
+        "i": 85,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "單字郁，ASR作碧，strict中點1326.967正確。"
+      },
+      {
+        "i": 103,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短白話同樣的道理把暗相還給黑月，strict中點1570.811正確。"
+      },
+      {
+        "i": 110,
+        "issue": [
+          "fat"
+        ],
+        "adjudication": "單字段落郁，start=1603.769至還@1611.680的實停中點1609.455，短文字與口語停頓造成的fat不是吞鄰段。"
+      },
+      {
+        "i": 112,
+        "issue": [
+          "fat"
+        ],
+        "adjudication": "單字段落郁，start=1613.056至後續解釋句的實停中點1616.793，短文字與口語停頓造成的fat不是吞鄰段。"
+      },
+      {
+        "i": 120,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短經句雖明暗等種種差別見無差別，strict中點1680.668正確。"
+      },
+      {
+        "i": 122,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "短過場下一句@1703.430，strict中點1703.982正確。"
+      },
+      {
+        "i": 131,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "末句ASR字流不完整，contact=1877.860、end=duration=1878.385正確，不宣稱完整逐字命中。"
+      }
+    ],
+    "note": "after 14=6個章首zero+5個短句no-evidence+2個單字fat+1個末句no-evidence，全部逐項裁定。"
+  },
+  "span_audit": {
+    "before_lecture_14": {
+      "skip_ok": 24,
+      "span_ok": 82,
+      "span_bad": 16,
+      "unknown": 7,
+      "tiny": 3
+    },
+    "after_lecture_14": {
+      "skip_ok": 6,
+      "span_ok": 112,
+      "span_bad": 2,
+      "unknown": 9,
+      "tiny": 3
+    },
+    "before_ok_rate": "109/132 = 82.6%",
+    "after_ok_rate": "121/132 = 91.7%",
+    "residuals": [
+      {
+        "i": 72,
+        "verdict": "span_bad",
+        "adjudication": "t_head=1087.910接近本段然@1088.090，start=1084.526在strict 1084.244000–1084.808437內，屬刻意lead-in，不是錯配。"
+      },
+      {
+        "i": 78,
+        "verdict": "span_bad",
+        "adjudication": "t_head=1218.560命中前段七識分別心常住，當前段下@1225.750起，strict 1222.962313–1223.604458中點1223.283386正確，span_bad為前段命中。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_L14_only": {
+      "verbatim": 17,
+      "pinned": 16,
+      "lead_in": 1,
+      "bleed": 0,
+      "no_verbatim_hit": 115
+    },
+    "after_L14_only": {
+      "verbatim": 16,
+      "pinned": 1,
+      "lead_in": 15,
+      "bleed": 0,
+      "no_verbatim_hit": 116
+    },
+    "whole_series_after": "verbatim 404; pinned 52; lead-in 352; bleed 0; no-verbatim-hit 1232",
+    "interpretation": "bleed 0→0；lead-in增加是停頓轉場設計。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 132,
+    "accept_count": 132,
+    "replace_count": 0,
+    "note_fix_count": 0,
+    "replace_indices": [],
+    "note_fix_indices": [],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true,
+    "post_merge_recheck_indices": []
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck 132 unique indices: 132 accept, 0 replace, 0 note_fix.",
+    "confirmed/reviewed were not set by agent."
+  ],
+  "SoT_sha256": "3139847ad76291ac6ce029957d4ce6d8fe98baed13e4cfe022d409ca94ebb45e"
+}

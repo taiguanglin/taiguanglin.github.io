@@ -12197,1190 +12197,1064 @@
         {
           "pid": "p-sd48c1e6e",
           "text": "阿难承佛悲救深诲，垂泣叉手而白佛言：“我虽承佛如是妙音，悟妙明心元所圆满，常住心地。而我悟佛现说法音，现以缘心，允所瞻仰。徒获此心，未敢认为本元心地。愿佛哀愍，宣示圆音，拔我疑根，归无上道。”",
-          "start": 1.06,
-          "end": 1.06,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-s86b40185",
           "text": "佛告阿难：“汝等尚以缘心听法。此法亦缘，非得法性。如人以手指月示人，彼人因指当应看月。若复观指以为月体，此人岂唯亡失月轮，亦亡其指。何以故？以所标指为明月故。岂唯亡指，亦复不识明之与暗。何以故？即以指体为月明性，明、暗二性无所了故。汝亦如是。若以分别我说法音为汝心者，此心自应离分别音 有分别性。譬如有客寄宿旅亭，暂止便去，终不常住。而掌亭人都无所去，名为亭主。此亦如是，若真，汝心则无所去，云何离声无分别性？斯则岂唯声分别心，分别我容，离诸色相，无分别性。如是乃至分别都无，非色非空。拘舍离等昧为冥谛，离诸法缘无分别性。则汝心性各有所还，云何为主？”",
-          "start": 1.06,
-          "end": 1.06,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-s099ae959",
           "text": "阿难言：“若我心性各有所还，则如来说妙明元心云何无还？惟垂哀愍，为我宣说。”",
-          "start": 1.06,
-          "end": 1.06,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-s6b1a23f4",
           "text": "佛告阿难：“且汝见我见精明元，此见虽非妙精明心，如第二月非是月影。汝应谛听，今当示汝无所还地。阿难，此大讲堂洞开东方。日轮升天，则有明耀；中夜黑月，云雾晦暝，则复昏暗；户牖之隙，则复见通；墙宇之间，则复观壅；分别之处，则复见缘；顽虚之中，遍是空性；郁",
-          "start": 1.06,
-          "end": 1.06,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-sd44e709d",
           "text": "之象，则纡昏尘；澄霁敛氛，又观清净。阿难，汝咸看此诸变化相，吾今各还本所因处。云何本因？阿难，此诸变化，明还日轮。何以故？无日不明，明因属日，是故还日。暗还黑月，通还户牖，壅还墙宇，缘还分别，顽虚还空，郁",
-          "start": 1.06,
-          "end": 1.06,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-s861995ee",
           "text": "还尘，清明还霁，则诸世间一切所有不出斯类。汝见八种见精明性，当欲谁还？何以故？若还于明，则不明时，无复见暗。虽明、 暗等种种差别，见无差别。诸可还者，自然非汝。不汝还者，非汝而谁？则知汝心，本妙明净，汝自迷闷，丧本受轮，于生死中，常被漂溺。是故如来名可怜愍。”",
-          "start": 1.06,
-          "end": 1.06,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 0.0,
+          "end": 0.0,
+          "conf": 0.9,
+          "method": "dtw-evid",
+          "zero": true
         },
         {
           "pid": "p-sa03d7381",
           "text": "《楞严经》第十四期，我们已经前面讲到了，那个是见性唯心，第二个叫见性不动，第三个叫见性不灭，第四个叫见性不失，从这里开始是见性不还。",
-          "start": 1.06,
-          "end": 19.64,
+          "start": 0.86,
+          "end": 19.124,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8e1b1db4",
           "text": "前面的逻辑咱们再简单梳理一下。见性唯心，在这里说的是能见的功用在心里，而不是在根上，不在眼上。",
-          "start": 19.64,
-          "end": 30.5,
+          "start": 19.124,
+          "end": 31.482,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8eac38e8",
           "text": "那么第二个到见性不动，在这里佛用“客尘”来解释什么是常住的，什么是不住的，客、尘是不住的，见性是常住的。还有用佛的手动，还有阿难的头动来证明，说明见性随外境的动和身体的动不会变化，也就是见性不动。到这里为止，见性还停留在六识当中，六识就是眼识，主要是眼识，他用眼睛来说明，主要停留在六识当中。",
-          "start": 30.5,
-          "end": 63.38,
+          "start": 31.482,
+          "end": 65.25,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8ff8b681",
           "text": "到了第三个见性不灭的时候，用波斯匿王身体衰老而见性不衰老来证明，见性是超越生死的东西，见性这个东西是超越生死的。那么六识肯定是根、尘、识加在一起，这十八界是随着死亡一起破灭的，然后又重新生出来，出生的时候又开始出现，而见性是超越这种生死的存在。",
-          "start": 63.38,
-          "end": 89.4,
+          "start": 65.25,
+          "end": 89.12,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s762e7323",
           "text": "那么这样就引出了第四个问题叫见性不失，阿难就开始迷惑，佛说我们都有一个不生不灭的自性，但是为什么又说我们迷失了呢？所以在这里又引出了性颠倒的问题。佛用手垂下或者举起来证明，凡夫是把攀缘心，六识、执着，分别心和执着心形成的攀缘心当作自己，而遗失了忘记了我们本来有不生不灭的自性。引出这个问题之后就直接给出了宇宙真相——心造万物，意识遍虚空。",
-          "start": 89.4,
-          "end": 117.5,
+          "start": 89.12,
+          "end": 126.452,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbb0791d6",
           "text": "我们看到的世间一切全部都是我们意识里产生的，但是我们愚痴凡夫把小小的身体，像一个海中气泡一样的水泡一样的身体当做自己，把目力所及的东西基本当做全部来看待，这就是这个世界的基本真相。直接引出了真相之后，就开始引出更深层次的心，那就是可以说是层层递进的关系。",
-          "start": 117.5,
-          "end": 155.24,
+          "start": 126.452,
+          "end": 156.349,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbb3d3b1b",
           "text": "那么佛一说心造万物，这个世间一切，心包罗虚空万象，山河大地这么一说，阿难又开始迷惑了。他肯定是要迷惑的，我们一直在研究见性，能见的意识，它怎么就突然可以包含世间一切呢？在这里肯定会出现疑问，所以在这里又开始提问，我们看原文。",
-          "start": 155.24,
-          "end": 182.44,
+          "start": 156.349,
+          "end": 181.863,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s56943a9a",
           "text": "阿难承佛悲救深诲，垂泣叉手而白佛言：",
-          "start": 182.44,
-          "end": 188.54,
+          "start": 181.863,
+          "end": 188.25,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd19cc373",
           "text": "“悲救深诲”，可以看作是慈悲救拔，还有深切的教诲，都是感谢佛的这种教诲指导，然后又开始问佛。",
-          "start": 188.54,
-          "end": 202.14,
+          "start": 188.25,
+          "end": 201.289,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf8e2636b",
           "text": "“我虽承佛如是妙音，悟妙明心元所圆满，常住心地。",
-          "start": 202.14,
-          "end": 207.79,
+          "start": 201.289,
+          "end": 208.97,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfa99ebd2",
           "text": "我听了佛的妙音讲法之后“悟妙明心”，知道了我有一个自性，这个自性本身是圆满的，而且是“常住心地”，它是恒常不变的，这一点倒是明白了。",
-          "start": 207.79,
-          "end": 224.12,
+          "start": 208.97,
+          "end": 224.118,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfde6bfc6",
           "text": "而我悟佛现说法音，现以缘心，允所瞻仰。",
-          "start": 224.12,
-          "end": 228.09,
+          "start": 224.118,
+          "end": 228.514,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s836b9026",
           "text": "但是我所悟到的，“现说法音”，佛所说的法音，都是以缘心来听的，就是用我的攀缘心，六识执着心来听。“允所瞻仰”，允是诚和信的意思，信和诚。“缘”即是我们的执着心，六识执着心。允所瞻仰，以此缘心来听。",
-          "start": 228.09,
-          "end": 254.18,
+          "start": 228.514,
+          "end": 253.637,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s27791f03",
           "text": "纵使知道了心可以包罗万象，“外洎山河虚空大地，咸是妙明真心中物”，这是上一节的话，佛这么说了，世间一切全都是自性里产生的幻象，都是自性里产生的物。",
-          "start": 254.18,
-          "end": 270.39,
+          "start": 253.637,
+          "end": 270.015,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9ac510d2",
           "text": "徒获此心，",
-          "start": 269.58,
-          "end": 269.58,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 270.015,
+          "end": 270.54,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sacc82c95",
           "text": "虽然我听到了，明白了，听明白了，但是，",
-          "start": 270.39,
-          "end": 274.23,
+          "start": 270.54,
+          "end": 273.88,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s952c6ef2",
           "text": "未敢认为本元心地，",
-          "start": 274.23,
-          "end": 276.08,
+          "start": 273.88,
+          "end": 275.969,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s93b696e8",
           "text": "但是还不敢接受，不能接受这样的理论。",
-          "start": 276.08,
-          "end": 280.53,
+          "start": 275.969,
+          "end": 280.377,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s641cfbeb",
           "text": "愿佛哀愍，宣示圆音，拔我疑根，归无上道。”",
-          "start": 280.53,
-          "end": 284.89,
+          "start": 280.377,
+          "end": 284.92,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s41bcb09c",
           "text": "求佛哀愍大众及我，然后“宣示圆音”。“圆音”就是佛讲法的一种比喻，或者也算是真实的描述。佛讲法可以让所有众生都能听懂，不管是什么语言也好，不管我们这个世界的维度众生也好，还有其他空间的众生也好他都能理解，都是按照他们能理解的语言来传播的。甚至有些是不用语言的众生，用情绪也可以传播的，所以用圆音来宣示。“拔我疑根，归无上道”，帮我破除这个疑虑，然后让我归到无上道的真正的修行路上。",
-          "start": 284.89,
-          "end": 330.43,
+          "start": 284.92,
+          "end": 328.631,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf0f2e139",
           "text": "我们看下一段。",
-          "start": 330.43,
-          "end": 334.74,
+          "start": 328.631,
+          "end": 332.433,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scaada1ad",
           "text": "佛告阿难：“汝等尚以缘心听法。此法亦缘，非得法性。",
-          "start": 334.74,
-          "end": 338.22,
-          "conf": 0.86,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 332.433,
+          "end": 339.82,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s69c7c8e5",
           "text": "佛告诉阿难，你们这些人都以缘心来听法，就是六识执着心，执着当中的尤其是听法，肯定是用耳根的，那就是注意力，用注意力来听法。",
-          "start": 338.22,
-          "end": 352.44,
+          "start": 339.82,
+          "end": 352.805,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb6945b90",
           "text": "“此法亦缘，非得法性”。这叫缘，这个法也是缘。缘是什么？互动，听也是互动，看也是互动，这都是获取外界信息的行为，行为有所行为和外界信息外界的一切事物有了信息交换，那也算是互动，我从外面获取信息也算互动，所以说见面就是缘。",
-          "start": 352.44,
-          "end": 376.85,
+          "start": 352.805,
+          "end": 376.43,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7cba1d28",
           "text": "我以前说过，你只要看到一个人，你的意识里就马上产生这是个人这样的观念，这叫我见，这是我见，所以一旦形成我见，就会对那个人产生牵引力。执着，在佛菩萨的境界里看的话，你就对这个人产生了执着，我见这个执着，你认为这个人就是凡夫，这个世界的凡夫，这样的观念一旦形成，那就开始对他产生牵引力，而且时间越长这个牵引力就产生习气。",
-          "start": 376.85,
-          "end": 405.15,
+          "start": 376.43,
+          "end": 406.095,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9956e455",
           "text": "“此法亦缘”，你用耳朵听的，那也是互动，也是缘；“非得法性”，所以这个就不能得到真正的法性，就是你还不能完全理解我要讲的义理，核心义理，你只能用文字来理解，这还不是我要真实讲的世界真相。",
-          "start": 405.15,
-          "end": 753.6,
+          "start": 406.095,
+          "end": 430.477,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3a34493c",
           "text": "我们看下一句，",
-          "start": 753.6,
-          "end": 754.16,
+          "start": 430.477,
+          "end": 434.276,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdc9bc6d1",
           "text": "如人以手指月示人，彼人因指当应看月。若复观指以为月体，此人岂唯亡失月轮，亦亡其指。",
-          "start": 754.16,
-          "end": 754.16,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 434.276,
+          "end": 446.785,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf1f4faf3",
           "text": "如果有人用手指了月亮，那么另一个人，“彼人因指当应看月”，那么另一个人应该是随着这个指看到月亮才对。但是“若复观指以为月体”，你看到手指当做月体，把手指当做月的话，“此人岂唯亡失月轮”，这个人不止失去了月，在这里亡失就当做是不明白，这个人不止是不知道月亮是什么，“亦亡其指”，也不知道这个手指是什么。",
-          "start": 754.16,
-          "end": 754.16,
+          "start": 446.785,
+          "end": 483.887,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd99ecbfd",
           "text": "因为手指指的是月亮，它并不是月亮本身，你把手指当作月亮的话，你首先是不知道什么是真正的月亮，也不知道这手指是什么，因为你已经把手指当作月亮了，是这个逻辑。",
-          "start": 754.16,
-          "end": 754.16,
+          "start": 483.887,
+          "end": 498.792,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se9a19892",
           "text": "下一句，",
-          "start": 754.16,
-          "end": 754.16,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false
+          "start": 498.792,
+          "end": 501.4,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3c30ae4c",
           "text": "何以故？以所标指为明月故。",
-          "start": 754.16,
-          "end": 754.16,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 501.4,
+          "end": 504.2,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb09445e7",
           "text": "你把手指当作明月来看，同时就都亡失了明月和标指，两个都忘记了，两个都不知道，都错解。",
-          "start": 754.16,
-          "end": 754.16,
+          "start": 504.2,
+          "end": 512.607,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2c5ef62e",
           "text": "下一句，",
-          "start": 754.16,
-          "end": 754.72,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false
+          "start": 512.607,
+          "end": 514.35,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdb8ac379",
           "text": "岂唯亡指，亦复不识明之与暗。",
-          "start": 754.72,
-          "end": 754.72,
-          "conf": 0.88,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 514.35,
+          "end": 518.13,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s272c8756",
           "text": "再接着说，你不止是不知道手指是什么，还不知道明与暗是什么。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 518.13,
+          "end": 528.65,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s910c816b",
           "text": "何以故？即以指体为月明性，明、暗二性无所了故。汝亦如是。",
-          "start": 754.72,
-          "end": 754.72,
-          "conf": 0.88,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 528.65,
+          "end": 530.534,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s425582fd",
           "text": "“即以指体”，把指的体，把手指当做月的性，月明性，“明、暗二性无所了故”。月亮是明的，你把手指当做明、当做月亮来看的时候，就以为手指的体有月亮的明性，那么“明、暗二性无所了故”，那么把明暗二性都错解了，所以都不能知道。“",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 530.534,
+          "end": 558.672,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s945a1e44",
           "text": "汝亦如是”，你也一样。所以如果你把正法当作语言来看，或者说把语言当做正法来理解的话，那你真的就不知道什么是正法。所以不能专注于语言，从语言当中体悟，最后领悟到正法，佛要指的是这个。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 558.672,
+          "end": 575.051,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfe52d15d",
           "text": "下一句开始正式进入讲解识心的过程，识心，在这里我们首先要明白，佛正在讲的是六识执着里产生的识心，就用耳朵来听，那是耳识，这个识心也就是十八界里的根、尘、识当中的识。阿难误以为这个识是真心，就是外界看到的和听到的反映到我们的六识里，眼睛看到的叫色尘，色尘反应到心识里那叫眼识，耳朵听到的叫声尘，声尘反应到心里叫耳识，这两个，还有色、声、香、味、触这些全部，后面还讲个法尘，这些全部都是你六识里产生的执着心，执着力产生的六识，是注意力的层面，这处在注意力层面上。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 575.051,
+          "end": 630.35,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sed2acc54",
           "text": "那么阿难把注意力当做真心来看的时候，佛要先证明你注意力都是假的，它不是你的真心，所以才有了不还这个说法。注意力都是根据外界的信息来生起的，耳朵听到什么声音的时候六识才反应，没有听到声音的时候六识就不反应，所以佛要证明的这个不是你的真心。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 630.35,
+          "end": 654.24,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd8c7cb61",
           "text": "那么他要证明的什么是你的真心呢？后面会讲到，六识之上还有个分别心，七识分别心。七识分别心虽然不是自性或者妄想，八识自性或者这个境界的妄想，但它还是你的真心里展现出来的，比六识注意力层面上的心还更高一级，还是属于你的真心，层层往上扒开意识的过程。那么在这里首先要证明六识、注意力，这个不是你的真心。所以我们理解了这个逻辑之后再看，那就能明白佛在说什么。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 654.24,
+          "end": 693.825,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5a12c8ba",
           "text": "好了，下一句，我们看正文。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 693.825,
+          "end": 699.374,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa7bed64b",
           "text": "若以分别我说法音为汝心者，",
-          "start": 754.72,
-          "end": 754.72,
-          "conf": 0.88,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 699.374,
+          "end": 701.033,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0bb51c31",
           "text": "在这里说的就是注意力产生的六识，如果分别我的法音，能分别我的法音的心，也就是耳朵听到的声尘，把它反映到耳识上，“为汝心者”，把耳识当做你的心的话。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 701.033,
+          "end": 722.365,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbed486e7",
           "text": "此心自应离分别音，有分别性。",
-          "start": 754.72,
-          "end": 754.72,
-          "conf": 0.88,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 722.365,
+          "end": 725.374,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sabd8457f",
           "text": "这个心就应该离开了分别的声音，还有它的分别性，它还能分别，分别性，就是能分别的功用，它还是一直存在的。但是我们六识是随着声音起灭一起起灭的，听到的时候有听，没有声音的就没有，是随着外界的声尘一起起灭，而且中间的根也在起作用，如果你的根彻底坏掉了，六识就反应不进来。",
-          "start": 754.72,
-          "end": 754.72,
+          "start": 725.374,
+          "end": 751.084,
           "conf": 0.85,
-          "method": "subsumed-dup",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s839160b5",
           "text": "那么我们看一段，下一句是一个比喻。",
-          "start": 754.72,
-          "end": 756.68,
+          "start": 751.084,
+          "end": 755.848,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd67fd6bb",
           "text": "譬如有客寄宿旅亭，暂止便去，终不常住。而掌亭人都无所去，名为亭主。",
-          "start": 756.68,
-          "end": 763.87,
+          "start": 755.848,
+          "end": 763.99,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd63d06ef",
           "text": "这个是前面讲过的旅客的例子，就像有个旅客他寄宿在旅馆，然后“暂止便去”，住一会就走了。“终不常住”，不会一直住着。但是掌亭人，这个旅馆的老板，“都无所去，名为亭主”，他因为没有地方可去，他一直住在旅馆里，所以称之为亭主，就是老板。",
-          "start": 763.87,
-          "end": 786.49,
+          "start": 763.99,
+          "end": 785.8,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3103e9b8",
           "text": "此亦如是，若真，汝心则无所去，云何离声无分别性？",
-          "start": 786.49,
-          "end": 791.68,
+          "start": 785.8,
+          "end": 791.361,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4244f5db",
           "text": "“此亦如是”，如果六识执着心，六识执着力产生这个注意力层面上的心，如果是你的真心的话，它应该无所去的。但是为什么“云何离声无分别性？”，为什么离开了声音的话，它就没有了分别性？",
-          "start": 791.68,
-          "end": 809.93,
+          "start": 791.361,
+          "end": 808.68,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2f2789c9",
           "text": "在这里我们所说的六识执着，再说一遍，六识执着，你产生的注意力，六识，和外边的六尘、六根相对应的六识，是随着外境的变化开始生起的，所以外境完全没有变化的时候，外境没有信息进来的时候，你这六识是暂时息伏的，它并不是完全消失，是暂时息伏的。但是从我们的感觉来看，它好像消失了，从凡夫的感觉来看，它是看上去像消失的状态。所以佛说无分别性，平时是无分别性的。",
-          "start": 809.93,
-          "end": 840.17,
+          "start": 808.68,
+          "end": 844.626,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9b7e8ca4",
           "text": "斯则岂唯声分别心，分别我容，离诸色相，无分别性。",
-          "start": 840.17,
-          "end": 851.94,
+          "start": 844.626,
+          "end": 850.215,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb8056e0e",
           "text": "同样的道理，不光是声音，还有眼根、色尘。“分别我容”，指的是佛的三十二相也好或佛的脸面也好，用眼睛来分别看见这个世界，包括佛，“离诸色相，无分别性”，一旦离开了色相就没有了分别性，六识就没有了、不起功用了，暂时息伏了。",
-          "start": 851.94,
-          "end": 878.56,
+          "start": 850.215,
+          "end": 877.24,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s008dc5c0",
           "text": "如是乃至分别都无，非色非空。",
-          "start": 878.56,
-          "end": 881.63,
+          "start": 877.24,
+          "end": 880.491,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdee312a1",
           "text": "以致乃至连个分别都没有，连色和空都没有。",
-          "start": 881.63,
-          "end": 887.54,
+          "start": 880.491,
+          "end": 888.117,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb034785f",
           "text": "拘舍离等昧为冥谛，离诸法缘无分别性。",
-          "start": 887.54,
-          "end": 891.87,
+          "start": 888.117,
+          "end": 892.07,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc9e1f05e",
           "text": "拘舍离，在这里又提了一个外道。后面有解释，“意为牛舍，古印度外道六师之一，冥谛为古代印度六派哲学中之数论哲学派所立二十五谛之第一谛，是为万物之本源，冥末无谛故曰冥谛，又作明性、明初，以此作为诸法生灭变异之根本原因，又以此为诸法之实性，故又称明性、自性”，解释是这么说的。",
-          "start": 891.87,
-          "end": 923.46,
+          "start": 892.07,
+          "end": 924.261,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5054e9c4",
           "text": "在这里我们所说的冥谛，大概可以理解和这个无记空是差不多状态。他们认为只要你打坐入到一个境界，在那个境界里你可以屏蔽掉外缘，所有外缘，你就会进入到似睡非睡的状态，似睡非睡，但不是睡，如果睡的话彻底昏沉了，但是彻底进入睡眠状态那不是，还是有意识的，但是这个意识又不是觉醒的。我们所说的觉醒就是可以同时感知所有信息，六根带来所有信息，而心理发生的变化，意识产生妄想都要感知到，这个是觉的状态。但是冥谛是进入无记空一样的状态，屏蔽六根，然后自己把妄想一放掉，就以为进入了很高的境界里，他把这种状态还当做宇宙的本源这样解释。",
-          "start": 923.46,
-          "end": 980.12,
+          "start": 924.261,
+          "end": 979.92,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s01af8a30",
           "text": "那么在这里专门指了，“离诸法缘无分别性”，法缘就是意根里产生的法尘，意根里产生的法尘，那么就是你自己主动打的妄想。再进入冥谛把六根屏蔽掉之后，自己脑子里不生起妄想，那就无分别性了，也就是没有分别认知的能力了，暂时。",
-          "start": 980.12,
-          "end": 1003.65,
+          "start": 979.92,
+          "end": 1004.331,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5b7f4a6a",
           "text": "下一句，往下看，",
-          "start": 1003.65,
-          "end": 1005.939,
+          "start": 1004.331,
+          "end": 1005.73,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-seb80af29",
           "text": "则汝心性各有所还，云何为主？”",
-          "start": 1005.939,
-          "end": 1008.85,
+          "start": 1005.73,
+          "end": 1008.65,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5d3910ad",
           "text": "如果你这么理解这个心的话，你把意识这么理解，根据外面的六尘来生起的六识，把它当作真性的话，“各有所还，云何为主？”，那样你的心因为外界的什么原因才生起的，那就把这个心的原因归给外因，这样的话你的心还剩下什么呢？云何为主，还有什么是你真正的心，真正的主人。",
-          "start": 1008.85,
-          "end": 1040.48,
+          "start": 1008.65,
+          "end": 1038.834,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s94aa151a",
           "text": "阿难言：“若我心性各有所还，则如来说妙明元心云何无还？惟垂哀愍，为我宣说。”",
-          "start": 1040.48,
-          "end": 1053.12,
+          "start": 1038.834,
+          "end": 1051.343,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0c365479",
           "text": "阿难还是没听明白，所以再问，如果我的心性各有所还，就是六识和六尘相对而起的，所以把这个原因归结给外面的六尘，那么等于是你的心是随外尘而起，外尘灭你的心就灭，如果这么说的话，“妙明元心云何无还”，那佛说的妙明元心，这个自性怎么是没有还的？“惟垂哀愍，为我宣说”，请解释一下，这个不还的，无所还的真性是怎么样的？",
-          "start": 1053.12,
-          "end": 1082.99,
+          "start": 1051.343,
+          "end": 1084.526,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5bc7c377",
           "text": "接着佛说，",
-          "start": 1082.99,
-          "end": 1090.39,
+          "start": 1084.526,
+          "end": 1089.743,
           "conf": 0.85,
-          "method": "interp",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdedaf3d2",
           "text": "佛告阿难：“且汝见我见精明元，此见虽非妙精明心，如第二月非是月影。",
-          "start": 1090.39,
-          "end": 1098.11,
+          "start": 1089.743,
+          "end": 1100.043,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc94ad26e",
           "text": "佛说，“且汝见我”，你见到了我，“见精明元”指的是用眼睛看到的世界，那么眼睛看到的会反映到六识里，所以在这里见精明元指的是六识。“此见虽非妙精明心，如第二月非是月影”，在这里这么一分析的话，这个应该是指第七识分别心，“见精明元”在这里指的是第七识分别心，从眼识再反映到里边第七识，分别心了。",
-          "start": 1098.11,
-          "end": 1134.22,
+          "start": 1100.043,
+          "end": 1114.68,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb8395e1a",
           "text": "“此见虽非妙精明心”，妙精明心指是自性，这个见并不是自性，第七识，还不是到自性层面上。“如第二月非是月影”，但也不是月影，就像第二月，但又不是月影。在这里分别比喻什么？月指的是自性，用月来比喻自性。第二月比喻的是第七识，分别心。而月影就指的是第六识，就是根尘识这里产生的，注意力层面上的。那么这一句我们翻译过来可以说是，“佛告阿难，且汝见我”，你见到我的这个是第七识分别心，这个不属于第八识自性，但它也不是第六识执着心，大概是这个意思。",
-          "start": 1134.22,
-          "end": 1190.92,
+          "start": 1114.68,
+          "end": 1189.553,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd7e448a8",
           "text": "汝应谛听，今当示汝无所还地。",
-          "start": 1190.92,
-          "end": 1193.72,
+          "start": 1189.553,
+          "end": 1195.659,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s13658130",
           "text": "你认真听，我现在告诉你什么叫无所还地。无所还地，六识在这里佛要说的六识是有所还的，而七识是无所还的，所以六识执着先给他还过去，剩下的还有无还的，还有常住的真心，那就是你的七识，在这里还没有涉及到八识的境界，但是先和下面的六识相比，这七识分别心它也是常住的，相对而说是常住的。",
-          "start": 1193.72,
-          "end": 1228.01,
+          "start": 1195.659,
+          "end": 1223.283,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s505e9b0a",
           "text": "阿难，此大讲堂洞开东方。日轮升天，则有明耀；中夜黑月，云雾晦暝，则复昏暗；“",
-          "start": 1223.59,
-          "end": 1223.59,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1223.283,
+          "end": 1227.024,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s789b23e9",
           "text": "大讲堂”，佛在讲法大讲堂。“洞开东方”，向东方开了洞，也可以说开了一个门。“日轮升天，则有明耀”，太阳升起来的时候，光明很亮堂。“中夜黑月”，到了晚上黑月的时候。“云雾晦暝，则复昏暗”，有云雾了，就变成昏暗的状态。在这里主要说的是明暗二相。",
-          "start": 1228.01,
-          "end": 1266.29,
+          "start": 1227.024,
+          "end": 1263.35,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s73930da4",
           "text": "然后再往下看，",
-          "start": 1266.29,
-          "end": 1267.6,
+          "start": 1263.35,
+          "end": 1265.253,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5157d76d",
           "text": "户牖之隙，则复见通；墙宇之间，则复观壅；",
-          "start": 1267.6,
-          "end": 1271.9,
+          "start": 1265.253,
+          "end": 1271.165,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s70e98962",
           "text": "“户牖”就是窗户，打开了窗户的缝隙当中，从窗户往外看是通的。从墙宇看，“墙宇之间，则复观壅”，它是阻塞的，堵的。那么在这里讲的是两个状态，通和壅。",
-          "start": 1271.9,
-          "end": 1290.04,
+          "start": 1271.165,
+          "end": 1289.304,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s25d27489",
           "text": "分别之处，则复见缘；顽虚之中，遍是空性；",
-          "start": 1290.04,
-          "end": 1295.63,
+          "start": 1289.304,
+          "end": 1295.146,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scfe0f363",
           "text": "在这里是空和缘，空和分别，“分别之处，则复见缘”，“分别”就是看到很多事物你都了了分明，这个是什么东西，那个是什么东西。这么分别了知的时候它已经产生了互动，这叫“则复见缘”。了知信息，对外界用眼睛和用耳朵获取信息本身也叫缘，也叫互动。“顽虚之中，遍是空性”，然后什么都没有的状态就是空性。",
-          "start": 1295.63,
-          "end": 1328.63,
+          "start": 1295.146,
+          "end": 1326.967,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8731a83a",
           "text": "郁",
-          "start": 1324.92,
-          "end": 1324.92,
+          "start": 1326.967,
+          "end": 1328.392,
           "conf": 0.85,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9ed544c6",
           "text": "之象，则纡昏尘；澄霁敛氛，又观清净。",
-          "start": 1328.63,
-          "end": 1333.22,
+          "start": 1328.392,
+          "end": 1331.193,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s50aced27",
           "text": "这个话都是很拗口的，好像都不是我们现在常用的话。“郁",
-          "start": 1333.22,
-          "end": 1338.1,
+          "start": 1331.193,
+          "end": 1338.927,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se09990d7",
           "text": "之象”，再看后面怎么解释，“气节为曰，尘飞微薄，由气随尘土飞扬”。这是很灰蒙的状态，就是扬尘，沙尘飞起来，就像沙尘暴一样，沙尘飞起来状态这种叫“则纡昏尘”。“澄霁敛氛”，霁是晴朗的意思，天气晴朗之后“又观清净”，什么都没有，很清净。一个是昏沉，一个是清醒这两种状态。",
-          "start": 1338.1,
-          "end": 1371.11,
+          "start": 1338.927,
+          "end": 1373.02,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1f32d011",
           "text": "在这里佛讲了八种状态，都是四四相对的，明暗是一对，通和壅是一对，还有缘和空是一对，最后郁",
-          "start": 1371.11,
-          "end": 1384.14,
+          "start": 1373.02,
+          "end": 1383.914,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s029cfb47",
           "text": "和澄霁，郁或者清净，又观清净，这个也是一对。",
-          "start": 1384.14,
-          "end": 1390.57,
+          "start": 1383.914,
+          "end": 1393.825,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sac10406c",
           "text": "不过这个看上去都是在讲外界的，外境，外界的环境。但是因为外界的环境也是我们心里产生的，前面已经说了，心创造了世间万物，那么同样表达的是心的状态，意识的层面上也在表达，这也是一种比喻的表法方式。",
-          "start": 1390.57,
-          "end": 1415.75,
+          "start": 1393.825,
+          "end": 1413.277,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5f4e1484",
           "text": "那么“明”表达什么？明是智慧，没有妄想状态，“暗”是有妄想的，是愚痴的状态，有妄想也叫愚痴的状态。",
-          "start": 1415.75,
-          "end": 1426.12,
+          "start": 1413.277,
+          "end": 1423.321,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s518fe341",
           "text": "那么下一个叫通和壅，通和壅是什么意思？通是能明确地观察外境，我们六根没有坏，六根很好用，耳聪目明这种状态，这叫通；“墙宇之间，则复观壅”这个是堵的状态，就是你的六根坏掉了，你就没有办法好好的获取信息了，这个叫壅。",
-          "start": 1426.12,
-          "end": 1458.1,
+          "start": 1423.321,
+          "end": 1457.068,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1b5043ae",
           "text": "“分别之处，则复见缘”，这个是差别之象，我们看到世间很多事物，还有人也好，在这里可以分别了知，差别之象你能分别了之的话，你就是算有觉知。而顽空就比喻冥谛，也就是无记空，顽空，落入到顽空当中或者无记空当中，你自己就屏蔽掉了六根，你不去分辨觉知外部的世界了。",
-          "start": 1458.1,
-          "end": 1486.9,
+          "start": 1457.068,
+          "end": 1489.336,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3974f88a",
           "text": "郁是指昏迷，比喻昏迷的状态，昏沉的状态，脑子不清爽，昏沉状态。而后面澄霁和清净，这些就表明你的意识非常清爽，意识非常清净清爽，如果你的妄想纷飞，脑子里一直妄想纷飞，那就应该称之为郁",
-          "start": 1486.9,
-          "end": 1510.42,
+          "start": 1489.336,
+          "end": 1508.956,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sebf50e2d",
           "text": "了或者昏沉了。下一句，",
-          "start": 1510.42,
-          "end": 1514.13,
+          "start": 1508.956,
+          "end": 1514.097,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8137a91e",
           "text": "阿难，汝咸看此诸变化相，吾今各还本所因处。",
-          "start": 1514.13,
-          "end": 1518.58,
+          "start": 1514.097,
+          "end": 1519.371,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7c4ee4d7",
           "text": "你看到这些变化相，八种不同的相，“吾今各还本所因处”，把它们都还到所因之处，什么原因导致了这么多的相，你把相还到那个原因中去，那还有不还的东西，那就是你的自性了，是这个意思。",
-          "start": 1518.58,
-          "end": 1703.28,
+          "start": 1519.371,
+          "end": 1535.474,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se3ecfc7a",
           "text": "下一句，",
-          "start": 1703.28,
-          "end": 1705.2,
-          "conf": 1.0,
-          "method": "dtw",
-          "confirmed": false
+          "start": 1535.474,
+          "end": 1537.16,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s338a14cc",
           "text": "云何本因？阿难，此诸变化， 明还日轮。何以故？无日不明，明因属日，是故还日。",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1537.16,
+          "end": 1545.78,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb2d270c7",
           "text": "什么是本因？阿难，这个变化，明相，“明还日轮。何以故？无日不明”，因为没有太阳的话就没有明，没有明亮光明，没有太阳就没有光明。“明因属日，是故还日”，所以把明还给日，所以这叫还日。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1545.78,
+          "end": 1568.776,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s015f2dfb",
           "text": "暗还黑月",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1568.776,
+          "end": 1570.811,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2000d830",
           "text": "，同样的道理，把暗相还给黑月。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1570.811,
+          "end": 1572.247,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2b434e35",
           "text": "通还户牖，壅还墙宇。",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1572.247,
+          "end": 1576.894,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s79197601",
           "text": "通，通达的通，把这个还给窗户，然后壅就堵塞的，把堵塞的状态还给墙宇，这个墙。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1576.894,
+          "end": 1586.558,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa71883c0",
           "text": "缘还分别，",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1586.558,
+          "end": 1591.23,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se429eeb0",
           "text": "缘，把互动还给分别认知的状态，也就是外界有很多事物，你都把它分别认知了，光是这个分别认知就可以称之为缘，就是互动了。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1591.23,
+          "end": 1599.93,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdbfbbbe7",
           "text": "顽虚还空，",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1599.93,
+          "end": 1601.199,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s17603c6b",
           "text": "顽虚就还到空当中去，无记空状态。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1601.199,
+          "end": 1603.769,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2e3cfd0a",
           "text": "郁",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1603.769,
+          "end": 1609.455,
           "conf": 0.85,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd7a81179",
           "text": "还尘，清明还霁，",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.95,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1609.455,
+          "end": 1613.056,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s087d906e",
           "text": "郁",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1613.056,
+          "end": 1616.793,
           "conf": 0.85,
-          "method": "interp",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s09847abb",
           "text": "就是尘土飞扬的状态就还给尘。“清明还霁”，清凉的状态就还给霁，霁就是明朗，清朗。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1616.793,
+          "end": 1619.996,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5ee9bbcc",
           "text": "则诸世间一切所有不出斯类",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1619.996,
+          "end": 1624.417,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0aa6721a",
           "text": "。世间所有的状态，我们可观察的物质世界，无非就这八种状态，“不出斯类”。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1624.417,
+          "end": 1630.77,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se803926b",
           "text": "汝见八种见精明性，当欲谁还？",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1630.77,
+          "end": 1638.192,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1cd01ac2",
           "text": "那么你这个见精明性，见精明性，能见的功用，心的功用，应该还给谁？",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1638.192,
+          "end": 1643.047,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5c288b31",
           "text": "何以故？若还于明，则不明时，无复见暗。",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1643.047,
+          "end": 1645.277,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4c09228d",
           "text": "为什么？如果把见精明性，能见的功用还于明，那么“则不明时，无复见暗”，不明就是暗，暗的状态时候你就看不见暗了。如果你把见性，能看的功用还给了明，把它的原因归类于明，把这个原因归因于这个明的话，当明消失的时候，你这个心，能见之心也会消失，所以你就看不到暗了，心都消失了，能见之心这个见性消失了肯定看不到暗，是吧？",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1645.277,
+          "end": 1680.668,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfc91dd1f",
           "text": "虽明、 暗等种种差别，见无差别。",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 0.8,
-          "method": "skipped-sutra",
-          "confirmed": false
+          "start": 1680.668,
+          "end": 1681.43,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb77e84f7",
           "text": "但是我们看明暗也好，种种差别相也好，“见无差别”，见性始终是无差别的，一直存在的。事实上我们见性不会归于明，也不会归于暗，不管什么状态来，我们都能了了分明的知晓，这个才是分别心的状态。",
-          "start": 1705.2,
-          "end": 1705.2,
+          "start": 1681.43,
+          "end": 1703.982,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s610f2ad8",
           "text": "下一句，",
-          "start": 1705.2,
-          "end": 1705.2,
-          "conf": 1.0,
-          "method": "dtw-evid",
-          "confirmed": false
+          "start": 1703.982,
+          "end": 1705.049,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa72a865e",
           "text": "诸可还者，自然非汝。不汝还者，非汝而谁？",
-          "start": 1705.2,
-          "end": 1708.62,
+          "start": 1705.049,
+          "end": 1709.579,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s39524464",
           "text": "可以还的都不是你，随着外境而熄灭的，一起熄灭的肯定不是你的本心。“不汝还者”，无可还者，没有地方可还的肯定是你了，“非汝而谁？”，不是你又是谁呢？这是一个反问。",
-          "start": 1708.62,
-          "end": 1724.14,
+          "start": 1709.579,
+          "end": 1722.12,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s09a6615e",
           "text": "那么在这里我们已经知道了，分别心和六识执着，注意力层面上的心，执着心和分别心它有区别。它怎么产生的执着心，六识执着心这个部分在《坐禅1》里，还有分别心在《坐禅2》里，把它给讲清楚了。如果你已经都了解了，再看这一段，你是明白他在说什么了。",
-          "start": 1724.14,
-          "end": 1746.11,
+          "start": 1722.12,
+          "end": 1746.796,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s789efecc",
           "text": "这个不可还者，“不汝还者”，还不去的就是你的分别心。分别心一直存在的，至少在我们境界里凡夫的境界里往上看的时候，分别心是比我们六识执着心来说更真实常住的那种真心，至少我们境界是这样认为的。到了菩萨境界分别心也肯定不要的，只不过在我们境界里肯定还是要的，它是比我们自性比我们六识执着心相比还是常住的。",
-          "start": 1746.11,
-          "end": 1770.78,
+          "start": 1746.796,
+          "end": 1779.343,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7cf456bb",
           "text": "则知汝心，本妙明净，汝自迷闷，丧本受轮，于生死中，常被漂溺。是故如来名可怜愍。”",
-          "start": 1770.78,
-          "end": 1789.09,
+          "start": 1779.343,
+          "end": 1790.071,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1568ccc9",
           "text": "要知道你这个本妙明净一直存在的，但是“汝自迷闷”，你自己迷闷生起的妄想，或者产生了错误的见解，就是邪见，把攀缘心当做自己，把自性忘记了。所以会“丧本受轮”，丧本就是丧失了本源，忘记了本源，然后受轮就是轮回当中受苦。“于生死中，常被漂溺”，在生死中不断轮回。“是故如来名可怜愍者”，所以说你们是可怜愍者。",
-          "start": 1789.09,
-          "end": 1816.03,
+          "start": 1790.071,
+          "end": 1818.281,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-seede2ecf",
           "text": "到这里算是告一段落，到见性不还讲完了，下一个还是另一段。那么我们已经在知道了分别心和执着心它都是怎么来的，怎么个逻辑，知道情况下这一段还是可以理解的，如果你不知道的话就可能有点难以理解。因为不知道初学通常是把心当做一个整体来看，这个时候你就很难把执着心和分别心的区别理解。",
-          "start": 1816.03,
-          "end": 1850.71,
+          "start": 1818.281,
+          "end": 1852.756,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se6138a7d",
           "text": "佛也一直都没有明确的说这是属于七识分别心的境界，也没有明确说下边识心都是什么境界，他只说是识心是识心，识心可以随着外境而还，外边的八种境界，我们可以把原因都归还过去，但是并没有明确的说这个是怎么产生的，注意力怎么产生的，所以难以理解，我们只是重新印证一下而已。",
-          "start": 1850.71,
-          "end": 1877.705,
+          "start": 1852.756,
+          "end": 1877.86,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf491fe98",
           "text": "好了，今天就讲到这里吧。",
-          "start": 1877.705,
+          "start": 1877.86,
           "end": 1878.385,
           "conf": 0.85,
-          "method": "dtw-evid",
-          "confirmed": false
+          "method": "dtw-evid"
         }
       ]
     },

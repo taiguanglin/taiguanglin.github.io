@@ -1,0 +1,926 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "音檔首個內容是i6楞嚴經第十四期@1.060起，章首阿難承佛悲救深誨長文沒有一次連續宣讀；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "佛告阿難汝等尚以緣心聽法至云何為主長文沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "阿難言若我心性各有所還長文同樣沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "佛告阿難且汝見我見精明元長文同樣沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "之象則紆昏塵長文同樣沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "還塵清明還霽至如來名可憐愍長文同樣沒有章首一次連續宣讀，後續分段重引不能拼成全文；leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "初始實靜至1.067，首字狀@1.060、元@1.320、经@1.620，start=0.860為onset−0.200，與章首六個zero鏈相容。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "前段還END 18.840，本段那@19.200起，strict 18.932979–19.315708中點19.124344正確；見性唯心是能見的功用在心里不在根上白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "前段上END 30.730，本段那@31.710起，strict 31.156937–31.808062中點31.482500正確；客塵常住与见性随外境身体动不会变化白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "前段中END 64.620，本段放@65.500起，strict 64.938167–65.561062中點65.249615正確；波斯匿王身体衰老而见性不衰老与十八界破灭见性超越生死白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "前段在END 88.880，本段那@89.400起，strict 88.818792–89.420458中點89.119625正確；見性不失性颠倒与攀缘心当做自己心造万物意识遍虚空白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "前段空END 126.250，本段我@126.790起，strict 126.247729–126.655312中點126.451521正確；意识产生世间一切与小小身体海中气泡当做自己白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "前段哈END 157.340，本段那@157.340起，strict 155.423458–157.273646中點156.348552正確；心造万物阿难迷惑与见性怎么包含世间一切白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "前段文END 181.500，本段阿@182.590起，strict 181.495333–182.231229中點181.863281正確；阿難承佛悲救深誨垂泣叉手而白佛言完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "前段回END 188.250，本段悲@188.720起，無達標實停，contact=188.250正確；悲救深誨慈悲救拔与感谢教诲指导然后又问佛白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "前段挂END 200.820，本段我@201.500起，strict 201.044729–201.532729中點201.288729正確；我雖承佛如是妙音悟妙明心元所圓滿常住心地完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "前段店END 208.030，本段我@209.880起，strict 208.352875–209.587437中點208.970156正確；悟妙明心自性圆满常住心地恒常不变白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "前段了END 223.350，本段而@224.270起，strict 223.924542–224.311604中點224.118073正確；而我悟佛現說法音現以緣心允所瞻仰完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "前段仰END 228.410，本段但@228.920起，strict 228.326458–228.702271中點228.514365正確；法音以緣心來聽与允所瞻仰允是誠信緣是執著心白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "前段聽END 254.340，本段縱@254.760起，strict 253.125833–254.148792中點253.637313正確；心包羅萬象外洎山河虚空大地与世间一切自性幻象白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "前段物END 269.790，本段這@270.220起，strict 269.794208–270.236708中點270.015458正確；徒獲此心有實念，舊值自晚型已修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "前段個END 270.540，本段雖@270.540起，無實停，contact=270.540正確；雖然我聽到了明白了聽明白了但是完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "前段了END 273.880，本段未@274.380起，無實停，contact=273.880正確；未敢認為本元心地有實念，舊值自晚型已修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "前段底END 275.900，本段但@276.080起，strict 275.800646–276.137708中點275.969177正確；還不敢接受不能接受這樣的理論白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "前段論END 279.900，本段所@280.680起，strict 279.950875–280.803000中點280.376938正確；願佛哀愍宣示圓音拔我疑根歸無上道完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "前段等END 284.920，本段那@285.660起，無實停，contact=284.920正確；求佛哀愍大眾及我与圆音众生听懂拔疑根归无上道白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "前段上END 327.810，本段我@330.580起，strict 327.910604–329.350687中點328.630646正確；我們看下一段過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "前段個END 331.700，本段下@333.640起，strict 331.583104–333.282104中點332.432604正確；佛告阿難汝等尚以緣心聽法此法亦緣非得法性完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "前段性END 339.400，本段佛@340.460起，strict 339.485000–340.154979中點339.819990正確；以緣心來聽法与六识执着心耳根注意力白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "前段法END 352.680，本段此@353.180起，strict 352.626604–352.983729中點352.805167正確；此法亦緣非得法性与缘是互动获取外界信息见面就是缘白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "前段緣END 376.430，本段我@376.850起，無實停，contact=376.430正確；看到一个人产生我见与牵引力执着习气白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "前段氣END 405.300，本段那@406.560起，strict 405.487604–406.701437中點406.094521正確；耳朵听也是互动也是缘与不能完全理解核心义理白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "前段相END 429.580，本段然@431.040起，strict 429.863333–431.089917中點430.476625正確；我們看下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "前段句END 432.740，本段如@433.080起，strict 434.027667–434.524271中點434.275969正確；如人以手指月示人彼人因指當應看月若復觀指以為月體完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "前段指END 445.610，本段如@446.070起，strict 446.633396–446.935625中點446.784511正確；彼人因指當應看月与把手指当做月体不知月亮也不知手指白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "前段道END 482.840，本段因@485.740起，strict 483.142646–484.631458中點483.887052正確；手指指的是月亮不是月亮本身与当作月亮就不知两者白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "前段了END 498.200，本段是@499.580起，strict 498.085042–499.499812中點498.792427正確；過場無逐字命中，依前後內容與實停配置，舊值巨幅錯位已修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "前段象END 501.400，本段何@501.400起，無實停，contact=501.400正確；何以故以所標指為明月故有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "前段故END 504.200，本段你@504.200起，無實停，contact=504.200正確；手指當明月就亡失明月和標指两个都错解白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "前段解END 513.150，本段然@513.170起，strict 512.448771–512.766042中點512.607407正確；下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "前段句END 514.350，本段豈@514.650起，無實停，contact=514.350正確；豈唯亡指亦復不識明之與暗有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "前段暗END 518.130，本段再@518.590起，無實停，contact=518.130正確；不知道手指是什么还不知道明与暗是什么白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "前段麼END 528.650，本段何@528.650起，無實停，contact=528.650正確；何以故即以指體為月明性明暗二性無所了故汝亦如是完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "前段以END 529.390，本段記@529.850起，strict 530.319729–530.749021中點530.534375正確；指體為月明性与明暗二性都错解白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "前段道END 558.160，本段汝@558.160起，strict 558.397104–558.946563中點558.671834正確；把正法當語言或把語言當正法就不知正法白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "前段佛END 574.330，本段下@577.550起，strict 574.197625–575.903417中點575.050521正確；讲解识心的过程与六识执着耳识十八界根尘识白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "前段哈END 630.350，本段那@630.350起，無實停，contact=630.350正確；注意力都是假的与注意力根据外界信息生起白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "前段心END 654.240，本段那@654.360起，無實停，contact=654.240正確；六识之上分别心七识与层层往上扒开意识白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "前段了END 694.600，本段好@694.600起，strict 693.591396–694.059167中點693.825282正確；好了下一句我們看正文過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "前段文END 697.890，本段如@698.110起，strict 699.208667–699.539604中點699.374136正確；若以分別我說法音為汝心者完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "前段者END 700.480，本段在@701.270起，strict 700.768687–701.297062中點701.032875正確；注意力产生的六识与分别法音的心白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "前段話END 722.030，本段此@722.560起，strict 722.109208–722.620688中點722.364948正確；此心自應離分別音有分別性完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "前段性END 726.180，本段這@726.670起，strict 725.211312–725.537187中點725.374250正確；離開分別聲音還有分別性与六识随声音起灭白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "前段来END 753.120，本段那@753.240起，strict 750.898167–751.269833中點751.084000正確；下一句是一個比喻過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "前段喻END 756.630，本段譬@756.830起，strict 755.576708–756.119563中點755.848136正確；譬如有客寄宿旅亭暫止便去終不常住而掌亭人都無所去名為亭主完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "前段主END 763.990，本段這@764.090起，無實停，contact=763.990正確；旅客寄宿旅馆与掌亭人老板无所去白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "前段板END 786.640，本段此@786.640起，strict 785.588000–786.011896中點785.799948正確；此亦如是若真汝心則無所去云何離聲無分別性完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "前段性END 791.920，本段其@792.020起，strict 791.138750–791.582479中點791.360615正確；六识执着注意力真心与云何离声无分别性白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "前段性END 810.170，本段我@810.450起，strict 808.172375–809.187687中點808.680031正確；六识随外境信息生起暂时息伏与平时无分别性白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "前段哈END 846.960，本段逝@846.960起，strict 844.164792–845.086437中點844.625615正確；斯則豈唯聲分別心分別我容離諸色相無分別性完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "前段性END 851.840，本段同@851.940起，strict 850.048063–850.381500中點850.214782正確；眼根色尘分别我容与离开色相六识暂时息伏白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "前段了END 878.710，本段不@878.710起，strict 877.086292–877.393208中點877.239750正確；如是乃至分別都無非色非空有實念，舊值自晚型已修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "前段空END 881.350，本段以@879.010起，strict 880.333813–880.648000中點880.490907正確；連個分別都沒有連色和空都沒有白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "前段有END 887.680，本段居@887.680起，strict 887.938167–888.295771中點888.116969正確；拘舍離等昧為冥諦離諸法緣無分別性完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "前段性END 892.070，本段居@892.070起，無實停，contact=892.070正確；拘舍离外道与冥谛古印度数论哲学二十五谛第一谛白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "前段的END 923.340，本段在@923.460起，strict 923.989500–924.533437中點924.261469正確；冥谛无记空与屏蔽外缘似睡非睡进入无记空白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "前段释END 979.920，本段那@980.120起，無實停，contact=979.920正確；法缘意根法尘与进入冥谛屏蔽六根没有分别认知白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "前段时END 1003.110，本段麼@1003.330起，strict 1003.926771–1004.736187中點1004.331479正確；下一句往下看過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "前段看END 1005.730，本段此@1006.090起，無實停，contact=1005.730正確；則汝心性各有所還云何為主有實念，舊值自晚型已修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "前段主END 1008.650，本段如@1008.850起，無實停，contact=1008.650正確；把六识当作真性与各有所还云何为主白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "前段人END 1040.630，本段下@1040.910起，strict 1038.222875–1039.444750中點1038.833813正確；阿難言若我心性各有所還則如來說妙明元心云何無還惟垂哀愍為我宣說完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "前段说END 1053.360，本段我@1052.880起，strict 1050.899104–1051.787396中點1051.343250正確；心性各有所还与妙明元心云何无还白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "前段的END 1082.990，本段然@1088.090起，strict 1084.244000–1084.808437中點1084.526219正確；接著佛說過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "前段播END 1089.640，本段種@1089.940起，strict 1089.585292–1089.900187中點1089.742740正確；佛告阿難且汝見我見精明元此見雖非妙精明心如第二月非是月影完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "前段月END 1098.110，本段我@1099.570起，strict 1099.845771–1100.239375中點1100.042573正確；見精明元用眼睛看到与第六识第七识分别心白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "前段十END 1114.680，本段此@1114.980起，無實停，contact=1114.680正確；妙精明心自性与第二月第七识月影第六识白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "前段思END 1189.090，本段抖@1191.070起，strict 1189.396812–1189.709625中點1189.553219正確；汝應諦聽今當示汝無所還地有實念，舊值自晚型已修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "前段帝END 1193.860，本段那@1194.000起，strict 1195.502271–1195.816229中點1195.659250正確；六识有所还而七识无所还与七识分别心常住白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "前段驻END 1224.870，本段下@1225.750起，strict 1222.962313–1223.604458中點1223.283386正確；大講堂洞開東方日輪升天與中夜黑月雲霧晦暝完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "前段然END 1227.860，本段大@1228.160起，strict 1226.813271–1227.233896中點1227.023584正確；大講堂洞開東方与日轮升天明耀中夜黑月昏暗白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "前段態END 1262.370，本段然@1266.290起，strict 1262.759042–1263.940208中點1263.349625正確；然後再往下看過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "前段看END 1267.730，本段會@1267.850起，strict 1265.039375–1265.466062中點1265.252719正確；戶牖之隙則復見通牆宇之間則復觀壅完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "前段庸END 1272.060，本段這@1272.400起，strict 1271.010854–1271.319708中點1271.165281正確；戶牖窗戶縫隙往外看通与墙宇阻塞通和壅白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "前段拥END 1290.030，本段分@1290.190起，strict 1289.006708–1289.601000中點1289.303854正確；分別之處則復見緣頑虛之中遍是空性完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "前段性END 1295.790，本段在@1295.950起，strict 1294.972812–1295.319812中點1295.146312正確；空和緣分别之处则复见缘与了知信息互动白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "前段性END 1325.510，本段碧@1328.080起，strict 1326.331125–1327.603500中點1326.967313正確；郁有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "前段碧END 1328.370，本段之@1328.780起，strict 1328.241083–1328.542000中點1328.391542正確；之象則紆昏塵澄霽斂氛又觀清淨完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "前段成END 1331.640，本段這@1332.760起，strict 1330.951771–1331.433917中點1331.192844正確；這個話很拗口好像不是現在常用的話白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "前段郁END 1338.490，本段之@1339.540起，strict 1338.590583–1339.262729中點1338.926656正確；之象气节为曰尘飞微薄与澄霁敛氛天气晴朗清净白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "前段態END 1371.230，本段在@1371.470起，strict 1372.863583–1373.175854中點1373.019719正確；八種狀態四四相对明暗通壅缘空与最后郁白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "前段郁END 1384.740，本段和@1385.540起，strict 1383.679021–1384.149542中點1383.914282正確；澄霽清淨也是一對白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "前段對END 1390.810，本段不@1398.820起，strict 1393.645562–1394.003729中點1393.824646正確；外境外境与心创造世间万物表达心的状态白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "前段式END 1415.900，本段那@1415.900起，strict 1412.696917–1413.857750中點1413.277334正確；明是智慧没有妄想与暗是有妄想愚痴白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "前段態END 1426.470，本段那@1426.800起，strict 1423.077354–1423.564437中點1423.320896正確；通和壅通能明确观察外境与六根坏掉无法获取信息白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "前段叫END 1456.460，本段佣@1457.980起，strict 1456.463313–1457.672521中點1457.067917正確；分別之處則復見緣差別之象与顽空冥谛屏蔽六根白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "前段了END 1487.060，本段郁@1487.300起，strict 1489.170833–1489.501771中點1489.336302正確；郁昏迷昏沉与澄霁清净意识清爽白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "前段郁END 1510.030，本段了@1510.570起，strict 1508.052542–1509.859646中點1508.956094正確；了或者昏沉了下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "前段句END 1513.990，本段當@1514.380起，strict 1513.952771–1514.240396中點1514.096584正確；阿難汝鹹看此諸變化相吾今各還本所因處完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "前段處END 1518.420，本段你@1518.580起，strict 1519.136667–1519.605625中點1519.371146正確；八种不同相都还到所因之处与不还的东西就是自性白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "前段了END 1535.120，本段這@1535.740起，strict 1535.212521–1535.736062中點1535.474292正確；下一句過場完整，舊值巨幅自晚已修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "前段句END 1537.160，本段云@1537.160起，無實停，contact=1537.160正確；云何本因阿難此諸變化明還日輪何以故無日不明明因屬日是故還日完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "前段日END 1545.640，本段什@1546.080起，strict 1545.580146–1545.979833中點1545.779990正確；明還日輪何以故無日不明与明因属日所以还日白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "前段哈END 1569.330，本段暗@1569.330起，strict 1568.600708–1568.952125中點1568.776417正確；暗還黑月有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "前段月END 1570.070，本段同@1570.310起，strict 1570.494458–1571.127458中點1570.810958正確；把暗相還給黑月白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "前段理END 1571.740，本段通@1574.270起，strict 1572.071875–1572.421958中點1572.246917正確；通還戶牖壅還牆宇完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "前段佑END 1574.950，本段通@1577.040起，strict 1576.694542–1577.094187中點1576.894365正確；通還給窗戶与堵塞狀態還給牆宇白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "前段圆END 1585.530，本段環@1587.180起，strict 1585.874333–1587.242562中點1586.558448正確；緣還分別有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "前段態END 1591.230，本段就@1591.350起，無實停，contact=1591.230正確；分别认知就可以称之为缘就是互动白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "前段動END 1599.930，本段還@1600.230起，無實停，contact=1599.930正確；頑虛還空有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "前段空END 1600.980，本段完@1601.540起，strict 1600.957708–1601.440417中點1601.199063正確；頑虛就還到空當中去無記空狀態白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "前段中END 1604.900，本段微@1606.960起，strict 1602.996688–1604.540812中點1603.768750正確；郁有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "accept",
+    "reason": "前段尘END 1609.270，本段還@1611.680起，strict 1609.247667–1609.663208中點1609.455438正確；還塵清明還霽完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "前段凉END 1613.860，本段陳@1612.020起，strict 1612.800771–1613.310875中點1613.055823正確；郁有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "前段状END 1614.200，本段了@1614.440起，strict 1616.280354–1617.304667中點1616.792511正確；塵土飛揚還給塵与清涼還給霽明朗清朗白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "前段朗END 1619.420，本段澤@1619.580起，strict 1619.847958–1620.144354中點1619.996156正確；則諸世間一切所有不出斯類有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "前段類END 1622.290，本段間@1623.290起，strict 1624.249063–1624.585437中點1624.417250正確；可觀察物質世界無非八種狀態不出斯類白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "前段组END 1630.410，本段建@1631.130起，strict 1630.390125–1631.150333中點1630.770229正確；汝見八種見精明性當欲誰還完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "前段水END 1633.770，本段那@1633.790起，strict 1637.745771–1638.638958中點1638.192365正確；見精明性能見的功用心之功能應該還給誰白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "前段呢END 1641.790，本段何@1641.890起，strict 1642.859208–1643.235667中點1643.047438正確；何以故若還於明則不明時無復見暗完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "前段暗END 1645.720，本段為@1645.960起，strict 1645.041542–1645.511562中點1645.276552正確；還於明則不明時無復見暗与把原因归类于明明消失心也消失白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "reason": "前段谁END 1680.010，本段明@1680.230起，strict 1680.504104–1680.832688中點1680.668396正確；雖明暗等種種差別見無差別有實念，舊零寬恢復READ正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "前段别END 1682.780，本段但@1683.060起，strict 1681.263021–1681.597542中點1681.430282正確；明暗种种差别相与见性始终无差别一直存在白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "前段態END 1703.030，本段下@1703.430起，strict 1703.803187–1704.160521中點1703.981854正確；下一句過場完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "前段句END 1704.280，本段諸@1704.660起，strict 1704.881083–1705.216062中點1705.048573正確；諸可還者自然非汝不汝還者非汝而誰完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "reason": "前段谁END 1708.860，本段可@1710.160起，strict 1709.413646–1709.745250中點1709.579448正確；可以还的都不是你与无可还者非汝而谁反问白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "前段哈END 1724.140，本段那@1724.140起，strict 1721.584187–1722.656458中點1722.120323正確；分別心和六识执着与坐禅1坐禅2讲清楚白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "前段了END 1746.250，本段就@1747.230起，strict 1746.452958–1747.138312中點1746.795635正確；不汝還者還不去的就是分別心与分别心更真实常住白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "accept",
+    "reason": "前段哈END 1777.120，本段則@1780.180起，strict 1779.099729–1779.586750中點1779.343240正確；則知汝心本妙明淨汝自迷悶喪本受輪於生死中常被漂溺是故如來名可憐愍完整。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 128,
+    "verdict": "accept",
+    "reason": "前段愍END 1788.610，本段你@1788.830起，strict 1789.811396–1790.330479中點1790.070938正確；本妙明净一直存在与丧本受轮生死漂溺可怜愍者白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 129,
+    "verdict": "accept",
+    "reason": "前段者END 1818.570，本段到@1818.570起，strict 1818.096854–1818.465792中點1818.281323正確；告一段落见性不还讲完与分别心执着心怎么来怎么逻辑白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 130,
+    "verdict": "accept",
+    "reason": "前段解END 1850.090，本段然@1850.090起，strict 1852.505417–1853.007208中點1852.756313正確；佛没有明确说七识分别心与识心随外境而还但不明说产生白話歸本段。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 131,
+    "verdict": "accept",
+    "reason": "前段下END 1877.860，末句在ASR中只殘留收尾字流，contact=1877.860、end=duration=1878.385正確；不宣稱完整逐字命中，列人工耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]
