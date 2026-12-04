@@ -7,7 +7,7 @@
   "current_lecture": 17,
   "current_audio": "2026年3月3日Tai师父讲经·楞严经(17).opus",
   "current_paragraph_count": 156,
-  "next_i": 114,
+  "next_i": 132,
   "completed_indices": [
     0,
     1,
@@ -122,7 +122,25 @@
     110,
     111,
     112,
-    113
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
   ],
   "completed_lectures": [
     1,
@@ -360,13 +378,55 @@
         112,
         113
       ]
+    },
+    {
+      "lo": 114,
+      "hi": 119,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ]
+    },
+    {
+      "lo": 120,
+      "hi": 125,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "lo": 126,
+      "hi": 131,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ]
     }
   ],
   "review_mode": "root_only_recheck_not_independent_reviewer",
   "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
   "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
   "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-04T20:21:00.901259+08:00",
+  "updated_at": "2026-12-04T20:52:32.714941+08:00",
   "lecture_history": [
     {
       "lecture": 1,
@@ -9464,7 +9524,7 @@
     "tool/jiangjing_para_map/reports/lengyanjing_L17_earcheck.md"
   ],
   "durable_work_table": true,
-  "next_action": "adjudicate_paragraph_114",
+  "next_action": "adjudicate_paragraph_132",
   "ordered_lectures": [
     1,
     2,
@@ -9489,11 +9549,11 @@
     21
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "work_table_sha256": "81c5e0c447905ad3a1c5d6ef156aaa76bc81a2cce6d4ea3cd1cd1843d73e19a4",
+  "work_table_sha256": "3116232d9e6b21314dff9526d2975eb96e632bbccd74e1747c6493c0f199b92a",
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L17_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-04T20:21:00.901259+08:00",
+  "last_checkpoint_at": "2026-12-04T20:52:32.714941+08:00",
   "readback_valid": true,
-  "last_completed_i": 113,
+  "last_completed_i": 131,
   "post_merge_recheck_criteria": "abs(review replacement - initial start) > 2s; no new zero flips or new ASR-hole questions were introduced by review.",
   "progress_repair": {
     "at": "2026-12-04T18:07:46.951978+08:00",
