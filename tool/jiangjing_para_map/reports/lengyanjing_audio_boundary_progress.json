@@ -2,12 +2,11 @@
   "schema_version": 2,
   "series": "lengyanjing",
   "workflow": "audio-boundary-review",
-  "status": "lecture_17_initial_adjudication",
-  "lecture_order": "audio_date_ascending_then_lecture_numeric",
-  "current_lecture": 17,
-  "current_audio": "2026年3月3日Tai师父讲经·楞严经(17).opus",
-  "current_paragraph_count": 156,
-  "next_i": 132,
+  "status": "lecture_12_merged_initial_adjudication",
+  "current_lecture": 12,
+  "current_audio": "2026年2月4日Tai师父讲经·楞严经(12).opus",
+  "current_paragraph_count": 105,
+  "next_i": 30,
   "completed_indices": [
     0,
     1,
@@ -38,109 +37,7 @@
     26,
     27,
     28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121,
-    122,
-    123,
-    124,
-    125,
-    126,
-    127,
-    128,
-    129,
-    130,
-    131
+    29
   ],
   "completed_lectures": [
     1,
@@ -154,13 +51,13 @@
     9,
     10,
     11,
-    12,
     13,
-    14,
-    15,
-    16
+    15
   ],
   "pending_lectures": [
+    12,
+    14,
+    16,
     17,
     18,
     19,
@@ -189,7 +86,11 @@
       "readback_valid": true,
       "high_risk": [
         6,
-        7
+        7,
+        8,
+        9,
+        10,
+        11
       ]
     },
     {
@@ -198,47 +99,97 @@
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        12,
         13,
         14,
         15,
-        16
+        16,
+        17
       ]
     },
     {
       "lo": 18,
       "hi": 23,
       "count": 6,
-      "readback_valid": true
+      "readback_valid": true,
+      "high_risk": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
     },
     {
       "lo": 24,
       "hi": 29,
       "count": 6,
-      "readback_valid": true
+      "readback_valid": true,
+      "high_risk": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
     },
     {
       "lo": 30,
       "hi": 35,
       "count": 6,
-      "readback_valid": true
+      "readback_valid": true,
+      "high_risk": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
     },
     {
       "lo": 36,
       "hi": 41,
       "count": 6,
-      "readback_valid": true
+      "readback_valid": true,
+      "high_risk": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
     },
     {
       "lo": 42,
       "hi": 47,
       "count": 6,
-      "readback_valid": true
+      "readback_valid": true,
+      "high_risk": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
     },
     {
       "lo": 48,
       "hi": 53,
       "count": 6,
-      "readback_valid": true
+      "readback_valid": true,
+      "high_risk": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
     },
     {
       "lo": 54,
@@ -246,6 +197,7 @@
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        54,
         55,
         56,
         57,
@@ -409,24 +361,991 @@
     },
     {
       "lo": 126,
-      "hi": 131,
-      "count": 6,
+      "hi": 129,
+      "count": 4,
       "readback_valid": true,
       "high_risk": [
         126,
         127,
         128,
-        129,
-        130,
-        131
+        129
+      ]
+    },
+    {
+      "lo": 0,
+      "hi": 5,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "lo": 6,
+      "hi": 11,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "lo": 12,
+      "hi": 17,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "lo": 18,
+      "hi": 23,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "lo": 24,
+      "hi": 29,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "lo": 30,
+      "hi": 35,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "lo": 36,
+      "hi": 41,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "lo": 42,
+      "hi": 47,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "lo": 48,
+      "hi": 53,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "lo": 54,
+      "hi": 59,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "lo": 60,
+      "hi": 65,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "lo": 66,
+      "hi": 71,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "lo": 72,
+      "hi": 77,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "lo": 78,
+      "hi": 83,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "lo": 84,
+      "hi": 89,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "lo": 90,
+      "hi": 95,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "lo": 96,
+      "hi": 101,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "lo": 102,
+      "hi": 107,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "lo": 108,
+      "hi": 113,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "lo": 114,
+      "hi": 117,
+      "count": 4,
+      "readback_valid": true,
+      "high_risk": [
+        114,
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "lo": 0,
+      "hi": 5,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "lo": 6,
+      "hi": 11,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "lo": 12,
+      "hi": 17,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "lo": 18,
+      "hi": 23,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "lo": 24,
+      "hi": 29,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "lo": 30,
+      "hi": 35,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "lo": 36,
+      "hi": 41,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "lo": 42,
+      "hi": 47,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "lo": 48,
+      "hi": 53,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "lo": 54,
+      "hi": 59,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "lo": 60,
+      "hi": 65,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "lo": 66,
+      "hi": 71,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "lo": 72,
+      "hi": 77,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "lo": 78,
+      "hi": 83,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "lo": 84,
+      "hi": 89,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "lo": 90,
+      "hi": 95,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "lo": 96,
+      "hi": 101,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "lo": 102,
+      "hi": 107,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "lo": 0,
+      "hi": 5,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "lo": 6,
+      "hi": 11,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "lo": 12,
+      "hi": 17,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "lo": 18,
+      "hi": 23,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "lo": 24,
+      "hi": 29,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "lo": 30,
+      "hi": 35,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "lo": 36,
+      "hi": 41,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "lo": 42,
+      "hi": 47,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    },
+    {
+      "lo": 48,
+      "hi": 53,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "lo": 54,
+      "hi": 59,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "lo": 60,
+      "hi": 65,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "lo": 66,
+      "hi": 71,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "lo": 72,
+      "hi": 77,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ]
+    },
+    {
+      "lo": 78,
+      "hi": 83,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "lo": 84,
+      "hi": 89,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "lo": 90,
+      "hi": 95,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ]
+    },
+    {
+      "lo": 96,
+      "hi": 101,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "lo": 102,
+      "hi": 107,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ]
+    },
+    {
+      "lo": 108,
+      "hi": 113,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        108,
+        109,
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    {
+      "lo": 114,
+      "hi": 114,
+      "count": 1,
+      "readback_valid": true,
+      "high_risk": [
+        114
+      ]
+    },
+    {
+      "lo": 0,
+      "hi": 5,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "lo": 6,
+      "hi": 11,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "lo": 12,
+      "hi": 17,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "lo": 18,
+      "hi": 23,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "lo": 24,
+      "hi": 29,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
       ]
     }
   ],
+  "baseline": {
+    "path": "/tmp/lengyanjing_before_L12_merged_r2.json",
+    "sha256": "3c95d3a049cc4db833076ef8b609b9eb1804874d2675a4d9e0faaa0397f16f3e",
+    "pid_text_match_ebook": true,
+    "confirmed_indices": [],
+    "reviewed": false,
+    "duration": 1923.996,
+    "current_SoT_sha256": "3c95d3a049cc4db833076ef8b609b9eb1804874d2675a4d9e0faaa0397f16f3e"
+  },
+  "evidence": {
+    "asr_dump": "/tmp/funasr_cache/lengyanjing/12.json",
+    "asr_ready": true,
+    "asr_sha256": "c89ec5997ec35468e9badb81071bed828fd8c2809c1cbc2b05dc5231eed83a46",
+    "asr_timestamp_pairs": 8335,
+    "asr_nonfinite_values": 9,
+    "asr_nonfinite_indices": [
+      8335,
+      8336,
+      8337,
+      8338,
+      8339,
+      8340,
+      8341,
+      8342,
+      8343
+    ],
+    "asr_nonfinite_adjudication": "Trailing 9 chars 容就下一期接著講吧 have no timestamps. Focused clip 1898–1924 ends at 我們肉身還有我們 and contains no closing phrase; do not invent timestamps.",
+    "trailing_clip": "/tmp/lengyanjing_L12_clip_1898_1924.json",
+    "trailing_clip_sha256": "b0a4a8d0a244f946c2ac9a60c40fd8fde41d69d00bdf8e9fa8beb48a588b4df2",
+    "physical_pauses": "/tmp/lengyanjing_L12_pauses.json",
+    "physical_pauses_sha256": "82c913a0faabf97db85072ee0f0850a55b7a60913f89da3da46e5474f6981bcd",
+    "strict_threshold": "-28dB:d=0.30",
+    "soft_threshold": "-22dB:d=0.20",
+    "strict_pause_count": 475,
+    "soft_pause_count": 903,
+    "asr_gaps": "/tmp/lengyanjing_L12_asr_gaps.json",
+    "asr_gaps_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "asr_gaps_over_2_5s": 0,
+    "asr_gap_time_unit": "seconds (normalized with load_dump; raw timestamp is milliseconds)"
+  },
+  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L12_merged_adjudication_r2_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L12_merged_adjudication_r2.json",
+  "previous_reports_preserved": [],
+  "durable_work_table": true,
+  "next_action": "adjudicate_paragraph_30",
+  "ordered_lectures": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "source_json": "audio_map3/lengyanjing.json",
+  "work_table_sha256": "84d41fae41975ee8be51b2f4a733de3627f78ea910ff47a3d4e748e1adce741d",
+  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L12_merged_review_r2_work.json",
+  "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "review_union_indices": [],
+  "review_completed_indices": [],
+  "review_pending_indices": [],
+  "review_next_i": null,
   "review_mode": "root_only_recheck_not_independent_reviewer",
-  "review_limitation": "User forbids subagents; root-only recheck from raw evidence, not an independent reviewer.",
-  "golden_limitation": "Lectures 1-9 have no confirmed paragraphs, so no series-specific confirmed-golden calibration is available. Use general pause-transition rules; no human confirmed/reviewed status is claimed.",
-  "confirmed_reviewed_untouched": true,
-  "updated_at": "2026-12-04T20:52:32.714941+08:00",
+  "updated_at": "2026-12-06T07:34:24.058784+08:00",
+  "last_checkpoint_at": "2026-12-06T07:34:24.058784+08:00",
+  "last_completed_i": 29,
+  "readback_valid": true,
+  "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
+  "merge_reset": {
+    "at": "2026-12-05T11:23:01.625372+08:00",
+    "reason": "Merged all >120 paragraph lectures using the historical Liuzutanjing rules; every merged lecture needs fresh pid and boundary adjudication.",
+    "source_SoT_sha256": "4f55d3e5657cfcbbeadb5fff2e666a6e28c599916ce4bbc7ceff53ec8801e0ff",
+    "new_SoT_sha256": "92f386d0c9b0565ffb57e680dc30cafdf1aa0452128bc8959cbc617552db3b87",
+    "pre_merge_L19": {
+      "lecture": 19,
+      "paragraph_count": 190,
+      "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L19_adjudication_r2_work.json",
+      "work_table_sha256": "63b0b1a1d8af9f0f4f75b4c5e27b88ab259de2293989218379360039490ec88a",
+      "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L19_review_r2_work.json",
+      "review_work_sha256": "27e31f858c6f2ad3620c04b4957d65d057bea946543545b728e270b53e42dfa2",
+      "review_next_i": 36,
+      "source_SoT_sha256": "4f55d3e5657cfcbbeadb5fff2e666a6e28c599916ce4bbc7ceff53ec8801e0ff",
+      "note": "Pre-merge L19 190 paragraphs; reset required after merging to 115 paragraphs."
+    }
+  },
   "lecture_history": [
     {
       "lecture": 1,
@@ -9489,86 +10408,585 @@
           "review_work_sha256": "1728f39bae3eb737c4482647bada53578d55d1d3936d991c592f74aa228c9221"
         }
       ]
+    },
+    {
+      "lecture": 17,
+      "audio": "2026年3月3日Tai师父讲经·楞严经(17).opus",
+      "status": "formal_apply_completed",
+      "baseline": {
+        "path": "/tmp/lengyanjing_before_L17_r2.json",
+        "sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
+        "pid_text_match_ebook": true,
+        "confirmed_indices": [],
+        "reviewed": false,
+        "duration": 1911.959,
+        "current_SoT_sha256": "5b80136c61889d06d77f66d8248655acde3f995261e9787179dd3e050ce8e5c6"
+      },
+      "evidence": {
+        "asr_dump": "/tmp/funasr_cache/lengyanjing/17.json",
+        "asr_ready": true,
+        "asr_sha256": "a8097720a6ffa93007c7a43bcfb1ef12298571d9d0f73dffc16633735f692590",
+        "asr_timestamp_pairs": 8726,
+        "asr_nonfinite_values": 2,
+        "physical_pauses": "/tmp/lengyanjing_L17_pauses.json",
+        "physical_pauses_sha256": "5aee98a184471dd10c45e0640db0f8f712e05cbf60699ee268d9bcd38b6693e3",
+        "strict_threshold": "-28dB:d=0.30",
+        "soft_threshold": "-22dB:d=0.20",
+        "strict_pause_count": 508,
+        "soft_pause_count": 899,
+        "mean_volume_db": -11.2,
+        "asr_gaps": "/tmp/lengyanjing_L17_asr_gaps.json",
+        "asr_gaps_sha256": "d4a37dea975d80c789ca36df5aa7625d7baf6caae07f915ae563b13b1d72ee12",
+        "asr_gaps_over_2_5s": 3,
+        "asr_gap_time_unit": "seconds (normalized with load_dump; raw timestamp is milliseconds)"
+      },
+      "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L17_adjudication_r2_work.json",
+      "work_table_sha256": "2936fb82792e5c7c1a16ea2031bbdd9b918e33fca532f4910109186d17ebb5fb",
+      "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L17_adjudication_r2.json",
+      "final_table_sha256": "2936fb82792e5c7c1a16ea2031bbdd9b918e33fca532f4910109186d17ebb5fb",
+      "final_review": "tool/jiangjing_para_map/reports/lengyanjing_L17_review_r2.json",
+      "final_review_sha256": "0946d8c1c48557142d07488fe973f46a269caf3d0c590664bb818b0b91f566f9",
+      "review_summary": {
+        "total": 156,
+        "unique_paragraphs": 156,
+        "accept": 156,
+        "replace": 0,
+        "note_fix": 0,
+        "monotonic_violations": [],
+        "post_validation_amendment_indices": [
+          74,
+          75,
+          82,
+          83,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131
+        ]
+      },
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L17_structural_r2.json",
+      "structural_sha256": "a2d055361783238b911479b319f15f6bf7f9249d11f0ddefa9d9f4b722cd705b",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L17_sandbox_r2.json",
+      "sandbox_sha256": "c96c9acb1b3948d484a63d99ebf7f34cf903d12950e8ed96016541feb1e49855",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L17_earcheck_r2.md",
+      "earcheck_sha256": "268ab3fa687828d2ea9d833fdeb5fa4c1ab69f6d7819f174ff20bea4eee1cdec",
+      "apply": {
+        "first_changes": 156,
+        "second_changes": 0,
+        "third_changes": 0,
+        "SoT_byte_identical_to_sandbox": true,
+        "formal_apply_log_sha256": {
+          "1": "7fe815c7ca4e434e0d0e90252c42a7aba272a12fba172eac24bb984ec77ba4a0",
+          "2": "2e7862f6e4e870c37d71a3247b2525f2dfa87e5263c49c4198547f0c6b4d4f86",
+          "3": "2e7862f6e4e870c37d71a3247b2525f2dfa87e5263c49c4198547f0c6b4d4f86"
+        }
+      },
+      "SoT_sha256": "5b80136c61889d06d77f66d8248655acde3f995261e9787179dd3e050ce8e5c6",
+      "completed_at": "2026-12-05T00:44:33.701373+08:00",
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "post_validation_amendments": [
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 115,
+          "previous_start": 1703.46,
+          "new_start": 1551.139,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 116,
+          "previous_start": 1704.53,
+          "new_start": 1553.797,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 117,
+          "previous_start": 1704.53,
+          "new_start": 1562.826,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 118,
+          "previous_start": 1712.73,
+          "new_start": 1596.047,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 119,
+          "previous_start": 1739.02,
+          "new_start": 1602.164,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 120,
+          "previous_start": 1739.02,
+          "new_start": 1608.158,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 121,
+          "previous_start": 1739.02,
+          "new_start": 1631.643,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 122,
+          "previous_start": 1749.09,
+          "new_start": 1646.576,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 123,
+          "previous_start": 1750.47,
+          "new_start": 1647.679,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 124,
+          "previous_start": 1750.47,
+          "new_start": 1650.51,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 125,
+          "previous_start": 1750.47,
+          "new_start": 1685.793,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 126,
+          "previous_start": 1750.47,
+          "new_start": 1686.41,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 127,
+          "previous_start": 1750.47,
+          "new_start": 1694.463,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 128,
+          "previous_start": 1750.47,
+          "new_start": 1697.84,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 129,
+          "previous_start": 1750.47,
+          "new_start": 1702.169,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 130,
+          "previous_start": 1750.47,
+          "new_start": 1704.819,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 131,
+          "previous_start": 1750.47,
+          "new_start": 1712.1,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 74,
+          "previous_start": 1190.37,
+          "new_start": 1014.713,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 75,
+          "previous_start": 1191.29,
+          "new_start": 1016.48,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 82,
+          "previous_start": 1549.27,
+          "new_start": 1189.269,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-04T22:25:00.632638+08:00",
+          "i": 83,
+          "previous_start": 1552.93,
+          "new_start": 1191.51,
+          "previous_zero": null,
+          "new_zero": false,
+          "reason": "Full chronological raw-transcript re-adjudication after repeated SUTRA/COMM phrases; per-row pid verified."
+        },
+        {
+          "at": "2026-12-05T00:24:54.179202+08:00",
+          "i": 126,
+          "previous_start": 1686.41,
+          "new_start": 1688.34,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "batch驗出i125在舊126=1686.410下只剩0.617s/8字。原字流顯示i125如@1687.000、因@1687.160、暗@1687.440、有@1687.640、并@1687.760、不@1687.920、見@1688.180、明@1688.340，故i126必須在明END 1688.340後接觸切分；本段然後同樣@1688.480、道@1689.280、理@1689.420。",
+          "work_table_sha256": "2936fb82792e5c7c1a16ea2031bbdd9b918e33fca532f4910109186d17ebb5fb",
+          "review_work_sha256": "0946d8c1c48557142d07488fe973f46a269caf3d0c590664bb818b0b91f566f9"
+        }
+      ]
+    },
+    {
+      "lecture": 18,
+      "audio": "2026年3月4日Tai师父讲经·楞严经(18).opus",
+      "status": "formal_apply_completed",
+      "baseline": {
+        "path": "/tmp/lengyanjing_before_L18_r2.json",
+        "sha256": "5b80136c61889d06d77f66d8248655acde3f995261e9787179dd3e050ce8e5c6",
+        "pid_text_match_ebook": true,
+        "confirmed_indices": [],
+        "reviewed": false,
+        "duration": 1836.169,
+        "current_SoT_sha256": "4f55d3e5657cfcbbeadb5fff2e666a6e28c599916ce4bbc7ceff53ec8801e0ff"
+      },
+      "evidence": {
+        "asr_dump": "/tmp/funasr_cache/lengyanjing/18.json",
+        "asr_ready": true,
+        "asr_sha256": "4d2762950d551ee5ca7553f57cff83798b54f130814171007038ccf5487f9469",
+        "asr_timestamp_pairs": 8180,
+        "asr_nonfinite_values": 16,
+        "physical_pauses": "/tmp/lengyanjing_L18_pauses.json",
+        "physical_pauses_sha256": "e1e1562d677e2a46384aadc84571a7963234c1dc41ff6d72d12171f048645234",
+        "strict_threshold": "-28dB:d=0.30",
+        "soft_threshold": "-22dB:d=0.20",
+        "strict_pause_count": 399,
+        "soft_pause_count": 811,
+        "mean_volume_db": -11.7,
+        "asr_gaps": "/tmp/lengyanjing_L18_asr_gaps.json",
+        "asr_gaps_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "asr_gaps_over_2_5s": 0,
+        "asr_gap_time_unit": "seconds (normalized with load_dump; raw timestamp is milliseconds)"
+      },
+      "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L18_adjudication_r2_work.json",
+      "work_table_sha256": "19af2a8831298331486b6e61f395c4ad510089445e181e4ecdb5de79bac09898",
+      "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L18_adjudication_r2.json",
+      "final_table_sha256": "19af2a8831298331486b6e61f395c4ad510089445e181e4ecdb5de79bac09898",
+      "final_review": "tool/jiangjing_para_map/reports/lengyanjing_L18_review_r2.json",
+      "final_review_sha256": "aaed3319513dc22cd5b09455db018c981af01ef766dfbb9e542b89e44ad7b90b",
+      "review_summary": {
+        "total": 186,
+        "unique_paragraphs": 186,
+        "accept": 176,
+        "replace": 10,
+        "note_fix": 0,
+        "monotonic_violations": [],
+        "post_validation_amendment_indices": [
+          60,
+          150,
+          106,
+          116,
+          135,
+          173,
+          175,
+          180,
+          181,
+          184,
+          185
+        ]
+      },
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L18_structural_r2.json",
+      "structural_sha256": "e2b3c35e429878599d1305f89be7b2458e343fe7ece820a477ca7f1f8ff6389f",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L18_sandbox_r2.json",
+      "sandbox_sha256": "4585e28f8e8542600c2b42b1df4c595452c99fec228bb7ab40601e5cf822819c",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L18_earcheck_r2.md",
+      "earcheck_sha256": "9be6270265d569ff019dc69a2972d1a064f986cf68a7405e6b1d4cb59584ad53",
+      "apply": {
+        "first_changes": 173,
+        "second_changes": 0,
+        "third_changes": 0,
+        "SoT_byte_identical_to_sandbox": true,
+        "formal_apply_log_sha256": {
+          "1": "0b423ae7edb94290bb09e12f9137b444d29b9c1e32d6cf9bbf0e8ff0f3dbcd35",
+          "2": "535cac11442c9fbc514de6b154a6c52d07317b8d3e0f93197737c354eda1391b",
+          "3": "535cac11442c9fbc514de6b154a6c52d07317b8d3e0f93197737c354eda1391b"
+        }
+      },
+      "SoT_sha256": "4f55d3e5657cfcbbeadb5fff2e666a6e28c599916ce4bbc7ceff53ec8801e0ff",
+      "completed_at": "2026-12-05T05:30:23.816253+08:00",
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "post_validation_amendments": [
+        {
+          "at": "2026-12-05T02:09:40.591987+08:00",
+          "i": 60,
+          "previous_start": 596.79,
+          "new_start": 591.62,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "Root sequential recheck found 60 should begin at 見到空相@591.760, not at i61 見塞 tail; contact=591.620.",
+          "work_table_sha256": "7918a6a3161c73d1d48162fd93b99d9ea035f631fbd79202abb3e2ffbc794d98"
+        },
+        {
+          "at": "2026-12-05T05:06:47.526726+08:00",
+          "i": 150,
+          "previous_start": 1480.24,
+          "new_start": 1479.98,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "Structural audit found zero=false zero-width conflict because i150 and i151 shared 1480.240. Raw transition starts at 1479.980; corrected while preserving nonzero COMM transition.",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 106,
+          "previous_start": 1039.21,
+          "new_start": 1039.05,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i105夜END 1038.850，本段那@1039.050為首字，不取本段那END 1039.210。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 116,
+          "previous_start": 1125.11,
+          "new_start": 1124.99,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i115的END 1124.990，本段那@1124.990為首字，不取本段那END 1125.110。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 135,
+          "previous_start": 1345.46,
+          "new_start": 1345.06,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i134道END 1345.060，本段下@1345.220為首字，不取本段下END 1345.460。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 173,
+          "previous_start": 1648.63,
+          "new_start": 1648.21,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i172位END 1648.210，本段有@1648.490為首字，不取本段有END 1648.630。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 175,
+          "previous_start": 1663.26,
+          "new_start": 1662.92,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i174相END 1662.920，本段在@1663.040為首字，不取本段在END 1663.260。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 180,
+          "previous_start": 1769.18,
+          "new_start": 1769.0,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i179了END 1769.000，本段他@1769.000為首字，不取本段他END 1769.180。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 181,
+          "previous_start": 1801.03,
+          "new_start": 1800.79,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i180起END 1800.790，本段那@1800.790為首字，不取本段那END 1801.030。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 184,
+          "previous_start": 1821.97,
+          "new_start": 1821.67,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i183聞END 1821.670，本段只@1821.810為首字，不取本段只END 1821.970。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        },
+        {
+          "at": "2026-12-05T05:23:16.549129+08:00",
+          "i": 185,
+          "previous_start": 1830.96,
+          "new_start": 1830.64,
+          "previous_zero": false,
+          "new_zero": false,
+          "reason": "前段尾是i184到END 1830.640，本段到@1830.760為首字，不取本段到END 1830.960。",
+          "work_table_sha256": "4cbfdba4d89ff1bc0430551dcedc67289e0da6d26d1962f63e1666f2848a1cfb",
+          "review_work_sha256": "495a9f51bee971d873b516ed28fe50b9c68a1fb5256acc4ebc6067eae01275ba"
+        }
+      ]
+    },
+    {
+      "lecture": 6,
+      "paragraph_count": 130,
+      "before_paragraph_count": 144,
+      "adjudication": "tool/jiangjing_para_map/reports/lengyanjing_L6_merged_adjudication_r2.json",
+      "review": "tool/jiangjing_para_map/reports/lengyanjing_L6_merged_review_r2.json",
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L6_merged_structural_r2.json",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L6_merged_sandbox_r2.json",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L6_merged_earcheck_r2.md",
+      "SoT_sha256": "df8c4ee7af216fcfefe9d409e1a23bd67e0929608a31becfba47682342b221e1",
+      "apply_changes": [
+        6,
+        101,
+        0,
+        0
+      ],
+      "review_mode": "root_only_recheck_not_independent_reviewer"
+    },
+    {
+      "lecture": 7,
+      "paragraph_count": 118,
+      "before_paragraph_count": 128,
+      "adjudication": "tool/jiangjing_para_map/reports/lengyanjing_L7_merged_adjudication_r2.json",
+      "review": "tool/jiangjing_para_map/reports/lengyanjing_L7_merged_review_r2.json",
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L7_merged_structural_r2.json",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L7_merged_sandbox_r2.json",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L7_merged_earcheck_r2.md",
+      "SoT_sha256": "c750865d668b3581e8f3a964404ff36329b8e18f9149f836e697bacf93a9d634",
+      "apply_changes": [
+        99,
+        0,
+        0
+      ],
+      "review_mode": "root_only_recheck_not_independent_reviewer"
+    },
+    {
+      "lecture": 9,
+      "paragraph_count": 108,
+      "before_paragraph_count": 132,
+      "adjudication": "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_adjudication_r2.json",
+      "review": "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_review_r2.json",
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_structural_r2.json",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_sandbox_r2.json",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_earcheck_r2.md",
+      "SoT_sha256": "c2f1dfe76ff2697441605ea1c6b178b470f2002eef0eb64010c3e97d2c733587",
+      "apply_changes": [
+        102,
+        0,
+        0
+      ],
+      "review_mode": "root_only_recheck_not_independent_reviewer"
+    },
+    {
+      "lecture": 10,
+      "paragraph_count": 115,
+      "before_paragraph_count": 131,
+      "adjudication": "tool/jiangjing_para_map/reports/lengyanjing_L10_merged_adjudication_r2.json",
+      "review": "tool/jiangjing_para_map/reports/lengyanjing_L10_merged_review_r2.json",
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L10_merged_structural_r2.json",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L10_merged_sandbox_r2.json",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L10_merged_earcheck_r2.md",
+      "SoT_sha256": "3c95d3a049cc4db833076ef8b609b9eb1804874d2675a4d9e0faaa0397f16f3e",
+      "apply_changes": [
+        35,
+        0,
+        0
+      ],
+      "review_mode": "root_only_recheck_not_independent_reviewer"
     }
   ],
-  "baseline": {
-    "path": "/tmp/lengyanjing_before_L17_r2.json",
-    "sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
-    "pid_text_match_ebook": true,
-    "confirmed_indices": [],
-    "reviewed": false,
-    "duration": 1911.959,
-    "current_SoT_sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f"
-  },
-  "evidence": {
-    "asr_dump": "/tmp/funasr_cache/lengyanjing/17.json",
-    "asr_ready": true,
-    "asr_sha256": "a8097720a6ffa93007c7a43bcfb1ef12298571d9d0f73dffc16633735f692590",
-    "asr_timestamp_pairs": 8726,
-    "asr_nonfinite_values": 2,
-    "physical_pauses": "/tmp/lengyanjing_L17_pauses.json",
-    "physical_pauses_sha256": "5aee98a184471dd10c45e0640db0f8f712e05cbf60699ee268d9bcd38b6693e3",
-    "strict_threshold": "-28dB:d=0.30",
-    "soft_threshold": "-22dB:d=0.20",
-    "strict_pause_count": 508,
-    "soft_pause_count": 899,
-    "mean_volume_db": -11.2,
-    "asr_gaps": "/tmp/lengyanjing_L17_asr_gaps.json",
-    "asr_gaps_sha256": "d4a37dea975d80c789ca36df5aa7625d7baf6caae07f915ae563b13b1d72ee12",
-    "asr_gaps_over_2_5s": 3,
-    "asr_gap_time_unit": "seconds (normalized with load_dump; raw timestamp is milliseconds)"
-  },
-  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L17_adjudication_r2_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L17_adjudication_r2.json",
-  "previous_reports_preserved": [
-    "tool/jiangjing_para_map/reports/lengyanjing_L17_earcheck.md"
-  ],
-  "durable_work_table": true,
-  "next_action": "adjudicate_paragraph_132",
-  "ordered_lectures": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21
-  ],
-  "source_json": "audio_map3/lengyanjing.json",
-  "work_table_sha256": "3116232d9e6b21314dff9526d2975eb96e632bbccd74e1747c6493c0f199b92a",
-  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L17_review_r2_work.json",
-  "last_checkpoint_at": "2026-12-04T20:52:32.714941+08:00",
-  "readback_valid": true,
-  "last_completed_i": 131,
-  "post_merge_recheck_criteria": "abs(review replacement - initial start) > 2s; no new zero flips or new ASR-hole questions were introduced by review.",
-  "progress_repair": {
-    "at": "2026-12-04T18:07:46.951978+08:00",
-    "reason": "Initialized L17 after formal L16 apply and locked ebook rebuild; L16 artifacts remain in lecture_history[16]. New empty per-paragraph work/review tables prevent stale resume pointers."
-  },
-  "review_pending_indices": [],
-  "review_completed_indices": [],
-  "review_next_i": null,
-  "review_union_indices": [],
-  "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "review_criteria": {
-    "all_initial_rows_rechecked": true,
-    "reason": "All L16 rows were explicitly high-risk flagged during initial adjudication.",
-    "raw_context_required": true,
-    "independent_reviewer": false
+  "review_complete": true,
+  "last_reviewed_i": 114,
+  "resumed_at": "2026-12-06T05:39:05.109238+08:00",
+  "resume_check": {
+    "SoT_sha256": "c2f1dfe76ff2697441605ea1c6b178b470f2002eef0eb64010c3e97d2c733587",
+    "baseline_sha256_matches": true,
+    "work_table_sha256_before": "b036d1f29a0534e6f1561109210dffe77b3457a7d95fd434f9b9359ea269b521",
+    "review_work_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "verified_review_entries": 0,
+    "actual_review_resume_i": 0,
+    "actual_resume_pid": "p-s309b895c",
+    "sequential": true,
+    "pid_match": true,
+    "readback_valid": true,
+    "work_table_sha256_after": "b036d1f29a0534e6f1561109210dffe77b3457a7d95fd434f9b9359ea269b521",
+    "review_work_sha256_after": "a683cf3aa94e1cfabc806399618dc8e69e4700ed1d9a8f217c787f715d58054d"
   },
   "review_batch_history": [
     {
@@ -9711,9 +11129,8 @@
         65
       ],
       "count": 6,
-      "accept": 4,
-      "readback_valid": true,
-      "replace": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9725,9 +11142,8 @@
         71
       ],
       "count": 6,
-      "replace": 3,
-      "readback_valid": true,
-      "accept": 3
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9739,10 +11155,8 @@
         77
       ],
       "count": 6,
-      "replace": 3,
-      "readback_valid": true,
-      "note_fix": 1,
-      "accept": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9754,10 +11168,8 @@
         83
       ],
       "count": 6,
-      "note_fix": 1,
-      "readback_valid": true,
-      "accept": 3,
-      "replace": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9769,9 +11181,8 @@
         89
       ],
       "count": 6,
-      "replace": 4,
-      "readback_valid": true,
-      "accept": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9783,10 +11194,8 @@
         95
       ],
       "count": 6,
-      "replace": 2,
-      "readback_valid": true,
-      "note_fix": 2,
-      "accept": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9798,9 +11207,8 @@
         101
       ],
       "count": 6,
-      "accept": 4,
-      "readback_valid": true,
-      "replace": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9812,10 +11220,8 @@
         107
       ],
       "count": 6,
-      "note_fix": 3,
-      "readback_valid": true,
-      "replace": 1,
-      "accept": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9827,9 +11233,8 @@
         113
       ],
       "count": 6,
-      "accept": 3,
-      "readback_valid": true,
-      "replace": 3
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9854,9 +11259,8 @@
         125
       ],
       "count": 6,
-      "replace": 4,
-      "readback_valid": true,
-      "accept": 2
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
@@ -9864,305 +11268,758 @@
         127,
         128,
         129,
-        130,
-        131
+        0,
+        1
       ],
       "count": 6,
-      "replace": 5,
-      "readback_valid": true,
-      "accept": 1
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
-        132
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
       ],
-      "count": 1,
-      "replace": 1,
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        86,
+        87,
+        88,
+        89,
+        90,
+        91
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        116,
+        117,
+        0,
+        1,
+        2,
+        3
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        106,
+        107,
+        0,
+        1,
+        2,
+        3
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        81
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        112,
+        113,
+        114
+      ],
+      "count": 3,
+      "accept": 3,
       "readback_valid": true
     }
   ],
-  "amendments": [
-    {
-      "at": "2026-12-04T16:05:55.339719+08:00",
-      "i": 61,
-      "previous_start": 940.097,
-      "new_start": 937.33,
-      "source": "root_review",
-      "work_table_sha256": "6e18f7ce00652ca6535587f3a0c20f29bd9b683f1830c096342e9fe5190fb60a"
-    },
-    {
-      "at": "2026-12-04T16:13:09.135648+08:00",
-      "i": 64,
-      "previous_start": 967.544,
-      "new_start": 965.42,
-      "source": "root_review",
-      "work_table_sha256": "ac6ec011214c44754f38773bd556564d3b0bbe3664e20823d20a11484c5b4afe"
-    },
-    {
-      "at": "2026-12-04T16:13:09.223371+08:00",
-      "i": 66,
-      "previous_start": 979.164,
-      "new_start": 976.74,
-      "source": "root_review",
-      "work_table_sha256": "92a3247f96710b190a11c48579ad3bdaa115e359692e04fe22d950a115e6efcb"
-    },
-    {
-      "at": "2026-12-04T16:16:53.356443+08:00",
-      "i": 67,
-      "previous_start": 997.876,
-      "new_start": 979.164,
-      "source": "root_review",
-      "work_table_sha256": "9fb79e3f4ea6b64ec363fc33eee7ef0945ab3ef6ebd43d61ea52c86d6c9a577b"
-    },
-    {
-      "at": "2026-12-04T16:16:53.491809+08:00",
-      "i": 70,
-      "previous_start": 1032.058,
-      "new_start": 1031.038,
-      "source": "root_review",
-      "work_table_sha256": "9b1d2cb4847c4feb884a5286119d84e398cfd0ec0386f9cc679ee1677a2773ce"
-    },
-    {
-      "at": "2026-12-04T16:16:53.580232+08:00",
-      "i": 72,
-      "previous_start": 1045.3,
-      "new_start": 1044.2,
-      "source": "root_review",
-      "work_table_sha256": "a1c795e4ecb830e1f2b3152f2edff167578ff80ece1323c8856ccdff537c8ddb"
-    },
-    {
-      "at": "2026-12-04T16:23:55.132732+08:00",
-      "i": 73,
-      "previous_start": 1054.556,
-      "new_start": 1051.914,
-      "source": "root_review",
-      "work_table_sha256": "a852f2e6459f9e08e0884a8ae0e3b251f4ff57e55af9190b9d3fa26a397b0f6e"
-    },
-    {
-      "at": "2026-12-04T16:23:55.226267+08:00",
-      "i": 75,
-      "previous_start": 1081.414,
-      "new_start": 1080.21,
-      "source": "root_review",
-      "work_table_sha256": "b09e095b640c5914806e726e7b5b48384053ab3f19e5958b916a4b144f4dca03"
-    },
-    {
-      "at": "2026-12-04T16:28:55.961274+08:00",
-      "i": 80,
-      "previous_start": 1131.481,
-      "new_start": 1150.78,
-      "source": "root_review",
-      "work_table_sha256": "1890ca773b6a01baf790187e3f966e7b4614c9e93d993e6a0d30c70e6b845ea8"
-    },
-    {
-      "at": "2026-12-04T16:28:56.004836+08:00",
-      "i": 81,
-      "previous_start": 1153.176,
-      "new_start": 1152.39,
-      "source": "root_review",
-      "work_table_sha256": "7ff11f76bf04e199295a56246585cc6ccf4e1cf9c568465f3dfa4884d6f810dd"
-    },
-    {
-      "at": "2026-12-04T16:28:56.134039+08:00",
-      "i": 84,
-      "previous_start": 1205.751,
-      "new_start": 1204.199,
-      "source": "root_review",
-      "work_table_sha256": "d07c85743af28c4f9c67b4aae7421cd8c6777ee6b1cae15514d61b242310582f"
-    },
-    {
-      "at": "2026-12-04T16:35:00.754864+08:00",
-      "i": 85,
-      "previous_start": 1219.78,
-      "new_start": 1209.682,
-      "source": "root_review",
-      "work_table_sha256": "a5c243fa44f7b9245cc0a63d281174907ea42b97f7aa6b0329aa572e0f6fd4d6"
-    },
-    {
-      "at": "2026-12-04T16:35:00.838428+08:00",
-      "i": 87,
-      "previous_start": 1248.943,
-      "new_start": 1246.72,
-      "source": "root_review",
-      "work_table_sha256": "c0fceecb3eebf4c418f271ab883257dd06724f47c8ad8b2f346d820098b87681"
-    },
-    {
-      "at": "2026-12-04T16:35:00.919454+08:00",
-      "i": 89,
-      "previous_start": 1300.172,
-      "new_start": 1304.071,
-      "source": "root_review",
-      "work_table_sha256": "4a5d79f2a6aad514d9f0f2ab5ded576801c17a3982a2a7e000fc1d26b3edc8f6"
-    },
-    {
-      "at": "2026-12-04T16:35:00.960239+08:00",
-      "i": 90,
-      "previous_start": 1302.812,
-      "new_start": 1305.554,
-      "source": "root_review",
-      "work_table_sha256": "3bd09a1489dc3a29af489c01479f06845cdb6c316d93585d5e024c45ddc95c5c"
-    },
-    {
-      "at": "2026-12-04T16:38:37.774547+08:00",
-      "i": 92,
-      "previous_start": 1310.447,
-      "new_start": 1314.735,
-      "source": "root_review",
-      "work_table_sha256": "b5f3a8f4d4a3dbbdc3c4cd8dcb99792c0b557045158d8130e6d0213b140b39dc"
-    },
-    {
-      "at": "2026-12-04T16:43:47.157115+08:00",
-      "i": 97,
-      "previous_start": 1354.421,
-      "new_start": 1353.599,
-      "source": "root_review",
-      "work_table_sha256": "a00ea1a0ac638136ca57754988bf21bfd2ac853315135bebe5255c7125c016fa"
-    },
-    {
-      "at": "2026-12-04T16:43:47.241797+08:00",
-      "i": 99,
-      "previous_start": 1386.825,
-      "new_start": 1386.145,
-      "source": "root_review",
-      "work_table_sha256": "e66221ec14f6da90ba132a6893e592248fe6e8f8acb7fa6f7acc791611d52f83"
-    },
-    {
-      "at": "2026-12-04T16:47:47.928165+08:00",
-      "i": 104,
-      "previous_start": 1459.158,
-      "new_start": 1457.566,
-      "source": "root_review",
-      "work_table_sha256": "b52d41f380f2b1e576ba306f11fb0f5767ea94bad7ea82a7caed5225c8259185"
-    },
-    {
-      "at": "2026-12-04T16:51:34.832615+08:00",
-      "i": 109,
-      "previous_start": 1486.183,
-      "new_start": 1483.85,
-      "source": "root_review",
-      "work_table_sha256": "a445ef30df0c42993c24035673c8a4a355e68d5669b2b92365661327ac3f9850"
-    },
-    {
-      "at": "2026-12-04T16:51:34.916662+08:00",
-      "i": 111,
-      "previous_start": 1508.558,
-      "new_start": 1506.223,
-      "source": "root_review",
-      "work_table_sha256": "6b8ffe73488777797ef2a1b8416bb76975fc453acfca377668342f5949c2da81"
-    },
-    {
-      "at": "2026-12-04T16:51:34.957713+08:00",
-      "i": 112,
-      "previous_start": 1512.604,
-      "new_start": 1508.558,
-      "source": "root_review",
-      "work_table_sha256": "7c074d13933699fb764dee4a3ba81148a063a1770a60805803352d9db86f23b3"
-    },
-    {
-      "at": "2026-12-04T16:53:40.669528+08:00",
-      "i": 120,
-      "previous_start": 1636.751,
-      "new_start": 1637.65,
-      "source": "root_review",
-      "work_table_sha256": "3556fddc432474193aabd3583cd55f66f54b1aa09aeb9a236c4a1efdde7c16d0"
-    },
-    {
-      "at": "2026-12-04T16:57:32.081322+08:00",
-      "i": 122,
-      "previous_start": 1731.303,
-      "new_start": 1732.04,
-      "source": "root_review",
-      "work_table_sha256": "4dc5d313b1a0122151abf7f0720491443bb2f6641b86039511b3300e917f669e"
-    },
-    {
-      "at": "2026-12-04T16:57:32.122316+08:00",
-      "i": 123,
-      "previous_start": 1736.919,
-      "new_start": 1737.55,
-      "source": "root_review",
-      "work_table_sha256": "f75776453b038234c144cb3e75ce58b6e48849e2c11e49287b3c0cec3b01fbd2"
-    },
-    {
-      "at": "2026-12-04T16:57:32.163568+08:00",
-      "i": 124,
-      "previous_start": 1748.241,
-      "new_start": 1749.35,
-      "source": "root_review",
-      "work_table_sha256": "b042d44d2097818c50ec5a8698427f9e956d8575f9968af28f98971fe035c663"
-    },
-    {
-      "at": "2026-12-04T17:01:43.459129+08:00",
-      "i": 126,
-      "previous_start": 1757.629,
-      "new_start": 1769.19,
-      "source": "root_review",
-      "work_table_sha256": "dac8b02800e24f7d8b420a883c63485a7e97568de341acc834b5114044539d46"
-    },
-    {
-      "at": "2026-12-04T17:27:55.958664+08:00",
-      "i": 127,
-      "previous_start": 1767.882,
-      "new_start": 1757.629,
-      "source": "root_review",
-      "work_table_sha256": "295dfeb6ec7aacd47dc3b0197870ce393ecf5fb823eb3077adc95248069006da"
-    },
-    {
-      "at": "2026-12-04T17:27:56.003562+08:00",
-      "i": 128,
-      "previous_start": 1774.99,
-      "new_start": 1774.99,
-      "source": "root_review",
-      "work_table_sha256": "6f93d78827ad6f2dbe7ec7ef053e3cecb8b9166fc67491042f135c6107785a23"
-    },
-    {
-      "at": "2026-12-04T17:27:56.084850+08:00",
-      "i": 130,
-      "previous_start": 1807.625,
-      "new_start": 1809.03,
-      "source": "root_review",
-      "work_table_sha256": "58b825d43e49ccdb1bd9d8899defd3574c2666a9a78ef3f303c03acdeabad83c"
-    },
-    {
-      "at": "2026-12-04T17:27:56.126162+08:00",
-      "i": 131,
-      "previous_start": 1839.093,
-      "new_start": 1839.74,
-      "source": "root_review",
-      "work_table_sha256": "e2155f91918c3a12cf9315a1129d3e532856d43d7932ca82702c6c6853c6aeab"
-    },
-    {
-      "at": "2026-12-04T17:27:56.167399+08:00",
-      "i": 132,
-      "previous_start": 1865.323,
-      "new_start": 1866.31,
-      "source": "root_review",
-      "work_table_sha256": "03ffe972d18f1eec3f08f7a93d6857ac69da9ee143d90c409b41b17a18a373b4"
-    }
-  ],
-  "review_summary": {
-    "total": 133,
-    "unique_paragraphs": 133,
-    "accept": 94,
-    "replace": 32,
-    "note_fix": 7,
-    "monotonic_violations": [],
-    "low_conf_indices": [
-      126,
-      127,
-      128
-    ]
-  },
-  "SoT_sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
-  "resumed_at": "2026-12-04T18:16:47.161971+08:00",
-  "resume_check": {
-    "SoT_sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
-    "work_table_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "verified_entries": 0,
-    "actual_resume_i": 0,
-    "actual_resume_pid": "p-sf0e3c068",
-    "sequential": true,
-    "pid_match": true,
-    "readback_valid": true,
-    "work_table_sha256_after": "75d55c7e5afa44d7e34764cd192c666ae13efe738765be9c7252434a841ad4ea"
+  "ebook_verification": {
+    "sync_para_pids": "all series OK",
+    "books2ebook": "108 passed, 2 skipped",
+    "word2ebook": "686 passed",
+    "check_site": "SITE CHECK OK",
+    "search_entries": 18327,
+    "daily_quotes": "1095 selected; audit passed"
   }
 }

@@ -1,0 +1,1344 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "全講字流未見『阿难白佛言：“世尊，必妙觉性非因…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "全講字流未見『佛言：“阿难，我说世间诸因缘相非…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "全講字流未見『“是故，阿难，汝今当知，见明之时…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "全講字流未見『阿难白佛言：“世尊，如佛世尊为我…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "全講字流未見『尔时，世尊怜愍阿难及诸大众，将欲…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "全講字流未見『“阿难，一切众生轮回世间，由二颠…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "全講字流未見『“云何名为别业妄见？“阿难，如世…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "全講字流未見『“云何名为同分妄见？“阿难，此阎…』在開場導言前一次連續宣讀，開場為第十八期標題與前期回顧，後面13起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "開場靜音止於0.419417，孟@0.430、年@0.670、經@0.910、第@1.310、十@1.550、八@1.890、期@2.150，講首−0.2=0.430正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "前段精覺妙明@20.710–20.950，本段那@21.630、么@21.790、為@21.910、什@22.030、么@22.150、非@22.270、因@22.390、呢@22.570；strict 20.951042–21.505437中點21.228240正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "前段因END 40.320，本段那@40.360、么@40.500、緣@40.700、呢@40.860、是@41.640、互@41.960、動@42.120、緣@42.340；strict/soft無實停，contact=40.320正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "前段有END 56.980，本段後@57.580、面@57.760、會@57.960、又@58.120、說@58.240、亦@58.500、非@58.720、自@58.980；strict 56.934604–57.704021中點57.319313正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "前段哈END 93.780，本段那@93.780、么@93.940、我@94.020、們@94.180、接@94.400、着@94.560、看@95.440；strict 92.877542–93.699625中點93.288584正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "前段看END 97.060，本段阿@97.220、蘭@97.460、在@97.620、果@97.780、原@99.090、是@99.230、在@99.880、必@100.400；strict/soft無實停，contact=97.060正確，96.467854–96.918937會切掉i12看字，不取。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "前段別END 110.690，本段這@111.350、說@111.530、阿@111.630、南@111.790、又@111.910、問@112.070、至@113.770、尊@113.950；strict 110.612313–111.266375中點110.939344正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "前段信END 145.030，本段在@145.210、這@145.330、里@145.450、我@145.550、們@145.670、看@145.850、它@146.090、出@146.190；strict 144.535854–144.934458中點144.735156正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "前段眼END 177.100，本段在@178.460、天@178.620、热@178.820、阶@178.920、段@179.100、里@179.480、二@179.640、三@179.900；strict 177.034750–177.479104中點177.256927正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "前段程END 205.900，本段所@206.710、以@206.810、首@206.950、先@207.170、得@207.430、你@207.570、也@207.750、得@208.240；strict 205.873250–206.403146中點206.138198正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "前段子END 219.140，本段其@220.260、次@220.420、是@220.620、這@220.760、个@220.900、心@221.160、事@221.820、也@222.160；strict 219.721708–220.080979中點219.901344正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "前段留言END 251.580，本段這@251.680、个@251.800、心@252.020、和@252.200、眼@252.500、是@252.740、内@252.900、部@253.020；strict 251.162333–251.390458中點251.276396正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "前段見END 269.830，本段所@270.380、以@270.580、外@270.740、表@270.900、条@271.040、件@271.240、一@271.340、个@271.440；strict 269.931396–270.291229中點270.111313正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "前段行END 284.540，本段那@284.680、么@284.880、一@284.980、共@285.200、有@285.460、几@285.680、种@285.920、键@286.100；strict 283.466875–284.415854中點283.941365正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "前段態END 299.820，本段還@300.020、有@300.200、菩@300.720、萨@300.900、的@301.020、见@301.380、菩@301.560、萨@301.720；strict 299.121229–299.597292中點299.359261正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "前段為END 321.750，本段絕@322.110、到@322.290、了@322.490、到@322.630、了@322.730、阿@322.870、罗@322.990、汗@323.110；strict無直接覆蓋、soft 321.912875–322.129896中點322.021386正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "前段照END 336.750，本段到@337.190、了@337.310、凡@337.470、夫@337.650、这@337.810、里@338.330、你@338.550、反@338.710；strict無直接覆蓋、soft 336.813104–337.069875中點336.941490正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "前段的END 351.910，本段凡@352.070、复@352.250、在@352.430、网@352.590、上@353.270、到@353.850、阿@353.950、罗@354.050；strict/soft無實停，contact=351.910正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "前段件END 386.930，本段那@387.050、么@387.190、我@387.290、們@387.430、了@387.590、解@387.770、了@387.890、這@387.990；strict 385.893833–386.710688中點386.302261正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "前段劍@395.940–396.160，本段那@396.280、么@396.400、我@396.500、們@396.580、看@396.740、文@396.900、法@397.300、方@397.420；strict 395.538563–395.941875中點395.740219正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "前段文END 397.140，本段法@397.300、方@397.420、言@397.680、阿@397.840、兰@398.530、我@398.670、说@398.930、世@399.070；strict/soft無實停，contact=397.140正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "前段意END 401.660，本段你@401.820、或@401.920、者@402.000、说@402.160、这@402.260、个@402.380、世@402.600、间@402.780；strict/soft無實停，contact=401.660正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "前段相@423.520–423.810，本段接@424.860、着@425.040、往@425.200、下@425.260、看@425.480–425.720；strict 423.808792–424.512708中點424.160750正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "前段看END 425.720，本段八@426.100、呢@426.760、武@426.940、父@427.180、问@427.380、汝@427.980、苏@428.140、轼@428.400；strict/soft無實停，contact=425.720正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "前段見END 431.870，本段不@432.310、问@432.570、阿@432.770、兰@432.990、世@434.260、间@434.420、的@434.520、人@434.980；strict/soft無實停，contact=431.870正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "前段見END 444.280，本段放@444.280、了@444.440、盐@445.040、世@445.180、人@445.440、因@445.660、与@446.000、日@446.180；strict/soft無實停，contact=444.280正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "前段見END 452.070，本段這@452.170、个@452.330、世@452.510、间@452.690、的@452.750、人@453.450、他@453.790、们@453.910；strict/soft無實停，contact=452.070正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "前段樣@468.470–468.630，本段那@468.630、下@468.730、一@468.830、句@469.500–469.720；strict/soft無實停，contact=468.630正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "前段句END 469.720，本段他@469.720、呢@470.160、若@470.340、无@470.560、名@470.780、时@471.260、名@471.500、不@471.660；strict/soft無實停，contact=469.720正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "前段間END 477.480，本段我@477.480、说@477.740、若@478.260、无@478.440、名@478.620、时@478.920、明@479.080、不@479.200；strict/soft無實停，contact=477.480正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "前段對END 488.200，本段躲@488.800、避@489.040、剑@489.260、案@489.720、子@489.900、弹@490.080、无@490.200、名@490.440；strict/soft無實停，contact=488.200正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "前段呢END 505.650，本段下@506.220、一@506.320、句@507.040–507.180；strict無直接覆蓋、soft 505.837167–506.150562中點505.993865正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "前段句END 507.180，本段他@507.180、呢@507.620、我@507.780、在@508.020、暗@508.240、时@508.520、不@508.660、见@508.920；strict/soft無實停，contact=507.180正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "前段見END 510.550，本段如@510.650、果@510.770、在@510.970、黑@511.110、暗@511.290、的@511.410、时@511.510、候@511.610；strict/soft無實停，contact=510.550正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "前段見END 514.880，本段那@514.880、么@515.160、君@515.400、在@515.740、民@515.980、时@516.630；strict/soft無實停，contact=514.880正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "前段麼END 515.400，本段君@515.400、在@515.740、民@515.980、时@516.630、不@516.730、见@516.910、岸@517.190、下@517.550；strict/soft無實停，contact=515.400正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "前段見END 519.020，本段那@519.020、么@519.140、就@519.580、现@519.780、在@520.020、在@520.360、明@520.540、亮@520.720；strict/soft無實停，contact=519.020正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "前段見END 525.930，本段如@525.930、是@526.170、二@526.330、将@526.870、据@527.090、民@527.330、不@527.430、见@528.010；strict/soft無實停，contact=525.930正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "前段見END 528.250，本段這@528.390、样@528.510、的@528.610、话@528.850、就@528.950、是@529.520、见@529.720、明@529.900；strict/soft無實停，contact=528.250正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "前段哈END 536.590，本段鲁@536.590、夫@536.870、二@537.070、项@537.470、自@537.710、相@537.970、邻@538.190、薄@538.530；strict/soft無實停，contact=536.590正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "前段無END 540.860，本段如@540.960、果@541.160、两@541.300、种@541.540、像@541.800、自@541.940、相@542.180、邻@542.300；strict/soft無實停，contact=540.860正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "前段已END 560.370，本段下@560.610、一@560.690、句@560.850–560.970；strict/soft無實停，contact=560.370正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "前段句END 560.970，本段讀@561.130、是@561.390、则@561.550、知@561.770、二@562.010、句@562.290、明@562.430、见@562.690；strict/soft無實停，contact=560.970正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "前段見END 564.130，本段所@564.370、以@564.550、你@564.670、应@564.790、该@564.910、知@565.010、道@565.410、这@566.050；strict/soft無實停，contact=564.130正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "前段呢END 571.990，本段下@571.990、一@572.110、句@572.270–572.450；strict/soft無實停，contact=571.990正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "前段句END 572.450，本段事@572.870、故@573.010、盎@573.150、然@573.390、德@573.550、军@573.770、当@573.910、真@574.470；strict/soft無實停，contact=572.450正確，舊零寬恢復READ。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "前段真END 574.650，本段所@574.750、以@574.930、安@575.050、兰@575.270、你@575.450、应@575.570、该@575.830、知@575.910；strict/soft無實停，contact=574.650正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "前段道END 577.510，本段見@577.770、民@577.950、之@578.110、神@578.370、见@578.690、非@578.930、是@579.090、明@579.660；strict/soft無實停，contact=577.510正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "前段明END 579.860，本段看@580.080、到@580.280、名@580.420、校@580.660、的@580.780、时@580.880、候@581.000、呢@581.280；strict/soft無實停，contact=579.860正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "前段下END 584.270，本段見@584.330、暗@584.550、之@584.670、时@584.930、见@585.190、非@585.410、知@585.530、暗@586.170；strict/soft無實停，contact=584.270正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "前段暗END 586.270，本段看@586.270、到@586.430、暗@586.630、下@586.810、的@586.930、时@587.030、候@587.110、呢@587.270；strict/soft無實停，contact=586.270正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "前段下END 589.620，本段見@589.680、空@589.860、就@590.020、是@590.260、见@590.480、非@590.720、是@590.880、空@591.620；strict/soft無實停，contact=589.620正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "前段空END 591.620，本段見@591.760、到@591.960、空@592.120、相@592.360、的@592.460、時@592.580、候@592.660；strict/soft無實停，contact=591.620正確，post-validation已由596.790回正，無漏段頭。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "前段相END 595.040，本段減@595.300、三@595.520、就@595.700、是@595.960、减@596.220、肥@596.380、是@596.500、在@597.170；strict/soft無實停，contact=595.040正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "前段肥END 596.500，本段在@597.170、见@597.330、到@597.570、三@597.810、项@597.990、的@598.090、时@598.210、候@598.370；strict/soft無實停，contact=596.500正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "前段項END 600.570，本段四@600.730、意@601.050、成@601.210、就@601.630、吾@601.890、汝@602.050、负@602.350、应@602.510；strict/soft無實停，contact=600.570正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "前段知END 603.230，本段這@603.350、个@603.470、四@603.630、意@603.870、就@603.990、是@604.190、前@604.290、面@604.490；strict/soft無實停，contact=603.230正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "前段哈END 617.320，本段見@617.320、见@617.640、之@617.740、是@618.020、见@618.260、非@618.520、之@618.680、见@619.020；strict/soft無實停，contact=617.320正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "前段及END 621.860，本段這@622.020、个@622.140、就@622.400、比@622.540、较@622.720、绕@622.880、口@623.000、了@623.180；strict/soft無實停，contact=621.860正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "前段見END 634.990，本段在@634.990、反@635.150、复@635.270、阶@635.430、段@635.570、我@635.670、们@635.830、能@636.030；strict/soft無實停，contact=634.990正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "前段的END 648.970，本段那@648.970、么@649.410、在@649.930、这@650.050、里@650.350、美@650.590、国@650.850、应@650.990；strict/soft無實停，contact=648.970正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "前段了END 674.380，本段那@675.190、么@675.500、用@675.680、分@675.820、别@675.940、式@676.060、来@676.260、观@676.420；strict/soft無實停，contact=674.380正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "前段劍END 691.830，本段剑@691.830、游@691.990、离@692.210、剑@693.090、那@693.210、么@693.330、在@693.490、这@693.590；strict/soft無實停，contact=691.830正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "前段建END 700.990，本段是@701.190、最@701.270、后@701.450、一@701.530、句@701.710、剑@701.990、不@702.130、能@702.370；strict/soft無實停，contact=700.990正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "前段斷END 709.270，本段那@709.390、么@709.570、我@709.650、们@709.790、把@710.190、这@710.390、句@710.590、重@710.730；strict/soft無實停，contact=709.270正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "前段的END 732.520，本段下@732.680、一@732.800、句@732.980–733.180；strict/soft無實停，contact=732.520正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "前段句END 733.180，本段雲@733.380、何@733.660、复@733.860、说@734.100、因@734.260、缘@734.460、自@734.620、然@734.900；strict/soft無實停，contact=733.180正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "前段想END 736.260，本段然@736.260、后@736.380、为@736.500、什@736.600、么@736.720、还@736.820、要@737.000、说@737.400；strict/soft無實停，contact=736.260正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "前段好END 747.460，本段我@747.460、们@747.600、接@747.740、着@747.860、看@748.060、下@748.200、一@748.320、句@748.500；strict/soft無實停，contact=747.460正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "前段句END 748.700，本段汝@748.840、等@749.040、生@749.260、闻@749.950、狭@750.170、略@750.450、无@750.630、耻@750.930；strict/soft無實停，contact=748.700正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "前段項END 753.380，本段你@753.770、们@753.890、这@753.990、些@754.110、中@754.230、文@754.410、众@754.570、呢@754.910；strict/soft無實停，contact=753.380正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "前段義END 771.920，本段五@771.920、金@772.160、汇@772.340、龙@772.580、我@772.740、今@772.920、天@773.200；strict/soft無實停，contact=771.920正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "前段我END 773.700，本段我@773.860、今@774.040、天@774.320、叫@774.500、回@774.680、你@774.800、们@774.980、哈@775.670；strict/soft無實停，contact=773.700正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "前段們END 775.250，本段哈@775.670、当@775.870、善@776.130、思@776.270、维@776.510、你@776.630、们@776.730、应@776.850；strict/soft無實停，contact=775.250正確，舊零寬恢復READ。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "前段維END 776.630，本段你@776.630、们@776.730、应@776.850、该@776.990、好@777.070、好@777.330、思@777.490、维@778.220；strict/soft無實停，contact=776.630正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "前段維END 778.460，本段无@778.460、德@778.660、皮@778.820、带@779.200、妙@779.400、破@779.540、地@779.700、路@780.000；strict/soft無實停，contact=778.460正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "前段路END 780.240，本段我@780.260、不@780.400、能@780.580、在@780.780、修@780.940、行@781.120、路@781.700、修@781.880；strict/soft無實停，contact=780.240正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "前段看END 787.520，本段他@788.110、那@788.310、白@788.450、花@788.610、园@789.220、是@789.660、在@790.480、如@790.640；strict/soft無實停，contact=787.520正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "前段合END 796.840，本段這@798.040、个@798.420、佛@798.920、像@799.140、我@799.300、们@799.500、已@799.600、经@800.000；strict/soft無實停，contact=796.840正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "前段合END 806.370，本段心@806.370、未@806.550、开@806.770、悟@806.970、而@807.170、心@807.450、更@807.630、闻@808.240；strict/soft無實停，contact=806.370正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "前段漫END 810.880，本段我@811.080、们@811.200、本@811.340、来@812.160、这@812.260、个@812.460、新@812.680、未@812.940；strict/soft無實停，contact=810.880正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "前段哈END 852.610，本段阿@852.810、兰@852.990、接@853.110、着@853.230、说@853.590–853.830；strict/soft無實停，contact=852.610正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "前段說END 853.830，本段菩@854.010、愿@854.270、红@854.490、慈@854.750、师@854.990、大@855.170、会@855.390、幕@855.690；strict/soft無實停，contact=853.830正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "前段鏡END 858.550，本段希@858.790、望@858.970、佛@859.150、呢@859.410、这@859.510、个@859.650、语@859.810、发@860.270；strict/soft無實停，contact=858.550正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "前段哈END 873.440，本段就@873.440、是@873.620、予@873.800、以@874.340、卑@874.560、类@875.120、顶@875.540、礼@875.880；strict/soft無實停，contact=873.440正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "前段旨END 877.200，本段说@877.500、完@877.700、就@878.260、哭@878.520、着@878.740、顶@878.940、礼@879.400、希@879.840；strict/soft無實停，contact=877.200正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "前段法END 881.340，本段在@882.360、这@882.520、里@882.740、决@883.000、心@883.300、明@883.480、静@884.180、决@884.740；strict/soft無實停，contact=881.340正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "前段佛END 899.750，本段而@900.310、是@900.490、是@900.630、增@901.310、点@901.470、名@901.730、阿@901.870、兰@902.050；strict/soft無實停，contact=899.750正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "前段路END 907.170，本段這@908.900、个@908.980、时@909.080、候@909.160、试@909.300、卷@909.480、呢@909.760、因@909.880；strict/soft無實停，contact=907.170正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "前段的END 938.360，本段那@938.360、么@938.480、下@938.660、一@938.760、句@938.880、出@939.340、山@939.580、摩@939.820；strict/soft無實停，contact=938.360正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "前段想END 967.830，本段告@971.070、万@971.250、男@971.370、人@971.730、骨@971.910、髓@972.070、强@972.250、气@972.630；strict/soft無實停，contact=967.830正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "前段了END 978.000，本段我@978.000、说@978.240、你@978.480、这@978.580、个@978.720、阿@978.900、南@979.650、强@979.890；strict/soft無實停，contact=978.000正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "前段解END 996.330，本段如@996.430、今@996.630、地@996.790、厅@997.130、五@997.290、单@997.430、位@997.550、的@997.670；strict/soft無實停，contact=996.330正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "前段始END 998.450，本段你@998.450、现@998.550、在@998.730、认@998.850、真@998.970、听@999.150、我@1000.160、给@1000.380；strict/soft無實停，contact=998.450正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "前段哈END 1002.220，本段意@1002.220、令@1002.420、将@1002.580、来@1002.920、诸@1003.100、有@1003.300、肉@1003.620、者@1003.820；strict/soft無實停，contact=1002.220正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "前段國END 1004.580，本段也@1004.580、是@1004.760、为@1004.880、未@1005.470、来@1005.670、的@1005.830、那@1005.950、些@1006.030；strict/soft無實停，contact=1004.580正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "前段果END 1014.250，本段那@1014.250、么@1014.350、从@1014.550、这@1014.710、个@1014.970、八@1015.130、士@1015.330、器@1015.490；strict/soft無實停，contact=1014.250正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "前段哈END 1033.270，本段發@1033.270、展@1033.690、一@1033.870、切@1034.130、众@1034.290、生@1034.570、轮@1034.690、回@1034.950；strict/soft無實停，contact=1033.270正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "replace",
+    "reason": "前段尾是i105夜END 1038.850，本段那@1039.050為首字，不取本段那END 1039.210。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1039.05,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i105夜@1038.550–1038.850（當業輪轉）；own_first=那@1039.050、么@1039.210、这@1039.550、个@1039.730、世@1039.910、界@1040.130、的@1040.270、所@1040.690；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1039.050；淘汰=先前1039.210把本段首字END誤當前段尾，會切到段頭；R所有權=i105夜@1038.550–1038.850（當業輪轉），本段見own_first；舊值差=1039.210→1039.050（-0.160），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "前段那END 1057.110，本段下@1057.150、一@1057.410、句@1057.690–1057.870；strict/soft無實停，contact=1057.110正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "前段句END 1057.870，本段雲@1057.870、和@1058.150、二@1058.350、见@1058.670、一@1058.830、者@1059.110、众@1059.350、生@1059.690；strict/soft無實停，contact=1057.870正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "前段繭END 1062.730，本段什@1062.830、么@1062.950、是@1063.130、这@1063.250、两@1063.430、种@1063.550、线@1063.710、呢@1063.850；strict/soft無實停，contact=1062.730正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "前段哈END 1069.570，本段下@1069.770、一@1069.990、句@1070.630–1070.870；strict/soft無實停，contact=1069.570正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "accept",
+    "reason": "前段句END 1070.870，本段雲@1070.890、和@1071.510、名@1071.790、为@1071.950、培@1072.070、野@1072.590、望@1072.710、想@1072.830；strict/soft無實停，contact=1070.870正確，舊零寬恢復READ。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "前段想END 1073.010，本段他@1073.010、来@1073.130、什@1073.410、么@1073.590、叫@1073.710、这@1073.910、个@1074.050、别@1074.290；strict/soft無實停，contact=1073.010正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "前段呢END 1076.380，本段如@1076.420、世@1076.680、间@1076.820、人@1077.120、木@1077.280、有@1077.540、赤@1077.700、声@1078.230；strict/soft無實停，contact=1076.380正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "前段疊END 1081.280，本段就@1081.280、像@1081.520、世@1081.760、间@1081.940、的@1082.100、人@1082.180、眼@1082.260、睛@1082.500；strict/soft無實停，contact=1081.280正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "前段好END 1094.400，本段那@1094.420、么@1094.620、我@1094.740、们@1094.920、看@1095.100、这@1095.300、个@1095.500、题@1095.700；strict/soft無實停，contact=1094.400正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "replace",
+    "reason": "前段尾是i115的END 1124.990，本段那@1124.990為首字，不取本段那END 1125.110。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1124.99,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i115的@1124.830–1124.990（同分見的）；own_first=那@1124.990、么@1125.110、在@1125.810、这@1125.950、里@1126.130、他@1126.310、要@1126.530、主@1126.910；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1124.990；淘汰=先前1125.110把本段首字END誤當前段尾，會切到段頭；R所有權=i115的@1124.830–1124.990（同分見的），本段見own_first；舊值差=1125.110→1124.990（-0.120），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "前段話END 1146.180，本段我@1146.340、们@1146.860、往@1147.060、下@1147.340、继@1147.540、续@1147.860、看@1148.080、云@1148.620；strict/soft無實停，contact=1146.180正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "前段看END 1148.320，本段雲@1148.620、意@1148.960、云@1149.160、和@1149.360、此@1149.520、夜@1149.840、灯@1150.000、明@1150.240；strict/soft無實停，contact=1148.320正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "前段色END 1154.620，本段那@1154.780、么@1154.900、这@1155.000、个@1155.140、灯@1155.620、放@1155.800、旁@1156.420、边@1156.660；strict/soft無實停，contact=1154.620正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "reason": "前段他END 1166.180，本段他@1165.940、呢@1166.280、多@1166.460、此@1166.940、灯@1167.160、色@1167.300、则@1167.500、非@1167.600；strict/soft無實停，contact=1166.180正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "前段劍END 1169.100，本段如@1169.260、果@1169.810、这@1170.050、个@1170.210、是@1170.330、灯@1170.530、导@1170.690、致@1170.930；strict/soft無實停，contact=1169.100正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "前段呢END 1181.410，本段而@1181.550、此@1181.690、原@1181.930、影@1182.110、为@1182.330、生@1182.410、之@1182.730、观@1182.870；strict/soft無實停，contact=1181.410正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "前段觀END 1183.050，本段這@1183.170、个@1183.350、原@1183.550、影@1183.650、只@1183.790、有@1183.950、这@1184.870、个@1185.090；strict/soft無實停，contact=1183.050正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "reason": "前段見END 1188.690，本段我@1188.690、是@1189.010、见@1189.250、色@1189.470、见@1189.650、以@1189.950、成@1190.110、色@1190.310；strict/soft無實停，contact=1188.690正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "前段等END 1193.530，本段如@1193.530、果@1194.010、是@1194.130、这@1194.310、个@1194.610、见@1194.730、性@1194.910、导@1195.350；strict/soft無實停，contact=1193.530正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "前段見END 1224.920，本段下@1225.140、一@1225.340、句@1225.620–1225.740；strict/soft無實停，contact=1224.920正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "accept",
+    "reason": "前段句END 1225.740，本段父@1226.160、词@1226.810、阿@1227.030、难@1227.350、若@1227.590、此@1228.330、远@1228.650、影@1228.850；strict/soft無實停，contact=1225.740正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 128,
+    "verdict": "accept",
+    "reason": "前段數END 1234.050，本段如@1234.210、果@1234.330、说@1234.630、这@1234.970、个@1235.170、原@1235.270、因@1235.450、他@1236.160；strict/soft無實停，contact=1234.050正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 129,
+    "verdict": "accept",
+    "reason": "前段法END 1248.110，本段離@1248.270、见@1248.530、别@1248.730、有@1248.910、阴@1249.070、飞@1249.690、檐@1249.830、鼠@1250.030；strict/soft無實停，contact=1248.110正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 130,
+    "verdict": "accept",
+    "reason": "前段影END 1251.830，本段如@1252.260、果@1252.400、离@1252.580、开@1252.760、了@1252.940、剑@1253.040、他@1253.240、还@1253.400；strict/soft無實停，contact=1251.830正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 131,
+    "verdict": "accept",
+    "reason": "前段呢END 1267.220，本段下@1267.220、一@1268.010、句@1268.250–1268.490；strict/soft無實停，contact=1267.220正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 132,
+    "verdict": "accept",
+    "reason": "前段句END 1268.490，本段事@1268.710、故@1269.030、当@1269.230、之@1269.550、色@1269.750、时@1270.480、在@1270.740、登@1270.980；strict/soft無實停，contact=1268.490正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 133,
+    "verdict": "accept",
+    "reason": "前段行END 1279.050，本段所@1279.050、以@1279.330、你@1279.450、应@1279.570、该@1280.430、知@1280.570、道@1281.100、色@1281.440；strict/soft無實停，contact=1279.050正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 134,
+    "verdict": "accept",
+    "reason": "前段劍END 1310.680，本段剑@1310.680、声@1310.880、非@1310.960、这@1311.140、个@1311.340、时@1311.500、候@1312.240、剑@1312.460；strict/soft無實停，contact=1310.680正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 135,
+    "verdict": "replace",
+    "reason": "前段尾是i134道END 1345.060，本段下@1345.220為首字，不取本段下END 1345.460。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1345.06,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i134道@1344.880–1345.060（由於見導致的）；own_first=下@1345.220、面@1345.460、最@1345.800、后@1346.060、一@1346.660、句@1346.840、离@1347.040、事@1347.140；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1345.060；淘汰=先前1345.460把本段首字END誤當前段尾，會切到段頭；R所有權=i134道@1344.880–1345.060（由於見導致的），本段見own_first；舊值差=1345.460→1345.060（-0.400），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 136,
+    "verdict": "accept",
+    "reason": "前段態END 1361.930，本段也@1361.930、就@1362.050、是@1362.570、说@1362.670、你@1363.030、不@1363.230、能@1363.390、把@1363.590；strict/soft無實停，contact=1361.930正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 137,
+    "verdict": "accept",
+    "reason": "前段減END 1372.910，本段下@1373.150、一@1373.290、句@1374.010–1374.230；strict/soft無實停，contact=1372.910正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 138,
+    "verdict": "accept",
+    "reason": "前段朗END 1374.410，本段讀@1374.410、第@1374.550、二@1374.650、位@1375.290、飞@1375.390、体@1375.470、非@1375.630、影@1375.730；strict/soft無實停，contact=1374.410正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 139,
+    "verdict": "accept",
+    "reason": "前段影END 1375.850，本段這@1375.950、个@1376.620、第@1376.780、二@1376.900、位@1377.140、第@1377.300、二@1377.460、位@1377.580；strict/soft無實停，contact=1375.850正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 140,
+    "verdict": "accept",
+    "reason": "前段影END 1390.960，本段可@1391.000、以@1391.180、故@1391.420、为@1391.600、什@1392.290、么@1392.490、呢@1392.610；strict/soft無實停，contact=1390.960正確，舊零寬恢復READ。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 141,
+    "verdict": "accept",
+    "reason": "前段故END 1391.600，本段為@1391.600、什@1392.290、么@1392.490、呢@1392.610；strict/soft無實停，contact=1391.600正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 142,
+    "verdict": "accept",
+    "reason": "前段呢END 1392.790，本段第@1392.790、二@1392.910、之@1393.210、关@1393.310、勒@1393.430、索@1393.750、成@1393.850、果@1393.990；strict/soft無實停，contact=1392.790正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 143,
+    "verdict": "accept",
+    "reason": "前段果END 1394.130，本段第@1394.230、二@1394.310、只@1394.430、官@1394.510、第@1394.670、二@1394.910、位@1395.230、就@1395.370；strict/soft無實停，contact=1394.130正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 144,
+    "verdict": "accept",
+    "reason": "前段的END 1398.780，本段諸@1398.940、有@1399.180、志@1399.340、者@1399.600、不@1399.800、应@1400.400、说@1400.480、言@1400.780；strict/soft無實停，contact=1398.780正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 145,
+    "verdict": "accept",
+    "reason": "前段劍END 1403.130，本段所@1403.130、以@1403.330、有@1403.490、智@1403.980、慧@1404.140、的@1404.280、人@1404.420、不@1404.780；strict/soft無實停，contact=1403.130正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 146,
+    "verdict": "accept",
+    "reason": "前段已END 1425.960，本段下@1426.160、面@1426.890、一@1427.090、句@1427.250–1427.490；strict/soft無實停，contact=1425.960正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 147,
+    "verdict": "accept",
+    "reason": "前段句END 1427.490，本段此@1427.550、意@1427.770、如@1428.010、是@1428.290、木@1428.530、生@1429.290、所@1429.750、疼@1429.930；strict/soft無實停，contact=1427.490正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 148,
+    "verdict": "accept",
+    "reason": "前段劍END 1435.260，本段同@1435.600、样@1435.740、的@1435.880、道@1436.060、理@1436.260、这@1436.400、个@1436.600、原@1437.740；strict/soft無實停，contact=1435.260正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 149,
+    "verdict": "accept",
+    "reason": "前段哈END 1453.810，本段那@1453.810、么@1454.660、在@1454.860、这@1455.040、里@1455.360、讲@1455.540、这@1455.680、么@1455.860；strict/soft無實停，contact=1453.810正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 150,
+    "verdict": "replace",
+    "reason": "結構稽核發現i150與i151同從1480.240起，造成zero=false零寬衝突。原字流顯示i150下一句從1479.980起，改為1479.980保留短過場，且不將COMM標zero。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1479.98,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i149阱@1480.100–1480.240（虛妄才是重點）；own_first=阱@1480.100、把@1480.240、银@1480.380、河@1480.500、名@1480.660、为@1480.860、同@1481.020、分@1481.240；COMM白話開頭=下一句過場；strict/soft在阱END 1480.240至把onset 1480.240無實停，取contact=1479.980；淘汰=1480.240與i151同點，會使本段變成zero=false的零寬衝突；R所有權=i149虛妄重點，本段下一句過場；舊值差=1479.500→1479.980（+0.480），post-validation由1480.240回正；zero旗=None→false；限制=短過場仍保留非零時間，不將COMM標zero。",
+    "amended_at": "2026-12-05T05:06:47.524458+08:00"
+  },
+  {
+    "i": 151,
+    "verdict": "accept",
+    "reason": "前段阱END 1480.240，本段把@1480.240、银@1480.380、河@1480.500、名@1480.660、为@1480.860、同@1481.020、分@1481.240、旺@1481.360；strict/soft無實停，contact=1480.240正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 152,
+    "verdict": "accept",
+    "reason": "前段店END 1481.660，本段從@1481.920、这@1482.120、里@1482.300、开@1483.160、始@1483.320、解@1483.420、释@1483.560、这@1483.740；strict/soft無實停，contact=1481.660正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 153,
+    "verdict": "accept",
+    "reason": "前段記END 1515.700，本段我@1515.980、们@1516.180、看@1516.260、你@1516.460、认@1516.620、为@1516.920、呢@1517.020；strict/soft無實停，contact=1515.700正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 154,
+    "verdict": "accept",
+    "reason": "前段呢END 1517.290，本段您@1517.850、和@1518.010、名@1518.170、为@1518.770、同@1518.950、会@1519.150、旺@1519.370、见@1520.020；strict/soft無實停，contact=1517.290正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 155,
+    "verdict": "accept",
+    "reason": "前段提END 1521.880，本段嚴@1522.060、复@1522.180、题@1522.360、一@1522.900、般@1523.000、解@1523.140、释@1523.280、为@1523.400；strict/soft無實停，contact=1521.880正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 156,
+    "verdict": "accept",
+    "reason": "前段倒END 1529.700，本段除@1529.880、大@1530.620、海@1530.920、水@1531.020、中@1531.650、间@1531.790、平@1531.930、路@1532.050；strict/soft無實停，contact=1529.700正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 157,
+    "verdict": "accept",
+    "reason": "前段周END 1532.990，本段這@1533.290、个@1533.470、连@1533.570、后@1533.670、梯@1533.810、呢@1533.930、中@1534.130、间@1534.270；strict/soft無實停，contact=1532.990正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 158,
+    "verdict": "accept",
+    "reason": "前段我END 1540.950，本段正@1540.950、宗@1541.250、大@1541.470、洲@1541.670、东@1541.830、西@1543.450、扩@1543.790、粮@1543.990；strict/soft無實停，contact=1540.950正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 159,
+    "verdict": "accept",
+    "reason": "前段中END 1547.870，本段中@1547.870、间@1548.010、这@1548.170、个@1548.350、大@1548.450、洲@1548.590、三@1548.750、千@1549.360；strict/soft無實停，contact=1547.870正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 160,
+    "verdict": "accept",
+    "reason": "前段其END 1559.020，本段其@1558.820、余@1559.020、小@1559.640、舟@1559.900、在@1560.440、珠@1560.820、海@1561.020、中@1561.200；strict/soft無實停，contact=1559.020正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 161,
+    "verdict": "accept",
+    "reason": "前段中END 1561.320，本段上@1571.900、期@1572.220、间@1572.500、会@1572.620、有@1572.800、二@1572.920、三@1573.120、百@1573.340；strict/soft無實停，contact=1561.320正確，舊零寬恢復READ。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 162,
+    "verdict": "accept",
+    "reason": "前段其END 1567.800，本段其@1567.500、余@1568.230、小@1568.530、舟@1568.670、呢@1569.130、都@1569.510、分@1569.670、布@1569.830；strict/soft無實停，contact=1567.800正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 163,
+    "verdict": "accept",
+    "reason": "前段那END 1580.640，本段那@1580.640、放@1580.800、到@1580.980、我@1581.280、们@1581.530、现@1581.730、现@1581.930、实@1582.090；strict/soft無實停，contact=1580.640正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 164,
+    "verdict": "accept",
+    "reason": "前段總END 1605.130，本段总@1604.950、之@1605.130、这@1605.740、个@1606.060、我@1606.160、们@1606.300、目@1606.460、前@1606.700；strict/soft無實停，contact=1605.130正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 165,
+    "verdict": "accept",
+    "reason": "前段球END 1620.680，本段接@1620.680、着@1620.920、看@1621.360–1621.520；strict/soft無實停，contact=1620.680正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 166,
+    "verdict": "accept",
+    "reason": "前段看END 1621.520，本段我@1623.120、父@1623.280、此@1623.540、中@1623.700、有@1624.510、一@1624.710、小@1624.910、洲@1625.010；strict/soft無實停，contact=1621.520正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 167,
+    "verdict": "accept",
+    "reason": "前段源END 1627.480，本段源@1627.480、在@1627.760、一@1627.860、个@1628.020、小@1628.730、洲@1628.830、当@1629.050、中@1629.150；strict/soft無實停，contact=1627.480正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 168,
+    "verdict": "accept",
+    "reason": "前段元END 1637.420，本段元@1637.420、折@1637.520、笔@1637.700、小@1638.280、舟@1639.300、当@1639.500、土@1639.800、众@1639.960；strict/soft無實停，contact=1637.420正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 169,
+    "verdict": "accept",
+    "reason": "前段生END 1640.200，本段在@1640.360、这@1640.660、个@1640.820、小@1641.290、说@1641.430、中@1641.530、的@1641.630、众@1641.730；strict/soft無實停，contact=1640.200正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 170,
+    "verdict": "accept",
+    "reason": "前段們END 1642.210，本段賭@1642.450、捉@1642.610、一@1642.790、切@1643.470、不@1643.750、祥@1644.010、境@1644.170、界@1644.510；strict/soft無實停，contact=1642.210正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 171,
+    "verdict": "accept",
+    "reason": "前段界END 1644.710，本段也@1644.710、看@1644.970、到@1645.130、了@1645.510、很@1645.950、多@1646.090、不@1646.190、详@1646.330；strict/soft無實停，contact=1644.710正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 172,
+    "verdict": "accept",
+    "reason": "前段哈END 1646.930，本段或@1646.930、见@1647.010、二@1647.290、日@1647.430、或@1647.570、见@1647.730、两@1647.850、位@1647.970；strict/soft無實停，contact=1646.930正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 173,
+    "verdict": "replace",
+    "reason": "前段尾是i172位END 1648.210，本段有@1648.490為首字，不取本段有END 1648.630。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1648.21,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i172位@1647.970–1648.210（或見兩位）；own_first=有@1648.490、可@1648.630、能@1648.790、看@1648.990、到@1649.150、两@1649.450、个@1649.870、太@1650.050；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1648.210；淘汰=先前1648.630把本段首字END誤當前段尾，會切到段頭；R所有權=i172位@1647.970–1648.210（或見兩位），本段見own_first；舊值差=1648.630→1648.210（-0.420），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 174,
+    "verdict": "accept",
+    "reason": "前段其END 1656.970，本段其@1656.970、中@1657.230、乃@1657.570、至@1657.790、运@1658.390、势@1658.590、配@1658.750、角@1658.870；strict/soft無實停，contact=1656.970正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 175,
+    "verdict": "replace",
+    "reason": "前段尾是i174相END 1662.920，本段在@1663.040為首字，不取本段在END 1663.260。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1662.92,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i174相@1662.680–1662.920（種種惡相）；own_first=在@1663.040、这@1663.260、里@1663.480、所@1664.200、说@1664.420、的@1664.700、运@1664.880、势@1665.200；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1662.920；淘汰=先前1663.260把本段首字END誤當前段尾，會切到段頭；R所有權=i174相@1662.680–1662.920（種種惡相），本段見own_first；舊值差=1663.260→1662.920（-0.340），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 176,
+    "verdict": "accept",
+    "reason": "前段好END 1676.600，本段關@1676.600、于@1676.760、这@1676.980、个@1677.120、天@1677.320、空@1677.460、的@1677.700、恶@1677.820；strict/soft無實停，contact=1676.600正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 177,
+    "verdict": "accept",
+    "reason": "前段哈END 1698.480，本段中@1698.560、国@1699.170、古@1699.510、代@1699.710、记@1699.890、载@1699.990、夏@1700.330、朝@1700.510；strict/soft無實停，contact=1698.480正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 178,
+    "verdict": "accept",
+    "reason": "前段兆END 1712.460，本段還@1712.540、有@1712.860、下@1713.100、面@1713.460、所@1713.820、说@1713.980、这@1714.060、个@1714.220；strict/soft無實停，contact=1712.460正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 179,
+    "verdict": "accept",
+    "reason": "前段下END 1747.460，本段下@1747.460、面@1747.700、这@1747.840、个@1748.770、汇@1749.030、博@1749.430、飞@1749.610、流@1749.930；strict/soft無實停，contact=1747.460正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 180,
+    "verdict": "replace",
+    "reason": "前段尾是i179了END 1769.000，本段他@1769.000為首字，不取本段他END 1769.180。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1769.0,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i179了@1768.760–1769.000（星辰的災相好了）；own_first=他@1769.000、书@1769.280、上@1769.520、说@1769.560、史@1770.870、书@1771.310、记@1771.570、在@1772.700；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1769.000；淘汰=先前1769.180把本段首字END誤當前段尾，會切到段頭；R所有權=i179了@1768.760–1769.000（星辰的災相好了），本段見own_first；舊值差=1769.180→1769.000（-0.180），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 181,
+    "verdict": "replace",
+    "reason": "前段尾是i180起END 1800.790，本段那@1800.790為首字，不取本段那END 1801.030。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1800.79,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i180起@1800.690–1800.790（聯繫到一起）；own_first=那@1800.790、么@1801.050、咱@1801.190、们@1801.530、再@1801.730、看@1801.910、这@1802.430、个@1802.650；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1800.790；淘汰=先前1801.030把本段首字END誤當前段尾，會切到段頭；R所有權=i180起@1800.690–1800.790（聯繫到一起），本段見own_first；舊值差=1801.030→1800.790（-0.240），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 182,
+    "verdict": "accept",
+    "reason": "前段相END 1815.970，本段就@1816.170、是@1816.530、看@1816.710、最@1816.890、后@1817.010、一@1817.410、句@1817.610；strict/soft無實停，contact=1815.970正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 183,
+    "verdict": "accept",
+    "reason": "前段句END 1817.790，本段但@1818.450、此@1818.750、国@1818.850、见@1819.110、以@1819.210、国@1819.410、众@1819.510、生@1819.750；strict/soft無實停，contact=1817.790正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 184,
+    "verdict": "replace",
+    "reason": "前段尾是i183聞END 1821.670，本段只@1821.810為首字，不取本段只END 1821.970。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1821.67,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i183聞@1821.570–1821.670（亦復不聞）；own_first=只@1821.810、有@1821.970、这@1822.150、个@1822.330、国@1822.450、家@1822.810、的@1822.910、众@1823.090；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1821.670；淘汰=先前1821.970把本段首字END誤當前段尾，會切到段頭；R所有權=i183聞@1821.570–1821.670（亦復不聞），本段見own_first；舊值差=1821.970→1821.670（-0.300），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  },
+  {
+    "i": 185,
+    "verdict": "replace",
+    "reason": "前段尾是i184到END 1830.640，本段到@1830.760為首字，不取本段到END 1830.960。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1830.64,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=i184到@1830.480–1830.640（也聽不到）；own_first=到@1830.760、这@1830.960、里@1831.120、算@1831.440、是@1831.680、解@1831.700、释@1831.800、完@1832.000；COMM白話開頭見own_first；strict/soft在前段尾至own_first無實停，取contact=1830.640；淘汰=先前1830.960把本段首字END誤當前段尾，會切到段頭；R所有權=i184到@1830.480–1830.640（也聽不到），本段見own_first；舊值差=1830.960→1830.640（-0.320），post-validation pin repair；zero旗=false；限制=接觸型，保留本段首字。",
+    "amended_at": "2026-12-05T05:23:16.549129+08:00"
+  }
+]

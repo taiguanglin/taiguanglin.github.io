@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 9,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "c750865d668b3581e8f3a964404ff36329b8e18f9149f836e697bacf93a9d634",
+    "sandbox_all_three_applies": "c2f1dfe76ff2697441605ea1c6b178b470f2002eef0eb64010c3e97d2c733587"
+  },
+  "apply": {
+    "first_changes": 102,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "9607b601ef3c13e5ccbeea4c101ef98d0ae7b7f74f6110c226ff6d035a2b5b7f",
+      "2": "343a9b0ea9a4e47af61d0f3d301cdc1bdba54490e8ff6280320f58c05b5047b7",
+      "3": "343a9b0ea9a4e47af61d0f3d301cdc1bdba54490e8ff6280320f58c05b5047b7"
+    }
+  },
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_structural_r2.json",
+    "sha256": "5d169945be21c0a760492437d2e27133f39d1c9287874a55c5482bbb1ec0cc2e",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 3,
+    "read_count": 105
+  },
+  "metric": {
+    "before": {
+      "n": 55,
+      "within_0_3": "30/55 (55%)",
+      "within_0_7": "45/55 (82%)",
+      "median": -0.15,
+      "mean": -0.06,
+      "min": -1.32,
+      "max": 1.68
+    },
+    "after_sandbox": {
+      "n": 55,
+      "within_0_3": "29/55 (53%)",
+      "within_0_7": "44/55 (80%)",
+      "median": -0.16,
+      "mean": -0.15,
+      "min": -1.41,
+      "max": 1.58
+    },
+    "interpretation": "lead-in 為停頓設計，未以metric獨立改值。"
+  },
+  "batch_verify": {
+    "after_suspects": 3,
+    "residuals": [
+      {
+        "i": 13,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "下一句 transition exact raw evidence retained."
+      },
+      {
+        "i": 23,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "下一句 transition exact raw evidence retained."
+      },
+      {
+        "i": 59,
+        "issue": [
+          "early? -19.55s"
+        ],
+        "adjudication": "next repeated 何@1024.440 is not current; actual 告@1005.670 supports contact=1004.890."
+      }
+    ]
+  },
+  "span_audit": {
+    "span_ok": 93,
+    "skip_ok": 3,
+    "span_bad": 2,
+    "unknown": 10,
+    "adjudicated_indices": [
+      19,
+      20,
+      33,
+      35,
+      44,
+      46,
+      50,
+      54,
+      61,
+      66,
+      67,
+      75
+    ]
+  }
+}

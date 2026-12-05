@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 17,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
+    "sandbox_all_three_applies": "5b80136c61889d06d77f66d8248655acde3f995261e9787179dd3e050ce8e5c6"
+  },
+  "apply": {
+    "first_changes": 156,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "7fe815c7ca4e434e0d0e90252c42a7aba272a12fba172eac24bb984ec77ba4a0",
+      "2": "2e7862f6e4e870c37d71a3247b2525f2dfa87e5263c49c4198547f0c6b4d4f86",
+      "3": "2e7862f6e4e870c37d71a3247b2525f2dfa87e5263c49c4198547f0c6b4d4f86"
+    }
+  },
+  "sandbox_path": "/Users/paul/tai/taiguanglin.github.io/audio_map3/lengyanjing_sandbox.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L17_structural_r2.json",
+    "sha256": "a2d055361783238b911479b319f15f6bf7f9249d11f0ddefa9d9f4b722cd705b",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 8,
+    "read_count": 148
+  },
+  "metric": {
+    "before": {
+      "n": 32,
+      "within_0_3": "17/32 (53%)",
+      "within_0_7": "22/32 (69%)",
+      "median": 0.0,
+      "mean": -0.172,
+      "min": -3.1,
+      "max": 1.72
+    },
+    "after_sandbox": {
+      "n": 68,
+      "within_0_3": "24/68 (35%)",
+      "within_0_7": "49/68 (72%)",
+      "median": -0.24,
+      "mean": -0.182,
+      "min": -2.78,
+      "max": 2.34
+    },
+    "interpretation": "停頓轉場lead-in為設計；7個late均為前段或前次經文命中，非本段切晚。",
+    "residuals": [
+      {
+        "i": 27,
+        "start": 325.662,
+        "t_first": 326.54,
+        "d": -0.88,
+        "cov": 0.825,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段怖END 323.830，strict 325.420937–325.903250中點325.662094在然後下一句導語之前，本段非是疇昔善根輕鮮完整。"
+      },
+      {
+        "i": 28,
+        "start": 335.647,
+        "t_first": 334.71,
+        "d": 0.94,
+        "cov": 0.97,
+        "classification": "metric_previous_sutra_tail_hit",
+        "adjudication": "前段翔END 335.260，本段非@336.230白話重引；strict 335.419708–335.874188中點335.646948正確，與i27首次宣讀分開。"
+      },
+      {
+        "i": 37,
+        "start": 506.434,
+        "t_first": 505.18,
+        "d": 1.25,
+        "cov": 0.94,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段呢END 505.600，本段實@506.810；own_first前最後strict 506.229625–506.637500中點506.433563正確。"
+      },
+      {
+        "i": 39,
+        "start": 563.766,
+        "t_first": 562.56,
+        "d": 1.21,
+        "cov": 0.78,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段先END 563.580，本段我@564.280；strict 563.549688–563.981437中點563.765563正確，我們一直在以我相完整。"
+      },
+      {
+        "i": 47,
+        "start": 658.866,
+        "t_first": 656.53,
+        "d": 2.34,
+        "cov": 0.805,
+        "classification": "metric_previous_sutra_hit",
+        "adjudication": "前段書END 658.040，本段我@659.500是@659.660說@659.780；own_first前最後strict 658.580979–659.151167中點658.866073正確。"
+      },
+      {
+        "i": 49,
+        "start": 666.206,
+        "t_first": 664.46,
+        "d": 1.75,
+        "cov": 0.795,
+        "classification": "metric_previous_sutra_hit",
+        "adjudication": "前段是END 665.840，本段如@666.440果@666.600有@666.760有@667.060是@667.280；strict 665.971167–666.440354中點666.205761正確。"
+      },
+      {
+        "i": 61,
+        "start": 808.597,
+        "t_first": 809.45,
+        "d": -0.85,
+        "cov": 0.895,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段別END 808.400，本段他@809.450在@809.550這@809.730裡指@809.970的就是；strict 808.370208–808.822937中點808.596573正確。"
+      },
+      {
+        "i": 63,
+        "start": 835.261,
+        "t_first": 836.02,
+        "d": -0.76,
+        "cov": 0.845,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段句END 834.950，本段是@835.440一@836.020種@836.260經@836.560；strict 835.059417–835.462979中點835.261198正確，經文同音錯字已核。"
+      },
+      {
+        "i": 78,
+        "start": 1088.46,
+        "t_first": 1087.22,
+        "d": 1.24,
+        "cov": 1.0,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段為END 1088.460，本段這@1088.700就像一個鴕鳥把；strict/soft無實停，contact=1088.460正確，鴕鳥插沙與世界不存在白話。"
+      },
+      {
+        "i": 84,
+        "start": 1199.484,
+        "t_first": 1200.44,
+        "d": -0.96,
+        "cov": 0.78,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段界END 1199.130，本段師@1200.440尊@1200.600曾@1200.720經@1200.920在@1201.060楞@1201.240泉@1201.360山@1201.560；strict 1199.108833–1199.858563中點1199.483698正確。"
+      },
+      {
+        "i": 85,
+        "start": 1210.806,
+        "t_first": 1211.9,
+        "d": -1.09,
+        "cov": 0.805,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段哈END 1211.380，本段已@1211.680經@1211.780楞@1211.900千@1212.040經@1212.140已@1212.240經@1212.340都@1212.500；strict 1210.366937–1211.245458中點1210.806198正確。"
+      },
+      {
+        "i": 87,
+        "start": 1244.451,
+        "t_first": 1243.35,
+        "d": 1.1,
+        "cov": 0.925,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段界END 1244.910，本段那@1245.090么@1245.270在@1245.390這@1245.510里@1245.630我@1245.770們@1245.870首先；strict 1244.209792–1244.691687中點1244.450740正確。"
+      },
+      {
+        "i": 88,
+        "start": 1269.099,
+        "t_first": 1269.83,
+        "d": -0.73,
+        "cov": 0.8,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段起END 1268.810，本段所@1269.830以@1269.910無@1270.090名@1270.190原@1270.390形@1270.470行@1270.650為@1270.850；strict 1268.718083–1269.480750中點1269.099417正確。"
+      },
+      {
+        "i": 114,
+        "start": 1524.432,
+        "t_first": 1525.34,
+        "d": -0.91,
+        "cov": 0.785,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段明END 1525.000，本段這@1525.340樣@1525.600再@1525.700往@1525.880前@1526.040推@1526.280點@1526.850如@1527.070；strict 1524.257229–1524.607375中點1524.432302正確。"
+      },
+      {
+        "i": 131,
+        "start": 1712.1,
+        "t_first": 1712.88,
+        "d": -0.78,
+        "cov": 0.82,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段限END 1712.780，本段那@1712.880么@1713.060在@1713.160這@1713.670里@1713.750提@1713.870的@1714.130是@1714.390；strict 1711.661750–1712.539083中點1712.100417正確，在這裡提的是緣字與前面因字白話。"
+      },
+      {
+        "i": 143,
+        "start": 1787.466,
+        "t_first": 1788.2,
+        "d": -0.73,
+        "cov": 0.99,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段題END 1787.740，本段當@1788.200之@1788.340如@1788.700是@1788.940驚@1789.200覺@1789.400妙@1789.740明@1789.920；strict 1787.148167–1787.783521中點1787.465844正確，當知如是精覺妙明完整。"
+      },
+      {
+        "i": 144,
+        "start": 1792.694,
+        "t_first": 1795.47,
+        "d": -2.78,
+        "cov": 0.795,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段然END 1792.150，本段明@1796.010明@1796.110白@1796.270白@1796.410的@1796.510告@1796.690訴@1796.790你@1796.890；strict 1792.540625–1792.846562中點1792.693594正確。"
+      },
+      {
+        "i": 146,
+        "start": 1816.568,
+        "t_first": 1817.91,
+        "d": -1.34,
+        "cov": 0.985,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段沒有是和非是，本段就@1817.490是@1817.790你@1817.910用@1818.150分@1818.330別@1818.450性@1818.590來@1818.690；strict 1816.337708–1816.799104中點1816.568406正確。"
+      },
+      {
+        "i": 155,
+        "start": 1902.61,
+        "t_first": 1903.54,
+        "d": -0.93,
+        "cov": 0.905,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段虛空怎麼可以讓你去抓住呢，本段到@1903.540這@1903.720里@1903.820這@1904.100個@1904.420石@1904.600番@1904.820顯@1905.000；strict 1902.160750–1903.058562中點1902.609656正確，末READ end=duration=1911.959。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 57,
+    "after_suspects": 7,
+    "residuals": [
+      {
+        "i": 13,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段呢END 147.700，短窗啊我們接著看哈@149.250起；strict 148.444792–149.412437中點148.928615正確，主dump洞只用切片文字定順序。"
+      },
+      {
+        "i": 14,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段看哈END 150.360，短窗其實文殊師利法王子@151.560起；strict 150.483021–151.687542中點151.085282正確，首次宣讀完整。"
+      },
+      {
+        "i": 15,
+        "issue": [
+          "fuzzy-early? -20.43s"
+        ],
+        "adjudication": "前段言END 159.070，短窗啊因為文殊菩薩@159.870起；strict 159.206271–159.943292中點159.574782正確，切片timestamp未直接採用。"
+      },
+      {
+        "i": 20,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段聊END 226.810，本段下@228.440一@228.620句@228.740；strict 227.616896–228.515417中點228.066157正確。"
+      },
+      {
+        "i": 55,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段哈END 744.210，本段繼@744.690續@744.790–744.970；strict 744.196104–744.680687中點744.438396正確，取首次過場而非後方重述。"
+      },
+      {
+        "i": 97,
+        "issue": [
+          "fuzzy-early? -5.15s"
+        ],
+        "adjudication": "前段開END 1338.670，本段那@1337.370么@1337.610請@1337.750說@1337.990怎@1338.030么@1338.250開@1339.050始@1339.270；strict 1338.713292–1339.070875中點1338.892084正確。"
+      },
+      {
+        "i": 101,
+        "issue": [
+          "fuzzy-early? -9.27s"
+        ],
+        "adjudication": "前段你@1371.110–1371.620，本段那@1372.180有@1372.360無@1372.620憂@1372.780為@1372.940吾@1373.060你@1373.240還@1373.320；strict 1371.802312–1372.184917中點1371.993615正確，自然說四大元素白話。"
+      }
+    ],
+    "post_validation_correction": {
+      "i": 126,
+      "previous_start": 1686.41,
+      "new_start": 1688.34,
+      "reason": "i125在舊值下只剩0.617s/8字；改在i125明END後接觸切分，batch高語速異常消失。"
+    }
+  },
+  "milli_audit": {
+    "before_defects": 92,
+    "after_defects": 12,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 3,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 4,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 5,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 6,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 7,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 13,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段呢END 147.700，短窗啊我們接著看哈@149.250起；strict 148.444792–149.412437中點148.928615正確，主dump洞只用切片文字定順序。"
+      },
+      {
+        "i": 14,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段看哈END 150.360，短窗其實文殊師利法王子@151.560起；strict 150.483021–151.687542中點151.085282正確，首次宣讀完整。"
+      },
+      {
+        "i": 20,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段聊END 226.810，本段下@228.440一@228.620句@228.740；strict 227.616896–228.515417中點228.066157正確。"
+      },
+      {
+        "i": 55,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段哈END 744.210，本段繼@744.690續@744.790–744.970；strict 744.196104–744.680687中點744.438396正確，取首次過場而非後方重述。"
+      }
+    ]
+  },
+  "span_audit": {
+    "before_lecture_17": {
+      "skip_ok": 34,
+      "span_ok": 67,
+      "unknown": 21,
+      "span_bad": 34
+    },
+    "after_lecture_17": {
+      "skip_ok": 8,
+      "span_ok": 134,
+      "unknown": 12,
+      "span_bad": 2
+    },
+    "before_ok_rate": "101/156",
+    "after_ok_rate": "142/156 = 91.0%",
+    "residuals": [
+      {
+        "i": 13,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.34,
+          "t_head": 147.6,
+          "d_blk": 0.34
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段呢END 147.700，短窗啊我們接著看哈@149.250起；strict 148.444792–149.412437中點148.928615正確，主dump洞只用切片文字定順序。"
+      },
+      {
+        "i": 14,
+        "verdict": "span_bad",
+        "evidence": {
+          "d_head": 0.287,
+          "t_head": 146.18,
+          "d_blk": 0.222,
+          "probe": 0.222
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段看哈END 150.360，短窗其實文殊師利法王子@151.560起；strict 150.483021–151.687542中點151.085282正確，首次宣讀完整。"
+      },
+      {
+        "i": 15,
+        "verdict": "span_bad",
+        "evidence": {
+          "d_head": 0.221,
+          "t_head": 180.1,
+          "d_blk": 0.038,
+          "probe": 0.173
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段言END 159.070，短窗啊因為文殊菩薩@159.870起；strict 159.206271–159.943292中點159.574782正確，切片timestamp未直接採用。"
+      },
+      {
+        "i": 55,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.0,
+          "t_head": 742.99,
+          "d_blk": 0.0
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段哈END 744.210，本段繼@744.690續@744.790–744.970；strict 744.196104–744.680687中點744.438396正確，取首次過場而非後方重述。"
+      },
+      {
+        "i": 93,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.476,
+          "t_head": 1319.78,
+          "d_blk": 0.476
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段腦END 1321.100，本段下@1321.400覺@1321.660得@1321.740妄@1321.940想@1322.100全@1322.260部@1322.520是@1322.680；strict 1321.092479–1321.417479中點1321.254979正確。"
+      },
+      {
+        "i": 96,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.1,
+          "t_head": 1335.57,
+          "d_blk": 0.1
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段性END 1337.210，本段怎@1338.250么@1338.410開@1339.050始@1339.270讓@1339.370大@1339.570家@1339.710；strict 1336.128917–1336.953438中點1336.541178正確。"
+      },
+      {
+        "i": 98,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.25,
+          "t_head": 1356.08,
+          "d_blk": 0.25
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段相END 1355.740，本段我@1356.080就@1356.200是@1356.620說@1356.780；strict 1354.892229–1355.526208中點1355.209219正確，佛接著說過場。"
+      },
+      {
+        "i": 99,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.517,
+          "t_head": 1357.02,
+          "d_blk": 0.517
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段夠END 1357.410，本段阿@1357.890蘭@1358.150五@1358.990金@1359.170不@1359.530是@1359.690開@1359.950始@1360.030；strict 1357.434854–1357.764437中點1357.599646正確。"
+      },
+      {
+        "i": 100,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.863,
+          "t_head": 1364.45,
+          "d_blk": 0.342
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段包END 1364.740，本段說@1365.090我@1365.430現@1365.610在@1365.870是@1366.030看@1366.230事@1366.390方@1366.630；strict 1364.677292–1365.055146中點1364.866219正確。"
+      },
+      {
+        "i": 102,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.18,
+          "t_head": 1412.71,
+          "d_blk": 0.18
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段哈END 1412.390，本段說@1414.440然@1414.800後@1415.080呢@1415.260；strict 1413.690604–1414.515542中點1414.103073正確，所以接著說過場。"
+      },
+      {
+        "i": 108,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.45,
+          "t_head": 1474.78,
+          "d_blk": 0.45
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段體END 1475.840，本段然@1476.020後@1476.180就@1476.280是@1476.600說@1476.860；strict 1475.055021–1475.682771中點1475.368896正確，佛接著說過場。"
+      },
+      {
+        "i": 118,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.529,
+          "t_head": 1595.35,
+          "d_blk": 0.529
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段現前此見與因緣白話，本段呢@1596.440然@1596.540後@1596.640接@1596.760着@1596.920看@1597.640；strict 1595.699708–1596.394646中點1596.047177正確。"
+      },
+      {
+        "i": 136,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.53,
+          "t_head": 1749.24,
+          "d_blk": 0.53
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段句END 1749.600，本段阿@1750.230蘭@1750.470李@1750.690元@1751.560坤@1751.780女@1752.180；strict 1749.918750–1750.287000中點1750.102875正確，阿難若緣空有應不見塞。"
+      },
+      {
+        "i": 140,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.467,
+          "t_head": 1773.46,
+          "d_blk": 0.467
+        },
+        "classification": "asr_hole_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段見END 1772.830，本段空@1773.080的@1773.220不@1773.460是@1773.620乃@1773.880至@1774.020人@1774.260明@1774.420；strict 1772.766625–1773.104062中點1772.935344正確。"
+      }
+    ]
+  },
+  "pin_check": {
+    "whole_series_before": "lengyanjing: verbatim-verifiable=487, pinned<=0.05s=72 (15%), lead-in=415, bleed=0, no-verbatim-hit=1542",
+    "whole_series_after": "lengyanjing_sandbox: verbatim-verifiable=510, pinned<=0.05s=61 (12%), lead-in=449, bleed=0, no-verbatim-hit=1519",
+    "interpretation": "bleed 0→0；lead-in增加是停頓轉場設計。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 156,
+    "unique_paragraphs": 156,
+    "accept_count": 155,
+    "replace_count": 1,
+    "note_fix_count": 0,
+    "replace_indices": [
+      126
+    ],
+    "note_fix_indices": [],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true,
+    "post_validation_amendment_indices": [
+      74,
+      75,
+      82,
+      83,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ],
+    "post_validation_recheck_indices": [
+      126
+    ]
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "confirmed/reviewed were not set by agent.",
+    "13–16秒區ASR洞以短窗文字定內容順序、實停定界，切片timestamp不作全域真值。",
+    "i126於post-validation由1686.410改為1688.340，避免i125僅0.617s/8字，修正原因已留痕。"
+  ],
+  "SoT_sha256": "5b80136c61889d06d77f66d8248655acde3f995261e9787179dd3e050ce8e5c6",
+  "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L17_earcheck_r2.md"
+}

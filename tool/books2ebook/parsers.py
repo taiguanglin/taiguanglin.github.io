@@ -974,9 +974,13 @@ _CLOSE_PUNCT = "”’」』》）)，。；：！？、"
 _QUOTE_END_PUNCT = "，。；：！？、”’」』》）)—…"
 
 
-def _lz_resegment(lecture):
-    return isinstance(lecture, int) and (lecture >= _LZ_INLINE_FROM_LECTURE
-                                         or lecture in _LZ_OLD_LAYOUT_LECTURES)
+def _lz_resegment(lecture, series="liuzutanjing"):
+    if not isinstance(lecture, int):
+        return False
+    if series == "lengyanjing":
+        # 《楞嚴經》是否合併由「該講實際段數」決定，不由講次編號決定。
+        return True
+    return lecture >= _LZ_INLINE_FROM_LECTURE or lecture in _LZ_OLD_LAYOUT_LECTURES
 
 
 def _fix_inline_sutra_layout(blocks):
@@ -1180,7 +1184,7 @@ def _merge_lecture_sutra(blocks, level):
     return out
 
 
-def _merge_sutra_clauses(blocks):
+def _merge_sutra_clauses(blocks, series="liuzutanjing"):
     """把逐句念的經文接回一行，夾在中間的講解移到合併後的經文之下。
 
     S1 E1 S2 E2 → (S1S2) (E1E2)：經文與講解各自的先後順序不變，只是相鄰的
@@ -1196,7 +1200,11 @@ def _merge_sutra_clauses(blocks):
     for s, e in zip(starts, starts[1:]):
         body = blocks[s + 1:e]
         n = blocks[s].get("lecture")
-        if _lz_resegment(n):
+        if series == "lengyanjing" and sum(b["kind"] in ("para", "quote") for b in body) <= 120:
+            # 段數 ≤120 的講次完全保留原分段，不套任何合併層級。
+            out += [blocks[s]] + body
+            continue
+        if _lz_resegment(n, series):
             # 舊排版的講解分段是原書的分段，不再把相鄰講解接起（最後一級）。
             levels = _LZ_MERGE_LEVELS[:-1] if n in _LZ_OLD_LAYOUT_LECTURES else _LZ_MERGE_LEVELS
             for level in levels:
@@ -1215,7 +1223,12 @@ def parse_liuzutanjing(ctx):
 
 
 def parse_lengyanjing(ctx):
-    return _parse_jiangjing(ctx)
+    ok = _parse_jiangjing(ctx)
+    if ok:
+        # 與六祖相同：只合併相鄰經文／講解，段落總字數不變；
+        # 超過 120 段的講次逐級收斂到 ≤130，其他講次完全不動。
+        ctx.blocks = _merge_sutra_clauses(ctx.blocks, series="lengyanjing")
+    return ok
 
 
 def parse_sishierzhang(ctx):

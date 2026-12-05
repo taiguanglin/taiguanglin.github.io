@@ -1,0 +1,912 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "全講字流未見『佛告阿难：“汝今现坐如来讲堂，观…』在開場導言前一次連續宣讀，開場為第六期標題與前期回顧，後面7起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "全講字流未見『佛告阿难：“如汝所言，身在讲堂，…』在開場導言前一次連續宣讀，開場為第六期標題與前期回顧，後面7起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "全講字流未見『阿难稽首而白佛言：“我闻如来如是…』在開場導言前一次連續宣讀，開場為第六期標題與前期回顧，後面7起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "全講字流未見『佛告阿难：“是诸比丘，适来从我室…』在開場導言前一次連續宣讀，開場為第六期標題與前期回顧，後面7起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "全講字流未見『阿难白佛言：“世尊，如佛所言，不…』在開場導言前一次連續宣讀，開場為第六期標題與前期回顧，後面7起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "全講字流未見『阿难白佛言：“世尊，我今又作如是…』在開場導言前一次連續宣讀，開場為第六期標題與前期回顧，後面7起才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "開場靜音止於0.870479，首字用@0.870，取講首−0.2=0.670正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "前段看@16.150–16.310，strict 16.767563–17.583500中點17.175532，own_first佛@17.770、告@17.930、阿@18.190、南@18.290，佛告阿難汝今現坐如來講堂正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "前段在@21.730–21.890，strict 22.100479–22.466271中點22.283375，own_first佛@22.390、問@22.770，佛問阿難白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "前段里@37.600–37.840，strict 38.426125–38.888188中點38.657157，own_first師@39.040、尊@39.560、此@39.820、大@40.060，世尊此大重閣清淨講堂正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "前段外@45.520–45.760，strict 45.925271–46.342979中點46.134125，own_first他@46.380、呢@46.540、回@46.680、答@46.800，阿難回答白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "前段外@54.840–55.160，strict 55.118417–57.327229中點56.222823，own_first接@58.010、著@58.110、看@58.290，接著看過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "前段哈@58.450–58.690，strict 58.668187–58.977125中點58.822656，own_first那@58.850、然@59.050、古@59.590、今@59.810，阿難汝今堂中先何所見正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "前段園@67.410–67.670，strict 67.665042–68.545500中點68.105271，own_first波@69.010、波@69.150、鬧@69.330、鬧@69.430，佛問阿難白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "前段園@85.280–85.580，strict 85.777167–88.032875中點86.905021，own_first操@88.010、雞@88.210、巴@88.330，下一句過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "前段巴@88.330–88.570，strict 88.639708–89.247417中點88.943563，own_first渣@89.830、南@90.050、獨@90.570、主@90.730，阿難汝矚林園因何有見正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "前段見@98.230–98.530，strict 98.500125–99.352437中點98.926281，own_first然@99.430、後@99.650、問@99.830，佛問你怎麼看到外邊林園白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "前段班@112.910–113.070，strict 114.257833–114.866646中點114.562240，own_first婆@114.820、夠@114.980、阿@115.180、難@115.320，下一句過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "前段婆END 114.980至阿onset 115.180無實停，contact=114.980，own_first阿@115.180、難@115.320、如@115.660、如@115.860，如汝所言身在講堂正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "前段者@123.200–123.440，strict 124.098729–124.736812中點124.417771，own_first佛@125.020、問@125.180、阿@125.380，佛問阿難白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "前段呢@145.880–146.120，strict 147.914667–148.228187中點148.071427，own_first安@148.080、大@148.280、答@148.480、言@148.640，阿難答言正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "前段處@152.670–152.910，strict 153.546583–154.002000中點153.774292，own_first他@153.870、說@154.030、這@154.290、個@154.390，他說坐在講堂白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "前段哈@163.770–163.850，strict 164.609187–165.308750中點164.958969，own_first當@165.130、如@165.350、如@165.670、意@165.830，阿難汝亦如是正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "前段是END 166.430至佛onset 166.810無實停，contact=166.430，own_first佛@166.810、說@166.970、你@167.790、也@167.910，佛說你也一樣白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "前段樣@168.210–168.390，strict 168.552667–170.370729中點169.461698，own_first下@170.230、一@170.430、句@170.570，下一句過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "前段句@170.570–170.810，strict 170.848187–171.253437中點171.050812，own_first汝@171.390、之@171.590、心@171.750、靈@171.830，汝之心靈一切明了正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "前段身@178.450–178.690，strict 178.735646–179.895437中點179.315542，own_first我@180.460、說@180.660、你@181.720、的@181.860，佛說你的心靈白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "前段感@194.360–194.540，strict 194.653250–195.841104中點195.247177，own_first若@195.720、主@195.980、現@196.200、前@196.400，若汝現前所明了心白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "前段情@208.580–208.740，strict 208.924875–209.546104中點209.235490，own_first有@209.420、說@209.620、眾@210.010、生@210.110，頗有眾生先見身中正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "前段物@212.030–212.270，strict 212.156604–212.780208中點212.468406，own_first有@212.970、眾@213.230、生@213.390、是@215.210，有眾生可以先見身體內部白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "前段嗎@221.150–221.490，strict 221.371938–224.122208中點222.747073，own_first縱@224.110、不@224.350、能@224.510、見@224.750，縱不能見心肝脾胃正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "前段外@233.890–234.130，strict 235.314708–236.908854中點236.111781，own_first不@236.730、能@236.950、見@237.190、到@237.370，不能見到心肝脾胃白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "前段化@253.360–253.560，strict 253.809271–254.234062中點254.021667，own_first春@254.240、河@254.400、明@254.520、了@254.680，誠合明了如何不知白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "前段呢@279.040–279.310，strict 279.776229–281.301250中點280.538740，own_first事@281.680、故@282.000、應@282.240、知@282.440，是故應知汝言覺了能知之心正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "前段處@286.590–286.820，strict 286.822750–287.164479中點286.993615，own_first所@287.510、以@287.710、所@289.070、以@289.170，所以我們應該知道白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "前段哈@305.320–305.580，strict 305.547021–306.902854中點306.224938，own_first他@307.330、們@307.450、其@307.730、手@307.930，阿難稽首而白佛言正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "前段外@312.070–312.370，strict 312.849437–313.267063中點313.058250，own_first他@313.280、了@313.380、聽@313.520、完@313.620，阿難聽完馬上就說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "前段喻@326.790–327.030，strict 327.315833–327.718917中點327.517375，own_first譬@328.720、如@328.900、燈@329.100、光@329.260，譬如燈光然於室中正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "前段院@334.700–335.000，strict 334.982312–335.975292中點335.478802，own_first就@336.250、像@336.390、這@336.570、個@336.670，就像這個燈光白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "前段院END 351.100至一onset 351.890無實停，contact=351.100，own_first一@351.890、切@352.050、眾@352.250、生@352.390，一切眾生不見身中正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "前段外@356.080–356.380，strict 356.352688–356.701083中點356.526886，own_first所@357.140、有@357.340、眾@357.540、生@357.680，所有眾生白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "前段邊@373.750–374.110，strict 374.020104–374.985937中點374.503021，own_first治@375.010、病@375.270、蓄@376.030、意@376.170，是義必明將無所惑正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "前段言@379.390–379.620，strict 380.378187–380.791687中點380.584937，own_first對@380.770、這@381.010、個@381.110、道@381.310，這個道理我覺得白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "前段錯@389.590–389.830，strict 390.092688–392.040708中點391.066698，own_first報@392.420、告@392.620、阿@392.740、楠@392.880，佛告阿難是諸比丘正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "前段齋@402.150–402.480，strict 402.468708–404.862271中點403.665490，own_first報@405.160、告@405.280、說@405.480、完@405.620，佛告訴阿難白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "前段團@426.780–427.020，strict 427.006250–427.250833中點427.128542，own_first這@427.990、個@428.090、印@428.250、度@428.390，印度斯里蘭卡白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "前段食END 464.630至然onset 464.870無實停，contact=464.630，own_first然@464.870、後@465.030、歸@465.170、期@465.310，然後歸祇陀林白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "前段哈@476.590–476.830，strict 476.707083–477.008250中點476.857667，own_first我@477.530、官@478.450、比@478.650、出@478.850，那麼下一句白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "前段嗎@490.450–490.690，strict 492.247479–492.450021中點492.348750，own_first不@492.490、也@492.650、事@493.790、在@493.970，阿難答言不也世尊正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "前段也@492.650–492.920，strict 493.313542–493.781062中點493.547302，own_first為@494.830、什@495.030、麼@495.150、呢@495.270，為什麼過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "前段呢END 495.450至事onset 495.450無實停，contact=495.450，own_first事@495.450、諸@495.610、比@495.790、丘@495.970，是諸比丘雖阿羅漢正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "前段寶@499.840–500.170，strict 501.155792–502.083854中點501.619823，own_first他@502.050、來@502.210、說@502.390、這@503.250，阿難說這些比丘白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "前段哈@521.910–522.170，strict 524.132979–524.889042中點524.511011，own_first若@524.860、魯@525.080、決@525.360、了@525.560，佛告阿難若汝覺了知見之心正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "clip 535–575秒恢復「必不能知→那麼這個這裡當然說心在外」；clip知END 541.630至那onset 541.810無≥0.2s停頓，contact=541.630；主dump 538.610落在前段經文內，淘汰，conf 0.75正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "前段起END 577.360至不onset 577.360無實停，contact=577.360，own_first不@577.360、知@577.560、我@577.760、的@577.860，不止我的心在外白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "前段的@595.240–595.480，strict 596.412625–596.790875中點596.601750，own_first下@596.780、一@597.060、個@597.260、問@597.380，下一個問題白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "前段誤@605.350–605.470，strict 605.757000–606.616188中點606.186594，own_first包@606.530、括@606.670、萬@606.850、能@606.990，佛告阿難若汝覺了知見之心正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "前段知@617.940–618.180，strict 618.497208–618.836604中點618.666906，own_first我@618.830、說@618.950、如@619.650、果@619.750，佛說如果你說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "前段哈@658.620–658.880，strict 658.780021–659.576937中點659.178479，own_first好@659.530、下@659.830、一@659.950、段@660.050，下一段過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "前段段@660.050–660.150，strict 660.363958–661.060771中點660.712365，own_first我@661.030、今@661.250、世@661.490、主@661.710，我今示汝兜羅綿手正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "前段外@671.660–671.920，strict 671.919167–674.266458中點673.092813，own_first周@674.230、洛@674.490、明@674.730、手@674.950，兜羅綿手白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "前段白@693.070–693.170，strict 693.803187–694.264396中點694.033792，own_first咱@694.190、們@694.330、就@694.670、繼@694.870，咱們就繼續看白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "前段呢@718.760–718.960，strict 719.155979–720.935104中點720.045542，own_first下@720.920、一@721.080、句@721.260，下一句過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "前段句END 721.480至事onset 721.640無實停，contact=721.480，own_first事@721.640、故@721.840、應@722.060、知@722.500，是故應知正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "前段處@726.700–726.940，strict 726.260458–726.783646中點726.522052，own_first所@727.260、以@727.400、我@727.500、們@727.620，所以我們應該知道白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "前段的@733.660–733.900，strict 733.866125–735.514479中點734.690302，own_first到@735.840、這@736.000、里@736.120、是@736.380，到這裡是七處徵心第二徵白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "前段的END 749.540至那onset 749.740無實停，contact=749.540，own_first那@749.740、麼@750.120、按@750.300、照@750.460，那麼阿難馬上又說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "前段的@787.460–787.560，strict 787.727375–789.055708中點788.391542，own_first那@789.040、麼@789.180、再@789.380、看@789.480，那麼看下一段白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "前段段@793.740–794.000，strict 793.959313–794.796646中點794.377980，own_first阿@795.040、冷@795.240、白@795.440、佛@795.580，阿難白佛言正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "前段處@804.430–804.730，strict 804.724438–805.029083中點804.876761，own_first我@805.030、按@805.210、照@805.310、對@805.490，阿難對佛說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "前段方@834.130–834.410，strict 834.631604–836.535021中點835.583313，own_first歡@836.870、迎@837.030、處@838.210、今@838.550，佛言處今何在正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "前段羽@847.130–847.390，strict 847.320062–847.611000中點847.465531，own_first那@848.550、麼@848.690、這@848.810、個@848.930，佛問這個處所白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "前段呢@879.350–879.530，strict 879.853000–880.539125中點880.196063，own_first猶@880.490、如@880.670、有@880.850、人@881.070，猶如有人取琉璃碗正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "前段別@887.310–887.610，strict 887.557187–887.888521中點887.722854，own_first就@888.200、像@888.340、有@888.460、一@888.600，就像有一個人白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "前段知@923.690–923.810，strict 923.962771–924.603500中點924.283136，own_first然@924.640、我@924.800、覺@925.080、了@925.220，然我覺了能知之心正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "前段部@931.040–931.270，strict 931.231583–932.730750中點931.981167，own_first因@932.710、為@932.810、這@933.030、個@933.170，因為能覺了的心白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "前段里@959.620–959.860，strict 960.041292–962.032500中點961.036896，own_first播@962.870、放@963.010、阿@963.190、蘭@963.330，佛告阿難如汝所言正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "前段璃@966.560–966.830，strict 966.766854–967.391146中點967.079000，own_first從@967.950、這@968.130、里@968.290、開@968.370，從這裡開始白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "前段的@1010.060–1010.260，strict 1010.194479–1012.009375中點1011.101927，own_first下@1012.010、一@1012.190、句@1012.310，下一句玻璃合白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "前段的@1051.630–1051.710，strict 1051.782979–1052.036667中點1051.909823，own_first下@1051.990、面@1052.130、又@1052.250、舉@1052.570，下面又舉例白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "前段字@1052.910–1053.150，strict 1053.505000–1053.843250中點1053.674125，own_first所@1053.820、見@1054.000、眼@1054.260、根@1054.440，若見眼者眼即同境正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "前段河@1062.010–1062.240，strict 1062.254688–1064.263688中點1063.259188，own_first如@1064.450、果@1064.610、真@1064.790、的@1065.010，如果真的見到眼睛白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "前段哈@1101.720–1101.950，strict 1101.917396–1103.591375中點1102.754386，own_first事@1103.860、故@1104.100、應@1104.300、知@1104.460，是故應知正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "前段處@1108.460–1108.620，strict 1109.559188–1109.883021中點1109.721105，own_first所@1109.820、以@1109.980、應@1110.180、該@1110.260，所以應該知道白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "前段西@1121.020–1121.230，strict 1121.115042–1122.800854中點1121.957948，own_first那@1122.750、麼@1122.890、我@1123.070、們@1123.170，那麼我們梳理邏輯白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "前段的END 1145.440至如onset 1145.440無實停，contact=1145.440，own_first如@1145.440、果@1145.540、是@1145.700、真@1146.040，如果真的通過眼球白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "前段法@1170.700–1171.030，strict 1170.959938–1173.044875中點1172.002407，own_first到@1173.310、這@1173.490、里@1173.650、算@1173.950，到這裡算是三徵白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "前段的@1199.450–1199.650，strict 1199.612708–1200.119250中點1199.865979，own_first但@1200.080、是@1200.220、呢@1200.340、如@1200.460，但是如果你不知道白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "前段章END 1221.880至阿onset 1222.440無實停，contact=1221.880，own_first阿@1222.440、蘭@1222.600、白@1222.860、佛@1223.020，阿難白佛言正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "前段維END 1225.760至我onset 1225.780無實停，contact=1225.760，own_first我@1225.780、現@1225.940、在@1226.120、又@1226.360，我現在又有這樣的想法白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "前段臟@1272.080–1272.300，strict 1274.521417–1275.197083中點1274.859250，own_first接@1275.120、下@1275.300、來@1275.480，接下來看下一段過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "前段段@1276.200–1276.440，strict 1276.646833–1277.670125中點1277.158479，own_first經@1277.640、我@1277.880、對@1278.140、佛@1278.360，今我對佛開眼見明正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "前段和@1283.420–1283.660，strict 1285.050250–1286.557542中點1285.803896，own_first阿@1286.920、娜@1287.060、說@1287.180、我@1287.840，阿難說我現在白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "前段反@1324.360–1324.600，strict 1325.602229–1326.292458中點1325.947344，own_first我@1327.460、當@1327.640、閉@1327.900、眼@1328.100，佛告阿難汝當閉眼見暗正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "前段里@1337.140–1337.380，strict 1337.360417–1337.663292中點1337.511855，own_first這@1338.240、個@1338.340、是@1338.500、比@1338.760，這個比較好理解白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "前段呢@1370.140–1370.380，strict 1370.678667–1371.541563中點1371.110115，own_first我@1371.920、從@1372.100、那@1372.340、走@1372.540，若成內者居暗室中正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "前段建@1379.420–1379.580，strict 1381.249188–1382.026562中點1381.637875，own_first我@1382.570、成@1382.810、立@1382.950、在@1383.190，若成內者居暗室中白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "前段臟@1405.270–1405.570，strict 1406.118771–1406.497708中點1406.308240，own_first左@1406.470、不@1406.690、對@1406.910、角@1407.150，若不對者云何成見白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "前段應@1426.660–1426.820，strict 1427.141125–1428.920375中點1428.030750，own_first在@1429.190、這@1429.410、里@1429.510、交@1429.830，在這裡焦腑白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "前段局END 1448.600至果onset 1449.260無實停，contact=1448.600，own_first果@1449.260、另@1449.460、外@1449.600、一@1449.840，若離外見內對所成正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "前段面@1455.240–1455.540，strict 1455.524771–1456.344292中點1455.934532，own_first好@1456.250、了@1456.410、武@1457.040、力@1457.240，若離外見白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "前段話@1480.280–1480.520，strict 1480.542458–1480.824833中點1480.683646，own_first河@1481.020、眼@1481.240、見@1481.420、岸@1481.580，合眼見暗白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "前段睛@1513.710–1513.950，strict 1512.374479–1513.005229中點1512.689854，own_first你@1514.190、說@1514.290、能@1514.470、看@1514.610，你說能看到的是裡邊白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "前段思@1532.870–1532.970，strict 1533.090896–1533.685250中點1533.388073，own_first我@1533.640、不@1533.840、見@1534.080、面@1534.240，若不見面內對不成正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "前段充@1535.040–1535.310，strict 1535.286479–1535.728042中點1535.507261，own_first反@1535.680、過@1535.880、來@1535.980、說@1536.080，反過來說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "前段加@1548.770–1549.040，strict 1549.006417–1549.577417中點1549.291917，own_first見@1549.570、面@1549.750、裸@1550.070、成@1550.210，見面若成正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "前段呢@1555.860–1556.100，strict 1556.007687–1556.593646中點1556.300667，own_first如@1556.620、果@1556.840、見@1557.390、面@1557.630，如果見面若成白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "前段呢@1579.280–1579.550，strict 1579.994250–1581.845750中點1580.920000，own_first下@1581.810、一@1582.050、句@1582.170，下一句過場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "前段句@1582.170–1582.270，strict 1582.384104–1582.615958中點1582.500031，own_first我@1582.570、在@1582.750、虛@1582.990、空@1583.150，若在虛空自非汝體正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "前段身@1587.340–1587.630，strict 1588.352792–1589.140333中點1588.746563，own_first如@1589.090、果@1589.210、這@1589.430、個@1589.530，如果眼和心白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "前段份@1619.750–1620.020，strict 1619.880396–1621.661521中點1620.770959，own_first竹@1621.610、遠@1621.790、已@1621.990、知@1622.190，汝眼已知身合非覺正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "accept",
+    "reason": "前段絕@1623.290–1623.590，strict 1623.563396–1624.102354中點1623.832875，own_first前@1624.480、面@1624.680、這@1624.860、這@1625.120，前面這段白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "前段了@1669.050–1669.320，strict 1669.254250–1669.843083中點1669.548667，own_first事@1669.830、故@1670.030、應@1670.150、知@1670.350，是故應知正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "前段處@1674.360–1674.650，strict 1674.563771–1675.072813中點1674.818292，own_first應@1675.050、所@1675.430、以@1675.570、應@1675.810，所以應該你要知道白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "前段哈@1684.260–1684.590，strict 1684.480917–1685.811750中點1685.146334，own_first這@1686.080、段@1686.260、這@1686.560、個@1686.740，這一段第四徵白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "前段界@1697.690–1697.920，strict 1697.889646–1698.577479中點1698.233563，own_first那@1698.510、怎@1698.690、麼@1698.770、可@1698.890，怎麼可能是往裡白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "前段解@1720.180–1720.560，strict 1720.511958–1722.131958中點1721.321958，own_first那@1722.390、麼@1722.550、我@1722.690、們@1722.790，那麼我們重新梳理白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "前段輯@1762.110–1762.350，strict 1762.868229–1763.296125中點1763.082177，own_first那@1763.210、麼@1763.370、先@1763.490、說@1763.690，那麼先說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "前段容@1784.820–1785.060，strict 1785.296437–1785.665771中點1785.481104，own_first他@1785.600、這@1785.760、麼@1785.860、一@1785.960，他這麼一說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "前段了@1812.090–1812.330，strict 1812.206542–1812.705958中點1812.456250，own_first如@1812.640、果@1812.800、你@1812.900、一@1813.080，如果你一定要說白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "reason": "前段的@1834.070–1834.190，strict 1834.403917–1836.438833中點1835.421375，own_first如@1836.660、果@1836.800、說@1836.960、這@1837.220，如果說看見的黑暗境界白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "前段解END 1851.700至下onset 1851.940無實停，contact=1851.700，own_first下@1851.940、一@1852.100、段@1852.220、是@1852.460，下一段有一點難白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "前段去@1878.480–1878.640，strict 1878.806562–1879.305667中點1879.056115，own_first那@1879.280、麼@1879.420、開@1879.620、著@1879.780，那麼開著眼睛白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "前段的@1911.820–1911.920，strict 1912.118479–1914.329125中點1913.223802，own_first如@1914.330、果@1914.490、說@1914.670、你@1914.850，如果說你看到的白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "reason": "前段寶@1933.180–1933.450，strict 1933.434396–1934.065958中點1933.750177，own_first所@1934.250、以@1934.410、從@1935.220、這@1935.440，所以從這個角度白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "前段的@1950.330–1950.570，strict 1950.710750–1952.037771中點1951.374261，own_first我@1952.900、覺@1953.100、得@1953.260、這@1953.440，我覺得這一段白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "前段邊@1978.620–1978.780，strict 1979.413292–1980.140875中點1979.777084，own_first如@1980.120、果@1980.260、你@1980.520、的@1980.680，如果有人這樣堅持的話白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "accept",
+    "reason": "前段看@2004.540–2004.780，strict 2004.762542–2005.233750中點2004.998146，own_first但@2005.080、你@2005.300、的@2005.440、眼@2005.580，但你眼球也不能往裡翻轉白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 128,
+    "verdict": "accept",
+    "reason": "前段孔@2017.530–2017.770，strict 2017.883208–2018.650312中點2018.266760，own_first這@2018.730、可@2018.930、能@2019.030、是@2019.210，這可能是我們現在人的邏輯白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 129,
+    "verdict": "accept",
+    "reason": "前段了@2037.250–2037.370，strict 2037.538187–2038.497625中點2038.017906，own_first今@2038.650、天@2038.810、就@2038.890、從@2039.390，好了今天就講到這裡吧收場正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

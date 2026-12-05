@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 18,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "5b80136c61889d06d77f66d8248655acde3f995261e9787179dd3e050ce8e5c6",
+    "sandbox_all_three_applies": "4f55d3e5657cfcbbeadb5fff2e666a6e28c599916ce4bbc7ceff53ec8801e0ff"
+  },
+  "apply": {
+    "first_changes": 173,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "0b423ae7edb94290bb09e12f9137b444d29b9c1e32d6cf9bbf0e8ff0f3dbcd35",
+      "2": "535cac11442c9fbc514de6b154a6c52d07317b8d3e0f93197737c354eda1391b",
+      "3": "535cac11442c9fbc514de6b154a6c52d07317b8d3e0f93197737c354eda1391b"
+    }
+  },
+  "sandbox_path": "/Users/paul/tai/taiguanglin.github.io/audio_map3/lengyanjing_sandbox.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L18_structural_r2.json",
+    "sha256": "e2b3c35e429878599d1305f89be7b2458e343fe7ece820a477ca7f1f8ff6389f",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 8,
+    "read_count": 178
+  },
+  "metric": {
+    "before": {
+      "n": 82,
+      "within_0_3": "59/82 (72%)",
+      "within_0_7": "70/82 (85%)",
+      "median": 0.0,
+      "mean": -0.164,
+      "min": -1.94,
+      "max": 1.18
+    },
+    "after_sandbox": {
+      "n": 85,
+      "within_0_3": "59/85 (69%)",
+      "within_0_7": "71/85 (84%)",
+      "median": -0.12,
+      "mean": -0.14,
+      "min": -2.08,
+      "max": 2.5
+    },
+    "interpretation": "停頓轉場lead-in為設計；5個late均為前段命中，非本段切晚。",
+    "residuals": [
+      {
+        "i": 16,
+        "start": 177.257,
+        "t_first": 178.46,
+        "d": -1.2,
+        "cov": 0.85,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段眼END 177.100，本段在@178.460、天@178.620、热@178.820、阶@178.920、段@179.100、里@179.480、二@179.640、三@179.900；strict 177.034750–177.479104中點177.256927正確。"
+      },
+      {
+        "i": 19,
+        "start": 251.276,
+        "t_first": 252.02,
+        "d": -0.74,
+        "cov": 0.79,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段留言END 251.580，本段這@251.680、个@251.800、心@252.020、和@252.200、眼@252.500、是@252.740、内@252.900、部@253.020；strict 251.162333–251.390458中點251.276396正確。"
+      },
+      {
+        "i": 21,
+        "start": 283.941,
+        "t_first": 282.07,
+        "d": 1.87,
+        "cov": 0.86,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段行END 284.540，本段那@284.680、么@284.880、一@284.980、共@285.200、有@285.460、几@285.680、种@285.920、键@286.100；strict 283.466875–284.415854中點283.941365正確。"
+      },
+      {
+        "i": 26,
+        "start": 386.302,
+        "t_first": 387.05,
+        "d": -0.75,
+        "cov": 0.995,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段件END 386.930，本段那@387.050、么@387.190、我@387.290、們@387.430、了@387.590、解@387.770、了@387.890、這@387.990；strict 385.893833–386.710688中點386.302261正確。"
+      },
+      {
+        "i": 69,
+        "start": 674.38,
+        "t_first": 675.19,
+        "d": -0.81,
+        "cov": 0.81,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段了END 674.380，本段那@675.190、么@675.500、用@675.680、分@675.820、别@675.940、式@676.060、来@676.260、观@676.420；strict/soft無實停，contact=674.380正確。"
+      },
+      {
+        "i": 86,
+        "start": 796.84,
+        "t_first": 798.92,
+        "d": -2.08,
+        "cov": 0.945,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段合END 796.840，本段這@798.040、个@798.420、佛@798.920、像@799.140、我@799.300、们@799.500、已@799.600、经@800.000；strict/soft無實停，contact=796.840正確。"
+      },
+      {
+        "i": 94,
+        "start": 881.34,
+        "t_first": 882.36,
+        "d": -1.02,
+        "cov": 0.925,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段法END 881.340，本段在@882.360、这@882.520、里@882.740、决@883.000、心@883.300、明@883.480、静@884.180、决@884.740；strict/soft無實停，contact=881.340正確。"
+      },
+      {
+        "i": 96,
+        "start": 907.17,
+        "t_first": 908.9,
+        "d": -1.73,
+        "cov": 0.84,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段路END 907.170，本段這@908.900、个@908.980、时@909.080、候@909.160、试@909.300、卷@909.480、呢@909.760、因@909.880；strict/soft無實停，contact=907.170正確。"
+      },
+      {
+        "i": 109,
+        "start": 1062.73,
+        "t_first": 1061.89,
+        "d": 0.84,
+        "cov": 0.93,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段繭END 1062.730，本段什@1062.830、么@1062.950、是@1063.130、这@1063.250、两@1063.430、种@1063.550、线@1063.710、呢@1063.850；strict/soft無實停，contact=1062.730正確。"
+      },
+      {
+        "i": 134,
+        "start": 1310.68,
+        "t_first": 1309.8,
+        "d": 0.88,
+        "cov": 0.755,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段劍END 1310.680，本段剑@1310.680、声@1310.880、非@1310.960、这@1311.140、个@1311.340、时@1311.500、候@1312.240、剑@1312.460；strict/soft無實停，contact=1310.680正確。"
+      },
+      {
+        "i": 139,
+        "start": 1375.85,
+        "t_first": 1376.78,
+        "d": -0.93,
+        "cov": 0.95,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段影END 1375.850，本段這@1375.950、个@1376.620、第@1376.780、二@1376.900、位@1377.140、第@1377.300、二@1377.460、位@1377.580；strict/soft無實停，contact=1375.850正確。"
+      },
+      {
+        "i": 155,
+        "start": 1521.88,
+        "t_first": 1520.88,
+        "d": 1.0,
+        "cov": 0.775,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段提END 1521.880，本段嚴@1522.060、复@1522.180、题@1522.360、一@1522.900、般@1523.000、解@1523.140、释@1523.280、为@1523.400；strict/soft無實停，contact=1521.880正確。"
+      },
+      {
+        "i": 161,
+        "start": 1561.32,
+        "t_first": 1558.82,
+        "d": 2.5,
+        "cov": 0.855,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "前段中END 1561.320，本段上@1571.900、期@1572.220、间@1572.500、会@1572.620、有@1572.800、二@1572.920、三@1573.120、百@1573.340；strict/soft無實停，contact=1561.320正確，舊零寬恢復READ。"
+      },
+      {
+        "i": 166,
+        "start": 1621.52,
+        "t_first": 1622.52,
+        "d": -1.0,
+        "cov": 0.775,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "前段看END 1621.520，本段我@1623.120、父@1623.280、此@1623.540、中@1623.700、有@1624.510、一@1624.710、小@1624.910、洲@1625.010；strict/soft無實停，contact=1621.520正確。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 5,
+    "after_suspects": 4,
+    "residuals": [
+      {
+        "i": 39,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段呢END 505.650，本段下@506.220、一@506.320、句@507.040–507.180；strict無直接覆蓋、soft 505.837167–506.150562中點505.993865正確。"
+      },
+      {
+        "i": 42,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段見END 514.880，本段那@514.880、么@515.160、君@515.400、在@515.740、民@515.980、时@516.630；strict/soft無實停，contact=514.880正確。"
+      },
+      {
+        "i": 140,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段影END 1390.960，本段可@1391.000、以@1391.180、故@1391.420、为@1391.600、什@1392.290、么@1392.490、呢@1392.610；strict/soft無實停，contact=1390.960正確，舊零寬恢復READ。"
+      },
+      {
+        "i": 150,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "結構稽核發現i150與i151同從1480.240起，造成zero=false零寬衝突。原字流顯示i150下一句從1479.980起，改為1479.980保留短過場，且不將COMM標zero。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 17,
+    "after_defects": 12,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 3,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 4,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 5,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 6,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 7,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0.0正確。"
+      },
+      {
+        "i": 39,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段呢END 505.650，本段下@506.220、一@506.320、句@507.040–507.180；strict無直接覆蓋、soft 505.837167–506.150562中點505.993865正確。"
+      },
+      {
+        "i": 42,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段見END 514.880，本段那@514.880、么@515.160、君@515.400、在@515.740、民@515.980、时@516.630；strict/soft無實停，contact=514.880正確。"
+      },
+      {
+        "i": 140,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "前段影END 1390.960，本段可@1391.000、以@1391.180、故@1391.420、为@1391.600、什@1392.290、么@1392.490、呢@1392.610；strict/soft無實停，contact=1390.960正確，舊零寬恢復READ。"
+      },
+      {
+        "i": 150,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "結構稽核發現i150與i151同從1480.240起，造成zero=false零寬衝突。原字流顯示i150下一句從1479.980起，改為1479.980保留短過場，且不將COMM標zero。"
+      }
+    ]
+  },
+  "span_audit": {
+    "before_lecture_18": {
+      "span_bad": 2,
+      "skip_ok": 13,
+      "unknown": 4,
+      "span_ok": 166,
+      "tiny": 1
+    },
+    "after_lecture_18": {
+      "skip_ok": 8,
+      "span_ok": 174,
+      "tiny": 1,
+      "unknown": 3
+    },
+    "before_ok_rate": "180/186 = 96.8%",
+    "after_ok_rate": "183/186 = 98.4%",
+    "residuals": [
+      {
+        "i": 53,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.463,
+          "t_head": 572.87,
+          "d_blk": 0.463
+        },
+        "classification": "short_transition_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段句END 572.450，本段事@572.870、故@573.010、盎@573.150、然@573.390、德@573.550、军@573.770、当@573.910、真@574.470；strict/soft無實停，contact=572.450正確，舊零寬恢復READ。"
+      },
+      {
+        "i": 150,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.0,
+          "t_head": 1478.52,
+          "d_blk": 0.0
+        },
+        "classification": "short_transition_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "結構稽核發現i150與i151同從1480.240起，造成zero=false零寬衝突。原字流顯示i150下一句從1479.980起，改為1479.980保留短過場，且不將COMM標zero。"
+      },
+      {
+        "i": 153,
+        "verdict": "unknown",
+        "evidence": {
+          "d_head": 0.529,
+          "t_head": 1514.87,
+          "d_blk": 0.529
+        },
+        "classification": "short_transition_or_previous_paragraph_hit_previously_adjudicated",
+        "adjudication": "前段記END 1515.700，本段我@1515.980、们@1516.180、看@1516.260、你@1516.460、认@1516.620、为@1516.920、呢@1517.020；strict/soft無實停，contact=1515.700正確。"
+      }
+    ]
+  },
+  "pin_check": {
+    "whole_series_before": "lengyanjing: verbatim-verifiable=565, pinned<=0.05s=109 (19%), lead-in=456, bleed=0, no-verbatim-hit=1650",
+    "whole_series_after": "lengyanjing_sandbox: verbatim-verifiable=566, pinned<=0.05s=79 (14%), lead-in=487, bleed=0, no-verbatim-hit=1649",
+    "interpretation": "bleed 0→0；九筆首字誤當前段尾的start已回正，lead-in為停頓轉場設計。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 186,
+    "unique_paragraphs": 186,
+    "accept_count": 176,
+    "replace_count": 10,
+    "note_fix_count": 0,
+    "replace_indices": [
+      150,
+      106,
+      116,
+      135,
+      173,
+      175,
+      180,
+      181,
+      184,
+      185
+    ],
+    "note_fix_indices": [],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true,
+    "post_validation_amendment_indices": [
+      60,
+      106,
+      116,
+      135,
+      150,
+      173,
+      175,
+      180,
+      181,
+      184,
+      185
+    ],
+    "post_validation_recheck_indices": [
+      60,
+      150,
+      106,
+      116,
+      135,
+      173,
+      175,
+      180,
+      181,
+      184,
+      185
+    ]
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "confirmed/reviewed were not set by agent.",
+    "i60由596.790回正至591.620；i150由1480.240回正至1479.980避免COMM零寬；九筆pin residual由首字END誤置回正。"
+  ],
+  "SoT_sha256": "4f55d3e5657cfcbbeadb5fff2e666a6e28c599916ce4bbc7ceff53ec8801e0ff",
+  "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L18_earcheck_r2.md"
+}

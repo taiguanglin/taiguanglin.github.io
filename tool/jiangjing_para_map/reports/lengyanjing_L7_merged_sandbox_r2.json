@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 7,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "9ab33e26b65b476a80b9a7447c3557047dc42b34ccf5dab31f9fcc75b62f4182",
+    "sandbox_all_three_applies": "c750865d668b3581e8f3a964404ff36329b8e18f9149f836e697bacf93a9d634"
+  },
+  "apply": {
+    "first_changes": 99,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "75e8fe0c14218241750b34d78540aa03a4e0cbde80c37a79e16766be5daac815",
+      "2": "67b21c420e85d2e4c77c85af67bafd5ddb8dde11492aebe4ae3cdeb794c6cdae",
+      "3": "67b21c420e85d2e4c77c85af67bafd5ddb8dde11492aebe4ae3cdeb794c6cdae"
+    }
+  },
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L7_merged_structural_r2.json",
+    "sha256": "367df4c685e073e987d1af4719a3c035b075a2ace67e6392364c615bc5d4e879",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 3,
+    "read_count": 115
+  },
+  "metric": {
+    "before": {
+      "n": 63,
+      "within_0_3": "23/63 (37%)",
+      "within_0_7": "45/63 (71%)",
+      "median": -0.33,
+      "mean": -0.32,
+      "min": -1.54,
+      "max": 1.86
+    },
+    "after_sandbox": {
+      "n": 63,
+      "within_0_3": "28/63 (44%)",
+      "within_0_7": "45/63 (71%)",
+      "median": -0.3,
+      "mean": -0.31,
+      "min": -1.97,
+      "max": 1.86
+    },
+    "interpretation": "lead-in 為停頓設計，未以metric獨立改值。"
+  },
+  "batch_verify": {
+    "after_suspects": 2,
+    "residuals": [
+      {
+        "i": 24,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "short SUTRA weak coverage; boundary retained by previous/current raw evidence."
+      },
+      {
+        "i": 62,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "下一句 transition exact raw evidence retained."
+      }
+    ]
+  },
+  "span_audit": {
+    "span_ok": 112,
+    "skip_ok": 3,
+    "span_bad": 1,
+    "unknown": 2,
+    "adjudicated_indices": [
+      4,
+      24,
+      41
+    ]
+  }
+}
