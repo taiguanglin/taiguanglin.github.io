@@ -1,1 +1,92 @@
-[]
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: opening 0–50s begins with 楞严经第十六期／七十一頁回顧，並無本段章首長文在導言前的一次連續獨立宣讀；後方佛告阿難一切世間等句屬逐句重引段，不倒灌為章首R。span_audit本段skip_ok且verbatim:false，start=end=0與zero:true一致。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 開場字流先為第十六期標題與前期回顧，未見本段阿難白佛言長文在i7前的連續宣讀；後續若此見精等內容是分段經文與白話，不是章首全文R。span_audit=skip_ok、verbatim:false，leading zero@0保持。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 0–50s沒有本段佛告阿難今汝所言等整段連續宣讀；該內容在後方才逐句出現，所有權歸對應經文段而非章首印刷全文的獨立R。span_audit=skip_ok、verbatim:false，start=end=0、zero:true正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 開場沒有阿難言我今於此重閣講堂整章的獨立念誦；後方宣讀與解說分屬後續段，不能因同文重出而把章首設成READ。span_audit=skip_ok、verbatim:false，維持leading zero@0。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i7前只有標題、頁碼與前期內容，未見佛言如是如是及佛復告阿難等本章全文的連續首次宣讀；後面各經句另行定界，不歸章首。span_audit=skip_ok、verbatim:false，zero:true@0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 章首阿難言我實遍見與何以故等長文在導言前沒有連續R；原字流直到後續各段才分別宣讀，故不將後段重引誤配到章首。span_audit=skip_ok、verbatim:false，start=end=0與zero:true保持。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 章首佛言如是如是與大眾非無學者長文在i7導言前無一次連續宣讀；後段相關經文各有獨立段落，不能倒灌章首。span_audit=skip_ok、verbatim:false，leading zero@0保持。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 首個內容字正@0.590、嚴@0.850、經@1.130，對應楞严经；開場實靜音止於0.441458，講首規則取首字onset−0.2=0.390。沒有更早章首全文R，0.390正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i7尾樣@43.240–43.480，本段那@44.040、麼@44.200、我們接著看；strict=43.463187–43.946438，中點43.704813→43.705，soft同區。停頓前後所有權正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "replace",
+    "start": 47.876,
+    "conf": 0.8,
+    "reason": "Root independent raw/pause pass found two soft pauses after i8文END 47.420: 47.442792–47.670479 and the later 47.764667–47.987917. own_first佛@47.900 lies at the later pause edge; the last-transition rule selects its midpoint 47.876292, not the earlier 47.557.",
+    "adjudication_note": "前段尾=i8文@47.020–47.420（原文）；own_first=佛@47.900、告@48.080、阿@48.380、南@48.560、一@48.900、切@49.100，對應佛告阿難一切；SUTRA首次宣讀=佛@47.900，COMM不適用；root覆核聚焦原音46.8–48.8，無strict，soft有47.442792–47.670479與最後停頓47.764667–47.987917，取後者中點47.876292→47.876；淘汰=初裁47.557取較早soft中點，不是own_first前最後停頓；R所有權=i8至原文，本段佛告阿難一切世間以下首次宣讀，非zero；舊值差=SoT 47.724→47.876（+0.152），初裁47.557→47.876（+0.319），zero旗=None→false；限制=文言同音字與兩個soft短停頓，conf=0.8；由root_only_recheck_not_independent_reviewer修訂。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "replace",
+    "start": 57.241,
+    "conf": 0.85,
+    "reason": "Root independent raw/pause pass falsified the initial contact decision: between i9書END 56.880 and own_first佛@57.560 there is a reproducible soft pause 57.107875–57.374042 (focused strict also 57.113896–57.367854). Use soft midpoint 57.240959 instead of 56.880.",
+    "adjudication_note": "前段尾=i9書@56.640–56.880（說書／舒縮）；own_first=佛@57.560、告@57.740、訴@57.900、阿@58.020、南@58.140、世@58.740，對應佛告訴阿難世間；COMM白話開頭=佛@57.560；root覆核聚焦原音56.3–58.3，soft=57.107875–57.374042，聚焦strict短段57.113896–57.367854同區，取soft中點57.240959→57.241；淘汰=初裁contact 56.880是在已存在實停下退回前段尾，違反停頓轉場制；R所有權=i9至說書，soft停頓後佛告訴阿難世間大小內外白話歸本段；舊值差=SoT 55.920→57.241（+1.321），初裁56.880→57.241（+0.361），zero旗=None→false；限制=soft短停頓已兩門檻聚焦重現，由root_only_recheck_not_independent_reviewer修訂。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i10尾哈@77.770–78.090，own_first就@79.300、叫@79.460、過@79.580、錯@79.740；strict=78.102167–79.005167，中點78.553667→78.554。前段縮小哈與本段就叫過錯分界正確，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

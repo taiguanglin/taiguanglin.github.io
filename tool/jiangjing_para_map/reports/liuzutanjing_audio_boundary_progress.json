@@ -24,7 +24,7 @@
   "current_lecture": 12,
   "current_audio": "2025年8月9日Tai师父讲经·六祖坛经(12).opus",
   "current_paragraph_count": 129,
-  "next_i": 46,
+  "next_i": 100,
   "completed_indices": [
     11,
     12,
@@ -60,7 +60,61 @@
     42,
     43,
     44,
-    45
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
   ],
   "completed_lectures": [],
   "pending_lectures": [
@@ -142,15 +196,138 @@
     },
     {
       "lo": 41,
-      "hi": 45,
-      "count": 5,
+      "hi": 46,
+      "count": 6,
       "readback_valid": true,
       "high_risk": [
         41,
         42,
         43,
         44,
-        45
+        45,
+        46
+      ]
+    },
+    {
+      "lo": 47,
+      "hi": 52,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ]
+    },
+    {
+      "lo": 53,
+      "hi": 58,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        54,
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "lo": 59,
+      "hi": 64,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    {
+      "lo": 65,
+      "hi": 70,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        65,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "lo": 71,
+      "hi": 76,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ]
+    },
+    {
+      "lo": 77,
+      "hi": 82,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82
+      ]
+    },
+    {
+      "lo": 83,
+      "hi": 88,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ]
+    },
+    {
+      "lo": 89,
+      "hi": 94,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        89,
+        90,
+        91,
+        92,
+        93,
+        94
+      ]
+    },
+    {
+      "lo": 95,
+      "hi": 99,
+      "count": 5,
+      "readback_valid": true,
+      "high_risk": [
+        95,
+        96,
+        97,
+        98,
+        99
       ]
     }
   ],
@@ -254,7 +431,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-06T14:42:47.475331+08:00",
+  "updated_at": "2026-12-06T19:16:48.113872+08:00",
   "lecture_history": [],
   "review_mode": "root_only_recheck_not_independent_reviewer",
   "skill": "audio_map3/skills/liuzutanjing-milli-align/SKILL.md",
@@ -265,26 +442,26 @@
   "review_completed_indices": [],
   "review_next_i": null,
   "readback_valid": true,
-  "next_action": "adjudicate_paragraph_46",
+  "next_action": "adjudicate_paragraph_100",
   "limitations": [
     "r4 is agent-generated candidate calibration, not human confirmation",
     "Do not set confirmed or reviewed",
     "r3 tables are evidence only; current pid/text and indices are authoritative",
     "ASR dumps are reproducible /tmp evidence, not durable adjudication storage"
   ],
-  "last_completed_i": 45,
-  "last_checkpoint_at": "2026-12-06T14:42:47.475331+08:00",
-  "work_table_sha256": "34c850a40686b13ca2370e9d8254b5fee2712ee642c38ae05771bd0e5268f2b0",
-  "resumed_at": "2026-12-06T14:18:07.365529+08:00",
+  "last_completed_i": 99,
+  "last_checkpoint_at": "2026-12-06T19:16:48.113872+08:00",
+  "work_table_sha256": "44c7c58d82b154fac20f18fb25d749eb35813677a2ea3ff7d26d7711b6b7c0d3",
+  "resumed_at": "2026-12-06T15:20:40.594567+08:00",
   "resume_check": {
     "SoT_sha256": "265f8bfd6de8e39d959a36de2392c00c47383adabe8db9df501f3ea8cae47b1f",
-    "work_table_sha256_before": "a7b50d0aabc1e3f9a7c1ca7897a1691db898322f71da3c973ea20eaae39bf624",
-    "verified_entries": 28,
-    "actual_resume_i": 39,
-    "actual_resume_pid": "p-s6a586e2b",
+    "work_table_sha256_before": "34c850a40686b13ca2370e9d8254b5fee2712ee642c38ae05771bd0e5268f2b0",
+    "verified_entries": 35,
+    "actual_resume_i": 46,
+    "actual_resume_pid": "p-scfcf2bc3",
     "sequential": true,
     "pid_match": true,
     "readback_valid": true,
-    "work_table_sha256_after": "085db46a5009a9e0331646dae689a3d97e679dc77f6febe37105fdc9eaf9681e"
+    "work_table_sha256_after": "6337e26c62423938e91334dfe6f8037dd2497f473d5abd6e1e98b66c4e433ce1"
   }
 }
