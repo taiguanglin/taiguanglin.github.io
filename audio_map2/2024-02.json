@@ -11599,11 +11599,11 @@
         "text": "",
         "text_preview": "",
         "start": 0,
-        "end": 1.88,
+        "end": 1.78,
         "start_label": "00:00:00.000",
-        "end_label": "00:00:01.880",
+        "end_label": "00:00:01.780",
         "confidence": 0.85,
-        "status": "auto",
+        "status": "manual",
         "notes": "",
         "srt_preview": "我会啊请问去极乐世界还会堕落六道轮回吗？啊，不会啊，"
       },
@@ -11613,7 +11613,7 @@
           "question_time": "2024-02-21 13:02",
           "q_text": "师父好，人往生极乐，是否还会再堕入六道轮回中？",
           "answer_text": "果慧，请问去极乐世界还会堕入六道轮回吗？\n\n不会，极乐世界是不能起恶念的世界，所以你只能往上修，不能往下走，只可能是往上修。",
-          "start": 1.88,
+          "start": 1.78,
           "end": 14.13,
           "confidence": 0.92,
           "status": "manual",
@@ -11624,7 +11624,7 @@
           "chapter_indexes": [
             4
           ],
-          "start_label": "00:00:01.880",
+          "start_label": "00:00:01.780",
           "end_label": "00:00:14.130",
           "notes": "首字錨定:「我会啊」＝「果慧（名）」口語 onset 2.03（FunASR 我@2.03；原 6.97 落後 4.94s）；尾＝#2 起點 14.35（原值 ✓）；ms-snapped:cue-boundary | anchor:字級 opus/mp3 2.03/2.03 | 2026-11-30 golden-calib: 2.010→1.880（agree/body8+name；opus/mp3 2.03/2.03；lead≤0.15s）",
           "index": 1,
@@ -11635,7 +11635,11 @@
           "chapter_answer_ids": [
             "answer-4ef138244d59"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:26",
+            "lastEdited": "2026-12-06 21:26"
+          }
         },
         {
           "questioner": "果慧",
@@ -11664,7 +11668,10 @@
           "chapter_answer_ids": [
             "answer-622465410a5e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:26"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
@@ -11672,9 +11679,9 @@
           "q_text": "阿弥陀佛！顶礼太师！\n1、初学参疑情可以吗？那天听到一句，参禅就是念头将动未动，再结合念佛是谁的话头，突然一下捉住了这个疑情，之前从未参过。",
           "answer_text": "念佛方能消宿业，你先把10年前的书都看一遍好不好？你的问题基本上都是10年前讲过的内容。\n\n参禅出现境界怎么办？那本书都写得差不多了，你不要去想这些乱七八糟的事情。你说可以参起来疑情，那就参呗，到时候出了问题你再找人问就可以了。",
           "start": 61.14,
-          "end": 85.41,
+          "end": 85.01,
           "start_label": "00:01:01.140",
-          "end_label": "00:01:25.410",
+          "end_label": "00:01:25.010",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 63.100→61.140（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -11693,16 +11700,20 @@
           "chapter_answer_ids": [
             "answer-c952acdc44b3"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:26",
+            "lastEdited": "2026-12-06 21:26"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
           "question_time": "2024-02-21 19:58",
           "q_text": "2、在家出家二众如果破了根本戒如何忏悔，重新受戒可以吗？比如说吃肉，偷盗寺院财物、邪淫、妄语、或者饮酒什么的，会对之后的修行产生什么影响？比如业障之类的。",
           "answer_text": "破了戒，那就重新再守，别说破戒会造成什么影响？你都破了还能怎么办？你再考虑这个有意义吗？从当下开始重新守戒就可以了。",
-          "start": 85.41,
+          "start": 85.01,
           "end": 102.87,
-          "start_label": "00:01:25.410",
+          "start_label": "00:01:25.010",
           "end_label": "00:01:42.870",
           "confidence": 0.92,
           "status": "manual",
@@ -11722,7 +11733,11 @@
           "chapter_answer_ids": [
             "answer-e8f447f25a79"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:26",
+            "lastEdited": "2026-12-06 21:26"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
@@ -11730,9 +11745,9 @@
           "q_text": "3、如何守精，摄精。之前手淫过度，现在不做一切淫欲。但是晚上经常遗精，或者做梦射精。这个该如何改善？",
           "answer_text": "手淫过度怎么办？没有什么怎么办，如实打坐，如实念佛，如实磕头，慢慢来，没个几年功夫是改不了的。",
           "start": 102.87,
-          "end": 115.14,
+          "end": 115.04,
           "start_label": "00:01:42.870",
-          "end_label": "00:01:55.140",
+          "end_label": "00:01:55.040",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:q_body；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 103.000→102.870（agree/head8；opus/mp3 103.04/103.02；lead≤0.15s）",
@@ -11751,16 +11766,19 @@
           "chapter_answer_ids": [
             "answer-90fab6262404"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:26"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
           "question_time": "2024-02-21 19:58",
           "q_text": "4、您一方面说要发大菩提心，要发愿度人，另一方面又说要先跳出火坑、粪坑。这个是应该发愿成佛后度人，还是应该如何发愿？",
           "answer_text": "发愿度众生，然后修行。你要成佛，必须和把和你有缘的所有众生全部度成阿罗汉，你才能成佛的。所以，不是说什么你成佛后再度人。虽然也有这么发愿的，但是按逻辑来讲，应该是先度完和你有缘的人你才能成佛。\n\n在这过程当中是两边一起进步的，一边修行、一边度人。但是不是让你今天打坐，然后明天跑出去度人，不是这样的。前面讲过的，你得修到能和佛菩萨有感应为止。你可别觉得自己打坐可以了，就开始跑出去跟人乱说，那没有用的。",
-          "start": 115.14,
+          "start": 115.04,
           "end": 154.2,
-          "start_label": "00:01:55.140",
+          "start_label": "00:01:55.040",
           "end_label": "00:02:34.200",
           "confidence": 0.92,
           "status": "manual",
@@ -11780,7 +11798,11 @@
           "chapter_answer_ids": [
             "answer-8fbf7fd601aa"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:26",
+            "lastEdited": "2026-12-06 21:26"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
@@ -11788,9 +11810,9 @@
           "q_text": "5、练腹式呼吸可以一天长时间的练吗？一直长呼气会不会耗气？",
           "answer_text": "练腹式呼吸可以一天长时间的练吗？这看你的情况，一开始是不建议长时间的练，因为练（呼吸）肚子很累，不是那么简单的，它的确耗气的。",
           "start": 154.2,
-          "end": 170.48,
+          "end": 170.63,
           "start_label": "00:02:34.200",
-          "end_label": "00:02:50.480",
+          "end_label": "00:02:50.630",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:q_body；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 154.330→154.200（agree/head8；opus/mp3 154.39/154.35；lead≤0.15s）",
@@ -11809,17 +11831,20 @@
           "chapter_answer_ids": [
             "answer-57c85b4c21ec"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:26"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
           "question_time": "2024-02-21 19:58",
           "q_text": "6、夏莲居老居士的无量寿经会集本，可否学习依止，有必要读经背经吗？\n感恩太师慈悲！我比较直接，得罪之处您批评就是！",
           "answer_text": "夏莲老居士我不认识，他的书我也没有看过。你找人问的时候，尤其是你找和尚问的时候，不要拿那些居士的东西去问他。明白没？这是一种不敬，人家是专业的，居士是业余的，你拿业余的去问人家专业的干什么？你就问你想问的就可以了。你把人家的读一遍，然后再把别人的再读一遍，你自己对照一下，看看哪个境界高，哪个合适你？主要还是看哪个适合你就学哪个，不要到处去拿对比，没有意义的。",
-          "start": 170.48,
-          "end": 209.22,
-          "start_label": "00:02:50.480",
-          "end_label": "00:03:29.220",
+          "start": 170.63,
+          "end": 209.27,
+          "start_label": "00:02:50.630",
+          "end_label": "00:03:29.270",
           "confidence": 0.85,
           "status": "manual",
           "notes": "首字錨定:「然后夏那老就是我不认识啊」＝「夏莲老居士我不认识」onset 170.04（FunASR 然@170.04；原 172.03 落後 1.99s）；尾＝#9 起點 209.39（「虔诚的行者」名 onset，FunASR 虔@209.39；原 214.62 早 5.23s）；repaired:answer | anchor:字級 manual | 2026-11-30 golden-calib: 180.210→170.480（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -11838,16 +11863,20 @@
           "chapter_answer_ids": [
             "answer-1dd2074e9041"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:27",
+            "lastEdited": "2026-12-06 21:27"
+          }
         },
         {
           "questioner": "虔诚的行者",
           "question_time": "2024-02-21 19:54",
           "q_text": "太师父，有个长辈60多岁，因为无法双盘，因此念佛放生加磕大头每天100个；因为有冠心病和动脉粥样硬化血液循环不好，有时睡觉手还发麻，通过做那种脚底震动按摩、加快血液循环的理疗仪，身体状态有所改善。请问师父长期做没什么坏处吧？针对她的情况，因为不能双盘打通瘀堵，还有什么其他好方法可以改善身体状况吗？",
           "answer_text": "虔诚的行者，你别把目标定得太高，特别是老年人。你就按“信愿行”三步走，狂念佛，尽量多放生，然后发愿去极乐世界，念念不忘极乐阿弥陀佛，这样就可以了。\n\n然后，你的禅定功夫行不行？你把前面的做着做着，哪一天有可能就行了，你别一下子就执着最后的结果，那是不切实际的。你坐着坐着哪一天觉得自己有想打坐双盘的欲望了，想试试了，那你就坐。不能一下子说不行，就完全废弃，那不能这么说的。",
-          "start": 209.22,
+          "start": 209.27,
           "end": 250.08,
-          "start_label": "00:03:29.220",
+          "start_label": "00:03:29.270",
           "end_label": "00:04:10.080",
           "confidence": 0.85,
           "status": "manual",
@@ -11867,7 +11896,11 @@
           "chapter_answer_ids": [
             "answer-05f91d8136cb"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:27",
+            "lastEdited": "2026-12-06 21:27"
+          }
         },
         {
           "questioner": "淡薄123",
@@ -11875,7 +11908,7 @@
           "q_text": "顶礼师父。1、小时候偷过别人东西，对此很悔恨，应该怎么做才能化解这些恶业。",
           "answer_text": "淡薄123，小时候偷过别人的东西，你要彻底想化解业的话，那个人还活着吗？对方还活着的话，你就直接跑去跟他认错就行了，把你偷的东西还给他；如果是钱的话，用钱可以换算还给他，承认错误，这样就可以了。你别把它放在心里。如果是你连这点心都没有，或者他已经死了，那就多放生布施，拿布施的善业去回向给他。这个业是不能彻底消掉的，善业是善业，恶业是恶业。但是，至少可以在你死后重新投胎那一刹那，死亡后的一刹那，前面讲过的，那些善业都会显现出来。",
           "start": 250.08,
-          "end": 288.45,
+          "end": 288.65,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "在你死后重新投胎那个一刹那一刹那哈死亡后的一刹那这个前面 讲过的啊，他这些善业们都会显现出来哦，还有这个离婚这个事你最好还是不要离婚啊，你这样把孩子抛弃了家也抛弃了他们对你产生的恶念，恶念恶念啊比你想象的要大啊，他们硬是可以把你拖下来，下辈…",
@@ -11886,7 +11919,7 @@
             2
           ],
           "start_label": "00:04:10.080",
-          "end_label": "00:04:48.450",
+          "end_label": "00:04:48.650",
           "notes": "ms-snapped:cue-boundary | anchor:字級 manual | 2026-11-30 golden-calib: 250.190→250.080（agree/body8+name；opus/mp3 250.24/250.23；lead≤0.15s）",
           "index": 10,
           "question_id": "question-2995683149e0",
@@ -11896,15 +11929,18 @@
           "chapter_answer_ids": [
             "answer-ca96b4c73309"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:27"
+          }
         },
         {
           "questioner": "淡薄123",
           "question_time": "2024-02-21 19:43",
           "q_text": "2、婚姻家庭真的很妨碍修行，家属不信佛，孩子很捣蛋，感觉都是恶业纠缠，反正这个世界都是假的了，如果为了自己的清净而离婚，孩子也不管不要了，这样算不算结束了恩怨？是否可行。",
           "answer_text": "还有离婚这个事，你最好还是不要离婚，你这样把孩子抛弃了，家也抛弃了，他们对你产生的恶念比你想象的要大，他们可以硬把你拖下来，下辈子还能把你拖下来，而且善缘也变成了恶缘。",
-          "start": 288.45,
-          "end": 306.72,
+          "start": 288.65,
+          "end": 306.82,
           "confidence": 0.9,
           "status": "manual",
           "srt_preview": "在你死后重新投胎那个一刹那一刹那哈死亡后的一刹那这个前面 讲过的啊，他这些善业们都会显现出来哦，还有这个离婚这个事你最好还是不要离婚啊，你这样把孩子抛弃了家也抛弃了他们对你产生的恶念，恶念恶念啊比你想象的要大啊，他们硬是可以把你拖下来，下辈…",
@@ -11914,8 +11950,8 @@
           "chapter_indexes": [
             2
           ],
-          "start_label": "00:04:48.450",
-          "end_label": "00:05:06.720",
+          "start_label": "00:04:48.650",
+          "end_label": "00:05:06.820",
           "notes": "ms-snapped:cue-boundary | anchor:字級 manual | 2026-11-30 golden-calib: 289.370→288.450（agree/head8；opus/mp3 288.6/288.6；lead≤0.15s）",
           "index": 11,
           "question_id": "question-8945c51c616f",
@@ -11925,17 +11961,21 @@
           "chapter_answer_ids": [
             "answer-8c2e653c6e55"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:27",
+            "lastEdited": "2026-12-06 21:27"
+          }
         },
         {
           "questioner": "Lanlan岚",
           "question_time": "2024-02-21 19:27",
           "q_text": "顶礼太师父。听师父说要先修到和佛菩萨产生感应为止，才能出来度人，请问师父：\n1、怎样才算和佛菩萨有感应？是一定要梦见，或者可以听到/看到佛菩萨么？还是自己的生活感觉有人在保护，并一项项安排得比较顺利？或是直觉里总感觉有个潜意识在提醒自己？",
           "answer_text": "Lanlan岚，怎么老是问这些已经回答过的，你不去认真看吗？\n\n怎样才能算有感应？你感应到了你就知道什么是感应了，你感应到了就知道了。前提是你得先发愿，然后戒行、善行和修行，这三个都得有，昨天好像都讲的很细致了。不是什么你的潜意识叫你干嘛干嘛的。",
-          "start": 306.72,
-          "end": 336.35,
-          "start_label": "00:05:06.720",
-          "end_label": "00:05:36.350",
+          "start": 306.82,
+          "end": 336.5,
+          "start_label": "00:05:06.820",
+          "end_label": "00:05:36.500",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.42x18) | anchor:字級 opus/mp3 305.55 | anchor:字級 opus/mp3 305.34 prefix12 | anchor:字級 manual | 2026-11-30 golden-calib: 306.880→306.720（agree/body8+name；opus/mp3 306.87/306.91；lead≤0.15s）",
@@ -11954,16 +11994,20 @@
           "chapter_answer_ids": [
             "answer-fec8d680e7be"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:27",
+            "lastEdited": "2026-12-06 21:27"
+          }
         },
         {
           "questioner": "Lanlan岚",
           "question_time": "2024-02-21 19:27",
           "q_text": "2、和佛菩萨有感应才能出来度人，是说像师父这样广度众生的大规模弘法么？ 像我们这些远没感应的修行人，比如：同修之间相互讨论解答修行的问题，或者是劝身边不信但有善根的人信佛，劝已经信佛的人开始念经修行，这种程度的度人可以做吗？有什么要注意的地方吗？感恩师父开示。",
           "answer_text": "还有，一开始不会让你直接跑出去见人就谈佛，是把和你有缘的众生引过来让你教，你得认真教。有可能连佛菩萨都没有跟你提醒，某人就过来问你佛法，如果你知道的话就好好教，就这样就可以了。\n\n你劝身边的人行善、念佛，他们听得进去就好，听不进去也别太执着，去追着人说，把你当成神经病一样的人看待，这个没必要的。传法的重要原则：先求后传，有人向你求的时候你再传，别把自己弄得跟传销分子一样，那样就没意义了。",
-          "start": 336.35,
+          "start": 336.5,
           "end": 381.54,
-          "start_label": "00:05:36.350",
+          "start_label": "00:05:36.500",
           "end_label": "00:06:21.540",
           "confidence": 0.92,
           "status": "manual",
@@ -11983,7 +12027,11 @@
           "chapter_answer_ids": [
             "answer-248948dfe7e6"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:28",
+            "lastEdited": "2026-12-06 21:28"
+          }
         },
         {
           "questioner": "含宇OBA",
@@ -11991,9 +12039,9 @@
           "q_text": "1、师父，您10年前说观音、大势至都在人间，那他们是投胎来的意思吗？或者说他们可以同时投胎+也有分身不投胎那种？",
           "answer_text": "含宇OBA，两个搭档是不能同时投胎的，现在是大势至菩萨住世，观音菩萨没投胎。",
           "start": 381.54,
-          "end": 392.9,
+          "end": 392.8,
           "start_label": "00:06:21.540",
-          "end_label": "00:06:32.900",
+          "end_label": "00:06:32.800",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:shingle；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 381.670→381.540（agree/head8；opus/mp3 381.72/381.69；lead≤0.15s）",
@@ -12012,16 +12060,19 @@
           "chapter_answer_ids": [
             "answer-956925e5c245"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:28"
+          }
         },
         {
           "questioner": "含宇OBA",
           "question_time": "2024-02-21 19:19",
           "q_text": "2、以前虚云法师在朝拜的路上遇到危险，文殊菩萨救他，给他煮粥，那个煮粥的人是真的人，还是菩萨的一个神通变化的临时的一个人呢？",
           "answer_text": "虚云朝拜的时候帮过他的人，那我不知道，我也没见过我怎么知道。有可能是文殊菩萨神通显现的，也有可能是文殊菩萨稍微点拨了一下附近的善人，让他去帮个忙。",
-          "start": 392.9,
+          "start": 392.8,
           "end": 408.1,
-          "start_label": "00:06:32.900",
+          "start_label": "00:06:32.800",
           "end_label": "00:06:48.100",
           "confidence": 0.92,
           "status": "manual",
@@ -12041,7 +12092,11 @@
           "chapter_answer_ids": [
             "answer-5495e8744e92"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:28",
+            "lastEdited": "2026-12-06 21:28"
+          }
         },
         {
           "questioner": "含宇OBA",
@@ -12070,7 +12125,10 @@
           "chapter_answer_ids": [
             "answer-7fb7b7305737"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:28"
+          }
         },
         {
           "questioner": "链接爱",
@@ -12099,7 +12157,10 @@
           "chapter_answer_ids": [
             "answer-dab3fc32311c"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:28"
+          }
         },
         {
           "questioner": "链接爱",
@@ -12128,7 +12189,10 @@
           "chapter_answer_ids": [
             "answer-2e6dac4681fe"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:28"
+          }
         },
         {
           "questioner": "如一2024",
@@ -12136,9 +12200,9 @@
           "q_text": "頂礼師父。感恩師父開示，嘱我多多行善、放生积累福德善緣，多多念佛、修禪积累清净功德，這樣临终時或可蒙善緣相助，見到接引，得下品下生。此番叮嘱令我信心大增，我會按師父嘱咐而行。師父啊，還有一件心事，因某种原因，我可能會在某時选择服用藥物安樂死，我會一直念着佛号，直到意识消失。師父啊，我這樣也有往生極樂世界的可能性吧？恳請師父慈悲開示。",
           "answer_text": "如一2024，这个名字，好像十年前也看过叫如一的。怎么你想自杀？自杀是去不了极乐世界的。我不知道你现实中有什么问题，你可以去民政局之类的地方，去衙门里先谈谈吧，找个心理咨询师，具体什么事先谈谈。别想着自杀了，还想去极乐世界，你以为极乐世界是那么容易去的吗？它凭什么要收自杀的人，是不是？",
           "start": 482.85,
-          "end": 519.36,
+          "end": 519.46,
           "start_label": "00:08:02.850",
-          "end_label": "00:08:39.360",
+          "end_label": "00:08:39.460",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.31x12)；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 482.960→482.850（agree/head8；opus/mp3 483.0/483.02；lead≤0.15s）",
@@ -12157,16 +12221,19 @@
           "chapter_answer_ids": [
             "answer-307232c334e0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:29"
+          }
         },
         {
           "questioner": "好运于我",
           "question_time": "2024-02-21 17:41",
           "q_text": "顶礼太师父！不修行的普通人，也就是不信佛，但还算善良，一辈子也没有造大善大恶的普通人，死后是不是大都被冤亲债主给带到恶道去了？如果去了恶道，是不是就很难再回人道了？",
           "answer_text": "好运于我，普通人、善良的人，会不会被带去恶道？那大概率，现在的人死了八成以上都是下三途的，基本上就是这么个形势。为什么？你这辈子光吃的肉全加起来，你看看能有多少？你把这辈子吃的肉全部堆在一起，会不会超过你的体重，是不是？然后杀过的那些小动物、小虫子，通通都抓起来，还有邪淫，这些业都堆积在一起的话，基本上都是下三途的料。能保证人身再投胎，那也是少数人。",
-          "start": 519.36,
+          "start": 519.46,
           "end": 565.66,
-          "start_label": "00:08:39.360",
+          "start_label": "00:08:39.460",
           "end_label": "00:09:25.660",
           "confidence": 0.92,
           "status": "manual",
@@ -12186,7 +12253,11 @@
           "chapter_answer_ids": [
             "answer-097338ef7586"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:29",
+            "lastEdited": "2026-12-06 21:29"
+          }
         },
         {
           "questioner": "麦花香",
@@ -12215,7 +12286,10 @@
           "chapter_answer_ids": [
             "answer-a8abeb099bf3"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:29"
+          }
         },
         {
           "questioner": "打坐磕头念佛",
@@ -12244,7 +12318,10 @@
           "chapter_answer_ids": [
             "answer-89515ec8c5e1"
           ],
-          "html_verbatim": false
+          "html_verbatim": false,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:29"
+          }
         },
         {
           "questioner": "十月冰雪夏",
@@ -12252,9 +12329,9 @@
           "q_text": "师父慈悲吉祥。想问一下师父，修行之人能不能炒股票？另外请师父开示，别人欠的钱难要回来，是不是有因果的原因？这种情况怎么处理？随缘吗？辛苦师父。",
           "answer_text": "十月冰雪夏，别人欠我钱怎么办？欠了多少？你可以不要就别要了，但是你这么问肯定是想要回来的。你去法院告，该走的程序都走吧。我是一般借之前都会想这个钱，我要不回来，我会不会烦恼？会不会我要追着去要？如果我有这样念头的话，我是不会借出去的，直接不借就完了。对方顶多当时烦恼一下，最多骂我两句就完了，等借出去之后两个人都烦恼了，没必要。\n\n能不能炒股？这样告诉你吧，修行人是不建议炒股的。因为这个炒股算是一种赌博，有人赚就有人赔。如果说你要买个大头，然后长期持有，就等着分红可以，如果是想短期的反复倒卖赚钱的话，你还是收着吧。\n\n因为我刚刚还听到有人说，上边设个局、布个局，然后让散户们进来买，然后收割一波，是不是真的我不知道。但是有一点我肯定地告诉你，中国是以工业为基本盘的国家，不是金融国家。你作为散户进入股市大概率都会被收割，你没有上面具体的那些情报的话，你大概率都会被收割的。所以说，还是悠着点，你愿赌服输，你愿意炒就炒，输了就别赖谁，好不好？",
           "start": 854.56,
-          "end": 975.12,
+          "end": 948.363,
           "start_label": "00:14:14.560",
-          "end_label": "00:16:15.120",
+          "end_label": "00:15:48.363",
           "confidence": 0.92,
           "status": "manual",
           "notes": "首字錨定:「十为冰雪霜」＝「十月冰雪夏（名）」口語 onset 854.71（FunASR 十@854.71；原 856.39 落後 1.68s）；尾＝#25 起點 961.21（原值 ✓）；verified | anchor:字級 manual | 2026-11-30 golden-calib: 855.370→854.560（agree/body8+name；opus/mp3 854.71/854.71；lead≤0.15s）",
@@ -12273,17 +12350,20 @@
           "chapter_answer_ids": [
             "answer-a47566742e19"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:29"
+          }
         },
         {
           "questioner": "52318Na",
           "question_time": "2024-02-21 14:00",
           "q_text": "一次婚前药流；一次婚后因身体原因没能把孩子保住，生下来时死胎，已经是完整人形的男胎，医院自行处理的，大概就扔在垃圾堆了；第三次是，婚后因为不想要也做过一次药流。不知道这些孩子是重新投胎了还是孤魂野鬼受欺负？现世造的最大的孽就是堕胎。我要怎样做才能让他们不再恨我，能够重新投胎或者直接到天上？",
           "answer_text": "堕胎的孩子先去寺院立个牌，给地藏殿立个牌，然后念地藏经回向给他，然后发愿度他，发愿把功德回向给他。你该做的都做，能做到哪里做到哪里。他们要是真的去投胎了，或是有什么好的结果的话，大概率会回来告诉你的，他们会托梦什么的，有办法告诉你。",
-          "start": null,
-          "end": null,
-          "start_label": "",
-          "end_label": "",
+          "start": 948.363,
+          "end": 975.12,
+          "start_label": "00:15:48.363",
+          "end_label": "00:16:15.120",
           "confidence": 0,
           "status": "manual",
           "notes": "音檔中找不到對應內容（）",
@@ -12302,7 +12382,11 @@
           "chapter_answer_ids": [
             "answer-58e12a233663"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastEdited": "2026-12-06 21:30",
+            "lastPlayed": "2026-12-06 21:30"
+          }
         },
         {
           "questioner": "宁缺岁岁平安",
@@ -12331,7 +12415,10 @@
           "chapter_answer_ids": [
             "answer-3927a0720069"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:30"
+          }
         },
         {
           "questioner": "汐海沫",
@@ -12360,7 +12447,10 @@
           "chapter_answer_ids": [
             "answer-791530f9c058"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:30"
+          }
         },
         {
           "questioner": "呵难",
@@ -12368,9 +12458,9 @@
           "q_text": "顶礼师父！如果得罪过别人，又做不到当面忏悔，做功德回向能不能消这个业？还是说恶业是恶业，做功德只是增加了善业？另一种就是曾经得罪过，后来又当面忏悔取得原谅，这种曾经的恶业能消吗？还是说会有先恶后果的果报。",
           "answer_text": "呵难，你当面道歉，他接受了这个也算是消了。但是从长的时间来看，有可能下一世也会出现同样的现象，他先来伤害你，然后他又来道歉，这个都是有的。所以说，善业是善业，恶业是恶业，恶业能不造就不造，别想着能用善业、用功德来彻底把业给消掉，这是不可能的。",
           "start": 1037.91,
-          "end": 1062.5,
+          "end": 1064.123,
           "start_label": "00:17:17.910",
-          "end_label": "00:17:42.500",
+          "end_label": "00:17:44.123",
           "confidence": 0.92,
           "status": "manual",
           "notes": "recovered:原標記「音檔中找不到對應內容」為誤判，內容定位於 1040.85s（sc=0.88）後補上時間 | anchor:字級 manual | 2026-11-30 golden-calib: 1037.620→1037.910（agree/body8+name；opus/mp3 1038.06/1038.06；lead≤0.15s）",
@@ -12389,16 +12479,19 @@
           "chapter_answer_ids": [
             "answer-9864ebd498b1"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:30"
+          }
         },
         {
           "questioner": "若水9851",
           "question_time": "2024-02-21 12:44",
           "q_text": "顶礼师父！请教师父3个问题：\n1、我之前在峨眉山金顶受了菩萨戒，授戒法师只有一位，因为种种原因自己觉得不圆满，请问师父可以重新受戒吗？重新受要不要先舍戒？受戒道场是不是也很重要？",
           "answer_text": "受戒觉得不圆满？我认为对在家人来说，这种形式化的东西能放下就放下，不要太执着。你哪怕不受戒，你守戒了，不受戒也可以。你心里发愿然后就可以守戒，哪怕你不发愿也可以，我就不吃肉了。我不受戒的情况下我不吃肉，难道和受戒之后不吃肉的不一样了吗？都一样的。\n\n以前也见过一个人，说不受戒怎么守戒？他拿这个问题跟我顶了好长时间，我说他是白痴有点过了，反正也有人就喜欢钻这种牛角尖，没必要的。你心里想着我要开始守戒了，以后不做这个那个事了，从这一个戒开始一点一点慢慢推就可以了，没必要一下子全部要开始守，这也没必要。",
-          "start": 1062.5,
+          "start": 1064.123,
           "end": 1119.72,
-          "start_label": "00:17:42.500",
+          "start_label": "00:17:44.123",
           "end_label": "00:18:39.720",
           "confidence": 0.85,
           "status": "manual",
@@ -12418,7 +12511,11 @@
           "chapter_answer_ids": [
             "answer-0493792d3e82"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:31",
+            "lastEdited": "2026-12-06 21:31"
+          }
         },
         {
           "questioner": "若水9851",
@@ -12447,7 +12544,10 @@
           "chapter_answer_ids": [
             "answer-e78d08141787"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:31"
+          }
         },
         {
           "questioner": "若水9851",
@@ -12476,7 +12576,10 @@
           "chapter_answer_ids": [
             "answer-5a3193574aee"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:31"
+          }
         },
         {
           "questioner": "虔诚的行者",
@@ -12505,7 +12608,10 @@
           "chapter_answer_ids": [
             "answer-b804cbbb957a"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:31"
+          }
         },
         {
           "questioner": "呵难",
@@ -12513,9 +12619,9 @@
           "q_text": "顶礼师父！\n1、您在加持力这篇谈到在轮回中相互有过业，有过互动（干预影响情绪）时才能在记忆中留下痕迹，会一直有永恒地存在自性当中。那如果网络上没有实际见面的情况下双方影响了情绪会留下记忆吗？还是必须见面呢才成立呢？观众对广告海报等影视形像等单方面产生情绪，算吗？引起别人不好的情绪，埋怨嗔恨等还没到杀业那种，做功德回向对消除或减轻转化这些业有用吗？",
           "answer_text": "网络上相互影响算不算业？网络上也算，只是这互动的距离拉远了而已。比如说，韩国有艺人自杀了，因为网络攻击、诽谤之类的，一个年轻女孩受不了就自杀了。同样也有办法还报，你看不见，但是你骂人把人骂死了。现在那边打仗，隔着几千公里、几百公里一炮可以干死好些人，开炮的人也从来没见过那些被杀的人，这个也可以有报应的。所以说，网络也是可以造业的。",
           "start": 1221.57,
-          "end": 1264.09,
+          "end": 1264.24,
           "start_label": "00:20:21.570",
-          "end_label": "00:21:04.090",
+          "end_label": "00:21:04.240",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.38x18) | anchor:字級 manual | 2026-11-30 golden-calib: 1221.680→1221.570（agree/head8；opus/mp3 1221.72/1221.72；lead≤0.15s）",
@@ -12534,17 +12640,20 @@
           "chapter_answer_ids": [
             "answer-4f66d6de5289"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:31"
+          }
         },
         {
           "questioner": "呵难",
           "question_time": "2024-02-21 12:37",
           "q_text": "2、您说某些有福报的人能看到今生剧本的片段。那据说湖南怀化坪阳有大量的再生人，出生即有前世记忆，这个是怎么回事呢？是特意安排来教化众生，还是鬼差遗漏？",
           "answer_text": "再生人这个事，但凡是已经传开了，很多人知道的，那都是设计内的事情，基本上没有纰漏的，不可能有纰漏。鬼差怎么可能有遗漏，下边有人是24小时不间断的观察的，他故意让你这么看见，让你知道这个世界真相而已。",
-          "start": 1264.09,
-          "end": 1286.95,
-          "start_label": "00:21:04.090",
-          "end_label": "00:21:26.950",
+          "start": 1264.24,
+          "end": 1289.603,
+          "start_label": "00:21:04.240",
+          "end_label": "00:21:29.603",
           "confidence": 0.93,
           "status": "manual",
           "notes": "recovered:原標記「音檔中找不到對應內容」為誤判，內容定位於 1266.68s（sc=0.94）後補上時間 | anchor:字級 manual | 2026-11-30 golden-calib: 1264.220→1264.090（agree/head6；opus/mp3 1264.24/1264.24；lead≤0.15s）",
@@ -12563,16 +12672,20 @@
           "chapter_answer_ids": [
             "answer-8e21a04fa40b"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:31",
+            "lastEdited": "2026-12-06 21:31"
+          }
         },
         {
           "questioner": "呵难",
           "question_time": "2024-02-21 12:37",
           "q_text": "3、还有既然全是阿罗汉的意识，世界没有成住坏空，佛为啥还会入灭呢？",
           "answer_text": "还有全是阿罗汉的意识，世界没有成住坏空，佛为啥还会入灭呢？我都听不懂你在问什么，我脑子笨、理解力不行，把自己和有缘的众生全部度完，他就可以回去做佛了，只能这么说了。",
-          "start": 1286.95,
+          "start": 1289.603,
           "end": 1305.78,
-          "start_label": "00:21:26.950",
+          "start_label": "00:21:29.603",
           "end_label": "00:21:45.780",
           "confidence": 0.92,
           "status": "manual",
@@ -12592,7 +12705,11 @@
           "chapter_answer_ids": [
             "answer-38041f57e64d"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:32",
+            "lastEdited": "2026-12-06 21:32"
+          }
         },
         {
           "questioner": "慧觉观自在",
@@ -12600,9 +12717,9 @@
           "q_text": "1、关于结缘，这么说的话，若有的邀请你觉得会碰到你不想结缘的人的场合，就尽量少去。如果对对方情绪没有影响，那就无所谓？比如老师教学生，对于学生来说，老师对他起了情绪的影响；对于老师来说，如果只是听课，没有互动，学生并没有对他起了情绪的影响，所以学生不用度老师？",
           "answer_text": "慧觉观自在，情绪是重要的，但是情绪前提是报身，带着业进入轮回有了报身，相互之间相互影响就会产生业，没有带着报身来的，他就不会产生业。比如，你修行的时候，观音菩萨稍微给你来了一点小感应，你心生欢喜了，这是不是影响你的情绪了？但是你和观音菩萨并没有产生业，可以这么理解吧？",
           "start": 1305.78,
-          "end": 1333.97,
+          "end": 1334.07,
           "start_label": "00:21:45.780",
-          "end_label": "00:22:13.970",
+          "end_label": "00:22:14.070",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy-mid(0.67)；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 1305.930→1305.780（XDEC/body8+name；opus/mp3 1305.93/1306.27；lead≤0.15s）",
@@ -12621,16 +12738,19 @@
           "chapter_answer_ids": [
             "answer-db8d7efcbb2a"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:32"
+          }
         },
         {
           "questioner": "慧觉观自在",
           "question_time": "2024-2-21 11:59",
           "q_text": "2、那如果不见面就不算缘的话，那我们和太师父您不算有缘咯？本质上您得度和您见面的人，我们就是蹭的。可是您让我们起了情绪波动了呀？只要单方有情绪波动，双方都得互相度？",
           "answer_text": "我知道啊，你们想着和我结缘，然后抓住这个神经病。这个神经病是不是真极乐世界来的还不知道，但是起码先抓住再说嘛，能不能去再说，是这个意思吧？\n\n我发愿，但凡看过我书的人，我都会度。我这么发愿的，不管是善缘还是恶缘，看完诽谤了也可以。但是，我也有我的做事原则，我是先度和我关系好的人，和释迦牟尼佛不一样，释迦牟尼佛是可以先度仇人。但是我不一样，因为我的这个职业属性就这么规定，必须先度和我关系近、忠于我、跟着我办事的这些人。其他的那些，特别是坑我的这些人全部排到后边去，排到最最后边。但凡中间又加入了一个帮我的人，那我就先度他，坑我的人通通排到后边去。\n\n为什么？因为我的团队就是这么来的。孔子也说了，以德报怨，何以报德？所以要以直报怨。你要带团队必须得有一个规则，你要让下边的人信服你，愿意为你做事。随便来一个人，还坑你，最后还先把他给度走，你下边人怎么看你，是不是？他还能当这个团队的领导？不可能吧。每个职业都有规则。释迦牟尼是可以先度仇人的，要不你也可以先去他那里排队，好不好？\n\n单方面的情绪波动，双方都有互动，基本上只要有过波动都算。比如说，有一位日本小片片的女老师她演了片，我拿手机在家看，还看盗版呢，女老师表演的很好，我心生欢喜了，那是不是业？我和她没有过互动吧，但是这也算业，为什么？因为这种业是广泛的业、很广的业，她的片子流传开来，让很多男性看到了，那些产生的欢喜心也会叠加到自性上去，对她也会产生影响，所以这叫业。\n\n那拍小片片的女老师算造恶业了吗？那按照我们现在一般一根儿筋的学佛的人来说，那肯定是造了大恶业嘛，传播淫秽物。但是，你得看是什么情况、什么环境，如果这个世界全是清净的人，没有那么多人有淫欲的时候，你拍这个片子到处传播，让人看了之后又升起淫欲了，那你这是大恶业。你把这个小片片给未成年人看，那就是大恶业。但是，如果这个社会很多人都有这个欲望，而且欲望很强烈，有可能这个小片片放出来之后呢，很多强奸案就减少了，你能理解吧？\n\n有些事情就是这样的，要看环境的，很多人就看了这个小片片就自己解决了，就不跑去干更坏的事，不跑去强奸了。这样的话，这又变成了一种功德，可以理解吧？佛菩萨也现过妓女，这个有书的。所以说你看一个事情，不能单看一个点，你要看这个时间长度上来回相互报复的关系，同时还要放到更广的环境当中，它到底产生了什么样的影响都得看。",
-          "start": 1333.97,
+          "start": 1334.07,
           "end": 1569.06,
-          "start_label": "00:22:13.970",
+          "start_label": "00:22:14.070",
           "end_label": "00:26:09.060",
           "confidence": 0.92,
           "status": "manual",
@@ -12650,7 +12770,11 @@
           "chapter_answer_ids": [
             "answer-4e8cf9d9b014"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:33",
+            "lastEdited": "2026-12-06 21:33"
+          }
         },
         {
           "questioner": "慧觉观自在",
@@ -12679,7 +12803,10 @@
           "chapter_answer_ids": [
             "answer-84d9eff51b45"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:34"
+          }
         },
         {
           "questioner": "慧觉观自在",
@@ -12708,7 +12835,10 @@
           "chapter_answer_ids": [
             "answer-de9ec9d7f987"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:34"
+          }
         },
         {
           "questioner": "慧觉观自在",
@@ -12737,7 +12867,10 @@
           "chapter_answer_ids": [
             "answer-e2a5d771e6b5"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:34"
+          }
         },
         {
           "questioner": "慧觉观自在",
@@ -12766,7 +12899,10 @@
           "chapter_answer_ids": [
             "answer-34c693d5b2a2"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:35"
+          }
         },
         {
           "questioner": "慧觉观自在",
@@ -12795,7 +12931,10 @@
           "chapter_answer_ids": [
             "answer-d91838e085ec"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:35"
+          }
         },
         {
           "questioner": "慧觉观自在",
@@ -12824,7 +12963,11 @@
           "chapter_answer_ids": [
             "answer-224bddb4d536"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:35",
+            "lastEdited": "2026-12-06 21:35"
+          }
         },
         {
           "questioner": "丙火火火",
@@ -12832,9 +12975,9 @@
           "q_text": "顶礼师父，弟子在打坐时忽然进入一个暗黑的宇宙空间，感觉空间无限量的大，身体上感觉也是一直在膨胀，大到要爆炸的那种。当时头脑是清醒的，就想着想爆炸就炸吧，死有什么可怕的，只要对经脉打通，腿不疼有好处就行。当时一直默念佛号，也想着佛菩萨接到西方极乐世界更好啦。爆炸后感觉好好的，身体没有不舒服的感觉。请师父开示，弟子当时在暗黑空间的想法有什么不妥的地方吗？感恩师父，师父吉祥。",
           "answer_text": "丙火火火，前面讲过的，一开始修行的时候，有些境界就是在佛菩萨加持下，让你体验一下，让你记住这个感觉，以后就按照这个感觉走就可以了。",
           "start": 1678.31,
-          "end": 1706.86,
+          "end": 1689.525,
           "start_label": "00:27:58.310",
-          "end_label": "00:28:26.860",
+          "end_label": "00:28:09.525",
           "confidence": 0.93,
           "status": "manual",
           "notes": "recovered:原標記「音檔中找不到對應內容」為誤判，內容定位於 1680.71s（sc=0.94）後補上時間 | anchor:字級 manual | 2026-11-30 golden-calib: 1678.420→1678.310（agree/body8+name；opus/mp3 1678.47/1678.46；lead≤0.15s）",
@@ -12853,17 +12996,20 @@
           "chapter_answer_ids": [
             "answer-83de3b9bb680"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:35"
+          }
         },
         {
           "questioner": "向秋zm",
           "question_time": "2024-02-21 11:13",
           "q_text": "顶礼师父。请问抽动症是冤亲债主的原因吗？",
           "answer_text": "抽动症是冤亲债主的原因吗？有可能，精神病也有可能。抽动症、癔症，这些有可能是冤亲债主的原因，也有可能是自己的心态不好，也可以产生抽动症。",
-          "start": null,
-          "end": null,
-          "start_label": "",
-          "end_label": "",
+          "start": 1689.525,
+          "end": 1708.085,
+          "start_label": "00:28:09.525",
+          "end_label": "00:28:28.085",
           "confidence": 0,
           "status": "manual",
           "notes": "音檔中找不到對應內容（）",
@@ -12882,17 +13028,21 @@
           "chapter_answer_ids": [
             "answer-a0f19d6ea25f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastEdited": "2026-12-06 21:36",
+            "lastPlayed": "2026-12-06 21:36"
+          }
         },
         {
           "questioner": "最幸运的人du",
           "question_time": "2024-02-21 10:45",
           "q_text": "师父好。我们前些世所修的法能相续吗？如果能相续，我们该如何契入前些世所修？如果不能相续，那为什么会对某些法门特别喜欢并且比同修进步的快？我们该该如何选择与自己相应的法？",
           "answer_text": "这个好像回答过吧？我好像昨天回答说，可以念法华经，念法华经有这个效果，可以把上辈子修行接过来的。但是你不管接还是不接，人还是会持续修行的。上一次修行的境界还是有所保留，只不过你的记忆被遮住的情况下，可能想不起来而已，到了机缘成熟的时候，还是会接触佛法，还是会继续修行。\n\n那什么法门适合？肯定是上辈子修过的法门更容易上手，这个是肯定的。选择哪个法门？看你喜欢哪个就哪个，别人怎么能告诉你是哪个法门？你自己看着哪个佛菩萨比较顺眼，那你就修他的法门就可以了。",
-          "start": 1706.86,
-          "end": 1758.56,
-          "start_label": "00:28:26.860",
-          "end_label": "00:29:18.560",
+          "start": 1708.085,
+          "end": 1758.66,
+          "start_label": "00:28:28.085",
+          "end_label": "00:29:18.660",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name | anchor:字級 manual | 2026-11-30 golden-calib: 1708.170→1706.860（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -12911,17 +13061,21 @@
           "chapter_answer_ids": [
             "answer-80f972b2e60a"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:36",
+            "lastEdited": "2026-12-06 21:36"
+          }
         },
         {
           "questioner": "东风4500",
           "question_time": "2024-02-21 10:08",
           "q_text": "明白师父的意思，我在基础阶段，可以从耳根圆通切到思情，我平时持观世音菩萨名号，思念对象是否可以是观世音菩萨？",
           "answer_text": "东风4500，可以的。你说耳根圆通法门，然后切到思情，也可以。你觉得这样的修法对你更适合，那就试试看吧。",
-          "start": 1758.56,
-          "end": 1773.11,
-          "start_label": "00:29:18.560",
-          "end_label": "00:29:33.110",
+          "start": 1758.66,
+          "end": 1774.011,
+          "start_label": "00:29:18.660",
+          "end_label": "00:29:34.011",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name；尾＝下段起點（鏈補合） | 2026-11-30 golden-calib: 1758.860→1758.560（agree/body8+name；opus/mp3 1758.84/1758.71；lead≤0.15s）",
@@ -12940,16 +13094,20 @@
           "chapter_answer_ids": [
             "answer-b157c9f74aa0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:36",
+            "lastEdited": "2026-12-06 21:36"
+          }
         },
         {
           "questioner": "Zhugewuyue",
           "question_time": "2024-02-20 22:07",
           "q_text": "顶礼泰师父，请问下怎么看待喝酒？有说法是喝酒昏智，伤害脑细胞。可以适量微醺吗？还是严格持戒，坚决不能碰？我前段时间晚饭经常喝点酒，然后晕晕乎乎的去读经。我之前这样读经有作用吗？",
           "answer_text": "怎么看待喝酒？能不喝就别喝。如果你在社会上混，不是必须喝酒的那种职业，最好别喝。然后，你就直接说你从来不喝酒就可以了，你别说我可以喝一点点，那就变成了给不给面子的问题，更麻烦。你就干脆说我沾酒就死，沾酒我就得去医院，这么说别人就不会再强迫你喝酒了，是不是？",
-          "start": 1773.11,
+          "start": 1774.011,
           "end": 1799.85,
-          "start_label": "00:29:33.110",
+          "start_label": "00:29:34.011",
           "end_label": "00:29:59.850",
           "confidence": 0.91,
           "status": "manual",
@@ -12969,7 +13127,11 @@
           "chapter_answer_ids": [
             "answer-e77f1fee9397"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:37",
+            "lastEdited": "2026-12-06 21:37"
+          }
         },
         {
           "questioner": "汐海沫",
@@ -12998,7 +13160,10 @@
           "chapter_answer_ids": [
             "answer-663fa7e90e19"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 21:37"
+          }
         }
       ],
       "closing": {
@@ -13011,7 +13176,10 @@
         "confidence": 0.7,
         "status": "manual",
         "notes": "",
-        "srt_preview": ""
+        "srt_preview": "",
+        "meta": {
+          "lastPlayed": "2026-12-06 21:37"
+        }
       }
     },
     {
