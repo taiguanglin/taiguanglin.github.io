@@ -2141,7 +2141,7 @@
   "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L16_merged_adjudication_r2.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "root_review_i_12",
+  "next_action": "root_review_i_58",
   "ordered_lectures": [
     1,
     2,
@@ -2168,7 +2168,7 @@
   "source_json": "audio_map3/lengyanjing.json",
   "work_table_sha256": "e31addbd7afc5dec6df17c7e997dca2d1c7773f9f36816c6edd850a14d92a1ba",
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L16_merged_review_r2_work.json",
-  "review_work_sha256": "74e177024bf55646a9d36c196159ad3f89558f70df00424fbe2d631a117c4ae1",
+  "review_work_sha256": "a3d94c8045f9ba8fb0a39274eb47b3139fab672c32cdf7ec67f8a8698dbc27ee",
   "review_union_indices": [
     0,
     1,
@@ -2308,9 +2308,7 @@
     8,
     9,
     10,
-    11
-  ],
-  "review_pending_indices": [
+    11,
     12,
     13,
     14,
@@ -2356,7 +2354,9 @@
     54,
     55,
     56,
-    57,
+    57
+  ],
+  "review_pending_indices": [
     58,
     59,
     60,
@@ -2425,10 +2425,10 @@
     123,
     124
   ],
-  "review_next_i": 12,
+  "review_next_i": 58,
   "review_mode": "root_only_recheck_not_independent_reviewer",
-  "updated_at": "2026-12-06T19:11:26.096650+08:00",
-  "last_checkpoint_at": "2026-12-06T19:11:26.096650+08:00",
+  "updated_at": "2026-12-06T21:43:16.456542+08:00",
+  "last_checkpoint_at": "2026-12-06T21:43:16.456542+08:00",
   "last_completed_i": 124,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
@@ -12109,7 +12109,7 @@
     }
   ],
   "review_complete": false,
-  "last_reviewed_i": 11,
+  "last_reviewed_i": 57,
   "resumed_at": "2026-12-06T14:19:12.126960+08:00",
   "resume_check": {
     "SoT_sha256": "6a30839e715e729cfaa4e96995c3587d176ccc79805db3cc2963f3ac63df973c",
@@ -13650,12 +13650,114 @@
         8,
         9,
         10,
-        11
+        11,
+        12
       ],
-      "count": 5,
-      "accept": 3,
+      "count": 6,
+      "accept": 4,
       "readback_valid": true,
       "replace": 2
+    },
+    {
+      "indices": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        55,
+        56,
+        57
+      ],
+      "count": 3,
+      "accept": 3,
+      "readback_valid": true
     }
   ],
   "ebook_verification": {

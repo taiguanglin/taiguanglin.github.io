@@ -24,7 +24,7 @@
   "current_lecture": 12,
   "current_audio": "2025年8月9日Tai师父讲经·六祖坛经(12).opus",
   "current_paragraph_count": 129,
-  "next_i": 101,
+  "next_i": 120,
   "completed_indices": [
     11,
     12,
@@ -115,7 +115,26 @@
     97,
     98,
     99,
-    100
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
   ],
   "completed_lectures": [],
   "pending_lectures": [
@@ -331,6 +350,57 @@
         99,
         100
       ]
+    },
+    {
+      "lo": 101,
+      "hi": 106,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106
+      ]
+    },
+    {
+      "lo": 107,
+      "hi": 112,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        107,
+        108,
+        109,
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "lo": 113,
+      "hi": 118,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ]
+    },
+    {
+      "lo": 119,
+      "hi": 119,
+      "count": 1,
+      "readback_valid": true,
+      "high_risk": [
+        119
+      ]
     }
   ],
   "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L12_adjudication_r4_work.json",
@@ -433,7 +503,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-06T19:20:13.708810+08:00",
+  "updated_at": "2026-12-06T21:36:36.009833+08:00",
   "lecture_history": [],
   "review_mode": "root_only_recheck_not_independent_reviewer",
   "skill": "audio_map3/skills/liuzutanjing-milli-align/SKILL.md",
@@ -444,16 +514,16 @@
   "review_completed_indices": [],
   "review_next_i": null,
   "readback_valid": true,
-  "next_action": "adjudicate_paragraph_101",
+  "next_action": "adjudicate_paragraph_120",
   "limitations": [
     "r4 is agent-generated candidate calibration, not human confirmation",
     "Do not set confirmed or reviewed",
     "r3 tables are evidence only; current pid/text and indices are authoritative",
     "ASR dumps are reproducible /tmp evidence, not durable adjudication storage"
   ],
-  "last_completed_i": 100,
-  "last_checkpoint_at": "2026-12-06T19:20:13.708810+08:00",
-  "work_table_sha256": "5077ac795df142a060367c5adf326e27c4695f91a186d861f26436675dc58a48",
+  "last_completed_i": 119,
+  "last_checkpoint_at": "2026-12-06T21:36:36.009833+08:00",
+  "work_table_sha256": "8da898143a7d90ab948082d53528487c78710ca038a04f105581b2b5951dcf5f",
   "resumed_at": "2026-12-06T15:20:40.594567+08:00",
   "resume_check": {
     "SoT_sha256": "265f8bfd6de8e39d959a36de2392c00c47383adabe8db9df501f3ea8cae47b1f",
