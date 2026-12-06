@@ -2574,8 +2574,12 @@ function deleteSegmentAt(segmentIndex) {
 function recomputeDirty() {
     const dirty = serializeMap(state.map) !== serializeMap(state.originalMap);
     state.dirty = dirty;
-    els.saveButton.disabled = !dirty && !state.usingDraft;
+    // While an upload is in flight the button must stay disabled, even if
+    // recomputeDirty() runs again (renderEditor etc.). Otherwise a second
+    // click would fire another PUT against the same sha.
+    els.saveButton.disabled = state.saving || (!dirty && !state.usingDraft);
     els.savePlayedButton?.classList.toggle('hidden', !dirty);
+    if (els.savePlayedButton) els.savePlayedButton.disabled = state.saving;
     els.draftBadge.classList.toggle('hidden', !state.usingDraft && !hasDraft(mapPath(state.month)));
     for (const card of els.editorRoot.querySelectorAll('.segment-card')) {
         const dirtyMark = card.querySelector('.segment-dirty');
@@ -2700,7 +2704,7 @@ function updateHistoryButtons() {
 }
 
 async function saveCurrentMap({ force = false, reason = 'edit' } = {}) {
-    if (!state.map) return;
+    if (!state.map || state.saving) return;
     if (!getPat()) {
         openSettings();
         setStatus('請先設定 PAT', 'error');
@@ -2719,6 +2723,10 @@ async function saveCurrentMap({ force = false, reason = 'edit' } = {}) {
     await flushDraft();
     setPendingSave(path);
     state.saving = true;
+    // Grey out both save buttons for the whole upload so a double click
+    // cannot fire a second PUT against the same sha.
+    els.saveButton.disabled = true;
+    if (els.savePlayedButton) els.savePlayedButton.disabled = true;
     setStatus('上傳中…（請勿重新整理；本機草稿已暫存）', 'loading');
     try {
         if (!state.currentSha) {
@@ -2768,6 +2776,8 @@ async function saveCurrentMap({ force = false, reason = 'edit' } = {}) {
         setStatus(error.message || String(error), 'error');
     } finally {
         state.saving = false;
+        // Re-enable the buttons only if there is still something to save.
+        recomputeDirty();
     }
 }
 
