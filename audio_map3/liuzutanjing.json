@@ -1,7 +1,7 @@
 {
   "series": "liuzutanjing",
   "book_number": 9,
-  "generated_at": "2026-12-04T12:53:51.097Z",
+  "generated_at": "2026-12-06T03:06:06.215Z",
   "lectures": {
     "1": {
       "audio": "2025年7月7日Tai师父讲经·六祖坛经(1).opus",
@@ -9046,7 +9046,7 @@
       "audio": "2025年8月8日Tai师父讲经·六祖坛经(11).opus",
       "title": "坛经（11）",
       "duration": 1787.818,
-      "reviewed": false,
+      "reviewed": true,
       "paragraphs": [
         {
           "pid": "p-sf51008ec",
@@ -9171,74 +9171,74 @@
         {
           "pid": "p-sb42b49b3",
           "text": "《坛经》第十一期，这本书的第六十八页，韦刺吏问，“往生西方极乐世界可行吗？”上一期回答过，这一期咱们继续看。",
-          "start": 0.92,
+          "start": 0.52,
           "end": 25.653,
           "conf": 0.95,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s11101630",
           "text": "使君但行十善，何须更愿往生？",
           "start": 25.653,
-          "end": 30.926,
+          "end": 30.826,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb9a918db",
           "text": "你要坚持行十善，十善业是什么？身三、口四、意三。如果坚持行十善的话，又有必要发愿往生极乐世界吗？",
-          "start": 30.926,
+          "start": 30.826,
           "end": 47.619,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s29835804",
           "text": "不断十恶之心，何佛即来迎请？",
           "start": 47.619,
-          "end": 52.033,
+          "end": 51.833,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se0917135",
           "text": "如果不断十恶之心，有十恶这种行为，以及心态——心里有十恶，行为和心态要区别开来。有些人心里有，但是不做出来，至少不算造了业；但是心里有的话，去西方极乐世界还是有难度的，所以很多人去不了。平时看他们天天念佛，做各种好事，但是心里的恶念没有灭尽，只是单纯在行蕴上做而已。那么什么佛会来迎请你呢？",
-          "start": 52.033,
-          "end": 101.493,
+          "start": 51.833,
+          "end": 103.194,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9e30b068",
           "text": "若悟无生顿法，见西方只在刹那；不悟念佛求生，路遥如何得达？",
-          "start": 101.493,
-          "end": 108.013,
+          "start": 103.194,
+          "end": 107.813,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s74b38e9c",
           "text": "悟了无生顿法。“无生”，在《楞伽经》里专门讲过，从佛的境界来看，一切妄想、分别、执着没有本体，也就是万法没有本体，从这个角度可以说法是无生。所以八地以上菩萨可以称之为无生，悟到了无生法忍。",
-          "start": 108.013,
-          "end": 134.36,
+          "start": 107.813,
+          "end": 134.16,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7af586ae",
           "text": "那么“无生顿法”，就是至少知道人有不生不灭的自性，在这里产生的所有妄想都是没有本体的，是可以灭掉的。从道理的层面上悟到了这个义理，也就是理悟了。如果悟了这个，去西方是刹那间的事。",
-          "start": 134.36,
+          "start": 134.16,
           "end": 166.745,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se93e6dd0",
@@ -9247,7 +9247,7 @@
           "end": 175.821,
           "conf": 0.7,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s787810cf",
@@ -9256,7 +9256,7 @@
           "end": 201.701,
           "conf": 0.55,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5762e44c",
@@ -9265,7 +9265,7 @@
           "end": 211.89,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sac5f2e3c",
@@ -9274,511 +9274,511 @@
           "end": 226.883,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb307d1aa",
           "text": "下面也是一个疑问，但是咱们不知道这是惠能显了神通，还是只是单纯嘴上说说义理，就不妄作评论。",
           "start": 226.883,
-          "end": 243.225,
+          "end": 243.125,
           "conf": 0.95,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-saf815053",
           "text": "众皆顶礼云：“若此处见，何须更愿往生？愿和尚慈悲，便现西方，普令得见。”",
-          "start": 243.225,
+          "start": 243.125,
           "end": 250.426,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s80c87609",
           "text": "所有人都向惠能顶礼，问道，如果在这里就能看见西方极乐世界，何须再发愿往生呢？希望和尚慈悲，现在就现出西方来，给大家看看。",
           "start": 250.426,
-          "end": 271.944,
+          "end": 271.644,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s46609e49",
           "text": "往下说了一段，还是义理。我们不知道他是单纯地靠这种义理来说服人，还是显了什么。但是在这里也没有说他显出了什么神通，只是讲了这么一段义理而已。",
-          "start": 271.944,
+          "start": 271.644,
           "end": 287.993,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-saacc450d",
           "text": "对于当下我们现在的人，如果这样做，我给你看一下西方极乐世界，然后再说一通义理的话，估计有人会骂人。",
           "start": 287.993,
-          "end": 302.081,
+          "end": 301.981,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfa12481f",
           "text": "师言：“大众！世人自色身是城，眼耳鼻舌是门。外有五门，内有意门。心是地，性是王。王居心地上，性在王在，性去王无。性在身心存，性去身心坏。佛向性中作，莫向身外求。",
-          "start": 302.081,
-          "end": 313.611,
+          "start": 301.981,
+          "end": 313.411,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se2140b6d",
           "text": "这是讲六根。把我们的色身当作一个城来看的话，眼、耳、鼻、舌、身是门。外有五门，里面还有意根，这也是一个门。把六根当作门来看。",
-          "start": 313.611,
+          "start": 313.411,
           "end": 336.444,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s81c52b04",
           "text": "“心是地，性是王”，由我们的妄想、分别、执着所构成的心，像土地一样；而性是土地上的王。那么“性”肯定指我们的自性，即八识阿赖耶识。“王居心地上，性在王在，性去王无”，王居住在心的土地上，心还是妄想、分别、执着。如果性在的话，那么王就在；如果性去了，王就没有了。",
           "start": 336.444,
-          "end": 375.885,
+          "end": 375.785,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1508ed45",
           "text": "“性在身心存，性去身心坏”，自性在的话，身心就存在；自性离开的话，身心就坏。“佛向性中作，莫向身外求”，成佛就是回到你的自性状态，所以不要身外求法。",
-          "start": 375.885,
+          "start": 375.785,
           "end": 411.412,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5a53789a",
           "text": "我个人感觉，“性在身心存，性去身心坏”，以及“王”和“心”的比喻不是很恰当，因为性没有来去，性就一直在那里。身心坏灭是因为我们的妄想、分别、执着在变化，所以有坏灭的过程，又会再生出来；生死轮回都是妄想、分别、执着形成的，并不是性。当然妄想、分别、执着的确在性中产生，但是性本身没有变化，它一直在那里。",
           "start": 411.412,
-          "end": 452.643,
+          "end": 452.443,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa1884d8f",
           "text": "所以“性在身心存，性去身心坏”，“性”没有什么来去之说，就像如来一样。所以我个人来看，这个比喻不是很恰当，可能对那个时代的人，这样说更好理解。",
-          "start": 452.643,
+          "start": 452.443,
           "end": 469.002,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s459c32dc",
           "text": "自性迷即是众生，自性觉即是佛。慈悲即是观音，喜舍名为势至。能净即释迦，平直即弥陀。",
           "start": 469.002,
-          "end": 474.71,
+          "end": 474.51,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s43cee061",
           "text": "自性迷了即是众生。自性这个八识阿赖耶识里产生妄想，把自己迷住了，那就变成了众生。自性觉就是佛，妄想都灭掉了，就是佛了。所以说众生是迷了的佛，佛是觉悟的众生。",
-          "start": 474.71,
-          "end": 494.245,
+          "start": 474.51,
+          "end": 494.045,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sdb22e924",
           "text": "“慈悲即是观音，喜舍名为势至”，这也是一种比喻，你有慈悲心，你也是观音菩萨；你有喜舍心，那你也是大势至菩萨。“能净即释迦，平直即弥陀”，能灭掉自己的妄想的话，那就是释迦；平等和直心，这就叫弥陀——阿弥陀佛。",
-          "start": 494.245,
+          "start": 494.045,
           "end": 523.152,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc677a195",
           "text": "人我是须弥，邪心是海水，烦恼是波浪，毒害是恶龙，虚妄是鬼神，尘劳是鱼鳖，贪嗔是地狱，愚痴是畜生。",
           "start": 523.152,
-          "end": 529.052,
+          "end": 528.852,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd4d3db37",
           "text": "“人我”，人相、我相，就是人我分别心。你有分别心的话，就像有一个须弥山一样。“邪心是海水”，邪恶的心态——不好的心、恶念，就像海水。",
-          "start": 529.052,
-          "end": 544.774,
+          "start": 528.852,
+          "end": 547.196,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sac9d2af5",
           "text": "须弥、海水、烦恼有先后顺序。先有须弥山，须弥山周围有香水海。所以在这里先有须弥山，然后有海水，有了海水之后再有波浪。所以，先有人我分别心，然后在这里产生了邪心这样的执着，有了这样不好的执着之后，就会产生痛苦，那就称之为“烦恼”。",
-          "start": 544.774,
+          "start": 547.196,
           "end": 585.773,
           "conf": 0.7,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3cd9db90",
           "text": "“毒害是恶龙”，在这里海水里有波浪，有波浪的世界里有妄想、分别、执着，而且有不好的、伤害别人的妄想就称之为“毒害”，像恶龙一样。",
           "start": 585.773,
-          "end": 602.118,
+          "end": 602.018,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-secfbeebb",
           "text": "“虚妄是鬼神”，在这里又出现了“虚妄”，虚妄是什么呢？虚伪的、假的、虚无的。“妄”可以看作妄言或者妄语，但好像不能看作“妄想”的“妄”，而是欺骗人的、造作的、假作的那种心态，称之为“鬼神”。前面有毒害——伤害人的心，就会出现这种造假的，或者欺瞒他人的虚伪的心态，这就叫“鬼神”。",
-          "start": 602.118,
-          "end": 642.395,
+          "start": 602.018,
+          "end": 642.195,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s35e7057e",
           "text": "“尘劳是鱼鳖”，尘劳是追逐红尘名利的心态，称之为“鱼鳖”。“贪嗔是地狱”，在追逐世间名利的时候，又多出了贪心和嗔心，这就会造成地狱。“愚痴是畜生”，“愚痴”简单来说就是不信因果，所以叫“畜生”。",
-          "start": 642.395,
-          "end": 673.183,
+          "start": 642.195,
+          "end": 673.083,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s77f218ad",
           "text": "善知识！常行十善，天堂便至；除人我，须弥倒；去邪心，海水竭；烦恼无，波浪灭；毒害除，鱼龙绝。",
-          "start": 673.183,
-          "end": 677.192,
+          "start": 673.083,
+          "end": 676.992,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5efc6fa5",
           "text": "如果经常行十善，天堂就到了；去掉人我分别心，须弥山就倒了；去掉邪恶的心——想伤害他人的这种心态或者不好的心态，海水就枯竭了；没有了烦恼，波浪就灭了，这也是比喻。烦恼从邪心当中升起，有坏的念头就会产生烦恼，因为坏的念头是难以实现的，升起来就有烦恼；毒害就是伤害他人的心态没有了，那么鱼龙就绝了。",
-          "start": 677.192,
-          "end": 726.97,
+          "start": 676.992,
+          "end": 726.77,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd9e9ea67",
           "text": "自心地上觉性如来，放大光明，外照六门清净，能破六欲诸天。",
-          "start": 726.97,
-          "end": 733.018,
+          "start": 726.77,
+          "end": 735.952,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s93284adf",
           "text": "在我们自性中的觉悟的心态或者状态，在那个境界里放出大光明。把六根照得清净一些，这样就可以破六欲诸天，就是有淫欲的境界。",
-          "start": 733.018,
+          "start": 735.952,
           "end": 760.597,
           "conf": 0.7,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfed88503",
           "text": "在这里“放大光明”，是与我们这个有黑暗的境界对比而说的。在佛的境界里，世界本来就是一片光明，甚至都不能说有光明，因为光明都是从我们的名相里出现的。",
           "start": 760.597,
-          "end": 780.726,
+          "end": 780.426,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s006d9a78",
           "text": "所以，“外照六门清净，能破六欲诸天”，就是用佛的智慧来观照我们所有的妄想、分别、执着，尤其是执着部分，六根都是执着中的注意力形成的。这样用光明来观照执着心的话，就可以超越有淫欲的诸天。",
-          "start": 780.726,
-          "end": 809.469,
+          "start": 780.426,
+          "end": 809.169,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8de16f46",
           "text": "在这里“六欲诸天”可能是天界的统称，六欲天和后面诸天加起来，也可以称之为六欲诸天。但是在大部分情况下，六欲诸天只是指六欲天。",
-          "start": 809.469,
-          "end": 828.715,
+          "start": 809.169,
+          "end": 828.515,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa80b43d3",
           "text": "自性内照，三毒即除，地狱等罪，一时销灭，内外明彻，不异西方。不作此修，如何到彼？",
-          "start": 828.715,
-          "end": 834.542,
+          "start": 828.515,
+          "end": 836.171,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s664fb3b6",
           "text": "返观内照，把心里的三毒——贪、嗔、痴给灭掉，地狱等罪就消灭了。心里和心外都明彻了，就和去了西方极乐世界是一样的。如果你不这样修的话，怎么能去那里呢？",
-          "start": 834.542,
-          "end": 867.298,
+          "start": 836.171,
+          "end": 867.098,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6b2b0ba8",
           "text": "再回来看“自性内照，三毒即除，地狱等罪，一时销灭”这句话。在那个时代并没有展开讲业的原理，因为这也是一种方便法，不讲业，先把人引进来；哪怕你相信即身成佛这样的说法，也先把你引进来，让你开始修行。",
-          "start": 867.298,
+          "start": 867.098,
           "end": 889.176,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s482db018",
           "text": "如果把业的原理都给讲清楚了，你要度所有和你有缘的众生，才能成佛。尤其是罪业多的人，当下还在从事不好的行业的人，他可能就开始摆烂了；已经造了这么多业，修不修都没什么太大意义了，这辈子反正没什么希望了。这样一想很多人就不那么精进修行了。",
           "start": 889.176,
-          "end": 917.54,
+          "end": 916.273,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb6f81f93",
           "text": "一开始不讲业，也不说你需要度人。所以小乘是不度人的，他们也不讲究什么普度众生的信念与大愿，只要修好自己就可以了。",
-          "start": 917.54,
-          "end": 931.41,
+          "start": 916.273,
+          "end": 930.51,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1960014a",
           "text": "所以这些都是方便法。在这里也说“三毒即除，地狱等罪，一时销灭”，你只要把心里的贪、嗔、痴给灭了，那么地狱等罪也消灭。不讲你以前造过的业肯定会有相应的果报这些话。我们可以把它当作一种先把人引进来的方便法。",
-          "start": 931.41,
+          "start": 930.51,
           "end": 954.519,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8faebe6d",
           "text": "大众闻说，了然见性。",
           "start": 954.519,
-          "end": 958.23,
+          "end": 957.63,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6a513b6c",
           "text": "大众听了，都见到了自性。至少理悟到我们都有一个不生不灭的自性，在这里产生的妄想、分别、执着都是没有本体的，都是可以当作幻觉来看的，所以可以灭掉。",
-          "start": 958.23,
-          "end": 972.88,
+          "start": 957.63,
+          "end": 972.18,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s06008813",
           "text": "悉皆礼拜，俱叹善哉！唱言：“普愿法界众生，闻者一时悟解。”",
-          "start": 972.88,
-          "end": 983.56,
+          "start": 972.18,
+          "end": 982.689,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2c0e02b5",
           "text": "大家都向惠能礼拜之后感叹，所有法界众生们听到的话，都会一时之间解悟核心的佛法。",
-          "start": 983.56,
-          "end": 1000.37,
+          "start": 982.689,
+          "end": 999.59,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s27b47304",
           "text": "到这里，也没有说惠能真的把西方极乐世界，直接给他们现出来看了。我不知道光说这样的理论，那个时代的人会不会接受和相信；放到当下的话，可能不太能接受。现在的人都精明得很，你光说理论，不拿出什么东西来给他看看，尤其是自己说我给大家看一看西方极乐世界，然后不拿出来看的话，估计很多人不会相信这样的行为。但是可能那个时代的人比较纯真，所以光听了一段理论之后悟解了。",
-          "start": 1000.37,
-          "end": 1039.175,
+          "start": 999.59,
+          "end": 1039.375,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s11c42bfb",
           "text": "师言：“善知识！若欲修行，在家亦得，不由在寺。在家能行，如东方人心善；在寺不修，如西方人心恶。但心清净，即是自性西方。”",
-          "start": 1039.175,
-          "end": 1050.56,
+          "start": 1039.375,
+          "end": 1049.942,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s34ae8665",
           "text": "如果想修行的话，在家也能修行，不需要在寺。在家修行，就像东方人心善。我们就叫东方人，这是和西方极乐世界相对而说的。就算出家在寺院里待着，而不修行的话，那么和西方极乐世界的人心恶一样。让自己的心清净，灭掉没必要的妄想、分别、执着的话，这样等同于是在西方，在自性中达到了西方的境界。",
-          "start": 1050.56,
-          "end": 1103.49,
+          "start": 1049.942,
+          "end": 1102.69,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0be9a7f0",
           "text": "韦公又问：“在家如何修行？愿为教授！”师言：“吾与大众说无相颂，但依此修，常与吾同处无别。若不依此修，剃发出家，于道何益？”颂曰：",
-          "start": 1103.49,
-          "end": 1108.4,
+          "start": 1102.69,
+          "end": 1107.5,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s88613d53",
           "text": "韦刺史又问，在家怎么修行呢？惠能说，我教大家无相颂，按照这个来修行，就等同于和我一直在一起。如果不按照无相颂来修行的话，就算剃发出家了，对于“道”没有什么利益，即在佛法上没有什么利益。“道”就是佛法。",
-          "start": 1108.4,
+          "start": 1107.5,
           "end": 1147.047,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd0937385",
           "text": "心平何劳持戒？行直何用修禅？",
           "start": 1147.047,
-          "end": 1154.474,
+          "end": 1154.274,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1bdfeabe",
           "text": "“心平”，就是用平等心看待世界，又有必要持戒吗？“行直”，行为是直心，就是没有那种害人的心态，也没有不好的行为，这种叫“行直”。这样的话就不需要修禅。",
-          "start": 1154.474,
-          "end": 1180.498,
+          "start": 1154.274,
+          "end": 1179.221,
           "conf": 0.7,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s559dc01b",
           "text": "在这里我们要理解，那个时代的人可能很关注持戒、修禅，大家都觉得必须持戒、修禅才能怎么怎么样。所以惠能反过来说，你只要达到这样的要求，就算没有持戒、修禅，那也可以称之为修行。所以惠能在前面就反对修禅定、求解脱。",
-          "start": 1180.498,
-          "end": 1214.31,
+          "start": 1179.221,
+          "end": 1212.145,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc556387c",
           "text": "恩则孝养父母，义则上下相怜。",
-          "start": 1214.31,
-          "end": 1218.29,
+          "start": 1212.145,
+          "end": 1215.223,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sabd6feb5",
           "text": "要懂得感恩、报恩，这就需要先做到孝养父母。（要做到）现在我们所说的讲义气，或者古人说的义，那么身份高低的人之间就要互相怜爱。",
-          "start": 1218.29,
-          "end": 1238.24,
+          "start": 1215.223,
+          "end": 1237.14,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sff8fbadc",
           "text": "让则尊卑和睦，忍则众恶无喧。",
-          "start": 1238.24,
-          "end": 1241.142,
+          "start": 1237.14,
+          "end": 1239.419,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb0389cb4",
           "text": "要谦让，这样身份高低的人之间，都可以和睦相处。“喧”是往外宣传的意思。看到别人的坏处、毛病，不要到处传播，这叫“忍”。忍就不要到处传播恶，传播善就可以了。别人做了好事，你可以帮着宣传一下，但是别人的一些坏毛病就不要到处乱说。这是我们的一种行为准则，但是很多人刚好反着来，别人的好事不说，光说坏事，甚至无中生有地乱说。",
-          "start": 1241.142,
+          "start": 1239.419,
           "end": 1286.341,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sba9de05f",
           "text": "若能钻木出火，淤泥定生红莲。",
           "start": 1286.341,
-          "end": 1291.26,
+          "end": 1290.019,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s57ec6b93",
           "text": "如果钻木就可以出火的话，淤泥肯定能生出红莲。钻木出火，从那个时代的人的理念来看，有点难以理解。木头里怎么能生出火呢？因为用我们现在科学的观点，大家都能接受，但是对那个时代的人来说，钻木出火的方法有点难以理解。虽然相信钻木是可以出火的，但是他可能难以相信，木头里可以生出火这样的自然现象。所以他用这个来比喻，如果木头里都可以生出火的话，那么淤泥里定能生出莲花。",
-          "start": 1291.26,
-          "end": 1338.87,
+          "start": 1290.019,
+          "end": 1337.902,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb1701d42",
           "text": "苦口的是良药，逆耳必是忠言。",
-          "start": 1338.87,
-          "end": 1341.65,
+          "start": 1337.902,
+          "end": 1341.25,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s899fd675",
           "text": "大家都知道，好话是难听的，所以逆耳叫忠言，苦口的是良药。别人劝你做好事，总之，往好的方向劝的话都是不好听的。",
-          "start": 1341.65,
-          "end": 1361.066,
+          "start": 1341.25,
+          "end": 1360.866,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s62794adc",
           "text": "改过必生智慧，护短心内非贤。",
-          "start": 1361.066,
-          "end": 1366.165,
+          "start": 1360.866,
+          "end": 1366.065,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9f98d9a7",
           "text": "有过错的话，改了就会生出智慧来。“护短”就是我们现代人常说的“护犊子”，保护自己的孩子，哪怕是错了，也要站在自己孩子这边，这种心态叫“护短”。除了孩子之外，长官可以保护自己的手下，家庭成员之间互相偏袒，这种都叫护短心。",
-          "start": 1366.165,
-          "end": 1393.08,
+          "start": 1366.065,
+          "end": 1391.861,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4404fcda",
           "text": "还有对自己的过错极力维护和辩护，这样的行为也叫护短心。有了错，你就大大方方地承认，然后改过就可以了，不需要在那一直辩解，把自己的责任都推给别人，或者否定自己的错误，这种也可以称为护短心。",
-          "start": 1393.08,
+          "start": 1391.861,
           "end": 1413.226,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9eda333f",
@@ -9787,169 +9787,169 @@
           "end": 1428.922,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3f2f0417",
           "text": "日用常行饶益，成道非由施钱。",
           "start": 1428.922,
-          "end": 1434.55,
+          "end": 1433.555,
           "conf": 0.7,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s66bfbfa9",
           "text": "“日用”，指平常的生活。“常行饶益”就是饶益众生的意思，多做好事，帮助其他众生，做一些利益众生的事，而不是只做利益自己的事。后面这句也是同样的话，成道、成佛并不是布施钱财而来的，是平时多做利益众生的事。",
-          "start": 1434.55,
+          "start": 1433.555,
           "end": 1461.87,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbe6bdf69",
           "text": "菩提只向心觅，何劳向外求玄。",
           "start": 1461.87,
-          "end": 1468.164,
+          "end": 1465.75,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc3ff7cd6",
           "text": "“菩提”，前面讲过是代名词，因为佛在菩提树下成道了，所以把菩提比作智慧或者佛，那么在这里应该指佛的智慧。“菩提只向心觅”，佛的智慧在你的心中，成佛也是向内求的。“何劳向外求玄”，不需要向外求玄。“玄”可以看作玄学，在这里也指佛学。",
-          "start": 1468.164,
-          "end": 1499.41,
+          "start": 1465.75,
+          "end": 1498.41,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7ed645bd",
           "text": "听说依此修行，西方只在目前。",
-          "start": 1499.41,
-          "end": 1503.12,
+          "start": 1498.41,
+          "end": 1502.52,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8c8192b7",
           "text": "按照这个来修行的话，西方就在眼前。",
-          "start": 1503.12,
-          "end": 1507.38,
+          "start": 1502.52,
+          "end": 1506.48,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfd454845",
           "text": "师复曰：“善知识！总须依偈修行，见取自性，直成佛道。时不相待，众人且散，吾归曹溪。众若有疑，却来相问。”",
-          "start": 1507.38,
-          "end": 1515.62,
+          "start": 1506.48,
+          "end": 1515.02,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s37da18a2",
           "text": "大家按照偈语来修行，再回到自己的自性当中，这一生就能在佛法上、修行上有所成就。时间不等人，大家就散了，我回曹溪去了。大家有什么疑问，来问我就行。",
-          "start": 1515.62,
-          "end": 1545.401,
+          "start": 1515.02,
+          "end": 1544.501,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s321f5236",
           "text": "时，刺史、官僚、在会善男信女，各得开悟，信受奉行。",
-          "start": 1545.401,
-          "end": 1551.582,
+          "start": 1544.501,
+          "end": 1550.682,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3eb7906c",
           "text": "当时的这些听众们都开悟了，理解了义理，然后信受奉行。到这里，上一期讲的是惠能对功德的理解；这一期讲的是对往生的理解，所有往生的法可以看作是方便法，都是针对一些听众来说的。当时的很多人都是嘴上一直念着阿弥陀佛，求生西方，但是在行为上和一些义理上不够通达。所以惠能就讲了这一段，主要是让你在行为上先行十善，然后在义理上要通透。",
-          "start": 1551.582,
-          "end": 1603.27,
+          "start": 1550.682,
+          "end": 1602.47,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s07c257a9",
           "text": "那么西方极乐世界怎么才能去？我在《坐禅2》中说了，净土法门讲究信、愿、行。信，就是相信西方极乐世界、西方三圣真实存在，也相信自己可以去。愿，有往生西方极乐世界的愿望；行，戒行、善行、修行。这些都做到了，如果感觉不够，接着再多做功德。在条件允许的情况下，多做功德来填不够的部分，基本上是可以去的。",
-          "start": 1603.27,
-          "end": 1640.6,
+          "start": 1602.47,
+          "end": 1640.1,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s86be918b",
           "text": "而且去的方式并不是菩萨带着你飞十万八千里，才到那里。大家首先在义理上要通透。所有的佛世界都是佛在自己的意识里创造出来的幻境，所以不同的佛世界在自性这个层面上也是重叠在一起的。所以，按现在的说法，去其他佛世界只是在佛菩萨的加持下，把构成你当下的心的意识层面的粒子给改变一下频率，这样瞬时就会到达那里。不是带着你飞来飞去。",
-          "start": 1640.6,
-          "end": 1682.799,
+          "start": 1640.1,
+          "end": 1682.499,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8a17d884",
           "text": "你只要知道这个世界的基本构造和原理，那应该更容易一些；如果你心里想着，那个世界离这里很遥远，那可能就更遥远。",
-          "start": 1682.799,
-          "end": 1696.902,
+          "start": 1682.499,
+          "end": 1696.602,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s426c0f7a",
           "text": "到了阿罗汉的境界，还有十方分别，有不同佛世界的分别心。在阿罗汉的境界里看，可能世界就像电影里演的平行宇宙一样，一个一个小球无限地延伸开去，每一个小球都是佛世界。",
-          "start": 1696.902,
-          "end": 1716.842,
+          "start": 1696.602,
+          "end": 1716.642,
           "conf": 0.7,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s194b7788",
           "text": "但是在菩萨的世界里，这些小球——不同佛世界的区别是没有的。菩萨可以随心所欲地去任何世界，只要改变一些妄想，和那个世界的佛相应，就可以去到那个佛的世界。",
-          "start": 1716.842,
-          "end": 1733.403,
+          "start": 1716.642,
+          "end": 1733.203,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5afc3382",
           "text": "所以你明白了义理，去西方极乐世界也不是很难的事。有些人也没有精进修行，只是一心念佛，算不算精进修行不好说。在惠能这里，只是嘴上一直念，都不能算修行。有些人只是单纯念佛，没有禅定功夫，平时做的好事也不是那么多，只是把基本的做一点，但是也有往生的事例。",
-          "start": 1733.403,
-          "end": 1765.833,
+          "start": 1733.203,
+          "end": 1765.633,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd28048dd",
           "text": "所以相比修禅定、求解脱，目前看来，去西方极乐世界要容易一些。而且我们这个世界的佛法剩下的时间不多，所以我劝大家先去西方极乐世界，后面的事以后再想。",
-          "start": 1765.833,
-          "end": 1784.185,
+          "start": 1765.633,
+          "end": 1784.585,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s409faccd",
           "text": "这一期就讲到这里。",
-          "start": 1784.185,
+          "start": 1784.585,
           "end": 1787.818,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         }
       ]
     },
