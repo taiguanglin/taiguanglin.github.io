@@ -16138,7 +16138,7 @@
           "q_text": "1、已经成功去了极乐世界的人，如果再来娑婆世界，是不是必须是阿罗汉以上的人才能回来消业？",
           "answer_text": "去极乐世界的人回来的话，肯定是阿罗汉以上，你没到阿罗汉之前先出来的话，可能又回不去了，又变成这里的众生在这里轮回起来了。",
           "start": 1.67,
-          "end": 12.3,
+          "end": 11.7,
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:q_body+echain | html-resplit: 依 wenda2_ebook 問題邊界重新分段（切分多題段），待人工確認 | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | anchor:字級 opus/mp3 1.85/1.82 | 2026-11-28 qa-fix: 依 wenda2_ebook 問答邊界將問題／答案文字歸位，待人工確認 | 2026-11-30 golden-calib: 1.800→1.670（agree/head8；opus/mp3 1.85/1.82；lead≤0.15s）",
@@ -16153,21 +16153,24 @@
           ],
           "srt_preview": "去极乐世界的人回来的话肯定是阿罗汉以上啊你别没到阿罗汗之间你先出来的话可能又回不去了这个又变成这里的主城在这里轮回起来了还有这个春夏秋冬时这无声啊",
           "start_label": "00:00:01.670",
-          "end_label": "00:00:12.300",
+          "end_label": "00:00:11.700",
           "index": 1,
           "question_id": "question-ef6bf898d259",
           "stable_key": "2024-02-25-main#1",
           "q_preview": "1、已经成功去了极乐世界的人，如果再来娑婆世界，是不是必须是阿罗汉以上的人才能回来消业？",
           "answer_preview": "去极乐世界的人回来的话，肯定是阿罗汉以上，你没到阿罗汉之前先出来的话，可能又回不去了，又变成这里的众生在这里轮回起来了。",
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:39"
+          }
         },
         {
           "questioner": "无名",
           "question_time": "2024-02-25",
           "q_text": "2、春夏秋冬、大自然的各种规律，这些算是佛设计的吗？",
           "answer_text": "春夏秋冬，既有众生的业和缘，也有设计的部分。众生的业也决定了有春夏秋冬这个规律。因为毕竟春夏秋冬每个季节，动物的活动都不一样，都是有规律的。人们的耕种、农业都有规律，它是和众生的业相关的。",
-          "start": 12.3,
-          "end": 40.42,
+          "start": 11.7,
+          "end": 40.12,
           "confidence": 0.85,
           "status": "manual",
           "notes": "repaired:q_body+echain | html-resplit: 依 wenda2_ebook 問題邊界重新分段（切分多題段），待人工確認 | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | anchor:字級 opus/mp3 21.95/21.86 | anchor:字級 opus/mp3 21.81/21.83 | 2026-11-28 qa-fix: 依 wenda2_ebook 問答邊界將問題／答案文字歸位，待人工確認 | 2026-11-30 golden-calib: 21.790→12.300（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -16181,23 +16184,27 @@
             "answer-1d105442a401"
           ],
           "srt_preview": "去极乐世界的人回来的话肯定是阿罗汉以上啊你别没到阿罗汗之间你先出来的话可能又回不去了这个又变成这里的主城在这里轮回起来了还有这个春夏秋冬时这无声啊",
-          "start_label": "00:00:12.300",
-          "end_label": "00:00:40.420",
+          "start_label": "00:00:11.700",
+          "end_label": "00:00:40.120",
           "index": 2,
           "question_id": "question-6141908df54d",
           "stable_key": "2024-02-25-main#2",
           "q_preview": "2、春夏秋冬、大自然的各种规律，这些算是佛设计的吗？",
           "answer_preview": "春夏秋冬，既有众生的业和缘，也有设计的部分。众生的业也决定了有春夏秋冬这个规律。因为毕竟春夏秋冬每个季节，动物的活动都不一样，都是有规律的。人们的耕种、农业都有规律，它是和众生的业相关的。",
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:39",
+            "lastEdited": "2026-12-06 17:39"
+          }
         },
         {
           "questioner": "無生",
           "question_time": "2024-02-25",
           "q_text": "近一年来，每天坐3、4坐，坐的时间30到50分钟左右。主要是清洗脉轮。大半年下来，只觉得心脏病越来越严重，大年三十眩晕症犯了爬不起来，坚持了三年的功课都断了，能想起来的就只有阿弥陀佛四个字！人生病苦、老苦以至，只能专念佛号（以前对咒非常感兴趣，还学梵文）",
           "answer_text": "无生：你看过十年前的那本书没有？先练腹式呼吸，该练的都得练上，磕头也得赶上，你别一下子就上座，（你的状况）是什么都没有提前准备就开始直接打坐，然后出现这种问题的。你也没说具体情况，我也不知道。",
-          "start": 40.42,
+          "start": 40.12,
           "end": 64.19,
-          "start_label": "00:00:40.420",
+          "start_label": "00:00:40.120",
           "end_label": "00:01:04.190",
           "confidence": 0.85,
           "status": "manual",
@@ -16217,7 +16224,11 @@
           "chapter_answer_ids": [
             "answer-336fda6bc625"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:40",
+            "lastEdited": "2026-12-06 17:39"
+          }
         },
         {
           "questioner": "用志不分",
@@ -16246,7 +16257,10 @@
           "chapter_answer_ids": [
             "answer-4db60ff8e447"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:40"
+          }
         },
         {
           "questioner": "用志不分",
@@ -16275,7 +16289,10 @@
           "chapter_answer_ids": [
             "answer-982b75754721"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:40"
+          }
         },
         {
           "questioner": "无明萤火",
@@ -16283,9 +16300,9 @@
           "q_text": "师父，弟子又来问问题了，感恩师父，问题见下：\n1、释迦牟尼佛在灵山以正法眼藏付与大弟子迦叶，我一直想不明白什么是正法眼藏，为什么是眼藏呢？眼在这里意味着什么？是眼藏神，眼和心关系密切的原因吗？",
           "answer_text": "无明萤火：正法眼藏在这里是一种比喻。给迦叶传的是用菩萨的“妄想”来观下边的“分别心”和“执着心”。观，在这里比喻成用“眼”，实际上是用“心”，（其实）也没法说是用心，或者是用“妄想”来观，怎么说都很难解释、很难比喻。而且禅宗是什么？是以心传心，是两个阳神重叠在一起的状态下，把上一个禅定状态让下边的人体验一下，就（是用）这种办法传授的。所以，正法眼藏，不要用你的眼睛来看，说真的不用抠这些字眼。",
           "start": 169.82,
-          "end": 224.66,
+          "end": 224.36,
           "start_label": "00:02:49.820",
-          "end_label": "00:03:44.660",
+          "end_label": "00:03:44.360",
           "confidence": 0.92,
           "status": "manual",
           "notes": "answer_opening | anchor:字級 manual | 2026-11-30 golden-calib: 169.940→169.820（agree/head8；opus/mp3 170.21/169.97；lead≤0.15s）",
@@ -16304,16 +16321,19 @@
           "chapter_answer_ids": [
             "answer-5325ca5758c4"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:40"
+          }
         },
         {
           "questioner": "无明萤火",
           "question_time": "2024-02-25",
           "q_text": "2、师父是否可以详细开示因果律？辱骂诽谤品行不正的贫贱之人和辱骂诽谤德行兼备的富贵之人，同样的恶业因为作用的对象不同，得到的果报是否也不同？",
           "answer_text": "因果律，我这几天一直在讲“业”，已经讲得差不多了。你问的那个问题“是攻击好人果报大，还是攻击坏人果报大”？那得看（行为对）对方产生的效果了。按理说，好人心量大的话，可能对你没什么太大的伤害，不会有反击，但是坏人就不一样了。所以有这样的话——“宁可得罪君子、也不得罪小人”。",
-          "start": 224.66,
+          "start": 224.36,
           "end": 256.67,
-          "start_label": "00:03:44.660",
+          "start_label": "00:03:44.360",
           "end_label": "00:04:16.670",
           "confidence": 0.92,
           "status": "manual",
@@ -16333,7 +16353,11 @@
           "chapter_answer_ids": [
             "answer-78882f63c4d8"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:40",
+            "lastEdited": "2026-12-06 17:40"
+          }
         },
         {
           "questioner": "小志",
@@ -16362,7 +16386,10 @@
           "chapter_answer_ids": [
             "answer-505fc1148ca4"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:40"
+          }
         },
         {
           "questioner": "彼岸",
@@ -16391,7 +16418,10 @@
           "chapter_answer_ids": [
             "answer-a6da8c74fc5e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:40"
+          }
         },
         {
           "questioner": "志在解脱",
@@ -16420,7 +16450,10 @@
           "chapter_answer_ids": [
             "answer-8693655ade3e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:41"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
@@ -16428,9 +16461,9 @@
           "q_text": "1、师父。感觉自己实在发不出大愿，而且也不敢随便发愿，怕到时候愿力牵引，可不可以按阿弥陀佛48大愿来发？佛菩萨发什么愿自己发什么愿?这样自己对往生有信愿，对阿弥陀佛48愿也有信心。",
           "answer_text": "念佛方能消宿业，发不出大愿也可以，你只要认为大愿是未来的大方向就行。而且你单纯的是发愿去极乐世界，有往生之愿也可以。但是前面的戒行、善行、修行都得跟上，甚至不打坐也可以，这个方法就是最简单的了。",
           "start": 373.02,
-          "end": 396.63,
+          "end": 396.13,
           "start_label": "00:06:13.020",
-          "end_label": "00:06:36.630",
+          "end_label": "00:06:36.130",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name | anchor:字級 manual | 2026-11-30 golden-calib: 373.150→373.020（agree/head5；opus/mp3 373.2/373.17；lead≤0.15s）",
@@ -16449,16 +16482,19 @@
           "chapter_answer_ids": [
             "answer-70c4eed0f26d"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:41"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
           "question_time": "2024-02-25",
           "q_text": "2、净空老法师是其他世界的菩萨，为啥一生都在弘扬极乐世界？其对接引学佛有极大意义，也是剧本安排好的嘛。",
           "answer_text": "净空法师是其他世界的，但是他要来这里带他的几个人，那就得按照我们的规矩来，不能传其他世界的法，只能传极乐世界的法。",
-          "start": 396.63,
+          "start": 396.13,
           "end": 410.54,
-          "start_label": "00:06:36.630",
+          "start_label": "00:06:36.130",
           "end_label": "00:06:50.540",
           "confidence": 0.92,
           "status": "manual",
@@ -16478,7 +16514,11 @@
           "chapter_answer_ids": [
             "answer-250ceb404341"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:41",
+            "lastEdited": "2026-12-06 17:41"
+          }
         },
         {
           "questioner": "灵光台",
@@ -16507,7 +16547,10 @@
           "chapter_answer_ids": [
             "answer-2afac5690ab3"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:41"
+          }
         },
         {
           "questioner": "安_Tai",
@@ -16515,9 +16558,9 @@
           "q_text": "您2月19号开示的加持传递的逻辑，我忽然想到几年前听别人说过极乐世界有亲戚的话，往生极乐的希望比较大，这个就是前世记忆和互动带来的好处吧，也就是加持，我可以这么理解吗？",
           "answer_text": "安_Tai，对，你说的对，你认识的人当中，已经有人去了极乐世界的话，你去起来就有点方便，而且可能阿弥陀佛来接你的时候，他也会出现，你就更容易被他那边吸引过去。",
           "start": 444.91,
-          "end": 462.23,
+          "end": 462.13,
           "start_label": "00:07:24.910",
-          "end_label": "00:07:42.230",
+          "end_label": "00:07:42.130",
           "confidence": 0.92,
           "status": "manual",
           "notes": "首字錨定:「安泰啊」＝「安_Tai」名 onset 445.07（FunASR 安@445.07；原 446.0 早 0.93s）；尾＝#14 起點 463.9（原值 ✓）；repaired:fuzzy-mid(0.69) | anchor:字級 opus/mp3 445.08/445.06 | anchor:字級 opus/mp3 445.07/445.29 | anchor:字級 manual | 2026-11-30 golden-calib: 445.060→444.910（agree/body8+name；opus/mp3 445.28/445.06；lead≤0.15s）",
@@ -16536,16 +16579,19 @@
           "chapter_answer_ids": [
             "answer-5365522e1543"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:41"
+          }
         },
         {
           "questioner": "靖垧",
           "question_time": "2024-02-25 17:43",
           "q_text": "顶礼师父，请问有多少个子女是命中注定的吗？修行人是不是最好不要有那么多的子女牵绊，最近家人催着要二胎，一直在纠结要不要，怕要了二胎，更多的精力会被家庭子女给牵绊。感恩师父答疑。",
           "answer_text": "靖垧：生几个孩子的问题，我就跟你这么说吧：以业的角度考虑，我们要投胎一次就得遇到一对父母，我们起码也得养两个孩子才能为下一世的投胎做准备。我这一世既然结婚了，生了两个孩子，干脆生四个六个，这不挺好吗？这世就专注于造这个善业——养孩子的善业。如果我这回养了六个孩子，至少未来三世都有了父母，那我至少有两世是可以出家修行的，（可以）不管父母的。第三世我再回家再生，这样你看怎么样？",
-          "start": 462.23,
+          "start": 462.13,
           "end": 511.71,
-          "start_label": "00:07:42.230",
+          "start_label": "00:07:42.130",
           "end_label": "00:08:31.710",
           "confidence": 0.92,
           "status": "manual",
@@ -16565,7 +16611,11 @@
           "chapter_answer_ids": [
             "answer-8e763a916b35"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:41",
+            "lastEdited": "2026-12-06 17:41"
+          }
         },
         {
           "questioner": "冰",
@@ -16594,7 +16644,10 @@
           ],
           "html_verbatim": true,
           "start_label": "00:08:31.710",
-          "end_label": "00:08:39.620"
+          "end_label": "00:08:39.620",
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "冰",
@@ -16623,7 +16676,11 @@
           ],
           "html_verbatim": true,
           "start_label": "00:08:39.620",
-          "end_label": "00:08:57.980"
+          "end_label": "00:08:57.980",
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42",
+            "lastEdited": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "果慧",
@@ -16652,7 +16709,11 @@
           "chapter_answer_ids": [
             "answer-ff466087600d"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42",
+            "lastEdited": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "果慧",
@@ -16660,9 +16721,9 @@
           "q_text": "2、灭文字妄想念经的时候不出声音念，嘴动，但是时间长了嘴就忘记动了，这种可以吗？会有影响吗？",
           "answer_text": "你能够不动嘴的念，说明你在默念了。因为我们没有办法长时间的默念，经常被文字妄想打断，所以没有办法的情况下才出声念；出声念又耗气，然后就不出声音——声带不动只动嘴的念。你如果是真的可以默念的话，那就更好了。",
           "start": 547.99,
-          "end": 573.34,
+          "end": 573.24,
           "start_label": "00:09:07.990",
-          "end_label": "00:09:33.340",
+          "end_label": "00:09:33.240",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:shingle | anchor:字級 manual | 2026-11-30 golden-calib: 548.170→547.990（agree/head8；opus/mp3 548.22/548.14；lead≤0.15s）",
@@ -16681,16 +16742,19 @@
           "chapter_answer_ids": [
             "answer-691f21ddb6a3"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "安_Tai",
           "question_time": "2024-02-25 14:43",
           "q_text": "祝太师父六时吉祥！\n意识遍虚空，想请问一下太师父讲法时，三界(欲界，色界，无色界)的天人如果感应到师父讲法，也会下来听的吧？",
           "answer_text": "安_Tai：这是在问天人有没有来听？有吧。因为大师兄说的，我就信呗。",
-          "start": 573.34,
+          "start": 573.24,
           "end": 586.86,
-          "start_label": "00:09:33.340",
+          "start_label": "00:09:33.240",
           "end_label": "00:09:46.860",
           "confidence": 0.92,
           "status": "manual",
@@ -16710,7 +16774,11 @@
           "chapter_answer_ids": [
             "answer-d883ec0059cf"
           ],
-          "html_verbatim": false
+          "html_verbatim": false,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42",
+            "lastEdited": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "肝胆相照1914",
@@ -16739,7 +16807,10 @@
           "chapter_answer_ids": [
             "answer-2b0fb6d774db"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "采薇98",
@@ -16768,7 +16839,10 @@
           "chapter_answer_ids": [
             "answer-37031eadb35d"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "虔诚的行者",
@@ -16776,9 +16850,9 @@
           "q_text": "太师父好，未来无法预知，只能珍惜现在，因此想提前问下师父，双盘打通各大关键穴位需要花的大概时间，作为后面很长一段时间修行的参考，比如通开跨大概多长时间？通开尾闾大概要多长时间？再往上一直打通督脉，任脉，中脉等形成完整循环，感谢太师父。",
           "answer_text": "虔诚的行者：你修行不用以这种方式定目标，你就定每天的量，我每天打坐多长时间，至少有一次是要坐到极限——自己实在坚持不了的程度，这样就可以了。还有磕头念佛，戒行、善行、修行都得跟上。千万不要说你要多长时间内、哪个时间节点之前要做到、要修到什么程度，这是给自己自寻烦恼的。\n\n就像这边有一位年轻女孩，她给自己定个几百座内要达到初禅，她要达不到怎么办？是不是又给自己增加了新的烦恼？而且（几百座）时间又快到了、自己没有什么明显精进的时候，自己又开始焦虑，又开始增加新的烦恼。所以说你不要以这种方式来给自己定目标，什么这辈子一定要成为阿罗汉，那你这辈子苦了，肯定成不了的。你这辈子一定要进入四禅，你也够呛。所以说你要定，就定个“我每天打坐多长时间，能坚持多久，能坚持（到）极限”就可以了。",
           "start": 634.4,
-          "end": 714.95,
+          "end": 714.85,
           "start_label": "00:10:34.400",
-          "end_label": "00:11:54.950",
+          "end_label": "00:11:54.850",
           "confidence": 0.92,
           "status": "manual",
           "notes": "name | anchor:字級 manual | 2026-11-30 golden-calib: 634.550→634.400（XDEC/head8；opus/mp3 634.86/634.55；lead≤0.15s）",
@@ -16797,16 +16871,19 @@
           "chapter_answer_ids": [
             "answer-142271804a51"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:42"
+          }
         },
         {
           "questioner": "有一无空",
           "question_time": "2024-02-25 09:57",
           "q_text": "顶礼师父：弟子之前有接触到准提法门，请问准提佛母是极乐世界的佛吗？准提法门是方便法吗？慈悲师父开示给予介绍。",
           "answer_text": "有一无空：“准提法门”，你自己怎么认为就行，因为有不同的说法，咱们大乘说准提菩萨是观音菩萨的另一个化身，而藏传密宗也有说准提菩萨是释迦牟尼佛的一个化身。如果你认为准提（菩萨）是观音菩萨的化身，也算极乐世界的法门，你不用太在意。",
-          "start": 714.95,
+          "start": 714.85,
           "end": 749.17,
-          "start_label": "00:11:54.950",
+          "start_label": "00:11:54.850",
           "end_label": "00:12:29.170",
           "confidence": 0.85,
           "status": "manual",
@@ -16826,7 +16903,11 @@
           "chapter_answer_ids": [
             "answer-dcb4126f93d0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:43",
+            "lastEdited": "2026-12-06 17:43"
+          }
         },
         {
           "questioner": "妙莲思",
@@ -16855,7 +16936,10 @@
           "chapter_answer_ids": [
             "answer-88e98ea053a3"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "随意的蚂蚁2",
@@ -16884,7 +16968,10 @@
           "chapter_answer_ids": [
             "answer-c54f969a5833"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "小小小灵儿",
@@ -16913,7 +17000,10 @@
           "chapter_answer_ids": [
             "answer-355c296c7b7c"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "三日空",
@@ -16942,7 +17032,10 @@
           "chapter_answer_ids": [
             "answer-896797e34465"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "三日空",
@@ -16950,9 +17043,9 @@
           "q_text": "2、如果觉得业障比较多，是不是还是先不要打坐了，先念经、做功德这些，等有佛菩萨感应了再打坐呢？",
           "answer_text": "业障多怎么办？我前面一直说，一开始就先念一年《地藏经》。当然你一定要看业障的量的话，你可以看《地藏占察经》，按照上面的仪规你自己可以测，测你自己的业障到底有多重。你去看那本书吧：《地藏菩萨占察经》。（《占察善恶业报经》）",
           "start": 935.66,
-          "end": 960.91,
+          "end": 961.01,
           "start_label": "00:15:35.660",
-          "end_label": "00:16:00.910",
+          "end_label": "00:16:01.010",
           "confidence": 0.85,
           "status": "manual",
           "notes": "verified；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 935.750→935.660（agree/head8；opus/mp3 935.81/935.9；lead≤0.15s）",
@@ -16971,16 +17064,19 @@
           "chapter_answer_ids": [
             "answer-2b33550fb92c"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "肝胆相照1914",
           "question_time": "2024-02-24 22:03",
           "q_text": "师父吉祥。弟子这几天听师父的音频，对整个宇宙的背景越来越清晰了，可为什么师父强调的是每个人都是独立的个体 可许多灵性教导都说，万物一体 你即是我，我即是你呢？感恩师父。",
           "answer_text": "肝胆相照1914：现在是因为时间不多了，你得先离开，我的建议就是先去极乐世界，或者是去天界。你说的什么万物一体，你的意思就是要和这里境界很差的这些众生们同流合污，是这个意思吗？所以有些“与天地合一”的那些说法，你听听就可以了。你要想留在这个世界继续和天地合一也可以。要么你去极乐世界，要么去天界，你自己选吧。",
-          "start": 960.91,
+          "start": 961.01,
           "end": 999.53,
-          "start_label": "00:16:00.910",
+          "start_label": "00:16:01.010",
           "end_label": "00:16:39.530",
           "confidence": 0.92,
           "status": "manual",
@@ -17000,7 +17096,11 @@
           "chapter_answer_ids": [
             "answer-49c370e37614"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46",
+            "lastEdited": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "宁缺岁岁平安",
@@ -17029,7 +17129,10 @@
           "chapter_answer_ids": [
             "answer-2412533c4fcb"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "DD泰粉丝",
@@ -17058,7 +17161,10 @@
           "chapter_answer_ids": [
             "answer-c012c8cced3e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "zhuxiaofang202",
@@ -17087,7 +17193,10 @@
           "chapter_answer_ids": [
             "answer-9e47635eebf2"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "慧日永明",
@@ -17116,7 +17225,10 @@
           "chapter_answer_ids": [
             "answer-1c0449720896"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
@@ -17145,7 +17257,10 @@
           "chapter_answer_ids": [
             "answer-bc0e21ec8469"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "念佛方能消宿业",
@@ -17174,7 +17289,10 @@
           "chapter_answer_ids": [
             "answer-9fcf619fa919"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "宁缺岁岁平安",
@@ -17203,7 +17321,10 @@
           "chapter_answer_ids": [
             "answer-741e2620bb10"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "正岭",
@@ -17232,7 +17353,10 @@
           "chapter_answer_ids": [
             "answer-74ee07e6fe77"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "果慧",
@@ -17240,7 +17364,7 @@
           "q_text": "1、《坐禅》那两本书有说呼吸。但是不太懂，想问下。吸气是说正常吸就行，还是使劲把肚子弄得很大呢？然后还要再多吸20%的空气，如果这个20%掌握不好，可以忽略吗？\n2、还有呼气的话是使劲腹部往里凹把气排出去，还是正常呼气，腹部不用太使劲往里凹呢？",
           "answer_text": "果慧：初学开始练腹式呼吸，一开始用力鼓肚子，向外鼓——多鼓一点，（多鼓）20%。你不要拼命的鼓大。然后就稍微往里收力，用点力再把它收进来。但是练着练着，用力鼓之后就不用再用力收了，撤力的话肚子也会往里进。用这个方法慢慢练。\n\n到最后打坐的时候是用力往里吸肚子吐气，然后一撤力，肚子就自己打开了。因为这个时候，肚子肌肉已经打开了变大了，所以正常形态它就是放松的变大的，所以你要用力把它往里吸，吐出气，然后一放、一撤劲肚子就自己变大，这样气就进来了，就以这种方式练。",
           "start": 1301.04,
-          "end": 1358.46,
+          "end": 1358.41,
           "confidence": 0.85,
           "status": "manual",
           "srt_preview": "你要初学开始练腹式呼吸一开始就是用力鼓肚子向外鼓啊稍微多鼓一点百分之二十三你不要拼命的鼓大啊嗯然后就稍微往里收收力啊收力用点力再把它收进来但是练着练着然后就用力鼓之后就不用再用力收了就撤力的话肚子也会往里进啊你这个方法慢慢练然后再到最后是打…",
@@ -17251,7 +17375,7 @@
             8
           ],
           "start_label": "00:21:41.040",
-          "end_label": "00:22:38.460",
+          "end_label": "00:22:38.410",
           "notes": "首字錨定:「国会啊」＝「果慧」名 onset 1301.26（FunASR 国@1301.26；原 1301.9 早 0.64s）；尾＝#38 起點 1349.0（原值 ✓）；repaired:fuzzy-mid(0.75) | anchor:字級 opus/mp3 1301.19/1301.21 | anchor:字級 opus/mp3 1301.22/1301.22 | anchor:字級 manual | 2026-11-30 golden-calib: 1301.170→1301.040（agree/head8；opus/mp3 1301.21/1301.19；lead≤0.15s）",
           "index": 39,
           "question_id": "question-f1a0e1314c29",
@@ -17261,16 +17385,19 @@
           "chapter_answer_ids": [
             "answer-5d5744037e3c"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "清风饰月",
           "question_time": "2024-02-24 16:57",
           "q_text": "顶礼师父，请教师父两个问题：\n1、职业和设计制造武器相关，会有不好的业吗？自己不想、也不会用那个去杀人，当初选这个是想为了祖国不被欺负。",
           "answer_text": "清风饰月：可以，学军人也可以。四大职业中间有一个“人王”职业，就是有打仗这个职业的，你不用担心。",
-          "start": 1358.46,
+          "start": 1358.41,
           "end": 1373.2,
-          "start_label": "00:22:38.460",
+          "start_label": "00:22:38.410",
           "end_label": "00:22:53.200",
           "confidence": 0.92,
           "status": "manual",
@@ -17290,7 +17417,11 @@
           "chapter_answer_ids": [
             "answer-72f8841758cc"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46",
+            "lastEdited": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "清风饰月",
@@ -17319,7 +17450,10 @@
           "chapter_answer_ids": [
             "answer-e6f7e491e1d6"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "阿吉倪1986",
@@ -17348,7 +17482,10 @@
           "chapter_answer_ids": [
             "answer-f3314bc74535"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:46"
+          }
         },
         {
           "questioner": "果子妈",
@@ -17356,9 +17493,9 @@
           "q_text": "顶礼师父！妈妈念经好几年了，主要持大悲咒和《金刚经》，但是持的时候刷视频，好像成习惯了，这样诵持怎么才能灭文字妄想啊？请师父开示！",
           "answer_text": "果子妈：没关系，让她那么念总比不念要好，你不要对长辈要求太多，这样反而让她生起烦躁感，然后就不念了。至少她关注刷视屏的时候文字妄想少了，而且她真的念的时间长的话，她慢慢会觉得看别的很累、打游戏也累、看电视也累，就想静静的呆着，那个时候她自己也会放下的，所以不用担心。",
           "start": 1472.3,
-          "end": 1505.69,
+          "end": 1505.39,
           "start_label": "00:24:32.300",
-          "end_label": "00:25:05.690",
+          "end_label": "00:25:05.390",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.34x12)；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 1472.440→1472.300（agree/head6；opus/mp3 1472.47/1472.45；lead≤0.15s）",
@@ -17377,17 +17514,20 @@
           "chapter_answer_ids": [
             "answer-e38e4473ceab"
           ],
-          "html_verbatim": false
+          "html_verbatim": false,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:47"
+          }
         },
         {
           "questioner": "血苍穹87",
           "question_time": "2024-02-24 16:28",
           "q_text": "顶礼太师父，想去住山修行，但冬天实在太冷了啊，在野外打坐身体冷受不了，听闻修拙火定能御寒，但不知道怎么修，请太师父给点开示，感恩！",
           "answer_text": "血苍穹：你就不用折腾自己身体了，你干嘛要去山上修那种拙火定之类的，你就在家里暖气旁边正常地好好打坐，不要拿自己的身体去玩那种乱七八糟的事。等你把身体搞坏了，你再想把它修复回来，可能不是一天两天的事。把身体搞坏、三四天就（能）坏掉，搞成废物，你想恢复过来、三五年都恢复不过来，所以不要玩这种没把握的事情。别人玩拙火定，可能他们已经有了很长时间的积淀，可以玩，但是你普通人玩什么这个，没必要。",
-          "start": 1505.69,
-          "end": 1544.56,
-          "start_label": "00:25:05.690",
-          "end_label": "00:25:44.560",
+          "start": 1505.39,
+          "end": 1544.66,
+          "start_label": "00:25:05.390",
+          "end_label": "00:25:44.660",
           "confidence": 0.85,
           "status": "manual",
           "notes": "首字錨定:「去苍穹啊」＝「血苍穹」名 onset 1505.55（FunASR 去@1505.55；原 1501.6 早 3.95s）；尾＝#43 起點 1546.2（原值 ✓）；repaired:fuzzy-mid(0.62) | anchor:字級 opus/mp3 1503.84 prefix5 | anchor:字級 opus/mp3 1505.51 | anchor:字級 manual | 2026-11-30 golden-calib: 1505.840→1505.690（agree/head8；opus/mp3 1505.86/1505.84；lead≤0.15s）",
@@ -17406,16 +17546,20 @@
           "chapter_answer_ids": [
             "answer-9b1baa22955e"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:47",
+            "lastEdited": "2026-12-06 17:47"
+          }
         },
         {
           "questioner": "DD泰粉丝",
           "question_time": "2024-02-24 12:54",
           "q_text": "师父，您以前念的秽迹金刚咒是怎么样的，可以清楚的念一下吗？（能写下文字版更好了）ps:我网上找了下，太多版本相差很大，反而不知念哪个了。",
           "answer_text": "DD泰粉丝：咒语，你随便下一个都可以，不用太在意发音和版本之类的。因为咒语不是你念出的声音来起效果的，而是在你念咒的时候，你的想法是和咒语背后的那位菩萨或者是神仙联系的。最后经过他那边来产生效果的。不是你念出的什么声音直接有什么超大效果或者杀伤力的，你不能这样想。是这个咒语会牵动后边的那位大神，由大神起效果，这样想就可以了，所以不用在意什么咒语发音之类的。",
-          "start": 1544.56,
+          "start": 1544.66,
           "end": 1588.65,
-          "start_label": "00:25:44.560",
+          "start_label": "00:25:44.660",
           "end_label": "00:26:28.650",
           "confidence": 0.92,
           "status": "manual",
@@ -17435,7 +17579,11 @@
           "chapter_answer_ids": [
             "answer-da47ab7504de"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:47",
+            "lastEdited": "2026-12-06 17:47"
+          }
         },
         {
           "questioner": "链接爱",
@@ -17443,9 +17591,9 @@
           "q_text": "师父，请问可以边修佛、边工作求上进吗？\n能到更重要岗位和职务，才更能实实在在帮助更多人，做更多的事。就像了凡四训，身在公门好修行。\n以前问过，不确定是菩萨还是什么级别的神仙有告诉我应该去做管理，同时修佛。目前我确实如此。\n但很多时候觉得自己干不过的，没下限、没信仰的人，是自己能力智慧不够？师父有什么建议吗？佛门有什么榜样可以学习吗？",
           "answer_text": "链接爱：你问在工作上能爬多高？工作上能有多大成就、爬多高，这是根据你的福报来决定的——该来的时候还会来。所以你就别管在你身边的那些小人，先积福。你想在工作上走得更远，那就多放生，先积福。然后每天坚持修行，愿也得有。你的愿力够大的话，佛菩萨就愿意帮忙，然后你的位置也更大，因为位置更高的话，你能做的好事、干的好事（更多），积福的速度也更快，能帮助更多的人，佛菩萨也愿意帮。所以先得有愿，然后用功德来换更好的工作环境、更好的职务。",
           "start": 1588.65,
-          "end": 1640.86,
+          "end": 1640.96,
           "start_label": "00:26:28.650",
-          "end_label": "00:27:20.860",
+          "end_label": "00:27:20.960",
           "confidence": 0.85,
           "status": "manual",
           "notes": "repaired:fuzzy-mid(0.61) | anchor:字級 manual | 2026-11-30 golden-calib: 1588.810→1588.650（agree/head8；opus/mp3 1588.84/1588.8；lead≤0.15s）",
@@ -17464,16 +17612,19 @@
           "chapter_answer_ids": [
             "answer-3730f8da4c61"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:47"
+          }
         },
         {
           "questioner": "我在树下",
           "question_time": "2024-02-24 12:05",
           "q_text": "师父吉祥，听了昨天的开示，知道魔王一直干扰传法，是不是意味着这个世界的剧本，除了编辑菩萨安排之外，还有各种编辑菩萨无法控制的因素，佛菩萨无法完全掌控每一个众生的行为。就好比游戏里面，游戏平台无法控制玩家的行为一样。所以佛创造了新世界，带进来的众生，也存在不愿继续修行成为佛菩萨，反而喜欢做魔王的众生，然后这些众生干扰原本的传法计划，影响剧本的走向？再然后佛有不忍推倒剧本重开，佛菩萨就通过打补丁的方式继续传法。",
           "answer_text": "我在树下：每一个众生都是独立的个体，而且有自主性，尤其是人。动物的自主性明显弱，但是人有自主性的。所以在按照剧本走的时候也会出现很多意外，包括再来的人也有可能会出意外，上次讲过的。所以说这剧本是给你安排好大体的方向，出现各种意外的时候，就得有人来修改一下、打个补丁。",
-          "start": 1640.86,
+          "start": 1640.96,
           "end": 1672.72,
-          "start_label": "00:27:20.860",
+          "start_label": "00:27:20.960",
           "end_label": "00:27:52.720",
           "confidence": 0.92,
           "status": "manual",
@@ -17493,7 +17644,11 @@
           "chapter_answer_ids": [
             "answer-f9d24fb212cb"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:47",
+            "lastEdited": "2026-12-06 17:47"
+          }
         },
         {
           "questioner": "秉烛星晖",
@@ -17501,7 +17656,7 @@
           "q_text": "师父，虽然过去式了该放下，总是有些迷糊。疫情时，读楞严后就想皈依，啥也不懂就自誓皈依。后来觉得不太如法，就想找个寺去请教。 晚上睡觉都是持诵佛号，多次梦见寺庙却没人，一次梦见一老一小两僧，我迎上去手足无措，支支吾吾还是问不出问题，他走到桌子后面，我跟过去，老和尚好像叹口气摇头说了一句话没听清。因为太愚钝了，明明佛菩萨那么多加持，还妄想不断，出来好多障碍。",
           "answer_text": "秉烛星晖：这个梦就不用管了。一开始修行都有这种各类加持的梦，感觉很殊胜，过去了就过去了。如果没有明确的给你什么信息的话就不用管。",
           "start": 1672.72,
-          "end": 1686.75,
+          "end": 1686.05,
           "confidence": 0.85,
           "status": "manual",
           "srt_preview": "这个嗯一开始修训的都有这种各类加持的梦啊感觉很舒胜啊那那过去了就过去了如果没有明确的给你什么信息的话就不用管还有这个呼练呼吸你就按照十年前的那本是正常的练腹式呼吸就行了练练练练练练也行躺正练练练拼练啊就有点太少了每天练个每次练个十分钟二十分…",
@@ -17512,7 +17667,7 @@
             12
           ],
           "start_label": "00:27:52.720",
-          "end_label": "00:28:06.750",
+          "end_label": "00:28:06.050",
           "notes": "首字錨定:「这个梦就不用管了啊」＝「秉烛星晖（名）」後答 onset 1674.53（FunASR 这@1674.53；原 1676.0 早 1.47s）；尾＝#47 起點 1687.98（原值 ✓）；ms-snapped:cue-boundary | anchor:字級 manual | 2026-11-28 qa-fix: 依 wenda2_ebook 問答邊界將問題／答案文字歸位，待人工確認 | 2026-11-30 golden-calib: 1672.330→1672.720（manual-set；onset 人工判讀；lead≤0.15s）",
           "index": 48,
           "question_id": "question-02778b15413c",
@@ -17522,15 +17677,18 @@
           "chapter_answer_ids": [
             "answer-84764409fea0"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:48"
+          }
         },
         {
           "questioner": "秉烛星晖",
           "question_time": "2024-02-24 11:18",
           "q_text": "一次躺着呼吸几次后，一下子很清静，感到气到达脚底，后背也有感觉，呼吸特别深，得平时深呼吸的四五倍吧。深的自己开始担心，呼吸了三四次就不敢再试了，虽然这种状态不是经常出现。还发现呼吸专注后背还会带进凉气。这种深呼吸次数多了会有害吗？",
           "answer_text": "练呼吸，你就按照十年前的那本书正常的练腹式呼吸就行了——躺着练也行，站着练也行。每天要练个十分钟二十分钟，一开始这么练。不用拼命练，（但是）你就三四次有点太少了，每天练，每次练个十分钟二十分钟，坚持一下。",
-          "start": 1686.75,
-          "end": 1709.41,
+          "start": 1686.05,
+          "end": 1709.31,
           "confidence": 0.92,
           "status": "manual",
           "srt_preview": "这个嗯一开始修训的都有这种各类加持的梦啊感觉很舒胜啊那那过去了就过去了如果没有明确的给你什么信息的话就不用管还有这个呼练呼吸你就按照十年前的那本是正常的练腹式呼吸就行了练练练练练练也行躺正练练练拼练啊就有点太少了每天练个每次练个十分钟二十分…",
@@ -17540,8 +17698,8 @@
           "chapter_indexes": [
             8
           ],
-          "start_label": "00:28:06.750",
-          "end_label": "00:28:29.410",
+          "start_label": "00:28:06.050",
+          "end_label": "00:28:29.310",
           "notes": "ms-snapped:cue-boundary | anchor:字級 manual | 2026-11-28 qa-fix: 依 wenda2_ebook 問答邊界將問題／答案文字歸位，待人工確認 | 2026-11-30 golden-calib: 1686.780→1686.750（agree/head8；opus/mp3 1686.81/1686.81；lead≤0.15s）",
           "index": 49,
           "question_id": "question-d9af1d3c710e",
@@ -17551,17 +17709,21 @@
           "chapter_answer_ids": [
             "answer-aa9f0f216d85"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:48",
+            "lastEdited": "2026-12-06 17:48"
+          }
         },
         {
           "questioner": "虔诚的行者",
           "question_time": "2024-02-24 11:03",
           "q_text": "太师父好！请教个理疗仪辅助修行的问题，老年人短期上不了双盘，除了念佛放生外，先通过做那种对脚底穴位震动按摩，加快血液循环的理疗仪辅助修复身体，做了2个月睡眠等有改善，长期做是否有什么坏处？",
           "answer_text": "虔诚的行者：理疗仪我从来没做过，有什么坏处不知道。但是问老人吧，老人觉得有好处继续做。老人能享受的时间也不长了，他享受享受也可以。",
-          "start": 1709.41,
-          "end": 1724.52,
-          "start_label": "00:28:29.410",
-          "end_label": "00:28:44.520",
+          "start": 1709.31,
+          "end": 1724.42,
+          "start_label": "00:28:29.310",
+          "end_label": "00:28:44.420",
           "confidence": 0.92,
           "status": "manual",
           "notes": "repaired:fuzzy(0.42x12)；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 1709.520→1709.410（agree/head8；opus/mp3 1709.7/1709.56；lead≤0.15s）",
@@ -17580,14 +17742,18 @@
           "chapter_answer_ids": [
             "answer-9a1ce4c8b3fd"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:48",
+            "lastEdited": "2026-12-06 17:48"
+          }
         },
         {
           "questioner": "极乐甘泉",
           "question_time": "2024-02-24 10:40",
           "q_text": "师父好！\n有师兄说: 他不想往生到极乐世界的原因是因为在那里修行好了还要回来度众生。他认为“乘愿再来”和“轮回苦”是同一回事。\n因为他在这个节点上想不开，所以宁愿不成佛也不发愿去。这位师兄酷爱修地藏法，她的心愿是留在地藏菩萨身边。她认为只要留在地藏菩萨身边就没有投胎轮回这个苦事了，师父有什么看法呢？",
           "answer_text": "极乐甘泉：我前面讲过了，地藏菩萨身边也有个班底，也收人，可以去他那里，他就修地藏法门，去地藏菩萨那里就可以了。",
-          "start": 1724.52,
+          "start": 1724.42,
           "end": 1736.97,
           "confidence": 0.92,
           "status": "manual",
@@ -17598,7 +17764,7 @@
           "chapter_indexes": [
             12
           ],
-          "start_label": "00:28:44.520",
+          "start_label": "00:28:44.420",
           "end_label": "00:28:56.970",
           "notes": "首字錨定:「提乐甘泉」＝「极乐甘泉」名 onset 1724.69（FunASR 提@1724.69；原 1726.57 早 1.88s）；尾＝#50 起點 1736.17（原值 ✓）；ms-snapped:cue-boundary | anchor:字級 manual | 2026-11-30 golden-calib: 1724.670→1724.520（agree/body8+name；opus/mp3 1724.68/1724.67；lead≤0.15s）",
           "index": 51,
@@ -17609,7 +17775,11 @@
           "chapter_answer_ids": [
             "answer-0d7e23adefbe"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:48",
+            "lastEdited": "2026-12-06 17:48"
+          }
         },
         {
           "questioner": "极乐甘泉",
@@ -17638,7 +17808,10 @@
           "chapter_answer_ids": [
             "answer-8847075d154f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:48"
+          }
         },
         {
           "questioner": "巫梨小山",
@@ -17667,7 +17840,10 @@
           "chapter_answer_ids": [
             "answer-0dee93ca51d3"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:48"
+          }
         },
         {
           "questioner": "Dean_Ma",
@@ -17696,7 +17872,10 @@
           "chapter_answer_ids": [
             "answer-abbcd31bfa14"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "我在树下",
@@ -17725,7 +17904,10 @@
           "chapter_answer_ids": [
             "answer-3fd68c84ac22"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "我在树下",
@@ -17754,7 +17936,10 @@
           "chapter_answer_ids": [
             "answer-95e42fb3bf34"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "断I章",
@@ -17783,7 +17968,10 @@
           "chapter_answer_ids": [
             "answer-0713d906dfcd"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "行者20230202",
@@ -17812,7 +18000,10 @@
           "chapter_answer_ids": [
             "answer-573f17581285"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "先拜众生再拜佛",
@@ -17841,7 +18032,11 @@
           "chapter_answer_ids": [
             "answer-47458e58161f"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49",
+            "lastEdited": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "如一2024",
@@ -17870,7 +18065,10 @@
           "chapter_answer_ids": [
             "answer-114c93dfeaa4"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "如一2024",
@@ -17899,7 +18097,10 @@
           "chapter_answer_ids": [
             "answer-00576f29baed"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "若水9851",
@@ -17907,7 +18108,7 @@
           "q_text": "师父，请教2个问题，我发愿念多少大悲咒给儿子远离电脑游戏，请问回向是否只回向给儿子就行了，还要不要先回向给法界众生？",
           "answer_text": "若水9851：你直接回向给儿子就可以了，希望他早开佛智慧。\n\n第二个问题，你就发愿去极乐世界，别的就不用管了，发愿去极乐世界，然后去做好事，行善多布施，然后精进修行，该修行还得修行。如果你年轻的话还得修行，年纪很大的话，那就搞不了那么多，就拼命念佛，然后多放生。\n\n“",
           "start": 2137.31,
-          "end": 2172.85,
+          "end": 2172.9,
           "confidence": 0.85,
           "status": "manual",
           "srt_preview": "第二个问题你就你就发愿去极乐世界吧那就可以了呃别别的就不用管了发院去奇乐世界然后是嗯做好事行善多布事然后精进修行啊该修行还得修行啊如果你年轻的话还得修行如果年纪很大的话那就搞不了那么多就拼命念佛然后多放生嗯然后这个什么",
@@ -17918,7 +18119,7 @@
             6
           ],
           "start_label": "00:35:37.310",
-          "end_label": "00:36:12.850",
+          "end_label": "00:36:12.900",
           "notes": "首字錨定:「个税九八五幺啊」＝「若水9851（名）」口語 onset 2137.43（FunASR 个@2137.43；原 2146.7 早 9.27s）；尾＝#61 起點 2162.694（原值 ✓）；ms-snapped:边界锚定於相鄰確認 cue | anchor:字級 manual | 2026-11-30 golden-calib: 2137.610→2137.310（agree/head8；opus/mp3 2137.46/2137.7；lead≤0.15s）",
           "index": 62,
           "question_id": "question-ed6ca7a8c66f",
@@ -17928,14 +18129,17 @@
           "chapter_answer_ids": [
             "answer-8ca1aec3ed09"
           ],
-          "html_verbatim": false
+          "html_verbatim": false,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:49"
+          }
         },
         {
           "questioner": "若水9851",
           "question_time": "2024-02-23 23:47",
           "q_text": "第二个问题，我想今生往生极乐世界，应该怎么发愿才能得到佛菩萨加持去？我愿意将来回入娑婆度众生，但现在发不出来普度众生的大愿怎么办？",
           "answer_text": "普度众生的大愿发不出来”，一般人都没有。我只是在告诉大家，你有所求的话，那就发大愿。你现在有准确所求的东西，那就发大愿。如果没有什么太大的所求的话，你可以慢慢来，你只要知道这是未来的大方向，未来肯定是要往这个方向走的，这样就可以了。",
-          "start": 2172.85,
+          "start": 2172.9,
           "end": 2197.51,
           "confidence": 0.92,
           "status": "manual",
@@ -17946,7 +18150,7 @@
           "chapter_indexes": [
             3
           ],
-          "start_label": "00:36:12.850",
+          "start_label": "00:36:12.900",
           "end_label": "00:36:37.510",
           "notes": "ms-snapped:边界锚定於相鄰確認 cue（ASR 有局部間隙） | anchor:字級 manual | 2026-11-30 golden-calib: 2172.990→2172.850（agree/head8；opus/mp3 2173.0/2173.02；lead≤0.15s）",
           "index": 63,
@@ -17957,7 +18161,11 @@
           "chapter_answer_ids": [
             "answer-381b8cccb978"
           ],
-          "html_verbatim": false
+          "html_verbatim": false,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:50",
+            "lastEdited": "2026-12-06 17:50"
+          }
         },
         {
           "questioner": "念佛方能消旧业",
@@ -17965,9 +18173,9 @@
           "q_text": "1、师父有看过《观世音菩萨感应灵课》吗？是印祖推荐遇事不决问观音菩萨的，印祖为其做过序文。是按书问，还是求菩萨感应指点？",
           "answer_text": "念佛方能消旧业，你就心里直接问就可以了。没有什么仪轨之类的，观音菩萨就在你身边，你心里直接问，如果你再发愿，戒行、善行、修行，都到了他的标准，他会给你反应的。",
           "start": 2197.51,
-          "end": 2212.39,
+          "end": 2212.49,
           "start_label": "00:36:37.510",
-          "end_label": "00:36:52.390",
+          "end_label": "00:36:52.490",
           "confidence": 0.93,
           "status": "manual",
           "notes": "recovered:原標記「音檔中找不到對應內容」為誤判，內容定位於 2200.64s（sc=0.94）後補上時間 | anchor:字級 manual | reordered:與 64 依音訊序對調 — 依音訊順序（音檔先答後者的題）重排；原 Word 收錄順序相反 | 2026-11-30 golden-calib: 2179.840→2197.510（manual-set；onset 人工判讀；lead≤0.15s）",
@@ -17986,16 +18194,19 @@
           "chapter_answer_ids": [
             "answer-38fb37bce7a8"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:50"
+          }
         },
         {
           "questioner": "念佛方能消旧业",
           "question_time": "",
           "q_text": "2、如何提前拿到往生保证书。如何保证往生，入欲界禅定就可以吗？还是念佛功夫成片，一心不乱。信愿行具足就可以往生，怎么知道自己具足。如果具足就可以往生，以往生为目标的人有必要学习打坐参禅吗？",
           "answer_text": "然后，如何提前拿到往生保证书？入欲界定也可以，入欲界定就是入静，能坐两个小时，两个小时做到念佛功夫成片、一心不乱，两个小时也就够了，也能下品下生。下品下生是有保证的。",
-          "start": 2212.39,
+          "start": 2212.49,
           "end": 2234.7,
-          "start_label": "00:36:52.390",
+          "start_label": "00:36:52.490",
           "end_label": "00:37:14.700",
           "confidence": 0.85,
           "status": "manual",
@@ -18015,7 +18226,11 @@
           "chapter_answer_ids": [
             "answer-6322affe6c66"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "meta": {
+            "lastPlayed": "2026-12-06 17:50",
+            "lastEdited": "2026-12-06 17:50"
+          }
         },
         {
           "questioner": "无名",
@@ -18043,7 +18258,13 @@
           "answer_preview": "任何意识在死亡（时）是不会散掉的，魂飞魄散是有人干预的结果。",
           "html_verbatim": true,
           "start_label": "",
-          "end_label": ""
+          "end_label": "",
+          "zero": true,
+          "srt_preview": "",
+          "meta": {
+            "lastEdited": "2026-12-06 17:50",
+            "lastPlayed": ""
+          }
         },
         {
           "questioner": "无名",
@@ -18071,7 +18292,13 @@
           "answer_preview": "属于净土法门，耳根圆通也是净土法门。",
           "html_verbatim": true,
           "start_label": "",
-          "end_label": ""
+          "end_label": "",
+          "zero": true,
+          "srt_preview": "",
+          "meta": {
+            "lastEdited": "2026-12-06 17:50",
+            "lastPlayed": ""
+          }
         }
       ],
       "closing": {
@@ -18084,7 +18311,10 @@
         "confidence": 0.85,
         "status": "manual",
         "notes": "",
-        "srt_preview": "能保证的"
+        "srt_preview": "能保证的",
+        "meta": {
+          "lastPlayed": "2026-12-06 17:50"
+        }
       }
     },
     {
