@@ -6,7 +6,7 @@
   "source_pdf": "/Users/paul/tai/taiguanglin.github.io/books/09 Tai师父讲《楞严经》(未完).pdf",
   "pdf_edited": false,
   "status": "merged_SoT_applied_realignment_pending",
-  "next_action": "realign_L12",
+  "next_action": "realign_L16",
   "lectures": [
     {
       "lecture": 1,
@@ -4909,7 +4909,7 @@
       ]
     }
   ],
-  "updated_at": "2026-12-06T06:36:11.195764+08:00",
+  "updated_at": "2026-12-06T13:10:49.942839+08:00",
   "new_SoT_sha256": "92f386d0c9b0565ffb57e680dc30cafdf1aa0452128bc8959cbc617552db3b87",
   "applied_SoT_sha256": "92f386d0c9b0565ffb57e680dc30cafdf1aa0452128bc8959cbc617552db3b87",
   "applied_at": "2026-12-05T11:23:01.623349+08:00",
@@ -4947,6 +4947,24 @@
       "SoT_sha256": "3c95d3a049cc4db833076ef8b609b9eb1804874d2675a4d9e0faaa0397f16f3e",
       "apply_changes": [
         35,
+        0,
+        0
+      ]
+    },
+    "12": {
+      "status": "completed",
+      "SoT_sha256": "19a652979c02bbdac0a49c95cace4b063d12398b2cc953d8adb088d1815bf7c5",
+      "apply_changes": [
+        94,
+        0,
+        0
+      ]
+    },
+    "14": {
+      "status": "completed",
+      "SoT_sha256": "6a30839e715e729cfaa4e96995c3587d176ccc79805db3cc2963f3ac63df973c",
+      "apply_changes": [
+        106,
         0,
         0
       ]

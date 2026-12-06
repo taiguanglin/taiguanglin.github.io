@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 12,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "3c95d3a049cc4db833076ef8b609b9eb1804874d2675a4d9e0faaa0397f16f3e",
+    "sandbox_all_three_applies": "19a652979c02bbdac0a49c95cace4b063d12398b2cc953d8adb088d1815bf7c5"
+  },
+  "apply": {
+    "first_changes": 94,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "08b70d8d3ec501d62ba3aa63968c9a361ff25cd7bbc87d5b633858539cf15553",
+      "2": "6df2d8cad4619c502faf631f9f689b6c7832b39057a4ea07b15f0414b37d2681",
+      "3": "6df2d8cad4619c502faf631f9f689b6c7832b39057a4ea07b15f0414b37d2681"
+    }
+  },
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L12_merged_structural_r2.json",
+    "sha256": "f48db193b932d9cd6cb2dbd46fb5eec704eca0b583e96be70a9bc111ebabdc62",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 2,
+    "read_count": 103
+  },
+  "metric": {
+    "before": {
+      "n": 52,
+      "within_0_3": "19/52 (37%)",
+      "within_0_7": "35/52 (67%)",
+      "median": -0.37,
+      "mean": -0.62,
+      "min": -5.56,
+      "max": 1.28
+    },
+    "after_sandbox": {
+      "n": 52,
+      "within_0_3": "21/52 (40%)",
+      "within_0_7": "36/52 (69%)",
+      "median": -0.36,
+      "mean": -0.56,
+      "min": -5.56,
+      "max": 1.56
+    },
+    "interpretation": "lead-in 為停頓設計，未以metric獨立改值。"
+  },
+  "batch_verify": {
+    "after_suspects": 3,
+    "residuals": [
+      {
+        "i": 47,
+        "issue": [
+          "fuzzy-early? -22.34s"
+        ],
+        "adjudication": "actual 即@838.230 supports start=837.998; later repeated phrase not current start."
+      },
+      {
+        "i": 91,
+        "issue": [
+          "fuzzy-early? -5.56s"
+        ],
+        "adjudication": "actual 我@1536.280 supports start=1535.993; later repeated SUTRA not current start."
+      },
+      {
+        "i": 96,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "short 佛即豎臂 contact=1644.820 retained."
+      }
+    ]
+  },
+  "span_audit": {
+    "span_ok": 84,
+    "skip_ok": 2,
+    "span_bad": 1,
+    "unknown": 18,
+    "adjudicated_indices": [
+      13,
+      23,
+      36,
+      40,
+      42,
+      46,
+      59,
+      65,
+      67,
+      73,
+      77,
+      79,
+      85,
+      88,
+      90,
+      94,
+      96,
+      100,
+      104
+    ]
+  }
+}

@@ -1,0 +1,736 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "全講字流未見『愿闻如来显出身心真妄虚实， 现前…』在開場導言前一次連續宣讀，開場為第十二期標題與前期回顧，後面才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "全講字流未見『阿难即从座起礼佛，合掌长跪白佛：…』在開場導言前一次連續宣讀，開場為第十二期標題與前期回顧，後面才逐句重引；span_audit=skip_ok、verbatim:false，章首全文leading zero@0.0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "開場靜音止於0.777187，首字弄@0.820，取講首−0.2=0.620，第十二期標題與前期回顧正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "前段能@33.610–33.850，strict 33.821917–34.275104中點34.048511，own_first那@34.150、麼@34.330、在@34.450，那麼在這裡講的是凡夫階段的白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "前段能@46.150–46.390，strict 46.398646–46.822708中點46.610677，own_first那@46.710、第@46.890、二@47.050，第二個是叫見性不動白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "前段的@63.170–63.440，strict 63.352958–63.823271中點63.588115，own_first然@63.770、後@63.930、第@64.050，然後第二個證明拿出的論據白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "前段動@85.310–85.610，strict 85.574687–86.927521中點86.251104，own_first那@86.900、麼@87.040、上@87.180，那麼上面前面兩期就證明了這個白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "前段哈@100.620–100.860，strict 100.804479–101.626729中點101.215604，own_first首@101.800、先@101.960、第@102.140，首先第一句是阿難問的話白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "前段雷@122.630–122.860，strict 122.852500–124.319042中點123.585771，own_first向@124.300、向@124.740、佛@124.960，願聞如來顯出身心真妄虛實正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "前段和END 125.560至李onset 125.560無實停，contact=125.560，own_first李@125.560、靜@125.720、和@125.980，向佛禮敬合掌禮佛白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "前段的@151.060–151.180，strict 151.711896–152.195208中點151.953552，own_first後@152.130、面@152.310、一@152.490，後面一句現前生滅與不生滅白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "前段說@205.310–205.550，strict 205.552083–205.878375中點205.715229，own_first所@206.050、以@206.130、在@206.250，所以在這裡解釋的現前生滅與不生滅白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "前段性@216.970–217.290，strict 217.207750–218.886708中點218.047229，own_first那@218.850、麼@218.990、後@219.130，那麼後面這一句二發明性白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "前段句@247.760–247.880，strict 246.066875–247.444917中點246.755896，own_first是@248.420、波@248.820、斯@249.020，時波斯匿王起立白佛正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "前段佛END 250.680至這onset 251.060無實停，contact=250.680，own_first這@251.060、個@251.160、時@251.260，這個時候這位波斯匿王起來說話白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "前段盤@286.050–286.380，strict 286.329104–287.549000中點286.939052，own_first這@287.720、個@287.840、加@288.120，迦旃延譯為剪髮是印度外道六師之一白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "前段的@317.000–317.240，strict 317.099208–318.523729中點317.811469，own_first那@318.700、麼@318.860、我@318.980，那麼我們放到現在大部分所謂的學習了現代科學的人白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "前段看@351.810–351.990，strict 353.423063–353.850229中點353.636646，own_first我@353.750、隨@353.970、直@354.210，我雖值佛今猶狐疑正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "前段也@356.750–356.990，strict 357.261229–357.622646中點357.441938，own_first我@357.450、今@357.670、天@357.830，我今天雖然見到了佛也學到了佛法白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "前段句@373.130–373.250，strict 373.387667–373.619312中點373.503490，own_first靈@373.660、和@373.800、發@374.040，云何發揮證知此心不生滅地正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "前段味@379.540–379.810，strict 380.450167–380.910687中點380.680427，own_first怎@380.940、樣@381.100、發@381.340，怎樣發揮證知此心白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "前段了@412.900–413.020，strict 413.239750–413.809521中點413.524636，own_first播@414.030、告@414.270、大@414.510，佛告大王汝身現存正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "前段換END 422.780至我onset 422.780無實停，contact=422.780，own_first我@422.780、問@423.000、這@423.200，佛問大王你的身體現在還存在白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "前段說END 440.090至師onset 440.290無實停，contact=440.090，own_first師@440.290、尊@440.450、我@440.810，世尊我今此身終從變滅正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "前段面END 443.070至他onset 443.530無實停，contact=443.070，own_first他@443.530、說@443.650、這@443.890，他說身體最終還是會變滅的白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "前段心@505.920–506.160，strict 506.400812–506.706229中點506.553521，own_first念@506.600、念@506.820、千@507.100，念念遷謝新新不住白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "前段想@520.550–520.790，strict 520.776458–521.254854中點521.015656，own_first爐@521.170、火@521.390、成@521.630，如火成灰白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "前段失@533.410–533.650，strict 533.652333–534.122687中點533.887510，own_first云@534.010、云@534.430、往@534.870，殞亡不息不停的在消亡當中白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "前段的@554.440–554.680，strict 554.925687–556.708229中點555.816958，own_first在@556.860、這@557.040、裡@557.140，在這裡我們要知道的是身心白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "前段對@586.590–586.770，strict 586.990125–587.820646中點587.405386，own_first風@587.960、言@588.060、如@588.240，佛言如是大王汝今生齡已從衰老正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "前段時@595.270–595.510，strict 595.983562–596.660813中點596.322188，own_first你@596.620、現@596.740、你@597.080，你現在這個生的年齡白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "前段說END 613.280至師onset 613.500無實停，contact=613.280，own_first師@613.500、尊@613.680、我@614.120，世尊我昔孩孺膚腠潤澤年至長成正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "前段滿@618.930–619.090，strict 619.175604–619.585479中點619.380542，own_first他@619.810、說@619.950、過@620.810，他說過去小孩子的時候膚腠潤澤白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "前段了@645.710–645.980，strict 645.947688–646.521792中點646.234740，own_first而@646.680、今@646.900、垂@647.080，而今頹齡迫於衰耄形色枯悴正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "前段久@654.350–654.620，strict 654.594333–655.048354中點654.821344，own_first現@655.550、在@655.710、已@655.810，現在已經頹齡是已經老了白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "前段了@680.390–680.700，strict 680.870896–681.420062中點681.145479，own_first年@681.360、紀@681.560、大@681.680，年紀大的人如果是胖的話反而不健康白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "前段了@707.070–707.340，strict 707.256562–707.599583中點707.428073，own_first如@707.770、何@707.970、鑒@708.170，如何見比充盛之時佛言大王汝之形容應不頓朽正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "前段時END 709.430至怎onset 709.690無實停，contact=709.430，own_first怎@709.690、麼@709.830、能@709.910，怎麼能和過去壯年之時相比較白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "前段的@729.120–729.220，strict 729.617646–730.539396中點730.078521，own_first王@730.470、岩@730.650、師@731.090，王言世尊變化密移我誠不覺正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "前段覺@733.180–733.480，strict 733.458875–733.822771中點733.640823，own_first他@734.450、說@734.570、這@734.750，他說變化密移身體的變化白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "前段哈@742.530–742.830，strict 742.777312–743.801167中點743.289240，own_first含@743.760、首@744.000、牽@744.320，寒暑遷流漸至於此何以故正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "前段起@746.000–746.260，strict 746.292750–746.513000中點746.402875，own_first還@746.640、是@746.800、牽@746.980，寒暑遷流寒暑就是一年一年的不斷的衰老白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "前段呢END 757.280至我onset 758.060無實停，contact=757.280，own_first我@758.060、年@758.240、二@758.420，我年二十雖號年少顏貌已老正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "前段時@762.320–762.620，strict 762.621729–763.024437中點762.823083，own_first我@763.020、到@763.160、了@763.340，我到了二十歲的時候雖然還是年輕白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "前段說END 801.270至師onset 801.650無實停，contact=801.270，own_first師@801.650、尊@801.870、我@802.290，世尊我見密移雖此殂落其間流易且限十年正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "前段年@806.650–806.950，strict 806.963146–807.476354中點807.219750，own_first他@807.720、說@807.880、這@808.060，他說他的密移肉身的密移白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "前段呢@832.430–832.700，strict 832.636687–833.328667中點832.982677，own_first有@833.300、會@833.480、令@833.700，若復令我微細思惟其變寧唯一紀二紀正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "前段話@837.560–837.860，strict 837.779604–838.217000中點837.998302，own_first即@838.230、便@838.430、你@838.790，讓我仔細推敲仔細想想的話白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "前段遷@874.440–874.710，strict 874.704875–876.014937中點875.359906，own_first沉@876.220、思@876.460、地@876.720，沉思諦觀刹那刹那念念之間不得停住正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "前段秘@881.230–881.470，strict 881.426062–881.788042中點881.607052，own_first城@881.880、市@882.040、地@882.220，沉思諦觀仔細的觀察和諦觀白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "前段的@909.860–909.980，strict 910.050750–910.600792中點910.325771，own_first在@910.900、這@911.140、裡@911.260，在這裡的刹那關於刹那白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "前段遍@931.290–931.410，strict 931.509479–931.886583中點931.698031，own_first人@931.990、王@932.270、金@932.470，仁王經中說是一彈指六十刹那白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "前段的END 938.270至還onset 938.270無實停，contact=938.270，own_first還@938.270、有@938.390、叫@938.890，還有叫阿毗達摩俱舍論白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "前段那@956.570–956.770，strict 957.082250–957.780542中點957.431396，own_first有@957.710、文@957.810、王@958.230，還有仁王般若經是九十刹那為一念白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "前段哈@965.040–965.280，strict 965.140083–965.569125中點965.354604，own_first那@965.460、麼@965.640、總@966.000，那麼總之這個刹那是非常短的時間白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "前段住@994.750–994.870，strict 994.976458–995.680437中點995.328448，own_first關@995.870、於@996.010、這@996.150，關於這個幀數大家可能打遊戲的人是明白的白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "前段大END 1031.580至所onset 1031.980無實停，contact=1031.580，own_first所@1031.980、以@1032.120、我@1032.260，所以我們這個世界估計是白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "前段看END 1044.500至包onset 1044.820無實停，contact=1044.500，own_first包@1044.820、括@1044.980、大@1045.300，佛言大王汝見變化遷改不停正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "前段焉END 1052.910至說onset 1053.990無實停，contact=1052.910，own_first說@1053.990、說@1054.450、這@1054.670，佛這是反問的問大王白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "前段問@1077.590–1077.750，strict 1078.083687–1079.394729中點1078.739208，own_first波@1079.250、斯@1079.490、尼@1079.610，波斯匿王合掌白佛我實不知正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "前段知END 1081.900至波onset 1083.100無實停，contact=1081.900，own_first波@1083.100、斯@1083.220、尼@1083.340，波斯匿王說他其實不知道的白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "前段看@1099.060–1099.300，strict 1099.899583–1100.314583中點1100.107083，own_first大@1100.660、王@1100.920、虎@1101.660，大王汝年幾時見恆河水正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "前段水@1103.560–1103.800，strict 1104.492604–1105.044354中點1104.768479，own_first他@1104.880、播@1105.520、問@1105.720，佛問波斯匿王你幾歲的時候見到了恆河水白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "前段後END 1117.470至王onset 1117.470無實停，contact=1117.470，own_first王@1117.470、岩@1118.070、我@1118.370，王言我生三歲慈母攜我謁耆婆天正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "前段水@1128.450–1128.690，strict 1128.657042–1129.216042中點1128.936542，own_first他@1129.110、說@1129.290、這@1129.550，他說三歲的時候慈母帶我白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "前段哈@1158.270–1158.620，strict 1158.547646–1158.963646中點1158.755646，own_first就@1159.400、像@1159.620、你@1159.800，佛言大王如汝所說二十之時衰於十歲正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "前段樣END 1160.680至二onset 1160.720無實停，contact=1160.680，own_first二@1160.720、十@1160.900、只@1161.100，就像你說的一樣白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "前段成END 1180.920至曾onset 1181.540無實停，contact=1180.920，own_first曾@1181.540、魯@1181.800、三@1182.000，則汝三歲見此河時至年十三其水云何正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "前段河@1185.850–1186.170，strict 1186.969312–1187.390979中點1187.180146，own_first那@1187.430、你@1187.630、三@1188.060，你三歲時候見到了河到了十三歲時白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "前段說END 1215.670至如onset 1216.250無實停，contact=1215.670，own_first如@1216.250、今@1216.430、智@1216.710，佛言汝今自傷發白面皺其面必定皺於童年正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "前段年@1219.700–1219.960，strict 1219.958938–1220.354250中點1220.156594，own_first你@1220.320、現@1220.480、在@1220.580，你現在自己傷感自嘆衰老發白面皺白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "前段紋@1233.700–1233.990，strict 1234.475542–1234.801104中點1234.638323，own_first走@1234.760、如@1235.000、經@1235.220，則汝今時觀此恒河與昔童時觀河之見正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "前段河END 1237.190至你onset 1237.450無實停，contact=1237.190，own_first你@1237.450、現@1237.630、在@1237.810，你現在看這個恒河你現在觀這個河白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "前段嗎END 1263.740至王onset 1263.920無實停，contact=1263.740，own_first王@1263.920、岩@1264.020、不@1264.360，王言不也世尊佛言大王汝面雖皺正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "前段覺END 1265.050至這onset 1265.970無實停，contact=1265.050，own_first這@1265.970、個@1266.130、波@1266.250，波斯匿王回答說不是沒有白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "前段過@1291.520–1291.700，strict 1291.848875–1293.212458中點1292.530667，own_first就@1293.180、走@1293.460、為@1293.620，皺者為變不皺非變正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "前段便@1294.840–1295.110，strict 1295.054333–1295.358417中點1295.206375，own_first這@1295.690、個@1295.770、皺@1295.950，這個皺就會變像你的臉一樣白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "前段哈@1306.630–1306.920，strict 1306.851667–1307.338146中點1307.094907，own_first願@1307.320、者@1307.560、受@1307.800，變者受滅彼不變者元無生滅正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "前段命@1310.270–1310.570，strict 1310.550375–1310.977813中點1310.764094，own_first這@1311.910、個@1312.090、變@1312.410，變的東西它會滅白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "前段命@1321.160–1321.420，strict 1321.452479–1321.793417中點1321.622948，own_first您@1322.240、和@1322.460、李@1322.640，云何於中受汝生死而猶引彼末伽梨等正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "前段死@1323.600–1323.890，strict 1323.856458–1324.232167中點1324.044313，own_first他@1324.400、怎@1324.600、麼@1324.680，它怎麼可能跟著你的生死一塊滅呢白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "前段呢@1360.320–1360.560，strict 1360.813896–1362.155521中點1361.484709，own_first王@1362.110、文@1362.330、是@1362.550，王聞是言信知身後舍生趣生正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "前段有@1368.790–1369.090，strict 1369.664458–1370.242250中點1369.953354，own_first王@1370.230、振@1370.510、聽@1370.790，王聽到佛的這些話之後知道身後舍生趣生白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "前段過@1398.110–1398.230，strict 1398.472958–1399.689750中點1399.081354，own_first到@1399.830、這@1400.050、裡@1400.270，到這裡是十番顯見當中的第三個叫見性不滅白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "前段的@1439.420–1439.600，strict 1439.803729–1441.324917中點1440.564323，own_first下@1442.060、一@1442.260、段@1442.360，下一段開始就是見性布施這一段了白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "前段問@1452.780–1453.020，strict 1452.943229–1453.164812中點1453.054021，own_first阿@1453.080、呢@1453.260、即@1453.560，阿難即從座起禮佛合掌長跪白佛正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "前段佛@1456.240–1456.480，strict 1456.580792–1456.911458中點1456.746125，own_first阿@1456.760、曼@1456.960、起@1457.140，阿難起來又開始問白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "前段信@1494.550–1494.790，strict 1494.779667–1495.140979中點1494.960323，own_first他@1495.630、呢@1495.870、以@1496.010，阿難以為不生滅的東西就不會迷失白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "前段思END 1508.440至這onset 1508.440無實停，contact=1508.440，own_first這@1508.440、個@1508.640、我@1508.860，願興慈悲洗我塵垢正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "前段得@1512.510–1514.550，strict 1514.754187–1515.279771中點1515.016979，own_first就@1519.740、是@1519.860、說@1519.940，就是說希望佛以慈悲心講法白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "前段題@1529.610–1529.770，strict 1529.938292–1531.518667中點1530.728480，own_first既@1531.970、是@1532.190、如@1532.430，即時如來垂金色臂輪手下指正面。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "前段指@1535.420–1535.680，strict 1535.669354–1536.316250中點1535.992802，own_first我@1536.280、是@1536.420、二@1536.680，這個時候如來垂金色臂把手臂垂下白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "前段候@1568.810–1569.050，strict 1567.873208–1568.480771中點1568.176990，own_first阿@1569.090、慢@1569.290、說@1569.710，阿難言世間眾生以此為倒而我不知誰正誰倒正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "前段倒@1573.550–1573.690，strict 1572.381396–1572.628812中點1572.505104，own_first這@1573.850、個@1573.970、時@1574.090，這個時候阿難已經學聰明了白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "前段呢END 1610.220至服onset 1610.500無實停，contact=1610.220，own_first服@1610.500、務@1610.660、器@1611.270，佛告阿難若世間人以此為倒正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "前段導END 1615.400至濟onset 1615.560無實停，contact=1615.400，own_first濟@1615.560、世@1615.720、間@1615.920，既然世間的人把這個手臂下垂稱之為倒白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "前段呢END 1644.820至說onset 1644.820無實停，contact=1644.820，own_first說@1644.820、呢@1645.240、佛@1645.420，佛即豎臂告阿難言若此顛倒正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "前段說@1644.820–1645.060，strict 1645.110479–1645.320958中點1645.215719，own_first呢@1645.240、佛@1645.420、系@1645.560，佛就按照阿難說的把手臂舉起來白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "前段視@1688.720–1688.860，strict 1688.568271–1688.777479中點1688.672875，own_first這@1689.240、就@1689.400、像@1689.520，這就像我們在路上行走的時候白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "前段說END 1747.770至如onset 1748.130無實停，contact=1747.770，own_first如@1748.130、來@1748.610、之@1748.770，如來之身叫名正遍知汝等之身號性顛倒白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "前段哈END 1795.340至那onset 1795.340無實停，contact=1795.340，own_first那@1795.340、麼@1795.740、和@1795.900，那麼和前面的比較手臂下垂和上豎白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "前段較@1810.900–1811.190，strict 1811.134417–1811.528479中點1811.331448，own_first然@1811.730、後@1811.890、呢@1812.050，然後眾生對上豎的手臂產生一倍瞻視白話正確。",
+    "raw_context_rechecked": true
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "前段倒END 1866.040至所onset 1866.040無實停，contact=1866.040，own_first所@1866.040、以@1866.240、說@1866.340，所以說菩薩投胎來這個世界來進行傳法白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "前段了END 1878.180至但onset 1878.320無實停，contact=1878.180，own_first但@1878.320、是@1878.480、呢@1878.640，但是上豎的手臂但是我不把上豎的手臂過度的關注白話正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "前段倒END 1920.680至這onset 1920.900無實停，contact=1920.680，own_first這@1920.900、一@1921.100、切@1921.260；末段只承載可聽見的好了這一期就講到這裡後面的內，後續9字無時間戳且clip未證明播出，conf=0.65，不虛構時間，正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

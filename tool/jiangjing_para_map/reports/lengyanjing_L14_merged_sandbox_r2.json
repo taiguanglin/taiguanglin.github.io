@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 14,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "19a652979c02bbdac0a49c95cace4b063d12398b2cc953d8adb088d1815bf7c5",
+    "sandbox_all_three_applies": "6a30839e715e729cfaa4e96995c3587d176ccc79805db3cc2963f3ac63df973c"
+  },
+  "apply": {
+    "first_changes": 106,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "98f2a4a02bf436176dea47356491ffa685298fb20896a3a2e78586bcefcc45ff",
+      "2": "b35fe5704f490ed59eb3452ee604e789032b87fb23097d80cce261924dec70ad",
+      "3": "b35fe5704f490ed59eb3452ee604e789032b87fb23097d80cce261924dec70ad"
+    }
+  },
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L14_merged_structural_r2.json",
+    "sha256": "2a21d9befcfff979ce7b7feabdb48049213419567b74dc503e8ac11719a6dd42",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 6,
+    "read_count": 113
+  },
+  "metric": {
+    "before": {
+      "n": 51,
+      "within_0_3": "13/51 (25%)",
+      "within_0_7": "24/51 (47%)",
+      "median": -0.42,
+      "mean": -0.69,
+      "min": -5.1,
+      "max": 2.05
+    },
+    "after_sandbox": {
+      "n": 53,
+      "within_0_3": "26/53 (49%)",
+      "within_0_7": "40/53 (75%)",
+      "median": -0.28,
+      "mean": -0.38,
+      "min": -2.67,
+      "max": 2.42
+    },
+    "interpretation": "lead-in 為停頓設計，未以metric獨立改值。"
+  },
+  "batch_verify": {
+    "after_suspects": 4,
+    "residuals": [
+      {
+        "i": 18,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "short 徒獲此心 contact=269.790 retained."
+      },
+      {
+        "i": 77,
+        "issue": [
+          "fat? 0.380952 chars/s"
+        ],
+        "adjudication": "single-character 郁 short span retained."
+      },
+      {
+        "i": 101,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "single-character 郁 contact=1622.590 retained."
+      },
+      {
+        "i": 118,
+        "issue": [
+          "no-evidence"
+        ],
+        "adjudication": "closing start=1877.860; trailing 11 timestamp-less chars excluded, conf=0.65."
+      }
+    ]
+  },
+  "span_audit": {
+    "span_ok": 101,
+    "skip_ok": 6,
+    "span_bad": 1,
+    "unknown": 9,
+    "tiny": 2,
+    "adjudicated_indices": [
+      13,
+      18,
+      30,
+      43,
+      64,
+      66,
+      70,
+      77,
+      94,
+      98,
+      101,
+      102
+    ]
+  }
+}

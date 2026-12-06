@@ -1,24 +1,25 @@
 ---
 name: liuzutanjing-milli-align
 description: >-
-  《六祖壇經》專用「段落↔音檔」毫秒級對齊 skill。依 L2–L7 全人工 confirmed golden
+  《六祖壇經》專用「段落↔音檔」毫秒級對齊 skill。依 L2–L11 全人工 confirmed golden
   校准：先判內容轉場再選實體停頓，禁止疑難一律退 contact 或最近停頓吸附；
-  own_first 對應本段語義開頭，有實念短經文一律 READ，不因下段重引而 zero。
+  own_first 對應本段語義開頭，有實念短經文一律 READ，不因下段重引而 zero；
+  L10/L11 後半場常見晚切，必查較早完整段頭但禁止固定減秒。
 ---
 
 # 六祖壇經專用毫秒級段落對齊
 
-本 skill **優先於** `audio_map3/skills/milli-align/SKILL.md` 的通用寬鬆規則。通用工具仍可使用，但 own_first、zero、短收尾與人工 golden 的解釋以本檔為準。L2／L3 差異實證見 [`GOLDEN_ANALYSIS.md`](GOLDEN_ANALYSIS.md)；L4／L5 回歸見 [`GOLDEN_L4_L5_ANALYSIS.md`](GOLDEN_L4_L5_ANALYSIS.md)；**L6／L7 最新人工 golden 與 zero／重引反例**見 [`GOLDEN_L6_L7_ANALYSIS.md`](GOLDEN_L6_L7_ANALYSIS.md)。
+本 skill **優先於** `audio_map3/skills/milli-align/SKILL.md` 的通用寬鬆規則。通用工具仍可使用，但 own_first、zero、短收尾與人工 golden 的解釋以本檔為準。L2／L3 差異實證見 [`GOLDEN_ANALYSIS.md`](GOLDEN_ANALYSIS.md)；L4／L5 回歸見 [`GOLDEN_L4_L5_ANALYSIS.md`](GOLDEN_L4_L5_ANALYSIS.md)；L6／L7 zero／重引反例見 [`GOLDEN_L6_L7_ANALYSIS.md`](GOLDEN_L6_L7_ANALYSIS.md)；**L10／L11 後半場晚切、雙向修正與停頓／預留量實證**見 [`GOLDEN_L10_L11_ANALYSIS.md`](GOLDEN_L10_L11_ANALYSIS.md)。
 
 ## 1. 權威與不可侵犯事項
 
-1. **先 pull／確認最新人工版**。golden 基準：L2 80/80、L3 89/89（commit `8872eda`）、L4 113/113（`9261ecd`）、L5 102/102（`c6eac18`）皆 confirmed；L2–L4 `reviewed=true`，L5 雖講層 `reviewed=false`，段級人工值仍全部不可改。**L6 90/90、L7 97/97 confirmed 且 reviewed=true**（2026-11-24 使用者確認滿意；SoT SHA-256 `c393afc8c5d96a4e41b39944dbab2a280c3e0360a915583bb4185c9d3006a698`）也是不可侵犯的最新人工 golden。若之後有更新，以新版為準；舊表／舊建議值不得覆蓋現行人工值。
+1. **先 pull／確認最新人工版**。L2–L11 現行 SoT 全段 confirmed，段級人工值全部不可改；L5 雖講層 `reviewed=false`，保護不變。歷史基準：L2 80/80、L3 89/89（`8872eda`）、L4 113/113（`9261ecd`）、L5 102/102（`c6eac18`）、L6 90/90、L7 97/97（2026-11-24 使用者確認滿意）。**L10 116/116（`b230680`）、L11 99/99（`2dbbbcd`）confirmed 且 reviewed=true，是 2026-12-06 最新人工 golden**；兩講的分析與保護雜湊見 `GOLDEN_L10_L11_ANALYSIS.md`。若之後有更新，以新版為準；舊表／舊建議值不得覆蓋現行人工值。
 2. `reviewed` 或 `confirmed` 的講次／段落，其 `start/end/conf/confirmed/zero/reviewed` 全部不可改；agent 永不代勾。
 3. 只動目標講次；其他講次套用前後 canonical JSON **byte-identical**。pid、段落文字、音檔、duration 不改。
 4. 不以 `method=ngram` 推斷演算法：人工 UI 存回會改成 ngram。看字級證據、start/end 與人工旗標。
 5. 先快照 SoT 再施工；不得對整個 `liuzutanjing.json` 下 `git checkout`。本地 WIP 用 stash／`/tmp` 保存，pull 後不得把舊草案覆蓋人工版。
 6. **鏈是草案預設，不是改寫人工值的理由**：新草案以 READ `end[i]=start[next READ]`、末 READ end=duration、start 單調、無負長度為目標；但 L5 人工 [69].end 比下一 READ start 晚 2.339s，[70] 又是未標 `zero` 的零寬段。此類交疊／零寬只能憑音訊另記例外，絕不可為了讓鏈轉綠而改 golden 或吞段。
-7. **sub-agent 並行上限＝1**：初裁 agent 未完成前不得啟動 reviewer，reviewer 未完成前不得啟動下一期；root 可自行跑工具與整合，但不得用多個並行 agent 趕進度。
+7. **sub-agent 並行上限＝1**：初裁 agent 未完成前不得啟動 reviewer，reviewer 未完成前不得啟動下一期；root 可自行跑工具與整合，但不得用多個並行 agent 趕進度。**若使用者明確禁止 sub-agent，全程不得啟用**；完整初裁落地後由 root 從原始證據另做高風險覆核，並統一記 `review_mode=root_only_recheck_not_independent_reviewer`，不得宣稱完成獨立 reviewer。
 
 ## 2. 輸入與工具
 
@@ -82,6 +83,15 @@ own_first 是「**本段語義開頭，在音檔中的第一次實際宣讀**」
 5. **contact 是最後退路**：只有內容已正確切分、且 strict/soft 都證明兩側連讀沒有可停放的實體停頓時，才取**前段末內容字精確 END**（`t_end_of()`），不是本段 onset、onset−0.2 或插值。
 6. **記錄**：note 必含前段尾、own_first 字@時間、所選實體停頓起訖／門檻、其他候選淘汰理由、取位公式或無停頓證據、舊值差、zero 判定。沒有這些證據就降 conf，不硬猜。
 
+### 5A. L10／L11 golden 後的後半場晚切防線（L12 起強制）
+
+1. **每段都向前重查完整段頭**：搜尋範圍至少包含舊 start 前 10 秒及前段尾；不得只掃舊值後方，或把離舊值最近的同字當 own_first。L10[74] 舊值漏「師言」、L10[78] 漏「人有兩種」，證明字級證據很多時仍可能選錯段頭。
+2. **後半場逐一增加早段頭候選**：段序進入本講後半後，note 必須另含「較早完整段頭／現選段頭／兩者取捨」。L10/L11 後半分別有 50.0%／55.1% 邊界被人工前移 0.3–1.5s；這是強制重查訊號，**不是**固定減秒授權。
+3. **完整首詞優先於舊 contact**：無合法實體停頓時，先確認本段完整首詞與 6–12 字上下文，再比較 `前段末字 END` 與 `own_first 前 0.3–1.2s` 的可聽預留候選；不得機械地把前段 END 當定案，也不得一律 onset−0.8s。預留不得吞入可辨識的前段完整句、破壞鄰段單調或製造交疊；證據弱就降 conf 並列耳核。
+4. **停頓選對才談係數**：L10/L11 人工在停頓內的取位仍大致支持 `.458/.554/.804/.804` 候選組，但必須先證明左側為前段尾、右側為本段完整段頭。人工總體停頓內位置中位數約 .53；不可為迎合中位數而移動有人工值的段。
+5. **雙向修正**：L10/L11 有 14 段人工後移；L11[47] 必須避開較早的重引／他段語音而 +2.934s。較早音訊若不是本段語義，就要後移，不能為降低 late 指標硬吞。
+6. **有符號 lead 才是新輔助指標**：記 `lead = own_first − start`。人工 metric 覆蓋段的 lead 中位數 L10=.410s、L11=.805s，且多數在 .1–1.5s；因此 `|start−t_first|≤.3` 不再是唯一健康標準。要分開報 late、lead 分布、實體停頓覆蓋與未覆蓋段，不可把刻意段前留白當回歸。
+
 ## 6. ASR 洞、切片與信心
 
 - ≥2.5s dump 洞不直接套長洞 rel；以 strict/soft 實體停頓定界。
@@ -95,11 +105,11 @@ own_first 是「**本段語義開頭，在音檔中的第一次實際宣讀**」
 
 1. pull、快照、記錄 golden hash；建立 dump 與 strict/soft pauses。
 2. 全講每個未 confirmed 邊界都走 §5；先盤點既有 rN，只寫下一個未用編號，只套用自己產生的表。**每完成一段就立即追加到完整累積工作表、更新總進度，兩者原子寫入並讀回後才做下一段**；3–6 段僅是 `boundary_walk` 證據顯示與彙總批次，不是保存週期。固定檔名、逐段／覆核 checkpoint、SHA 對帳與新 session 接手程序，一律依 `../audio-boundary-review/SKILL.md` §0.1；不得把全講數值只留在模型 context 或 `/tmp`。
-3. **第二輪獨立複核先行**：zero 雙向翻轉、ASR 洞、首次宣讀／重引、>2s 改動、preserve_end 與 conf≤0.65 都要由未參與初裁的 agent 重看原始字流／停頓；單次 LLM 語義盲測在 L4 會退化，不得一人一案直接落地。
+3. **第二輪獨立複核先行**：zero 雙向翻轉、ASR 洞、首次宣讀／重引、>2s 改動、preserve_end 與 conf≤0.65 都要由未參與初裁的 agent 重看原始字流／停頓；單次 LLM 語義盲測在 L4 會退化，不得一人一案直接落地。**使用者禁止 sub-agent 時不得啟用 reviewer**，改依 §1.7 做 root 自我覆核並如實標記非獨立覆核。
 4. **先 sandbox、後碰 SoT**：以鎖版 ASR venv 跑 `scripts/sandbox_episode.py --lecture <N> --table <表> --baseline <快照> --workdir /tmp/l<N>_sandbox --require-clean`。它會隔離套用 3 次驗冪等、跑結構保護及 before/after metric、batch、milli_audit；未 PASS 就回表重裁。
 5. sandbox 全綠後才對 SoT 跑 `milli_refine.py` dry-run→apply；第 2、3 次必須 **0 段變更**。head-zero 另查，不得只看 READ 鏈。
 6. 驗證其他講次 byte-identical、所有 confirmed／reviewed 不變、pid/text 不變、無負長度／非單調／鏈破口、末段 end=duration；交疊例外只走 `preserve_end` 並在 earcheck 逐段列出。
-7. **L4–L7 分開回歸**：任何新自動規則都要逐講報 MAE、±0.3s／±0.5s 比例及 contact／hosting／zero 分組，且以最新人工值為準；禁止只報合計平均、禁止 nearest-pause snapping、禁止用舊表重現取代人工版。strong head/final 可低優先複核，舊 contact／weak-nearest 必須重裁；L7[76] 同型的 SUTRA 首次宣讀 vs COMM 白話開頭、L6[48] 同型的 R 所有權必查。
+7. **L4–L7 與 L10／L11 分開回歸**：任何新自動規則都要逐講報 MAE、±0.3s／±0.5s 比例及 contact／hosting／zero 分組，且以最新人工值為準；L10／L11 另報前／後半前移 0.3–1.5s 段數、雙向修正、lead 中位數與實體停頓命中，禁止只報合計平均、nearest-pause snapping 或用舊表重現取代人工版。strong head/final 可低優先複核，舊 contact／weak-nearest 必須重裁；L7[76] 同型的 SUTRA 首次宣讀 vs COMM 白話開頭、L6[48] 同型的 R 所有權、L10[74][78] 同型的漏段頭必查。
 8. 跑完整 HTMLParser `span_audit`、`pin_check`；metric 未被覆蓋＝未判定，不是正確，所有 >0.7s 殘餘逐筆裁定。span unknown／bad 逐段解釋，不能為比例把 READ 改回 zero。
 9. `sync_para_pids.py`→鎖版 venv `gen_all.py`→books2ebook／word2ebook pytest→`check_site.py`。人工未勾 reviewed 前，公開 ebook 不注入新講次是正常閘門，不可代勾。
 10. 交付 SoT、rN 裁決表、耳機清單與實際驗收輸出；每個 conf≤0.65、掉字洞、zero→READ、V1/V2/V4、語序／插講都列入人工試聽。

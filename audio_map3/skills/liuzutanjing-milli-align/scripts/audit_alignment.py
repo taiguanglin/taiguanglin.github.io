@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[4]
 SO_T = ROOT / "audio_map3" / "liuzutanjing.json"
-GOLDEN = {str(n) for n in range(1, 6)}
+GOLDEN = {str(n) for n in range(1, 12)}
 
 
 def parse_lectures(spec: str) -> list[str]:
