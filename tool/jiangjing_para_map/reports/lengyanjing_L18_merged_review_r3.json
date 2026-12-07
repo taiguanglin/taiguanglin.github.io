@@ -1,0 +1,862 @@
+[
+  {
+    "i": 0,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 開場是楞嚴經第十八期與前期回顧，無阿難白佛言必妙覺性非因非緣長文在導言前一次連續宣讀；後段逐句重引不倒灌章首。span_audit=skip_ok、verbatim:false，leading zero@0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i8前只有標題與前期內容，未見佛言我說世間諸因緣相非第一義長文連續宣讀；後段重引屬各自經句。span_audit=skip_ok、verbatim:false，zero:true@0保持。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 開場未見是故阿難汝今當知見明之時的整段獨立R；後方才分段出現，章首不取後段重複。span_audit=skip_ok、verbatim:false，start=end=0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 導言前無阿難白佛言如佛世尊為我等輩宣說因緣長文連續R，後段見見非見等為分段宣讀。span_audit=skip_ok、verbatim:false，leading zero@0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 爾時世尊憐愍阿難及諸大眾將欲敷演大陀羅尼長文未在導言前連續出現；後段相關內容歸各經文段。span_audit=skip_ok、verbatim:false，zero:true@0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 阿難一切眾生輪迴世間由二顛倒分別見妄長文未在開場連續宣讀；別業同分內容在後方才逐段展開。span_audit=skip_ok、verbatim:false，leading zero@0保持。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 云何名為別業妄見與目有赤眚夜見燈光長文未在開場連續出現；後段圓影五色內容分段宣讀，不倒灌章首。span_audit=skip_ok、verbatim:false，leading zero@0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 云何名為同分妄見與閻浮提三千洲長文未在導言前連續宣讀；後段同分內容屬分段R。span_audit=skip_ok、verbatim:false，zero:true@0正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: 首字孟@0.430、年@0.670、經@0.910，開場strict靜音止於0.419417、soft止於0.421812，講首onset−0.2=0.230。舊0.430少0.2s前緩衝，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i8鳴END=20.950，own_first那@21.630麼為什麼非因；strict=20.951042–21.505437，中點21.228240→21.228，soft同區，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i9因END=40.320，own_first那@40.360麼緣呢是互動；strict/soft無實停，contact=40.320。前後僅0.04s，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i10有END=56.980，own_first後@57.580面會又說亦非自然；strict=56.934604–57.704021，中點57.319313→57.319，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i11流END=96.300，短過場看@96.880後接阿@97.220難白佛言；strict無本邊界，soft=96.467854–96.918937，中點96.693396→96.693，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i12別END=110.690，own_first這@111.350說阿南又問；strict=110.612313–111.266375，中點110.939344→110.939，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i13信END=145.030，own_first在@145.210這裡我們看它出現眼；strict/soft都在見性的性字之前，否決後contact=145.030。舊144.735會切字，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i14眼END=176.860，own_first在@178.460天人階段二禪世界；strict=177.034750–177.479104，中點177.256927→177.257，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i15程END=206.350，own_first所@206.710以首先你得有眼根；strict無本邊界，soft=205.873250–206.403146，中點206.138198→206.138，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i16子END=218.990，own_first其@220.060次是這個心識；最後strict=219.721708–220.080979，中點219.901344→219.901，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i17言END=250.940，own_first這@251.680個心和眼是內部；strict無本邊界，soft=251.162333–251.390458，中點251.276396→251.276，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i18見END=269.830，own_first所@270.380以外表條件一個是空；strict=269.931396–270.291229，中點270.111313→270.111，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i19行END=283.450，own_first行@284.380那麼一共有幾種見；strict=283.466875–284.415854，中點283.941365→283.941，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i20態END=299.140，own_first態@299.580還有菩薩的見；strict=299.121229–299.597292，中點299.359261→299.359，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i21絕END=322.290，own_first到@322.290了阿羅漢境界；strict無本邊界，soft=321.912875–322.129896，中點322.021386→322.021，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i22趙END=336.750，own_first到@337.190了凡夫這裡；最後soft=336.813104–337.069875，中點336.941490→336.941，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i23的END=351.910，own_first凡@352.070復再往上到阿羅漢；strict/soft無實停，contact=351.910，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i24件END=386.690，own_first那@387.050麼我們了解了見的四境界；strict=385.893833–386.710688，中點386.302261→386.302，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i25文END=397.140，own_first法@397.300方言阿難我說世間；strict/soft無實停，contact=397.140，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i26意END=401.820，own_first你@401.820或者說這個世間因緣相；soft在第一義的義字之前，否決後contact=401.820。舊401.660是義onset，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i27看END=425.720，own_first八@426.100呢武父問對應阿難吾復問汝；soft已在own_first之後，contact=425.720，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i28見END=432.110，own_first不@432.310問阿難世間的人；soft在不見的見字之前，否決後contact=432.110。舊431.870是見onset，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i29見END=444.280，own_first放@444.280了鹽世人因於日月；strict在看不見的見字之前，否決後contact=444.280，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i30見END=452.070，own_first這@452.170個世間的人；strict在不能見的見字之前，否決後contact=452.070，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i31一END=469.060，短過場句@469.500後接他@469.720呢若無明時；strict=469.068437–469.445333，中點469.256885→469.257，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i32間END=477.480，own_first我@477.480說若無明時名不見者；strict在云何無見的見字之前，否決後contact=477.480，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i33對END=488.200，own_first躲@488.800避劍案對應若必見暗；strict無本邊界，soft=488.277833–488.606333，中點488.442083→488.442，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i34一END=506.540，短過場句@507.040後接他@507.180呢我在暗時；最後soft=506.536167–506.959167，中點506.747667→506.748，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i35見END=510.550，own_first如@510.650果在黑暗的時候；soft在不見的見字之前，否決後contact=510.550，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i36見END=525.930，own_first如@525.930是二相俱名不見；strict在不見的見字之前，否決後contact=525.930，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i37見END=528.250，own_first這@528.390樣的話就是見明；soft在不見的見字之前，否決後contact=528.250，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i38思END=535.650，own_first哈@536.430與若復二相；strict無本邊界，soft=535.587250–536.438229，中點536.012740→536.013，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i39無END=540.860，own_first如@540.960果兩種相自相陵奪；soft在暫無的無字之前，否決後contact=540.860，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i40句END=560.970，own_first讀@561.130是則知二俱名見；strict/soft無實停，contact=560.970，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i41見END=564.130，own_first所@564.370以你應該知道；soft在云何不見的見字之前，否決後contact=564.130，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i42句END=572.450，own_first事@572.870故阿難汝今當知；strict/soft無實停，contact=572.450，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i43真END=574.650，own_first所@574.750以阿難你應該知道；soft在見非是暗的暗字之前，否決後contact=574.650，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i44下END=589.620，own_first見@589.680空之時見非是空；strict在暗相的相字之前，否決後contact=589.620，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i45空END=591.620，own_first見@591.760到空相的時候；strict在見非是空的空字之前，否決後contact=591.620，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i46道END=616.660，own_first哈@617.100與見見之時；strict無本邊界，soft=616.795854–617.100583，中點616.948219→616.948，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i47及END=621.860，own_first這@622.020個就比較繞口；strict在見不能及的及字之前，否決後contact=621.860，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i48見END=634.990，own_first在@634.990凡夫階段我們能所能知道；strict在高層次的見的見字之前，否決後contact=634.990，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i49的END=648.970，own_first那@648.970麼在這裡佛應該指；最後soft=649.171438–649.461500，中點649.316469→649.316，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i50了END=674.380，own_first那@675.190麼用分別心來觀察；strict=674.373833–674.958396，中點674.666115→674.666，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i51劍END=691.830，own_first游@691.990離劍那麼在這裡；soft在層面上的見的見字之前，否決後contact=691.830，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i52建END=700.990，own_first是@701.190最後一句見不能及；soft在層面上的見的見字之前，否決後contact=700.990，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i53斷END=709.270，own_first那@709.390麼我們把這句重新梳理；strict在前段間斷的斷字之前，否決後contact=709.270，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i54句END=733.180，own_first云@733.380何復說因緣自然；strict/soft無實停，contact=733.180，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i55想END=736.260，own_first然@736.260後為什麼還要說；strict在和合相的相字之前，否決後contact=736.260，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i56句END=748.700，own_first汝@748.840等聲聞狹劣無識；strict/soft無實停，contact=748.700，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i57項END=753.380，own_first你@753.770們這些聲聞眾；strict在清淨實相的相字之前，否決後contact=753.380，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i58義END=771.250，own_first五@771.760對應吾今誨汝當善思惟；strict無本邊界，soft=771.215104–771.782854，中點771.498979→771.499，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i59我END=773.700，own_first我@773.860今天教誨你們；strict/soft無實停，contact=773.700，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i60看END=787.520，own_first他@788.110那白佛言世尊如佛世尊；strict=787.718542–788.036229，中點787.877386→787.877，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i61合END=796.840，own_first這@798.040個佛向我們已經宣說；strict在與不和合的合字之前，否決後contact=796.840，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i62說END=853.830，own_first菩@854.010願弘慈施大慧目；strict/soft無實停，contact=853.830。後續strict在淨字之前不是本段邊界，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i63鏡END=858.550，own_first希@858.790望佛發大慈悲心；strict/soft無實停，contact=858.550，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i64鏡END=872.840，own_first哈@873.200與作是語已悲淚頂禮；strict=872.732292–873.265021，中點872.998657→872.999，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i65旨END=877.200，own_first說@877.500完就哭著頂禮；soft在聖旨的旨字之前，否決後contact=877.200，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i66佛END=899.750，own_first說@899.870爾時世尊憐愍阿難；strict/soft無實停，contact=899.750，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i67路END=908.110，own_first這@908.900個時候世尊憐憫阿難；strict=908.144937–908.597417，中點908.371177→908.371。舊907.170在前段，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i68的END=937.920，own_first那@938.360麼下一句諸三摩提；strict無本邊界，soft=937.831333–938.282312，中點938.056823→938.057，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i69想END=967.830，own_first這@969.030樣理解就對了與告阿難言；strict=967.894187–968.836563，中點968.365375→968.365，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i70了END=978.000，own_first我@978.000說你這個阿難強記；strict/soft無實停，contact=978.000，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i71解END=996.330，own_first如@996.430今諦聽吾今為汝分別開示；strict/soft無實停，contact=996.330，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i72始END=998.450，own_first你@998.450現在認真聽我給你講；strict/soft無實停，contact=998.450，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i73果END=1014.250，own_first那@1014.250麼從八十七頁開始；strict/soft無實停，contact=1014.250，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i74哈END=1033.270，own_first發@1033.270展一切眾生輪迴；soft已在own_first之後，contact=1033.270，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i75轉END=1039.050，own_first那@1039.050麼這個世界的所有眾生；strict/soft無實停，contact=1039.050，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i76句END=1057.870，own_first云@1057.870和二見一者眾生別業妄見；strict/soft無實停，contact=1057.870，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i77繭END=1062.730，own_first什@1062.830麼是這兩種見；strict/soft無實停，contact=1062.730，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i78句END=1070.870，own_first云@1070.890和名為別業妄見；strict=1070.899771–1071.531750，中點1071.215761→1071.216，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i79他END=1073.010，own_first來@1073.130什麼叫這個別業妄見；strict/soft無實停，contact=1073.010，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i80好END=1094.400，own_first那@1094.420麼我們看這個別業妄見；strict/soft無實停，contact=1094.400，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i81麼END=1125.380，own_first在@1125.810這裡他要主要解釋；strict=1125.384146–1125.835854，中點1125.610000→1125.610，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i82看END=1148.320，own_first云@1148.620意云何此夜燈明所現圓光；strict/soft無實停，contact=1148.320，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i83色END=1154.620，own_first那@1154.780麼這個燈旁邊；strict/soft無實停，contact=1154.620，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i84他END=1166.180，own_first呢@1166.280多此燈色則非眚人；strict/soft無實停，contact=1166.180，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i85劍END=1169.100，own_first如@1169.260果這個是燈導致；strict無本邊界，soft=1168.739167–1168.975229，中點1168.857198→1168.857，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i86呢END=1181.410，own_first而@1181.550此圓影唯眚之觀；strict/soft無實停，contact=1181.410，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i87觀END=1183.050，own_first這@1183.170個圓影只有眼睛生病的人；strict/soft無實停，contact=1183.050，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i88句END=1225.740，own_first父@1226.160詞阿難若此圓影離燈別有；strict/soft無實停，contact=1225.740，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i89數END=1234.050，own_first如@1234.210果說這個圓影離開燈；strict/soft無實停，contact=1234.050，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i90句END=1268.490，own_first事@1268.710故當知色實在燈；strict/soft無實停，contact=1268.490，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i91行END=1279.050，own_first所@1279.050以你應該知道色實在燈；strict/soft無實停，contact=1279.050，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "replace",
+    "start": 1310.56,
+    "reason": "Post-metric raw ownership recheck proves i93 printed opening 見眚非病 begins at 劍@1310.560, exactly at previous 了END=1310.560. Existing 1310.680 is 聲 onset and loses the first character. Replace with contact 1310.560; later strict 1311.752646–1312.275562 is after own_first and cannot host.",
+    "adjudication_note": "前段尾=i92了@1310.420–1310.560（病見和圓影）；own_first=劍@1310.560、聲@1310.680、非@1310.880、定@1310.960、這@1311.140、個@1311.340、時@1311.500、候@1312.240，對應『見眚非病，這個時候…』；SUTRA首次=i91事@1268.710起，COMM白話開頭=劍@1310.560；strict/soft在了END與劍onset同為1310.560處無實體停頓，依接觸型取1310.560；淘汰=舊1310.680已落在聲onset，漏掉本段首字見，1311.752646–1312.275562已在後續這個時候之前，不能前移作本段邊界；R所有權=i92至病見和圓影，本段見眚非病與分別心層面見性的白話；舊值差=1310.680→1310.560（−0.120），zero旗=None→false；限制=canonical metric後逐字覆核發現首字歸屬錯判，r2歷史保留，r3 replace並重新三套用。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i93道END=1345.120，own_first下@1345.220面最後一句於是中；strict/soft無實停，contact=1345.120。舊1345.060落在道字內，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i94態END=1361.930，own_first也@1361.930就是說你不能把；soft已在own_first也／就之後，contact=1361.930，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i95句END=1374.230，own_first朗@1374.330讀第二月非體非影；strict/soft無實停，contact=1374.230。舊1374.410落在讀onset，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i96影END=1375.850，own_first這@1375.950個第二位第二月指的是；strict/soft無實停，contact=1375.850，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i97影END=1390.960，own_first可@1391.000以故為什麼第二之觀；strict/soft無實停，contact=1390.960，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i98為END=1391.890，own_first什@1392.290麼呢第二之觀捏所成故；strict無本邊界，soft=1391.827083–1392.308167，中點1392.067625→1392.068，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i99句END=1427.490，own_first此@1427.550亦如是目眚所成；strict/soft無實停，contact=1427.490，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i100劍END=1435.260，own_first同@1435.600樣的道理這個圓影；strict/soft無實停，contact=1435.260，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i101哈END=1453.810，own_first那@1453.810麼在這裡講這麼多；strict=1454.121417–1454.582979，中點1454.352198→1454.352，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i102把END=1480.240，own_first銀@1480.380河名為同分妄見；strict/soft無實停，contact=1480.240，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i103店END=1481.660，own_first從@1481.920這裡開始解釋同分妄見；strict/soft無實停，contact=1481.660，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i104呢END=1517.290，own_first您@1517.850和名為同分妄見此閻浮提；strict無本邊界，soft=1517.280833–1517.709583，中點1517.495208→1517.495，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i105提END=1521.880，own_first嚴@1522.060復題一般解釋為南瞻部洲；strict無本邊界，soft=1521.372271–1521.671146，中點1521.521709→1521.522，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i106中END=1561.320，own_first期@1561.780間或有三兩百國；strict無本邊界，soft=1561.605937–1561.909833，中點1561.757885→1561.758，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i107其END=1567.800，own_first余@1568.230小洲都分布海上；strict=1567.786708–1568.252229，中點1568.019469→1568.019，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i108少END=1580.520，own_first那@1580.520放到我們現實世界；strict/soft無實停，contact=1580.520。舊1580.640在放onset，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i109之END=1605.420，own_first這@1605.740個我們目前地球；strict無本邊界，soft=1605.428875–1605.712000，中點1605.570438→1605.570，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i110看END=1621.520，own_first=h@1621.700對應阿難若復此中；strict/soft無實停，contact=1621.520，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i111後END=1627.480，own_first源@1627.480在一個小洲當中；strict=1626.883375–1627.311979，中點1627.097677→1627.098，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i112關END=1676.600，own_first關@1676.760於天空的惡相；strict/soft無實停，contact=1676.600，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i113哈END=1698.480，own_first中@1698.560國古代記載夏朝；strict=1698.760479–1699.155188，中點1698.957834→1698.958，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i114兆END=1712.460，own_first還@1712.540有後面所說暈蝕佩玦；strict/soft無實停，contact=1712.460，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i115來END=1747.300，own_first下@1747.300面這個彗勃飛流；soft已在own_first之後，contact=1747.460（下END與面onset同刻），accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i116了END=1769.000，own_first他@1769.000書上說史書記載春秋；strict/soft無實停，contact=1769.000，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i117那END=1800.790，own_first麼@1801.050咱們再看這個負耳；strict/soft無實停，contact=1800.790，accept。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "Root raw-flow recheck: i118句END=1817.790，own_first但@1818.450此國見彼國眾生；strict=1818.134583–1818.541500，中點1818.338042→1818.338，accept現值。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "replace",
+    "start": 1820.993,
+    "reason": "Root full-boundary recheck found overlooked strict 1820.749771–1821.236708 between i119 聞END=1821.670 and own_first 只@1821.810. Midpoint=1820.993250→1820.993; soft overlaps. Initial contact 1821.670 is replaced, not a note-only fix.",
+    "adjudication_note": "前段尾=i119聞@1821.570–1821.670；own_first=只@1821.810、有@1821.970、這@1822.150、個@1822.330、國@1822.450；strict=1820.749771–1821.236708，中點1820.993250→1820.993，soft同區；初裁contact 1821.670由此strict取代；R所有權=i119至本所不見亦復不聞，本段只有這個國家的眾生看得見另一國看不見；舊值差=1821.670→1820.993（−0.677）；限制=root覆核修正，列耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "replace",
+    "start": 1828.844,
+    "reason": "Root full-boundary recheck found overlooked strict 1828.633542–1829.055396 between i120 到END=1830.640 and own_first 到@1830.760. Midpoint=1828.844469→1828.844; soft overlaps. Initial contact 1830.640 is replaced; trailing untimed characters still use duration for final end.",
+    "adjudication_note": "前段尾=i120到@1830.480–1830.640；own_first=到@1830.760、這@1830.960、里@1831.120、算@1831.280、是@1831.440；strict=1828.633542–1829.055396，中點1828.844469→1828.844，soft同區；初裁contact 1830.640由此strict取代；R所有權=i120至也聽不到，本段到這裡算是解釋完二見破妄與下一期預告；舊值差=1830.640→1828.844（−1.796）；限制=root覆核修正，末16字無主dump時間戳，末READ end由duration 1836.169決定，列耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

@@ -15067,14 +15067,14 @@
    "verdicts": {
     "skip_ok": 8,
     "span_ok": 96,
-    "unknown": 13,
-    "span_bad": 2
+    "unknown": 14,
+    "span_bad": 1
    },
    "details": [
     {
      "pid": "p-s588fb189",
      "i": 0,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15087,7 +15087,7 @@
     {
      "pid": "p-s94a1f32f",
      "i": 1,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15100,7 +15100,7 @@
     {
      "pid": "p-s0ea9a389",
      "i": 2,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15113,7 +15113,7 @@
     {
      "pid": "p-sfc0ce2c2",
      "i": 3,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15126,7 +15126,7 @@
     {
      "pid": "p-s98c48d33",
      "i": 4,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15139,7 +15139,7 @@
     {
      "pid": "p-scfa0fbe9",
      "i": 5,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15152,7 +15152,7 @@
     {
      "pid": "p-sd394136b",
      "i": 6,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15165,7 +15165,7 @@
     {
      "pid": "p-s2b2c7170",
      "i": 7,
-     "method": "dtw-evid",
+     "method": "skip-sutra",
      "conf": 0.9,
      "start": 0.0,
      "end": 0.0,
@@ -15254,7 +15254,7 @@
      "pid": "p-s91396e85",
      "i": 13,
      "method": "dtw-evid",
-     "conf": 0.75,
+     "conf": 0.85,
      "start": 148.929,
      "end": 151.085,
      "is_sutra": false,
@@ -15269,7 +15269,7 @@
      "pid": "p-s246e7f53",
      "i": 14,
      "method": "dtw-evid",
-     "conf": 0.75,
+     "conf": 0.7,
      "start": 151.085,
      "end": 159.575,
      "is_sutra": true,
@@ -15285,24 +15285,23 @@
      "pid": "p-sa7f5465a",
      "i": 15,
      "method": "dtw-evid",
-     "conf": 0.75,
+     "conf": 0.7,
      "start": 159.575,
-     "end": 184.754,
+     "end": 185.871,
      "is_sutra": false,
-     "verdict": "span_bad",
+     "verdict": "unknown",
      "ev": {
-      "d_head": 0.221,
-      "t_head": 180.1,
-      "d_blk": 0.038,
-      "probe": 0.173
+      "d_head": 0.138,
+      "t_head": 158.93,
+      "d_blk": -0.106
      }
     },
     {
      "pid": "p-s0d28be57",
      "i": 16,
      "method": "dtw-evid",
-     "conf": 0.75,
-     "start": 184.754,
+     "conf": 0.85,
+     "start": 185.871,
      "end": 186.7,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -15889,7 +15888,7 @@
      "method": "dtw-evid",
      "conf": 0.8,
      "start": 861.812,
-     "end": 867.07,
+     "end": 866.91,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -15903,13 +15902,13 @@
      "i": 56,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 867.07,
-     "end": 881.36,
+     "start": 866.91,
+     "end": 880.918,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.954,
-      "t_head": 867.17,
+      "t_head": 866.91,
       "d_blk": 0.943
      }
     },
@@ -15918,13 +15917,13 @@
      "i": 57,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 881.36,
-     "end": 900.42,
+     "start": 880.918,
+     "end": 900.52,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.754,
-      "t_head": 881.48,
+      "t_head": 880.4,
       "d_blk": 0.829
      }
     },
@@ -15933,7 +15932,7 @@
      "i": 58,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 900.42,
+     "start": 900.52,
      "end": 926.89,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -15949,7 +15948,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 926.89,
-     "end": 946.68,
+     "end": 946.162,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -15963,7 +15962,7 @@
      "i": 60,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 946.68,
+     "start": 946.162,
      "end": 960.673,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -16024,7 +16023,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1014.713,
-     "end": 1016.48,
+     "end": 1016.68,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -16038,8 +16037,8 @@
      "i": 65,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1016.48,
-     "end": 1026.04,
+     "start": 1016.68,
+     "end": 1026.44,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -16053,13 +16052,13 @@
      "i": 66,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1026.04,
+     "start": 1026.44,
      "end": 1057.903,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.808,
-      "t_head": 1025.7,
+      "t_head": 1025.86,
       "d_blk": 0.931
      }
     },
@@ -16069,7 +16068,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1057.903,
-     "end": 1088.46,
+     "end": 1086.96,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -16083,7 +16082,7 @@
      "i": 68,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1088.46,
+     "start": 1086.96,
      "end": 1098.896,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -16294,7 +16293,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1323.405,
-     "end": 1325.18,
+     "end": 1325.72,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -16308,13 +16307,13 @@
      "i": 83,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1325.18,
+     "start": 1325.72,
      "end": 1336.541,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.868,
-      "t_head": 1325.88,
+      "t_head": 1325.6,
       "d_blk": 0.868
      }
     },
@@ -16964,7 +16963,7 @@
      "i": 8,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 0.43,
+     "start": 0.23,
      "end": 21.228,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -17010,7 +17009,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 57.319,
-     "end": 97.06,
+     "end": 96.693,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17023,14 +17022,14 @@
      "pid": "p-se3e6a09f",
      "i": 12,
      "method": "dtw-evid",
-     "conf": 0.8,
-     "start": 97.06,
+     "conf": 0.85,
+     "start": 96.693,
      "end": 110.939,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.625,
-      "t_head": 95.9,
+      "t_head": 96.0,
       "d_blk": 0.682
      }
     },
@@ -17040,7 +17039,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 110.939,
-     "end": 144.735,
+     "end": 145.03,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17054,7 +17053,7 @@
      "i": 14,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 144.735,
+     "start": 145.03,
      "end": 177.257,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -17235,7 +17234,7 @@
      "method": "dtw-evid",
      "conf": 0.8,
      "start": 397.14,
-     "end": 401.66,
+     "end": 401.82,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -17249,7 +17248,7 @@
      "i": 27,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 401.66,
+     "start": 401.82,
      "end": 425.72,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -17265,7 +17264,7 @@
      "method": "dtw-evid",
      "conf": 0.8,
      "start": 425.72,
-     "end": 431.87,
+     "end": 432.11,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -17279,13 +17278,13 @@
      "i": 29,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 431.87,
+     "start": 432.11,
      "end": 444.28,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.825,
-      "t_head": 432.31,
+      "t_head": 431.87,
       "d_blk": 0.861
      }
     },
@@ -17310,7 +17309,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 452.07,
-     "end": 469.72,
+     "end": 469.257,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17324,7 +17323,7 @@
      "i": 32,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 469.72,
+     "start": 469.257,
      "end": 477.48,
      "is_sutra": true,
      "verdict": "span_ok",
@@ -17340,7 +17339,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 477.48,
-     "end": 488.2,
+     "end": 488.442,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17354,13 +17353,13 @@
      "i": 34,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 488.2,
-     "end": 507.18,
+     "start": 488.442,
+     "end": 506.748,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.833,
-      "t_head": 487.36,
+      "t_head": 487.24,
       "d_blk": 0.883
      }
     },
@@ -17369,7 +17368,7 @@
      "i": 35,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 507.18,
+     "start": 506.748,
      "end": 510.55,
      "is_sutra": true,
      "verdict": "unknown",
@@ -17415,7 +17414,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 528.25,
-     "end": 536.59,
+     "end": 536.013,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17429,13 +17428,13 @@
      "i": 39,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 536.59,
+     "start": 536.013,
      "end": 540.86,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.769,
-      "t_head": 536.43,
+      "t_head": 536.59,
       "d_blk": 0.769
      }
     },
@@ -17536,7 +17535,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 591.62,
-     "end": 617.32,
+     "end": 616.948,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17550,13 +17549,13 @@
      "i": 47,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 617.32,
+     "start": 616.948,
      "end": 621.86,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.85,
-      "t_head": 617.32,
+      "t_head": 617.1,
       "d_blk": 0.85
      }
     },
@@ -17581,7 +17580,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 634.99,
-     "end": 648.97,
+     "end": 649.316,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17595,8 +17594,8 @@
      "i": 50,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 648.97,
-     "end": 674.38,
+     "start": 649.316,
+     "end": 674.666,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17610,7 +17609,7 @@
      "i": 51,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 674.38,
+     "start": 674.666,
      "end": 691.83,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -17716,7 +17715,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 753.38,
-     "end": 771.92,
+     "end": 771.499,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17730,13 +17729,13 @@
      "i": 59,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 771.92,
+     "start": 771.499,
      "end": 773.7,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
       "d_head": 0.15,
-      "t_head": 771.92,
+      "t_head": 770.04,
       "d_blk": 0.15
      }
     },
@@ -17746,7 +17745,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 773.7,
-     "end": 787.52,
+     "end": 787.877,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17760,7 +17759,7 @@
      "i": 61,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 787.52,
+     "start": 787.877,
      "end": 796.84,
      "is_sutra": true,
      "verdict": "span_ok",
@@ -17806,7 +17805,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 858.55,
-     "end": 873.44,
+     "end": 872.999,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17820,13 +17819,13 @@
      "i": 65,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 873.44,
+     "start": 872.999,
      "end": 877.2,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.875,
-      "t_head": 873.44,
+      "t_head": 873.2,
       "d_blk": 0.875
      }
     },
@@ -17851,7 +17850,7 @@
      "method": "dtw-evid",
      "conf": 0.8,
      "start": 899.75,
-     "end": 907.17,
+     "end": 908.371,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -17865,8 +17864,8 @@
      "i": 68,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 907.17,
-     "end": 938.36,
+     "start": 908.371,
+     "end": 938.057,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -17880,14 +17879,14 @@
      "i": 69,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 938.36,
-     "end": 967.83,
+     "start": 938.057,
+     "end": 968.365,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.871,
-      "t_head": 937.66,
-      "d_blk": 0.776
+      "t_head": 938.36,
+      "d_blk": 0.787
      }
     },
     {
@@ -17895,7 +17894,7 @@
      "i": 70,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 967.83,
+     "start": 968.365,
      "end": 978.0,
      "is_sutra": true,
      "verdict": "span_ok",
@@ -18016,7 +18015,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1062.73,
-     "end": 1070.87,
+     "end": 1071.216,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18030,13 +18029,13 @@
      "i": 79,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1070.87,
+     "start": 1071.216,
      "end": 1073.01,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.838,
-      "t_head": 1069.77,
+      "t_head": 1069.99,
       "d_blk": 0.87
      }
     },
@@ -18061,7 +18060,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1094.4,
-     "end": 1124.99,
+     "end": 1125.61,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18075,7 +18074,7 @@
      "i": 82,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1124.99,
+     "start": 1125.61,
      "end": 1148.32,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -18121,7 +18120,7 @@
      "method": "dtw-evid",
      "conf": 0.8,
      "start": 1166.18,
-     "end": 1169.1,
+     "end": 1168.857,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -18135,13 +18134,13 @@
      "i": 86,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1169.1,
+     "start": 1168.857,
      "end": 1181.41,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.983,
-      "t_head": 1169.26,
+      "t_head": 1168.56,
       "d_blk": 0.987
      }
     },
@@ -18226,7 +18225,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1279.05,
-     "end": 1310.68,
+     "end": 1310.56,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18240,13 +18239,13 @@
      "i": 93,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1310.68,
-     "end": 1345.06,
+     "start": 1310.56,
+     "end": 1345.12,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.767,
-      "t_head": 1310.56,
+      "t_head": 1309.8,
       "d_blk": 0.902
      }
     },
@@ -18255,7 +18254,7 @@
      "i": 94,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1345.06,
+     "start": 1345.12,
      "end": 1361.93,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -18271,7 +18270,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1361.93,
-     "end": 1374.41,
+     "end": 1374.23,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18285,14 +18284,14 @@
      "i": 96,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1374.41,
+     "start": 1374.23,
      "end": 1375.85,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.738,
-      "t_head": 1374.01,
-      "d_blk": 0.738
+      "d_head": 0.737,
+      "t_head": 1374.41,
+      "d_blk": 0.737
      }
     },
     {
@@ -18316,7 +18315,7 @@
      "method": "dtw-evid",
      "conf": 0.8,
      "start": 1390.96,
-     "end": 1391.6,
+     "end": 1392.068,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
@@ -18330,7 +18329,7 @@
      "i": 99,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1391.6,
+     "start": 1392.068,
      "end": 1427.49,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -18361,7 +18360,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1435.26,
-     "end": 1453.81,
+     "end": 1454.352,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18375,12 +18374,12 @@
      "i": 102,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1453.81,
+     "start": 1454.352,
      "end": 1480.24,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.938,
+      "d_head": 0.937,
       "t_head": 1453.81,
       "d_blk": 0.907
      }
@@ -18406,7 +18405,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1481.66,
-     "end": 1517.29,
+     "end": 1517.495,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18420,14 +18419,14 @@
      "i": 105,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1517.29,
-     "end": 1521.88,
+     "start": 1517.495,
+     "end": 1521.522,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
-      "d_head": 0.388,
-      "t_head": 1516.26,
-      "d_blk": 0.03
+      "d_head": 0.362,
+      "t_head": 1517.65,
+      "d_blk": 0.018
      }
     },
     {
@@ -18435,13 +18434,13 @@
      "i": 106,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1521.88,
-     "end": 1561.32,
+     "start": 1521.522,
+     "end": 1561.758,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.896,
-      "t_head": 1520.88,
+      "t_head": 1522.06,
       "d_blk": 0.89
      }
     },
@@ -18450,13 +18449,13 @@
      "i": 107,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1561.32,
-     "end": 1567.8,
+     "start": 1561.758,
+     "end": 1568.019,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.975,
-      "t_head": 1561.02,
+      "t_head": 1561.78,
       "d_blk": 0.975
      }
     },
@@ -18465,8 +18464,8 @@
      "i": 108,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1567.8,
-     "end": 1580.64,
+     "start": 1568.019,
+     "end": 1580.52,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18480,8 +18479,8 @@
      "i": 109,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1580.64,
-     "end": 1605.13,
+     "start": 1580.52,
+     "end": 1605.57,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18495,13 +18494,13 @@
      "i": 110,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1605.13,
+     "start": 1605.57,
      "end": 1621.52,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.871,
-      "t_head": 1604.67,
+      "t_head": 1604.95,
       "d_blk": 0.929
      }
     },
@@ -18511,13 +18510,13 @@
      "method": "dtw-evid",
      "conf": 0.8,
      "start": 1621.52,
-     "end": 1627.48,
+     "end": 1627.098,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
       "d_head": 0.738,
       "t_head": 1621.52,
-      "d_blk": 0.114
+      "d_blk": 0.102
      }
     },
     {
@@ -18525,12 +18524,12 @@
      "i": 112,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1627.48,
+     "start": 1627.098,
      "end": 1676.6,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.988,
+      "d_head": 0.987,
       "t_head": 1627.76,
       "d_blk": 0.871
      }
@@ -18541,7 +18540,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1676.6,
-     "end": 1698.48,
+     "end": 1698.958,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18555,13 +18554,13 @@
      "i": 114,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1698.48,
+     "start": 1698.958,
      "end": 1712.46,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.988,
-      "t_head": 1698.24,
+      "t_head": 1698.36,
       "d_blk": 0.949
      }
     },
@@ -18616,7 +18615,7 @@
      "method": "dtw-evid",
      "conf": 0.85,
      "start": 1800.79,
-     "end": 1817.79,
+     "end": 1818.338,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -18630,8 +18629,8 @@
      "i": 119,
      "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1817.79,
-     "end": 1821.67,
+     "start": 1818.338,
+     "end": 1820.993,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -18645,14 +18644,14 @@
      "i": 120,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1821.67,
-     "end": 1830.64,
+     "start": 1820.993,
+     "end": 1828.844,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.942,
-      "t_head": 1821.57,
-      "d_blk": 0.955
+      "t_head": 1821.81,
+      "d_blk": 0.913
      }
     },
     {
@@ -18660,14 +18659,14 @@
      "i": 121,
      "method": "dtw-evid",
      "conf": 0.85,
-     "start": 1830.64,
+     "start": 1828.844,
      "end": 1836.169,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.779,
       "t_head": 1830.76,
-      "d_blk": 0.412
+      "d_blk": 0.413
      }
     }
    ]

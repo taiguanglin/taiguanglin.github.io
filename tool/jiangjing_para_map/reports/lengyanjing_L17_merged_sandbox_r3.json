@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 17,
+  "status": "sandbox_validation_passed",
+  "mode": "root_only_recheck_not_independent_reviewer",
+  "correction_scope": "i68 only; r2 history preserved",
+  "table_sha256": "f9aa3405568b5d9c3f7703051dbd57b9de38c11afa250daeb406ca2a927592c3",
+  "review_sha256": "df33841a955f71fef5e02cf8f2f08c856f0fef33d8ecb16fe221a04cf1d41fe3",
+  "structural_sha256": "1317bbf3620b20d2bedff1e77be78166ca2be415f453c34b17ab3dca9e7a3562",
+  "apply_changes": [
+    1,
+    0,
+    0
+  ],
+  "apply_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "metric": {
+    "method": "seq_align.py --mode metric",
+    "before": {
+      "n": 52,
+      "within_0_3s": 21,
+      "within_0_7s": 37,
+      "median_d": -0.195,
+      "mean_d": -0.157,
+      "min_d": -1.34,
+      "max_d": 2.34
+    },
+    "after": {
+      "n": 52,
+      "within_0_3s": 22,
+      "within_0_7s": 38,
+      "median_d": -0.235,
+      "mean_d": -0.186,
+      "min_d": -1.34,
+      "max_d": 2.34
+    },
+    "residuals": [
+      {
+        "i": 27,
+        "before_d": -0.88,
+        "after_d": -0.88,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 28,
+        "before_d": 0.94,
+        "after_d": 0.94,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 37,
+        "before_d": 1.25,
+        "after_d": 1.25,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 39,
+        "before_d": 1.21,
+        "after_d": 1.21,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 47,
+        "before_d": 2.34,
+        "after_d": 2.34,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 53,
+        "before_d": -0.85,
+        "after_d": -0.85,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 74,
+        "before_d": -0.96,
+        "after_d": -0.96,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 75,
+        "before_d": -1.09,
+        "after_d": -1.09,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 77,
+        "before_d": 1.1,
+        "after_d": 1.1,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 78,
+        "before_d": -0.73,
+        "after_d": -0.73,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 97,
+        "before_d": -0.91,
+        "after_d": -0.91,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 113,
+        "before_d": -1.34,
+        "after_d": -1.34,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 114,
+        "before_d": -0.82,
+        "after_d": -0.82,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      },
+      {
+        "i": 118,
+        "before_d": -0.93,
+        "after_d": -0.93,
+        "classification": "accepted_metric_residual",
+        "reason": "Canonical metric residual remains an intentional strict/soft lead-in or previous-paragraph hit; no timing change. See full r2 adjudication note and raw-context review."
+      }
+    ],
+    "residual_count": 14,
+    "log_sha256": {
+      "r2_after": "e2f23b61eb8175113d9fc306eae3159ce1f1d8657e61ab75abd5e723c0eca3cf",
+      "r3_after": "ae6cda5a3e05bfe67164c6611f7cbdfc4d8b48b5a1b0b6d01571129e03de9bf6"
+    },
+    "i68_outlier_resolved": true
+  },
+  "formal_sot_sha256": "ba6452ec1d873c4eb9a3d614943616d416c48230fc2dbe28b9313236f5dc3611",
+  "pin_sha256": "489968adcbe57e4d037a7203345b78e11c2c171ae376a7fc3f82fa68b80ebd6e"
+}
