@@ -1,0 +1,191 @@
+{
+  "lecture": 13,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L13_adjudication_r4.json",
+  "baseline": "/tmp/liuzutanjing_before_L10_L11_golden_L13_r4.json",
+  "entries": 96,
+  "changed": 82,
+  "over_2s": [
+    {
+      "i": 63,
+      "old": 962.793,
+      "new": 960.499
+    },
+    {
+      "i": 66,
+      "old": 987.78,
+      "new": 985.082
+    },
+    {
+      "i": 68,
+      "old": 1042.864,
+      "new": 1040.334
+    },
+    {
+      "i": 105,
+      "old": 1770.508,
+      "new": 1768.48
+    }
+  ],
+  "zero_flips": [],
+  "apply_sha256": [
+    "521e4bc1dad4b93e9ccc944dbd0d72046b4cd1ecefccf5dd15f053925b96ba88",
+    "521e4bc1dad4b93e9ccc944dbd0d72046b4cd1ecefccf5dd15f053925b96ba88",
+    "521e4bc1dad4b93e9ccc944dbd0d72046b4cd1ecefccf5dd15f053925b96ba88"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 25,
+    "median": 0.45,
+    "mean": 0.586,
+    "within_03": 5,
+    "within_05": 11,
+    "within_07": 19,
+    "late_07": 5,
+    "early_07": 1,
+    "outliers": [
+      {
+        "i": 27,
+        "start": 469.61,
+        "t_first": 466.54,
+        "d": 3.07,
+        "cov": 0.765
+      },
+      {
+        "i": 29,
+        "start": 488.4,
+        "t_first": 485.93,
+        "d": 2.47,
+        "cov": 0.83
+      },
+      {
+        "i": 64,
+        "start": 967.61,
+        "t_first": 965.48,
+        "d": 2.13,
+        "cov": 0.795
+      },
+      {
+        "i": 83,
+        "start": 1322.29,
+        "t_first": 1321.53,
+        "d": 0.76,
+        "cov": 0.915
+      },
+      {
+        "i": 100,
+        "start": 1694.02,
+        "t_first": 1694.76,
+        "d": -0.74,
+        "cov": 0.785
+      },
+      {
+        "i": 105,
+        "start": 1770.508,
+        "t_first": 1768.97,
+        "d": 1.54,
+        "cov": 0.75
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 25,
+    "median": -0.27,
+    "mean": -0.03,
+    "within_03": 9,
+    "within_05": 14,
+    "within_07": 17,
+    "late_07": 4,
+    "early_07": 4,
+    "outliers": [
+      {
+        "i": 24,
+        "start": 408.244,
+        "t_first": 408.98,
+        "d": -0.74,
+        "cov": 0.995
+      },
+      {
+        "i": 27,
+        "start": 468.609,
+        "t_first": 466.54,
+        "d": 2.07,
+        "cov": 0.765
+      },
+      {
+        "i": 29,
+        "start": 487.566,
+        "t_first": 485.93,
+        "d": 1.64,
+        "cov": 0.765
+      },
+      {
+        "i": 56,
+        "start": 826.757,
+        "t_first": 827.53,
+        "d": -0.77,
+        "cov": 0.8
+      },
+      {
+        "i": 64,
+        "start": 966.807,
+        "t_first": 965.48,
+        "d": 1.33,
+        "cov": 0.925
+      },
+      {
+        "i": 66,
+        "start": 985.082,
+        "t_first": 981.99,
+        "d": 3.09,
+        "cov": 0.88
+      },
+      {
+        "i": 69,
+        "start": 1048.701,
+        "t_first": 1049.72,
+        "d": -1.02,
+        "cov": 0.795
+      },
+      {
+        "i": 82,
+        "start": 1292.343,
+        "t_first": 1293.89,
+        "d": -1.55,
+        "cov": 0.94
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 105,
+      "cls": "SUTRA",
+      "pid": "p-s7ce3c350",
+      "start": 1768.48,
+      "end": 1770.515,
+      "conf": 0.65,
+      "zero": false,
+      "text": "既有正见，使般若智打破愚痴迷妄众生，各各自度。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 9.83
+    },
+    {
+      "i": 107,
+      "cls": "SUTRA",
+      "pid": "p-se6d08bb3",
+      "start": 1785.528,
+      "end": 1786.77,
+      "conf": 0.75,
+      "zero": false,
+      "text": "邪来正度，迷来悟度，愚来智度，恶来善度。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 12.88
+    }
+  ],
+  "ok": true
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "series": "liuzutanjing",
   "workflow": "L10_L11_golden_r4",
-  "status": "root_review",
+  "status": "initial_adjudication",
   "lecture_order": [
     12,
     13,
@@ -21,113 +21,16 @@
     26,
     27
   ],
-  "current_lecture": 13,
-  "current_audio": "2025年9月1日Tai师父讲经·六祖坛经(13).opus",
-  "current_paragraph_count": 111,
-  "next_i": null,
-  "completed_indices": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110
-  ],
+  "current_lecture": 14,
+  "current_audio": "2025年9月2日Tai师父讲经·六祖坛经(14).opus",
+  "current_paragraph_count": 84,
+  "next_i": 6,
+  "completed_indices": [],
   "completed_lectures": [
-    12
+    12,
+    13
   ],
   "pending_lectures": [
-    13,
     14,
     15,
     16,
@@ -143,246 +46,14 @@
     26,
     27
   ],
-  "batch_history": [
-    {
-      "lo": 5,
-      "hi": 10,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        6,
-        7,
-        8,
-        9,
-        10
-      ]
-    },
-    {
-      "lo": 11,
-      "hi": 16,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
-      ]
-    },
-    {
-      "lo": 17,
-      "hi": 22,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        17,
-        18,
-        19,
-        20,
-        21,
-        22
-      ]
-    },
-    {
-      "lo": 23,
-      "hi": 28,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        23,
-        24,
-        25,
-        26,
-        27,
-        28
-      ]
-    },
-    {
-      "lo": 29,
-      "hi": 34,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        29,
-        30,
-        31,
-        32,
-        33,
-        34
-      ]
-    },
-    {
-      "lo": 35,
-      "hi": 38,
-      "count": 4,
-      "readback_valid": true,
-      "high_risk": [
-        35,
-        36,
-        37,
-        38
-      ]
-    },
-    {
-      "lo": 49,
-      "hi": 54,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        49,
-        50,
-        51,
-        52,
-        53,
-        54
-      ]
-    },
-    {
-      "lo": 55,
-      "hi": 60,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        55,
-        56,
-        57,
-        58,
-        59,
-        60
-      ]
-    },
-    {
-      "lo": 61,
-      "hi": 66,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        61,
-        62,
-        63,
-        64,
-        65,
-        66
-      ]
-    },
-    {
-      "lo": 67,
-      "hi": 72,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        67,
-        68,
-        69,
-        70,
-        71,
-        72
-      ]
-    },
-    {
-      "lo": 73,
-      "hi": 78,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        73,
-        74,
-        75,
-        76,
-        77,
-        78
-      ]
-    },
-    {
-      "lo": 79,
-      "hi": 84,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        79,
-        80,
-        81,
-        82,
-        83,
-        84
-      ]
-    },
-    {
-      "lo": 85,
-      "hi": 90,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        85,
-        86,
-        87,
-        88,
-        89,
-        90
-      ]
-    },
-    {
-      "lo": 91,
-      "hi": 96,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        91,
-        92,
-        93,
-        94,
-        95,
-        96
-      ]
-    },
-    {
-      "lo": 97,
-      "hi": 102,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        97,
-        98,
-        99,
-        100,
-        101,
-        102
-      ]
-    },
-    {
-      "lo": 103,
-      "hi": 108,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        103,
-        104,
-        105,
-        106,
-        107,
-        108
-      ]
-    },
-    {
-      "lo": 109,
-      "hi": 110,
-      "count": 2,
-      "readback_valid": true,
-      "high_risk": [
-        109,
-        110
-      ]
-    }
-  ],
-  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L13_adjudication_r4_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L13_adjudication_r4.json",
+  "batch_history": [],
+  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L14_adjudication_r4_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L14_adjudication_r4.json",
   "baseline": {
-    "snapshot": "/tmp/liuzutanjing_before_L10_L11_golden_L13_r4.json",
-    "sha256": "37c948420c07a30027fc6d01e401f315d6f4e13a2fd70686648a36b5b9fcb9b6",
-    "current_SoT_sha256": "37c948420c07a30027fc6d01e401f315d6f4e13a2fd70686648a36b5b9fcb9b6",
-    "protection": "L1-L12 and every confirmed/reviewed flag frozen; all non-target lectures canonical JSON byte-identical"
+    "snapshot": "/tmp/liuzutanjing_before_L10_L11_golden_L14_r4.json",
+    "sha256": "521e4bc1dad4b93e9ccc944dbd0d72046b4cd1ecefccf5dd15f053925b96ba88",
+    "current_SoT_sha256": "521e4bc1dad4b93e9ccc944dbd0d72046b4cd1ecefccf5dd15f053925b96ba88",
+    "protection": "L1-L13 and every confirmed/reviewed flag frozen; all non-target lectures canonical JSON byte-identical"
   },
   "evidence": {
     "10": {
@@ -476,7 +147,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-07T17:16:37.207473+08:00",
+  "updated_at": "2026-12-07T17:50:31.776690+08:00",
   "lecture_history": [
     {
       "lecture": 12,
@@ -514,6 +185,43 @@
         "span": "skip_ok 11 / span_ok 94 / span_bad 4 / unknown 20",
         "pin": "no new L12 bleed; five pre-existing golden L10/L11 bleed unchanged"
       }
+    },
+    {
+      "lecture": 13,
+      "status": "completed",
+      "completed_at": "2026-12-07T17:50:31.776690+08:00",
+      "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L13_adjudication_r4.json",
+      "final_table_sha256": "fd446f91db28b456345a2c988659ef1e68ce017e21f2e649bc0b8bb8594ea12a",
+      "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L13_review_r4.json",
+      "final_review_sha256": "ddf864054c757a0f147dde698a54fdff0914aece0079327ab7f96a077de2e6b1",
+      "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L13_review_r4_work.json",
+      "review_work_sha256": "ddf864054c757a0f147dde698a54fdff0914aece0079327ab7f96a077de2e6b1",
+      "structural": "tool/jiangjing_para_map/reports/liuzutanjing_L13_structural_r4.json",
+      "structural_sha256": "f7177cf7c75a5e84dd57d1d37625a1d892afe5cc78a6b7ccb834645fa053ff42",
+      "sandbox": "tool/jiangjing_para_map/reports/liuzutanjing_L13_sandbox_r4.json",
+      "sandbox_sha256": "104a9537195599f3176a83435bb74f59582db78fed6b8e63915436a30d14dfc1",
+      "earcheck": "tool/jiangjing_para_map/reports/liuzutanjing_L13_earcheck_r4.md",
+      "earcheck_sha256": "bd1a5a5ce7bcca73a37caf758c513eb9e3ff0280a554b0a71b47f18996f0240d",
+      "applied_sha256": "521e4bc1dad4b93e9ccc944dbd0d72046b4cd1ecefccf5dd15f053925b96ba88",
+      "applied_at": "2026-12-07T17:46:06.846022+08:00",
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "review_summary": {
+        "total": 96,
+        "accept": 96,
+        "replace": 0,
+        "note_fix": 0,
+        "mode": "root_only_recheck_not_independent_reviewer",
+        "independent_reviewer": false
+      },
+      "verification": {
+        "idempotent": "apply2=0, apply3=0; SoT SHA == sandbox SHA",
+        "pid": "all five series OK",
+        "books2ebook_pytest": "109 passed, 2 skipped",
+        "word2ebook_pytest": "687 passed, 5 warnings",
+        "check_site": "SITE CHECK OK",
+        "span": "skip_ok 15 / span_ok 72 / span_bad 4 / unknown 20",
+        "pin": "no new L13 bleed; pre-existing golden L10/L11 bleed unchanged"
+      }
     }
   ],
   "review_mode": "root_only_recheck_not_independent_reviewer",
@@ -521,441 +229,27 @@
   "skill_sha256": "44e86e22b5a03f4f2674fee9a0dc923cc8e954be3677d4becbd5bdcb0f7a3af6",
   "golden_analysis": "audio_map3/skills/liuzutanjing-milli-align/GOLDEN_L10_L11_ANALYSIS.md",
   "previous_progress_archive": "tool/jiangjing_para_map/reports/liuzutanjing_audio_boundary_progress_r3_archive.json",
-  "review_pending_indices": [
-    106,
-    107,
-    108,
-    109,
-    110
-  ],
-  "review_completed_indices": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105
-  ],
-  "review_next_i": 106,
+  "review_pending_indices": [],
+  "review_completed_indices": [],
+  "review_next_i": null,
   "readback_valid": true,
-  "next_action": "root_review_i_106",
+  "next_action": "adjudicate_paragraph_6",
   "limitations": [
     "r4 is agent-generated candidate calibration, not human confirmation",
     "Do not set confirmed or reviewed",
     "r3 tables are evidence only; current pid/text and indices are authoritative",
     "ASR dumps are reproducible /tmp evidence, not durable adjudication storage"
   ],
-  "last_completed_i": 110,
-  "last_checkpoint_at": "2026-12-07T17:16:37.207473+08:00",
-  "work_table_sha256": "fd446f91db28b456345a2c988659ef1e68ce017e21f2e649bc0b8bb8594ea12a",
-  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L13_review_r4_work.json",
+  "last_completed_i": null,
+  "last_checkpoint_at": "2026-12-07T17:50:31.776690+08:00",
+  "work_table_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L14_review_r4_work.json",
   "review_initialized_at": "2026-12-06T22:53:04.300028+08:00",
-  "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L13_review_r4.json",
-  "review_union_indices": [
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110
-  ],
-  "review_complete": false,
-  "review_work_sha256": "6b84cb0cb1761160f85313a3e769543fa353afbc1a80c69595d777d68a81adaf",
-  "resumed_at": "2026-12-07T08:05:23.864667+08:00",
-  "resume_check": {
-    "SoT_sha256": "37c948420c07a30027fc6d01e401f315d6f4e13a2fd70686648a36b5b9fcb9b6",
-    "work_table_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "verified_entries": 0,
-    "actual_resume_i": 5,
-    "actual_resume_pid": "p-s2bda5c0f",
-    "sequential": true,
-    "pid_match": true,
-    "readback_valid": true,
-    "work_table_sha256_after": "cc0ccacc33ba7ca15d6904d125d79112357927aae1bbf737ac7a13663f1a6180"
-  },
-  "review_criteria": "full_96_of_96_recheck_from_original_char_and_pause_evidence; second_half i65-110 mandatory; no independent reviewer claim; no sub-agent",
   "review_completed": 0,
   "review_total": 96,
   "baseline_metric": "/tmp/l13_r4_metric.json",
-  "last_reviewed_i": 105,
-  "review_batch_history": [
-    {
-      "indices": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        11,
-        12,
-        13,
-        14,
-        15,
-        16
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        17,
-        18,
-        19,
-        20,
-        21,
-        22
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        23,
-        24,
-        25,
-        26,
-        27,
-        28
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        29,
-        30,
-        31,
-        32,
-        33,
-        34
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        35,
-        36,
-        37,
-        38,
-        49,
-        50
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        51,
-        52,
-        53,
-        54,
-        55,
-        56
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        57,
-        58,
-        59,
-        60,
-        61,
-        62
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        63,
-        64,
-        65,
-        66,
-        67,
-        68
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        69,
-        70,
-        71,
-        72,
-        73,
-        74
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        75,
-        76,
-        77,
-        78,
-        79,
-        80
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        81,
-        82,
-        83,
-        84,
-        85,
-        86
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        87,
-        88,
-        89,
-        90,
-        91,
-        92
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        93,
-        94,
-        95,
-        96,
-        97,
-        98
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        99,
-        100,
-        101,
-        102,
-        103,
-        104
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        105
-      ],
-      "count": 1,
-      "accept": 1,
-      "readback_valid": true
-    }
-  ]
+  "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L14_review_r4.json",
+  "review_union_indices": [],
+  "review_complete": false,
+  "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
 }

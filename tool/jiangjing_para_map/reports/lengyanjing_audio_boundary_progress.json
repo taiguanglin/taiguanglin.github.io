@@ -2709,7 +2709,7 @@
   "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L18_merged_adjudication_r2.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "root_review_i_66",
+  "next_action": "root_review_i_97",
   "ordered_lectures": [
     1,
     2,
@@ -2736,7 +2736,7 @@
   "source_json": "audio_map3/lengyanjing.json",
   "work_table_sha256": "453dae016ddd8971af08ceb91925d19b44ba01790facb18c2edae92808aad516",
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L18_merged_review_r2_work.json",
-  "review_work_sha256": "6cb4952d3131f369e2faef6a0db168c0e62bd756e62c01935bfb76bf50c1dea3",
+  "review_work_sha256": "eedcabbcdcc53c68a07938e4e6acb735fb7ec7e4dbdd2de2f576ffd6345abc62",
   "review_union_indices": [
     0,
     1,
@@ -2927,9 +2927,7 @@
     62,
     63,
     64,
-    65
-  ],
-  "review_pending_indices": [
+    65,
     66,
     67,
     68,
@@ -2960,7 +2958,9 @@
     93,
     94,
     95,
-    96,
+    96
+  ],
+  "review_pending_indices": [
     97,
     98,
     99,
@@ -2987,10 +2987,10 @@
     120,
     121
   ],
-  "review_next_i": 66,
+  "review_next_i": 97,
   "review_mode": "root_only_recheck_not_independent_reviewer",
-  "updated_at": "2026-12-07T17:12:56.172778+08:00",
-  "last_checkpoint_at": "2026-12-07T17:12:56.172778+08:00",
+  "updated_at": "2026-12-07T17:50:56.400685+08:00",
+  "last_checkpoint_at": "2026-12-07T17:50:56.400685+08:00",
   "last_completed_i": 121,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
@@ -12730,7 +12730,7 @@
     }
   ],
   "review_complete": false,
-  "last_reviewed_i": 65,
+  "last_reviewed_i": 96,
   "resumed_at": "2026-12-06T14:19:12.126960+08:00",
   "resume_check": {
     "SoT_sha256": "6a30839e715e729cfaa4e96995c3587d176ccc79805db3cc2963f3ac63df973c",
@@ -12906,6 +12906,79 @@
       ],
       "count": 6,
       "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        96
+      ],
+      "count": 1,
+      "accept": 1,
       "readback_valid": true
     }
   ]
