@@ -11,6 +11,8 @@ import re
 from pathlib import Path
 
 BOOKS_CSS = Path(__file__).resolve().parent.parent / "assets" / "books.css"
+REPO_ROOT = BOOKS_CSS.parents[3]
+BUILT_BOOKS_CSS = REPO_ROOT / "ebook" / "assets" / "css" / "books.css"
 
 # 不需要墨夜鏡像的 dark-mode 規則（值本身跨面板中性，附原因）
 MIRROR_EXEMPT = {
@@ -45,6 +47,41 @@ def test_books_css_dark_neutral_mirror_is_complete():
         "books.css 的 dark-mode 規則缺墨夜鏡像（粉色會漏進中性面板）："
         f"{missing}；豁免清單請附原因後加進 MIRROR_EXEMPT"
     )
+
+
+def test_qa_player_hides_resume_pill():
+    """中央下方播放器顯示時，左下角續播膠囊必須同步隱藏。
+
+    `.qa-player` 與 `.w2e-audio-resume` 是兩個不同的浮動播放區塊；兩者同時
+    可見會重複呈現播放狀態。播放器以 `.visible` 切換顯示，因此選擇器必須
+    直接依賴該狀態，而不是只依賴元素是否存在。
+    """
+    css = BOOKS_CSS.read_text(encoding="utf-8")
+    rule = re.search(
+        r"body\s*>\s*\.qa-player\.visible\s*~\s*\.w2e-audio-resume\s*\{[^}]*"
+        r"display\s*:\s*none\s*;?[^}]*\}",
+        css,
+        flags=re.S,
+    )
+    assert rule, "中央播放器顯示時，books.css 必須隱藏左下角續播膠囊"
+
+
+def test_audio_player_dom_order_supports_sibling_selector():
+    """互斥規則依賴 DOM 順序：中央播放器必須先於左下續播膠囊建立。"""
+    modules = REPO_ROOT / "tool" / "word2ebook" / "assets" / "js" / "modules"
+    player_src = (modules / "08-qa-audio.js").read_text(encoding="utf-8")
+    resume_src = (modules / "13-player-persist.js").read_text(encoding="utf-8")
+    assert "document.body.appendChild(bar)" in player_src
+    assert "document.body.appendChild(pill)" in resume_src
+    assert (modules / "08-qa-audio.js").name < (modules / "13-player-persist.js").name
+
+
+def test_built_books_css_matches_source():
+    """部署用 ebook CSS 必須與 books2ebook 的樣式來源一致。"""
+    assert BUILT_BOOKS_CSS.exists(), f"缺少建置產物：{BUILT_BOOKS_CSS}"
+    assert BUILT_BOOKS_CSS.read_text(encoding="utf-8") == \
+        BOOKS_CSS.read_text(encoding="utf-8"), \
+        "ebook/assets/css/books.css 落後來源；請重建 ebook"
 
 
 def test_books_css_dark_neutral_key_selectors():
