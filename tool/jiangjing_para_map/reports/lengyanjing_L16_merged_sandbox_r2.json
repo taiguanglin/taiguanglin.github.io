@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 16,
+  "passed": true,
+  "status": "formal_apply_completed",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "6a30839e715e729cfaa4e96995c3587d176ccc79805db3cc2963f3ac63df973c",
+    "sandbox_all_three_applies": "e19ff7afd87be0736bc1d7eda537478d150bafa5e6fee1c95c5b213719139ede"
+  },
+  "apply": {
+    "first_changes": 105,
+    "second_changes": 0,
+    "third_changes": 0,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "status": "formal_apply_completed",
+    "SoT_byte_identical_to_sandbox": true,
+    "formal_apply_log_sha256": {
+      "1": "9158bde4e372305ccd9fe26cb7f13031de3b90014360cbd0ec41971abcd6876e",
+      "2": "a8a819fa5091d5ecb726eb0043706710a21a37a3d52123481bb775020be720c9",
+      "3": "a8a819fa5091d5ecb726eb0043706710a21a37a3d52123481bb775020be720c9"
+    }
+  },
+  "sandbox_path": "/tmp/lengyanjing_L16_merged_sandbox_r2/audio_map3/lengyanjing.json",
+  "structural": {
+    "path": "tool/jiangjing_para_map/reports/lengyanjing_L16_merged_structural_r2.json",
+    "sha256": "f761ed2fd98162b12ab30dff3ae87f3f1b1458e5b7030398fabf8f9503bfd419",
+    "passed": true,
+    "negative_spans": 0,
+    "unlinked": 0,
+    "start_inversions": 0,
+    "short_fat_spans": 0,
+    "zero_count": 7,
+    "read_count": 118
+  },
+  "metric": {
+    "before": {
+      "n": 51,
+      "within_0_3": "20/51 (39%)",
+      "within_0_7": "40/51 (78%)",
+      "median": -0.32,
+      "mean": -0.305,
+      "min": -1.69,
+      "max": 2.26
+    },
+    "after_sandbox": {
+      "n": 51,
+      "within_0_3": "20/51 (39%)",
+      "within_0_7": "40/51 (78%)",
+      "median": -0.32,
+      "mean": -0.307,
+      "min": -1.69,
+      "max": 2.26
+    },
+    "interpretation": "停頓轉場lead-in為設計；所有after |d|>0.7逐筆回到原字流裁定。",
+    "residuals": [
+      {
+        "i": 13,
+        "start": 88.254,
+        "t_first": 89.94,
+        "d": -1.69,
+        "cov": 0.78,
+        "classification": "metric_later_repeated_phrase",
+        "adjudication": "t_first=89.940是打結後第二個就；本段就@88.810起，strict中點88.254正確。"
+      },
+      {
+        "i": 34,
+        "start": 461.789,
+        "t_first": 462.78,
+        "d": -0.99,
+        "cov": 0.8,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "t_first=462.780是也@462.660之後的就；strict中點461.789位於本段首前實停。"
+      },
+      {
+        "i": 35,
+        "start": 489.244,
+        "t_first": 490.31,
+        "d": -1.07,
+        "cov": 0.87,
+        "classification": "unprinted_lead_sentence",
+        "adjudication": "t_first=490.310是印字首因；實念前置執著於這種夢境從489.390起，strict中點489.244正確。"
+      },
+      {
+        "i": 37,
+        "start": 559.302,
+        "t_first": 560.02,
+        "d": -0.72,
+        "cov": 0.755,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "own_first那@560.020，strict中點559.302在首字前實停，屬設計。"
+      },
+      {
+        "i": 46,
+        "start": 772.849,
+        "t_first": 772.06,
+        "d": 0.79,
+        "cov": 0.86,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=772.060命中前段分辨我身；本段那@773.060起，strict中點772.849正確。"
+      },
+      {
+        "i": 50,
+        "start": 889.513,
+        "t_first": 890.55,
+        "d": -1.04,
+        "cov": 0.82,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "own_first那@890.550，strict中點889.513在首字前實停，屬設計。"
+      },
+      {
+        "i": 72,
+        "start": 1090.085,
+        "t_first": 1091.08,
+        "d": -0.99,
+        "cov": 0.77,
+        "classification": "intentional_soft_pause_lead_in",
+        "adjudication": "own_first你@1091.080，soft中點1090.085在首字前實停，屬設計。"
+      },
+      {
+        "i": 74,
+        "start": 1117.372,
+        "t_first": 1116.66,
+        "d": 0.71,
+        "cov": 0.795,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=1116.660命中前段阿難言；本段我@1117.530起，soft中點1117.372正確。"
+      },
+      {
+        "i": 78,
+        "start": 1165.234,
+        "t_first": 1166.18,
+        "d": -0.95,
+        "cov": 0.76,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "own_first就@1166.180，strict中點1165.234在首字前實停，屬設計。"
+      },
+      {
+        "i": 80,
+        "start": 1204.2,
+        "t_first": 1203.07,
+        "d": 1.13,
+        "cov": 0.785,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=1203.070命中前段佛言如是；本段哥@1204.570起，soft中點1204.200正確。"
+      },
+      {
+        "i": 114,
+        "start": 1637.65,
+        "t_first": 1635.39,
+        "d": 2.26,
+        "cov": 0.785,
+        "classification": "metric_previous_paragraph_hit",
+        "adjudication": "t_first=1635.390命中前段哪個是正確答案；本段那@1637.650起，contact正確。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 4,
+    "after_suspects": 6,
+    "residuals": [
+      {
+        "i": 53,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場就是說，strict中點909.242與前後字流正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 67,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句ASR作下去，strict中點1043.181正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 90,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句實念再講，strict中點1352.443正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 115,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句位於前段了進步之後，soft中點1731.303正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 120,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "ASR洞造成no-evidence；兩切片窗證明諸善男子緊接前段說，contact 1752.290正確。"
+      },
+      {
+        "i": 121,
+        "issue": [
+          "fuzzy-early? -44.06s"
+        ],
+        "adjudication": "fuzzy命中1801.690是本段後面的外道解說，不是段首；切片與strict 1757.631證明善男子們起點正確。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 10,
+    "after_defects": 12,
+    "after_rows": [
+      {
+        "i": 0,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0正確；span_audit=skip_ok。"
+      },
+      {
+        "i": 1,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0正確；span_audit=skip_ok。"
+      },
+      {
+        "i": 2,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0正確；span_audit=skip_ok。"
+      },
+      {
+        "i": 3,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0正確；span_audit=skip_ok。"
+      },
+      {
+        "i": 4,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0正確；span_audit=skip_ok。"
+      },
+      {
+        "i": 5,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0正確；span_audit=skip_ok。"
+      },
+      {
+        "i": 6,
+        "issue": [
+          "zero"
+        ],
+        "adjudication": "章首長文無一次連續宣讀，leading zero@0正確；span_audit=skip_ok。"
+      },
+      {
+        "i": 53,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "短過場就是說，strict中點909.242與前後字流正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 67,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句ASR作下去，strict中點1043.181正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 90,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句實念再講，strict中點1352.443正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 115,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "下一句位於前段了進步之後，soft中點1731.303正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 120,
+        "issue": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ],
+        "adjudication": "ASR洞造成no-evidence；兩切片窗證明諸善男子緊接前段說，contact 1752.290正確。"
+      }
+    ],
+    "note": "after 12=7個章首zero+4個短過場no-evidence+1個ASR洞，全部逐項裁定。"
+  },
+  "span_audit": {
+    "before_lecture_16": {
+      "skip_ok": 7,
+      "span_ok": 106,
+      "unknown": 10,
+      "span_bad": 2
+    },
+    "after_lecture_16": {
+      "skip_ok": 7,
+      "span_ok": 106,
+      "unknown": 11,
+      "span_bad": 1
+    },
+    "before_ok_rate": "113/125 = 90.4%",
+    "after_ok_rate": "113/125 = 90.4%",
+    "residuals": [
+      {
+        "i": 11,
+        "verdict": "unknown",
+        "adjudication": "短過場就叫過錯，strict中點78.554與前後字流正確；弱文字分數不改變實停。"
+      },
+      {
+        "i": 47,
+        "verdict": "unknown",
+        "adjudication": "經文同音錯字，soft中點803.330與前段肉身／本段若實我心分界正確。"
+      },
+      {
+        "i": 53,
+        "verdict": "unknown",
+        "adjudication": "短過場就是說，strict中點909.242與前後字流正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 62,
+        "verdict": "unknown",
+        "adjudication": "陰者是林同音字，soft中點976.794正確；t_head是前段白話，非本段錯位。"
+      },
+      {
+        "i": 67,
+        "verdict": "unknown",
+        "adjudication": "下一句ASR作下去，strict中點1043.181正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 73,
+        "verdict": "unknown",
+        "adjudication": "然後阿難言實念到了阿那言，soft中點1116.252正確；t_head屬前段收尾。"
+      },
+      {
+        "i": 86,
+        "verdict": "unknown",
+        "adjudication": "今復告汝同音字，soft中點1305.568正確；t_head屬前段下一句。"
+      },
+      {
+        "i": 90,
+        "verdict": "unknown",
+        "adjudication": "下一句實念再講，strict中點1352.443正確；短文字no-evidence不是錯位。"
+      },
+      {
+        "i": 97,
+        "verdict": "unknown",
+        "adjudication": "若樹非見同音錯字，strict中點1453.916正確；t_head屬前段為什麼呢。"
+      },
+      {
+        "i": 119,
+        "verdict": "unknown",
+        "adjudication": "安慰他們說contact 1750.970正確；t_head命中前段安慰阿難及諸大眾。"
+      },
+      {
+        "i": 120,
+        "verdict": "unknown（before=span_bad）",
+        "adjudication": "ASR洞造成no-evidence；兩切片窗證明諸善男子緊接前段說，contact 1752.290正確。"
+      },
+      {
+        "i": 121,
+        "verdict": "span_bad",
+        "adjudication": "t_head=1796.460命中本段後面亦生亦滅等重複解說；切片與strict證明段首1757.631正確，span_bad為後段命中／ASR洞假象。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before_whole_series": "verbatim 312; pinned 35; lead-in 277; bleed 0; no-verbatim-hit 1042",
+    "after_whole_series": "verbatim 312; pinned 36; lead-in 276; bleed 0; no-verbatim-hit 1042",
+    "interpretation": "bleed 0→0；lead-in為停頓轉場設計，pinned +1。"
+  },
+  "review": {
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "total_reviewed": 125,
+    "unique_paragraphs": 125,
+    "accept_count": 123,
+    "replace_count": 2,
+    "note_fix_count": 0,
+    "replace_indices": [
+      9,
+      10
+    ],
+    "independent_reviewer_claimed": false,
+    "raw_context_rechecked": true
+  },
+  "notes": [
+    "User forbids subagents; independent reviewer completion is not claimed.",
+    "Root recheck replaced i9/i10 after finding later soft pauses; all 125 rows have durable review checkpoints.",
+    "confirmed/reviewed were not set by agent; reviewed remains false.",
+    "ASR gaps 1752.29–1768.11 use clip text only for ownership; clip timestamps are not golden.",
+    "Trailing four chars 繼續講吧 have no main-dump timestamps; last READ end uses duration 1873.507, not invented word timing."
+  ],
+  "SoT_sha256": "e19ff7afd87be0736bc1d7eda537478d150bafa5e6fee1c95c5b213719139ede"
+}
