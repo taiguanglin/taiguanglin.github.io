@@ -2,9 +2,9 @@
 
 被測契約（見 `audio_map3/AGENTS.md`）：
 1. 只有**講次** `reviewed=true` 的段落才注入（人工校對完成才啟用跟播）。
-2. `zero: true`（師父沒念，音檔長度為零）不注入。
-3. `end <= start`（零寬／缺時間）不注入。
-4. 注入格式為 `data-start`／`data-end`，三位小數。
+2. `zero: true`（師父沒念，音檔長度為零）不注入時間，改標 `data-para-zero`。
+3. `start == end` 同樣標零長度；缺時間、負起點、負長度不注入也不標記。
+4. 可播放段的注入格式為 `data-start`／`data-end`，三位小數。
 """
 
 import json
@@ -18,8 +18,10 @@ import para_audio_map
 def clear_cache():
     """每個測試都從乾淨的 module cache 開始（load_series 會快取結果）。"""
     para_audio_map._CACHE.clear()
+    para_audio_map._ZERO_CACHE.clear()
     yield
     para_audio_map._CACHE.clear()
+    para_audio_map._ZERO_CACHE.clear()
 
 
 # ``para_audio_map`` 以 module 內的 REPO_ROOT 讀檔；單元測試需要指向 tmp 產物
@@ -47,6 +49,8 @@ def series_repo(tmp_path, monkeypatch):
                 "reviewed": False,
                 "paragraphs": [
                     {"pid": "p-sbbb0001", "start": 5.0, "end": 15.0},
+                    {"pid": "p-sbbb0002", "start": 15.0, "end": 15.0,
+                     "zero": True},
                 ],
             },
         },
@@ -71,6 +75,14 @@ def test_only_reviewed_and_playable_paragraphs_are_injected(series_repo):
     assert "p-sbbb0001" not in got, "reviewed=false 的講次不可注入"
 
 
+def test_only_reviewed_zero_length_paragraphs_are_marked(series_repo):
+    series, _ = series_repo
+    got = para_audio_map.load_zero_series(series)
+    assert set(got) == {"p-saaa0003", "p-saaa0004"}
+    assert "p-saaa0005" not in got, "缺時間不是已確認的零長度段"
+    assert "p-sbbb0002" not in got, "未校對講次不可注入零長度標記"
+
+
 def test_zero_width_and_negative_spans_skipped(tmp_path, monkeypatch):
     root = tmp_path / "repo"
     (root / "audio_map3").mkdir(parents=True)
@@ -79,12 +91,17 @@ def test_zero_width_and_negative_spans_skipped(tmp_path, monkeypatch):
             {"pid": "p-sneg0001", "start": 30.0, "end": 20.0},   # 負長度
             {"pid": "p-szer0001", "start": -5.0, "end": 10.0},   # 負起點
             {"pid": "p-sstr0001", "start": "x", "end": 10.0},    # 非法型別
+            {"pid": "p-sequal01", "start": 12.0, "end": 12.0},   # 零寬
             {"pid": "p-sok00001", "start": 0.0, "end": 0.001},   # 合法
         ]}}}
     ), encoding="utf-8")
     monkeypatch.setattr(para_audio_map, "REPO_ROOT", str(root))
     para_audio_map._CACHE.clear()
+    para_audio_map._ZERO_CACHE.clear()
     assert set(para_audio_map.load_series("s")) == {"p-sok00001"}
+    assert set(para_audio_map.load_zero_series("s")) == {"p-sequal01"}
+    assert para_audio_map.para_time_attrs("s", "p-sneg0001") == ""
+    assert para_audio_map.para_time_attrs("s", "p-szer0001") == ""
 
 
 def test_flat_shapes_are_accepted(tmp_path, monkeypatch):
@@ -117,7 +134,12 @@ def test_para_time_attrs_format(series_repo):
     series, _ = series_repo
     assert para_audio_map.para_time_attrs(series, "p-saaa0001") == \
         ' data-start="10.000" data-end="20.500"'
-    assert para_audio_map.para_time_attrs(series, "p-saaa0003") == ""  # 零寬
+    assert para_audio_map.para_time_attrs(series, "p-saaa0003") == \
+        ' data-para-zero="true"'  # 零寬
+    assert para_audio_map.para_time_attrs(series, "p-saaa0004") == \
+        ' data-para-zero="true"'  # zero:true
+    assert para_audio_map.para_time_attrs(series, "p-saaa0005") == ""  # 缺時間
+    assert para_audio_map.para_time_attrs(series, "p-sbbb0002") == ""  # 未校對
     assert para_audio_map.para_time_attrs(series, "p-unknown0001") == ""
     assert para_audio_map.para_time_attrs("", "p-saaa0001") == ""
 

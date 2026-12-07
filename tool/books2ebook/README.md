@@ -65,8 +65,9 @@
 `{"lectures": {"1": {"paragraphs": [{"pid", "start", "end", ...}]}}}`，pid 即段落
 元素 id，`start`/`end` 為音檔秒數）。`html_generator.render_chapter` 對 `para` /
 `strong` / `quote` 三種 `.para-block` 區塊，凡 pid 命中對齊表就附加
-`data-start="%.3f" data-end="%.3f"` 屬性；**JSON 缺檔或 pid 未命中時靜默略過**
-（不加屬性、不報錯、不打斷 build）。
+`data-start="%.3f" data-end="%.3f"` 屬性；已校對講次中的 `zero: true` 或
+`start == end` 段落不注入時間，改標 `data-para-zero="true"`，供前端點擊後跳到下一段。
+**JSON 缺檔或 pid 未命中時靜默略過**（不加屬性、不報錯、不打斷 build）。
 
 前端行為由 `tool/word2ebook/assets/js/modules/09b-para-track.js` 提供（經
 `StaticAssetsManager` 串接進 `ebook/assets/js/script.js`；樣式在 `04c-qa-audio.css`）。頁面上出現
@@ -75,7 +76,9 @@
 - 每個講次 h2 的播放鈕旁出現「段落跟播」文字 checkbox（localStorage `paraTrackEnabled`，
   預設 ON）。ON 時播放中即時高亮當前段落（`.para-active` 暖光暈＋加粗，上一段不變），
   並平滑捲動使當前段停在視窗上方且保留上一段底部可見。
-- 跟播 ON 時點擊任一段落 → 直接從該段起點播放，之後一路順播到底，不在段末自停。
+- 跟播 ON 時點擊任一定時段落 → 直接從該段起點播放，之後一路順播到底，不在段末自停。
+  點擊 `data-para-zero` 的零長度段落時，依文件順序略過連續零長度段，自動從**同講下一個
+  可播放段落**起點開始；講尾沒有下一段時不播放，也絕不跨講。
   拖選／反白選取文字、點擊段落內按鈕連結時不觸發；**只有真的可點播的段落**（09b 掛上
   `.para-clickable`）顯示手形游標。
 
@@ -100,8 +103,8 @@ cd tool/books2ebook && ../../tool/word_audio_map2/.venv/bin/python -m pytest tes
 
 | 檔案 | 守門的事 |
 |------|---------|
-| `test_follow_along_build.py` | ① reviewed 講次的每一段都有 `data-start`；② HTML 上的時間逐一等於 SoT（不得手改產物）；③ 零寬／`zero` 段不注入；④ **每個** pid 都存在於書中（含未校對講次，及早發現漂移）；⑤ 以 09b 的文件順序模擬掃描，reviewed 的每一講都有可跟播段落、且沒有「注入了卻歸不到任何講次」的段落；⑥ 繁簡版覆蓋率一致；⑦ 三個已校對系列維持非空 reviewed；⑧ 部署用的 `wenda2_ebook/assets` 保有 TreeWalker／`.para-clickable` 契約；⑨ 注入器讀到的內容與 HTML 一致 |
-| `test_para_audio_map.py` | `para_audio_map.load_series()` 的閘門：只注入 reviewed ∧ `end>start` ∧ 非 `zero`；壞檔降級為空 |
+| `test_follow_along_build.py` | ① reviewed 講次的每一段都有 `data-start`；② HTML 上的時間逐一等於 SoT（不得手改產物）；③ 零寬／`zero` 段不注入時間、但須標 `data-para-zero`；④ **每個** pid 都存在於書中（含未校對講次，及早發現漂移）；⑤ 以 09b 的文件順序模擬掃描，reviewed 的每一講都有可跟播段落、且沒有「注入了卻歸不到任何講次」的段落；⑥ 繁簡版時間與零長度標記覆蓋率一致；⑦ 三個已校對系列維持非空 reviewed；⑧ 部署用的 `wenda2_ebook/assets` 保有 TreeWalker／`.para-clickable`／零長度跳段契約；⑨ 注入器讀到的內容與 HTML 一致 |
+| `test_para_audio_map.py` | `para_audio_map.load_series()` 的閘門：只注入 reviewed ∧ `end>start` ∧ 非 `zero`；零長度標記同樣只來自 reviewed 講次；壞檔降級為空 |
 | `test_sutra_markup.py` | 經文區塊的標記與置頂包層：①《金剛經 心經》《圓覺經》的經文（原文＋粗體／帶編號的重引條目）必須輸出為 `.sutra-text`，不得留成粗體段落；② **成書轉檔兩書不置頂**：HTML 無 `.sutra-pin-*` 包層、`<body>` 帶 `no-sutra-pin`（09c 的 runtime 後備包法也跳過）；③ 講經系列：每段經文都在 `.sutra-pin-host` 內、**連續經文共用同一個 host**（否則置頂的活動範圍只剩經文高度＝沒有置頂效果）、host 只含經文；④ 經文 id 唯一且在搜尋索引中；⑤ 老師的白話講解（「即离，不作方便…佛已然答复，菩萨修行」）不得被誤標成經文；⑥ 講經系列的經文區塊不受影響；⑦ **章首全文經文（`.sutra-full`）不置頂**：不在任何 host/group 內，而其後的第一句重引經文仍在 host 內 |
 | `test_sutra_pin_wrappers.py` | 建置期置頂包層規則（合成區塊、不需產物）：章首全文經文不包 host/group 並帶 `.sutra-full`、其後第一句自成一 host；連續經文共用一個 host；非章首全文的經文照常置頂；`sutra_pin=False` 的書不開包層 |
 

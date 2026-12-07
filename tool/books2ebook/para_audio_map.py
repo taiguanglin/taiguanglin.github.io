@@ -12,8 +12,10 @@ liuzutanjing / lengyanjing）。內容是「段落元素 pid → 起訖秒數」
   （``tool/jiangjing_para_map`` 產出的正式格式；跨講次展平成單一 pid 映射）
 
 段落可帶 ``"zero": true``（audio_map3 校稿 UI 的「零長度」checkbox：師父沒念的
-經文段，音檔長度為零）。此類段落一律不注入 ``data-start``/``data-end``，行為與
-``end <= start`` 的零寬段相同（電子書前端不可點播、不跟播）。
+經文段，音檔長度為零）。此類段落與 ``start == end`` 的零寬段一律不注入
+``data-start``/``data-end``，而是加上 ``data-para-zero="true"``；前端 09b 據此
+讓讀者點擊後自動從同講的下一個可播放段落開始。缺時間、負起點、負長度與未校對
+講次不加此標記，避免把未完成或異常資料誤當成已確認的零長度段落。
 """
 
 import json
@@ -26,6 +28,7 @@ except ImportError:  # 供 -c 單獨載入等邊界情境
         os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 
 _CACHE = {}
+_ZERO_CACHE = {}
 
 
 def _norm_entry(pid, val):
@@ -35,8 +38,6 @@ def _norm_entry(pid, val):
     start = end = None
     if isinstance(val, dict):
         if val.get("zero") is True:
-            # audio_map3 UI「零長度」標記：師父沒念這段，等同零寬（end<=start），
-            # 不注入時間 → 前端 09b-para-track 不可點播、不會高亮跟播。
             return None
         start, end = val.get("start"), val.get("end")
     elif isinstance(val, (list, tuple)) and len(val) >= 2:
@@ -51,53 +52,90 @@ def _norm_entry(pid, val):
     return pid, start, end
 
 
+def _is_zero_entry(val):
+    """是否為已確認的零長度段（zero:true 或有效數值的 start == end）。"""
+    if isinstance(val, dict) and val.get("zero") is True:
+        return True
+    if isinstance(val, dict):
+        start, end = val.get("start"), val.get("end")
+    elif isinstance(val, (list, tuple)) and len(val) >= 2:
+        start, end = val[0], val[1]
+    else:
+        return False
+    try:
+        start = float(start)
+        end = float(end)
+    except (TypeError, ValueError):
+        return False
+    return start >= 0 and end == start
+
+
+def _read_data(series):
+    path = os.path.join(REPO_ROOT, "audio_map3", "%s.json" % series)
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except Exception:
+        return None
+    return data if isinstance(data, dict) else None
+
+
+def _entries(data):
+    """依各支援格式產生 (pid, value)；lectures 格式只取 reviewed 講次。"""
+    if not isinstance(data, dict):
+        return
+    if isinstance(data.get("lectures"), dict):
+        # reviewed=true 是唯一開關：未校對講次的時間與零長度標記都不注入。
+        for lect in data["lectures"].values():
+            if not isinstance(lect, dict) or not lect.get("reviewed"):
+                continue
+            for item in lect.get("paragraphs") or []:
+                if isinstance(item, dict):
+                    yield item.get("pid") or item.get("id"), item
+    elif isinstance(data.get("paragraphs"), list):
+        for item in data["paragraphs"]:
+            if isinstance(item, dict):
+                yield item.get("pid") or item.get("id"), item
+    else:
+        yield from data.items()
+
+
 def load_series(series):
     """載入某系列的 pid → (start, end) 映射；無檔/解析失敗回空 dict。"""
     if not series:
         return {}
     if series in _CACHE:
         return _CACHE[series]
-    path = os.path.join(REPO_ROOT, "audio_map3", "%s.json" % series)
     out = {}
-    try:
-        with open(path, encoding="utf-8") as f:
-            data = json.load(f)
-    except Exception:
-        data = None
-    if isinstance(data, dict):
-        if isinstance(data.get("lectures"), dict):
-            # 主格式（tool/jiangjing_para_map 產出）：
-            # {"lectures": {"1": {"reviewed": true, "paragraphs": [{...}]}}}
-            # 只有講次 reviewed=true（audio_map3 人工校對完成）才注入時間，
-            # --- 這是「人工確認後才啟用跟播功能」的閘門。
-            for lect in data["lectures"].values():
-                if not isinstance(lect, dict) or not lect.get("reviewed"):
-                    continue
-                for item in lect.get("paragraphs") or []:
-                    if isinstance(item, dict):
-                        r = _norm_entry(item.get("pid") or item.get("id"), item)
-                        if r:
-                            out[r[0]] = (r[1], r[2])
-        elif isinstance(data.get("paragraphs"), list):
-            for item in data["paragraphs"]:
-                if isinstance(item, dict):
-                    r = _norm_entry(item.get("pid") or item.get("id"), item)
-                    if r:
-                        out[r[0]] = (r[1], r[2])
-        else:
-            for pid, val in data.items():
-                r = _norm_entry(pid, val)
-                if r:
-                    out[r[0]] = (r[1], r[2])
+    for pid, val in _entries(_read_data(series)):
+        r = _norm_entry(pid, val)
+        if r:
+            out[r[0]] = (r[1], r[2])
     _CACHE[series] = out
     return out
 
 
+def load_zero_series(series):
+    """載入已校對零長度段的 pid 集合（以 dict 表示），供點擊跳段使用。"""
+    if not series:
+        return {}
+    if series in _ZERO_CACHE:
+        return _ZERO_CACHE[series]
+    out = {}
+    for pid, val in _entries(_read_data(series)):
+        if pid and _is_zero_entry(val):
+            out[pid] = True
+    _ZERO_CACHE[series] = out
+    return out
+
+
 def para_time_attrs(series, pid):
-    """命中時回傳要附加到段落元素上的 HTML 屬性字串，否則回空字串。"""
+    """回傳段落的播放時間或零長度標記；未命中／未校對則回空字串。"""
     if not series or not pid:
         return ""
     hit = load_series(series).get(pid)
-    if not hit:
-        return ""
-    return ' data-start="%.3f" data-end="%.3f"' % hit
+    if hit:
+        return ' data-start="%.3f" data-end="%.3f"' % hit
+    if pid in load_zero_series(series):
+        return ' data-para-zero="true"'
+    return ""

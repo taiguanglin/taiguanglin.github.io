@@ -42,6 +42,7 @@ VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input",
 # <p id="p-sXXX" class="para-block" data-start="1.000" data-end="2.000">
 _TIMED_RE = re.compile(
     r'id="(p-[^"]+)"[^>]*data-start="([0-9.]+)"\s+data-end="([0-9.]+)"')
+_ZERO_RE = re.compile(r'id="(p-[^"]+)"[^>]*data-para-zero="true"')
 
 
 def load_series_json(audio_map3_dir, series):
@@ -55,6 +56,11 @@ def load_series_json(audio_map3_dir, series):
 def timed_map(html):
     """HTML 實際注入的 {pid: (start, end)}。"""
     return {pid: (float(s), float(e)) for pid, s, e in _TIMED_RE.findall(html)}
+
+
+def zero_pids(html):
+    """HTML 實際注入的零長度段 pid。"""
+    return set(_ZERO_RE.findall(html))
 
 
 def para_pids(html):
@@ -75,6 +81,21 @@ def playable_paragraphs(lecture):
         if not pid or para.get("zero") or start is None or end is None or end <= start:
             continue
         out[pid] = (float(start), float(end))
+    return out
+
+
+def zero_length_paragraphs(lecture):
+    """已校對講次中應標 data-para-zero 的段落（缺時間／異常負值不算）。"""
+    if not lecture.get("reviewed"):
+        return set()
+    out = set()
+    for para in lecture.get("paragraphs") or []:
+        pid = para.get("pid")
+        start, end = para.get("start"), para.get("end")
+        equal_width = (start is not None and end is not None
+                       and start >= 0 and end == start)
+        if pid and (para.get("zero") is True or equal_width):
+            out.add(pid)
     return out
 
 
@@ -247,18 +268,22 @@ def test_html_times_match_source_of_truth(ebook_dir, audio_map3_dir, series, boo
 
 
 # --------------------------------------------------------------------- #
-# 3. 零寬 / 不念的段落：不該跟播（設計如此）
+# 3. 零寬 / 不念的段落：不注入時間，另標記供點擊跳到下一段
 # --------------------------------------------------------------------- #
 @pytest.mark.artifacts
 @pytest.mark.parametrize("series,book", SERIES_BOOKS)
-def test_zero_length_paragraphs_are_not_injected(ebook_dir, audio_map3_dir, series, book):
-    """`zero: true` 或 `end <= start` 的段落不得有 data-start（師父沒念）。"""
+def test_zero_length_paragraphs_are_marked_without_times(ebook_dir, audio_map3_dir,
+                                                        series, book):
+    """零長度段不得有 data-start，但須有 data-para-zero 供 09b 找下一段。"""
     data = load_series_json(audio_map3_dir, series)
-    actual = timed_map(book_html(ebook_dir, book))
+    html = book_html(ebook_dir, book)
+    actual = timed_map(html)
+    expected_zero = set()
     offenders = []
     for num, lecture in data["lectures"].items():
         if not lecture.get("reviewed"):
             continue
+        expected_zero |= zero_length_paragraphs(lecture)
         for para in lecture.get("paragraphs") or []:
             pid = para.get("pid")
             start, end = para.get("start"), para.get("end")
@@ -267,8 +292,12 @@ def test_zero_length_paragraphs_are_not_injected(ebook_dir, audio_map3_dir, seri
             if unplayable and pid in actual:
                 offenders.append((num, pid))
     assert not offenders, (
-        "%s：%d 個零寬/零長度段落卻被注入時間（會點了沒反應）：%s"
+        "%s：%d 個零寬/零長度段落卻被注入時間：%s"
         % (series, len(offenders), offenders[:5]))
+    assert zero_pids(html) == expected_zero, (
+        "%s：零長度標記與 SoT 不一致（缺 %s／多 %s）"
+        % (series, sorted(expected_zero - zero_pids(html))[:5],
+           sorted(zero_pids(html) - expected_zero)[:5]))
 
 
 # --------------------------------------------------------------------- #
@@ -341,11 +370,16 @@ def test_every_reviewed_lecture_has_follow_along(ebook_dir, audio_map3_dir, seri
 @pytest.mark.artifacts
 @pytest.mark.parametrize("series,book", SERIES_BOOKS)
 def test_simplified_and_traditional_match(ebook_dir, audio_map3_dir, series, book):
-    simple = timed_map(book_html(ebook_dir, book))
-    trad = timed_map(book_html(ebook_dir, book, trad=True))
+    simple_html = book_html(ebook_dir, book)
+    trad_html = book_html(ebook_dir, book, trad=True)
+    simple = timed_map(simple_html)
+    trad = timed_map(trad_html)
     assert set(simple) == set(trad), (
         "%s：繁簡版可跟播段落不一致（簡 %d 段 / 繁 %d 段）"
         % (series, len(simple), len(trad)))
+    assert zero_pids(simple_html) == zero_pids(trad_html), (
+        "%s：繁簡版零長度標記不一致（簡 %d 段 / 繁 %d 段）"
+        % (series, len(zero_pids(simple_html)), len(zero_pids(trad_html))))
 
 
 # --------------------------------------------------------------------- #
@@ -381,6 +415,8 @@ def test_shipped_frontend_bundle_keeps_follow_along_contract(repo_root):
         "部署版 09b 必須標記 .para-clickable 供游標判斷"
     assert "body.para-track-on .para-block.para-clickable {" in css, \
         "部署版 CSS 的手形游標必須只掛在 .para-clickable 上"
+    assert "data-para-zero" in js and "clickTarget" in js, \
+        "部署版 09b 必須支援點擊零長度段後從同講下一段播放"
 
 
 @pytest.mark.artifacts

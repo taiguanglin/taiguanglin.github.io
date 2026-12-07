@@ -5731,20 +5731,24 @@ function addHomepageBookmarkEventListeners() {
     //      再以「當前段頂 − 停留經文高 − 24px」為上限（經文置頂開啟時，
     //      使高亮段落永遠落在停留經文下方）。僅在段落切換時捲動。
   //   2. 跟播 ON 時點擊任一段落 → 播放所屬講次音檔並 seek 至該段起點，
-  //      之後一路順播到底，不在段末自停。拖選文字、有反白選區，或點到
-  //      段落內按鈕/連結時不觸發；**只有真的可點播的段落**才顯示手形游標——
-  //      建立講次索引時逐段掛 `.para-clickable`，CSS 據此上 pointer
+  //      之後一路順播到底，不在段末自停。點擊 data-para-zero 的零長度段落
+  //      （zero:true 或 start==end，本身沒有播放時間）則依文件順序找同講
+  //      下一個可播放段落，從其起點開始；連續零長度段會一路略過，且不跨講。
+  //      拖選文字、有反白選區，或點到段落內按鈕/連結時不觸發；**只有真的
+  //      可點播的段落**才顯示手形游標——建立講次索引時逐段掛
+  //      `.para-clickable`，CSS 據此上 pointer
   //      （body.para-track-on .para-block.para-clickable）。不跟播的段落
-  //      （沒有時間、或不屬於任何講次區段）保持文字游標，點了沒反應就不該
-  //      掛手指頭。
+  //      （沒有時間／零長度標記、講尾已無下一段，或不屬於任何講次區段）
+  //      保持文字游標，點了沒反應就不該掛手指頭。
   //   3. toggle 即時生效、不需重新載入；只操作 .para-active
   //      一個 class，不與搜尋高亮等其他模組衝突。
   //
   // 以具名 IIFE 隔離作用域（本檔被串接進共用的 DOMContentLoaded 函式中）。
   // ============================================================
   ;(function () {
+    var PARA_SELECTOR = '.para-block[data-start], .para-block[data-para-zero]';
     var paras = Array.prototype.slice.call(
-      document.querySelectorAll('.para-block[data-start]')
+      document.querySelectorAll(PARA_SELECTOR)
     );
     if (!paras.length) return;
     if (!window.W2E || !W2E.qaAudio) return;
@@ -5792,7 +5796,7 @@ function addHomepageBookmarkEventListeners() {
     // 只認得第一段經文之前的那些直屬段落：四十二章 L1 只認 24/63 段（其餘段落在
     // 經文之後，落在包層內），L2–L14 一段都認不到 →「段落跟播」toggle 要麼只跟到
     // 一小截、要麼整個不出現。lengqie/liuzutanjing/lengyanjing 同一原因。
-    var sections = [];          // [{btn, paras:[{el,start,end}]}]
+    var sections = [];          // [{btn, paras:[定時段], sequence:[定時／零長度段]}]
     var paraSection = new Map(); // el → section
     var playBtnByH2 = new Map(); // h2 → .qa-play（同一 h2 只認第一個鈕）
     Array.prototype.slice.call(
@@ -5811,30 +5815,53 @@ function addHomepageBookmarkEventListeners() {
         // 結束前一講，與原本 nextElementSibling 掃描的語意一致。
         if (el.tagName === 'H2') {
           var btn = playBtnByH2.get(el);
-          cur = btn ? { btn: btn, paras: [] } : null;
+          cur = btn ? { btn: btn, paras: [], sequence: [] } : null;
           if (cur) sections.push(cur);
           continue;
         }
         if (!cur || !el.classList || !el.classList.contains('para-block')) continue;
-        if (!el.hasAttribute('data-start') || !el.hasAttribute('data-end')) continue;
-        var s = parseFloat(el.getAttribute('data-start'));
-        var e = parseFloat(el.getAttribute('data-end'));
-        if (isFinite(s) && isFinite(e) && e > s) {
-          cur.paras.push({ el: el, start: s, end: e });
+        if (el.hasAttribute('data-start') && el.hasAttribute('data-end')) {
+          var s = parseFloat(el.getAttribute('data-start'));
+          var e = parseFloat(el.getAttribute('data-end'));
+          if (isFinite(s) && isFinite(e) && e > s) {
+            var timed = { el: el, start: s, end: e };
+            cur.paras.push(timed);
+            // sequence 保持文件順序，供零長度段找「下一段」；paras 之後
+            // 依音檔時間排序，專供播放中高亮定位，兩者不可混用。
+            cur.sequence.push(timed);
+          }
+        } else if (el.hasAttribute('data-para-zero')) {
+          cur.sequence.push({ el: el });
         }
       }
+    }
+
+    // 回傳點擊後實際要播放的定時段：一般段落是自己；零長度段則是
+    // 文件順序中的下一個定時段。搜尋限制在同一 sec，講尾不會跨講。
+    function clickTarget(sec, el) {
+      var found = false;
+      for (var i = 0; i < sec.sequence.length; i++) {
+        var item = sec.sequence[i];
+        if (!found) {
+          if (item.el !== el) continue;
+          found = true;
+        }
+        if (isFinite(item.start)) return item;
+      }
+      return null;
     }
 
     // 一段時間都沒對到的講次不建 toggle；段內依時間排序後才掛 paraSection
     sections = sections.filter(function (sec) { return sec.paras.length > 0; });
     sections.forEach(function (sec) {
       sec.paras.sort(function (a, b) { return a.start - b.start; });
-      sec.paras.forEach(function (p) {
-        paraSection.set(p.el, sec);
-        // `.para-clickable` = 手形游標的唯一依據：只有真的歸屬某講（點了會 seek
-        // 並播放）才掛。不可改回 `.para-block[data-start]`：那只代表「有時間」，
-        // 不屬於任何講次區段的段落點了沒有反應，手指頭是假承諾。
-        p.el.classList.add('para-clickable');
+      sec.paras.forEach(function (p, i) { p.trackIndex = i; });
+      sec.sequence.forEach(function (item) {
+        paraSection.set(item.el, sec);
+        // `.para-clickable` = 手形游標的唯一依據：一般定時段可播自己；
+        // 零長度段只有在同講後面找得到定時段時才可點。不可改回
+        // `.para-block[data-start]`：有時間不代表已歸屬可播放講次。
+        if (clickTarget(sec, item.el)) item.el.classList.add('para-clickable');
       });
     });
     if (!sections.length) return;
@@ -5972,14 +5999,14 @@ function addHomepageBookmarkEventListeners() {
     var downPos = null;
     document.addEventListener('mousedown', function (e) {
       if (!trackOn) { downPos = null; return; }
-      downPos = (e.target && e.target.closest && e.target.closest('.para-block[data-start]'))
+      downPos = (e.target && e.target.closest && e.target.closest(PARA_SELECTOR))
         ? { x: e.clientX, y: e.clientY }
         : null;
     }, true);
     document.addEventListener('click', function (e) {
       if (!trackOn) return;
       var el = e.target && e.target.closest
-        ? e.target.closest('.para-block[data-start]')
+        ? e.target.closest(PARA_SELECTOR)
         : null;
       if (!el) return;
       // 段落內的操作元件：交給各自的處理，不觸發播放
@@ -5997,8 +6024,9 @@ function addHomepageBookmarkEventListeners() {
       } catch (err) { /* 取不到選區時照常走播放流程 */ }
       var sec = paraSection.get(el);
       if (!sec) return;
-      var start = parseFloat(el.getAttribute('data-start'));
-      if (!isFinite(start)) return;
+      var target = clickTarget(sec, el);
+      if (!target) return;
+      var start = target.start;
 
       function doSeek() { qa.seekAbs(start); }
 
@@ -6018,14 +6046,9 @@ function addHomepageBookmarkEventListeners() {
           if (p && p.catch) p.catch(function () {});
         }
       }
-      // 立即回饋高亮（不等 timeupdate）
-      var idx = -1;
-      for (var i = 0; i < sec.paras.length; i++) {
-        if (sec.paras[i].el === el) { idx = i; break; }
-      }
-      if (idx >= 0) {
-        setActivePara(el, idx > 0 ? sec.paras[idx - 1].el : null);
-      }
+      // 立即回饋高亮（不等 timeupdate）；零長度段高亮實際開播的下一段。
+      var idx = target.trackIndex;
+      setActivePara(target.el, idx > 0 ? sec.paras[idx - 1].el : null);
     });
   })();
   // ============================================================
