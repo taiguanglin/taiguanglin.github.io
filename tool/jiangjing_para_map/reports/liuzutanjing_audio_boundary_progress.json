@@ -24,7 +24,7 @@
   "current_lecture": 14,
   "current_audio": "2025年9月2日Tai师父讲经·六祖坛经(14).opus",
   "current_paragraph_count": 84,
-  "next_i": 62,
+  "next_i": 64,
   "completed_indices": [
     6,
     7,
@@ -81,7 +81,9 @@
     58,
     59,
     60,
-    61
+    61,
+    62,
+    63
   ],
   "completed_lectures": [
     12,
@@ -231,12 +233,14 @@
     },
     {
       "lo": 60,
-      "hi": 61,
-      "count": 2,
+      "hi": 63,
+      "count": 4,
       "readback_valid": true,
       "high_risk": [
         60,
-        61
+        61,
+        62,
+        63
       ]
     }
   ],
@@ -340,7 +344,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-07T21:45:23.622352+08:00",
+  "updated_at": "2026-12-07T21:52:03.956110+08:00",
   "lecture_history": [
     {
       "lecture": 12,
@@ -426,16 +430,16 @@
   "review_completed_indices": [],
   "review_next_i": null,
   "readback_valid": true,
-  "next_action": "adjudicate_paragraph_62",
+  "next_action": "adjudicate_paragraph_64",
   "limitations": [
     "r4 is agent-generated candidate calibration, not human confirmation",
     "Do not set confirmed or reviewed",
     "r3 tables are evidence only; current pid/text and indices are authoritative",
     "ASR dumps are reproducible /tmp evidence, not durable adjudication storage"
   ],
-  "last_completed_i": 61,
-  "last_checkpoint_at": "2026-12-07T21:45:23.622352+08:00",
-  "work_table_sha256": "901edbde7860b267fa52d6d8fb26193a5acb68eb5704b2f897b38f8f21bee513",
+  "last_completed_i": 63,
+  "last_checkpoint_at": "2026-12-07T21:52:03.956110+08:00",
+  "work_table_sha256": "9cf89147df8b9e50b80d810977a9a83685e7f53c6dd5d84dc7de51b7fe1a5be6",
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L14_review_r4_work.json",
   "review_initialized_at": "2026-12-06T22:53:04.300028+08:00",
   "review_completed": 0,
