@@ -70,7 +70,9 @@ function element(tag, options) {
                     this.classList.contains('para-block')) return this;
             return null;
         },
-        getBoundingClientRect: function () { return { top: 100, height: 40 }; }
+        getBoundingClientRect: function () {
+            return options.rect || { top: 100, height: 40 };
+        }
     };
     return el;
 }
@@ -81,13 +83,15 @@ function fixture(trackOn) {
     var btn1 = element('BUTTON', { classes: ['qa-play'], h2: h21 });
     var btn2 = element('BUTTON', { classes: ['qa-play'], h2: h22 });
     var p1 = element('P', { classes: ['para-block'],
-        attrs: { 'data-start': '10', 'data-end': '20' } });
+        attrs: { 'data-start': '10', 'data-end': '20' },
+        rect: { top: 100, height: 200 } });
     var zero1 = element('P', { classes: ['para-block'],
-        attrs: { 'data-para-zero': 'true' } });
+        attrs: { 'data-para-zero': 'true' }, rect: { top: 300, height: 50 } });
     var zero2 = element('P', { classes: ['para-block'],
-        attrs: { 'data-para-zero': 'true' } });
+        attrs: { 'data-para-zero': 'true' }, rect: { top: 350, height: 50 } });
     var p2 = element('P', { classes: ['para-block'],
-        attrs: { 'data-start': '30', 'data-end': '40' } });
+        attrs: { 'data-start': '30', 'data-end': '40' },
+        rect: { top: 400, height: 100 } });
     var zeroEnd = element('P', { classes: ['para-block'],
         attrs: { 'data-para-zero': 'true' } });
     var untimed = element('P', { classes: ['para-block'] });
@@ -102,8 +106,10 @@ function fixture(trackOn) {
             (el.hasAttribute('data-start') || el.hasAttribute('data-para-zero'));
     });
     var listeners = {};
+    var clock = { now: 10000 };
     var plays = [];
     var seeks = [];
+    var scrollCalls = [];
     var active = null;
     var audio = {
         readyState: 1,
@@ -128,7 +134,7 @@ function fixture(trackOn) {
         Map: Map,
         Set: Set,
         Promise: Promise,
-        Date: Date,
+        Date: { now: function () { return clock.now; } },
         isFinite: isFinite,
         parseFloat: parseFloat,
         NodeFilter: { SHOW_ELEMENT: 1 },
@@ -159,9 +165,9 @@ function fixture(trackOn) {
                 (listeners[type] || (listeners[type] = [])).push(fn);
             }
         },
-        pageYOffset: 0,
+        pageYOffset: 1000,
         innerHeight: 800,
-        scrollTo: function () {},
+        scrollTo: function (options) { scrollCalls.push(options); },
         getSelection: function () { return { isCollapsed: true }; },
         W2E: { qaAudio: qa }
     };
@@ -174,12 +180,17 @@ function fixture(trackOn) {
             fn({ target: el, clientX: 10, clientY: 10 });
         });
     }
+    function fireAudio(type) {
+        (audio.listeners[type] || []).forEach(function (fn) { fn(); });
+    }
     return {
         btn1: btn1, btn2: btn2, p1: p1, p2: p2, p3: p3,
         zero1: zero1, zero2: zero2, zeroEnd: zeroEnd,
         zeroAfter: zeroAfter, untimed: untimed,
-        plays: plays, seeks: seeks, audio: audio,
-        click: function (el) { fire('mousedown', el); fire('click', el); }
+        plays: plays, seeks: seeks, scrollCalls: scrollCalls, audio: audio,
+        click: function (el) { fire('mousedown', el); fire('click', el); },
+        advance: function (ms) { clock.now += ms; },
+        timeUpdate: function () { fireAudio('timeupdate'); }
     };
 }
 
@@ -200,6 +211,9 @@ function fixture(trackOn) {
     check('立即高亮實際開播的下一段',
         env.p2.classList.contains('para-active') &&
         !env.zero1.classList.contains('para-active'));
+    check('零長度點擊只對齊實際播放段，不保留前段而捲回原處',
+        env.scrollCalls.length === 1 && env.scrollCalls[0].top === 1224,
+        JSON.stringify(env.scrollCalls));
 
     env.click(env.zero2);
     check('同講再次點零長度段仍 seek 下一段', env.seeks.join(',') === '30,30');
@@ -208,6 +222,11 @@ function fixture(trackOn) {
     env.click(env.p1);
     check('一般段落仍從自己的起點播放', env.seeks.join(',') === '30,30,10');
     check('一般段落高亮自己', env.p1.classList.contains('para-active'));
+
+    env.click(env.p2);
+    check('一般段落點擊仍沿用保留前段的定位規則',
+        env.scrollCalls.length === 3 && env.scrollCalls[2].top === 1176,
+        JSON.stringify(env.scrollCalls));
 
     var before = env.seeks.length;
     env.click(env.zeroEnd);
@@ -219,6 +238,21 @@ function fixture(trackOn) {
     off.click(off.zero1);
     check('段落跟播關閉時，零長度段點擊不啟動播放',
         off.plays.length === 0 && off.seeks.length === 0);
+
+    var race = fixture();
+    race.click(race.zero1);
+    race.audio.currentTime = 10; // 模擬 seek 前送出的舊時間事件
+    race.advance(300);
+    race.timeUpdate();
+    check('平滑捲動期間，舊 timeupdate 不得把目標拉回前段',
+        race.p2.classList.contains('para-active') &&
+        !race.p1.classList.contains('para-active') && race.scrollCalls.length === 1,
+        JSON.stringify(race.scrollCalls));
+    race.advance(801);
+    race.timeUpdate();
+    check('定位保護結束後恢復正常時間跟播',
+        race.p1.classList.contains('para-active') && race.scrollCalls.length === 2,
+        JSON.stringify(race.scrollCalls));
 
     if (failures.length) {
         console.error('\n' + failures.length + ' 項失敗');

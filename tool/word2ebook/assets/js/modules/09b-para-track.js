@@ -37,6 +37,7 @@
 
     var TRACK_KEY = 'paraTrackEnabled';
     var SCROLL_THROTTLE_MS = 250;
+    var ZERO_CLICK_SCROLL_HOLD_MS = 800;
 
     var qa = W2E.qaAudio;
     var audio = qa.audio;
@@ -172,6 +173,7 @@
         saveState(TRACK_KEY, trackOn);
         syncToggleUI();
         if (!trackOn) {
+          clickScrollHold = null;
           clearParaClasses();
         }
       });
@@ -193,6 +195,7 @@
     // ---- 段落高亮與捲動 -----------------------------------------------
     var activePara = null;   // 目前高亮的段落元素
     var prevPara = null;     // 上一段（僅供捲動定位保留可見，不做視覺改變）
+    var clickScrollHold = null; // 零長度點擊後，平滑捲動期間擋掉舊時間事件
 
     function clearParaClasses() {
       if (activePara) activePara.classList.remove('para-active');
@@ -249,6 +252,15 @@
     }
 
     function updateTracking() {
+      // 零長度點擊已明確選定下一個有聲段。剛 seek／切換音檔時，瀏覽器
+      // 可能先送一個仍帶舊 currentTime 的 timeupdate；若照它重算，會在
+      // 平滑捲動途中把目標改回前段。只在此短暫窗口內保住點擊目標，
+      // 逾時、換講或關閉跟播後立即恢復一般時間追蹤。
+      if (clickScrollHold) {
+        if (trackOn && Date.now() < clickScrollHold.until &&
+            qa.getActiveButton() === clickScrollHold.btn) return;
+        clickScrollHold = null;
+      }
       var sec = findSectionByButton(qa.getActiveButton());
       if (!sec) { clearParaClasses(); return; }
       var idx = sectionIndexOf(sec, audio.currentTime);
@@ -271,6 +283,7 @@
       sec.btn.addEventListener('click', function () {
         if (!trackOn) return;
         // 章節鈕播放從頭開始：清掉前一段落高亮，等 timeupdate 重新定位
+        clickScrollHold = null;
         clearParaClasses();
       });
     });
@@ -309,6 +322,10 @@
       var target = clickTarget(sec, el);
       if (!target) return;
       var start = target.start;
+      var zeroClick = target.el !== el;
+      clickScrollHold = zeroClick ? {
+        btn: sec.btn, until: Date.now() + ZERO_CLICK_SCROLL_HOLD_MS
+      } : null;
 
       function doSeek() { qa.seekAbs(start); }
 
@@ -328,8 +345,12 @@
           if (p && p.catch) p.catch(function () {});
         }
       }
-      // 立即回饋高亮（不等 timeupdate）；零長度段高亮實際開播的下一段。
+      // 立即回饋高亮（不等 timeupdate）。零長度段必須只對齊實際開播段，
+      // 不可沿用「保留前一個有聲段」的 prevEl：前一有聲段與目標之間夾著
+      // 被點擊的零長度段，保留前段會把它一起捲回視窗頂附近，看起來像
+      // 平滑捲動到目標後又返回原段。一般段落點擊仍保留原有定位行為。
       var idx = target.trackIndex;
-      setActivePara(target.el, idx > 0 ? sec.paras[idx - 1].el : null);
+      var previous = !zeroClick && idx > 0 ? sec.paras[idx - 1].el : null;
+      setActivePara(target.el, previous);
     });
   })();

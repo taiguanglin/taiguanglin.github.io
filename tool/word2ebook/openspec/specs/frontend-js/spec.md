@@ -58,6 +58,8 @@ WHEN 讀者點擊帶 `data-para-zero` 的段落
 THEN 系統 SHALL 從該段之後、文件順序最近的可播放段落起點開始播放，連續零長度段也一併略過
 AND 搜尋 SHALL 限制在目前講次，講尾沒有下一段時不得播放或跨講
 AND 一般定時段落的點擊行為 SHALL 維持從自己的起點播放
+AND 零長度點擊的立即捲動 SHALL 只對齊實際播放段，不得沿用「保留前一有聲段」的前段參數，避免被點擊的零長度段被捲回視窗頂附近；一般定時段落點擊的前段保留規則不變
+AND 零長度點擊後的 800ms 平滑捲動窗口內，舊 `currentTime` 的 `timeupdate` SHALL NOT 改寫點擊所選的高亮／捲動目標；逾時、換講或關閉跟播後 SHALL 立即恢復一般時間追蹤
 AND 跟播 OFF 時，上述點擊 SHALL 不啟動播放
 
 ### Requirement: Single Output File
