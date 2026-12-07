@@ -2709,7 +2709,7 @@
   "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L18_merged_adjudication_r2.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "root_review_i_53",
+  "next_action": "root_review_i_66",
   "ordered_lectures": [
     1,
     2,
@@ -2736,7 +2736,7 @@
   "source_json": "audio_map3/lengyanjing.json",
   "work_table_sha256": "453dae016ddd8971af08ceb91925d19b44ba01790facb18c2edae92808aad516",
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L18_merged_review_r2_work.json",
-  "review_work_sha256": "529937ff35d315d0e393bca52cc6283b87d1503ac33dfc14e9c53d5e786317a1",
+  "review_work_sha256": "6cb4952d3131f369e2faef6a0db168c0e62bd756e62c01935bfb76bf50c1dea3",
   "review_union_indices": [
     0,
     1,
@@ -2914,9 +2914,7 @@
     49,
     50,
     51,
-    52
-  ],
-  "review_pending_indices": [
+    52,
     53,
     54,
     55,
@@ -2929,7 +2927,9 @@
     62,
     63,
     64,
-    65,
+    65
+  ],
+  "review_pending_indices": [
     66,
     67,
     68,
@@ -2987,10 +2987,10 @@
     120,
     121
   ],
-  "review_next_i": 53,
+  "review_next_i": 66,
   "review_mode": "root_only_recheck_not_independent_reviewer",
-  "updated_at": "2026-12-07T16:50:29.934388+08:00",
-  "last_checkpoint_at": "2026-12-07T16:50:29.934388+08:00",
+  "updated_at": "2026-12-07T17:12:56.172778+08:00",
+  "last_checkpoint_at": "2026-12-07T17:12:56.172778+08:00",
   "last_completed_i": 121,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
@@ -12730,7 +12730,7 @@
     }
   ],
   "review_complete": false,
-  "last_reviewed_i": 52,
+  "last_reviewed_i": 65,
   "resumed_at": "2026-12-06T14:19:12.126960+08:00",
   "resume_check": {
     "SoT_sha256": "6a30839e715e729cfaa4e96995c3587d176ccc79805db3cc2963f3ac63df973c",
@@ -12875,10 +12875,37 @@
         49,
         50,
         51,
-        52
+        52,
+        53
       ],
-      "count": 5,
-      "accept": 5,
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "count": 6,
+      "accept": 6,
       "readback_valid": true
     }
   ]

@@ -476,7 +476,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-07T16:52:14.592768+08:00",
+  "updated_at": "2026-12-07T17:12:48.295887+08:00",
   "lecture_history": [
     {
       "lecture": 12,
@@ -522,16 +522,6 @@
   "golden_analysis": "audio_map3/skills/liuzutanjing-milli-align/GOLDEN_L10_L11_ANALYSIS.md",
   "previous_progress_archive": "tool/jiangjing_para_map/reports/liuzutanjing_audio_boundary_progress_r3_archive.json",
   "review_pending_indices": [
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
     104,
     105,
     106,
@@ -619,11 +609,21 @@
     90,
     91,
     92,
-    93
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
   ],
-  "review_next_i": 94,
+  "review_next_i": 104,
   "readback_valid": true,
-  "next_action": "root_review_i_94",
+  "next_action": "root_review_i_104",
   "limitations": [
     "r4 is agent-generated candidate calibration, not human confirmation",
     "Do not set confirmed or reviewed",
@@ -631,7 +631,7 @@
     "ASR dumps are reproducible /tmp evidence, not durable adjudication storage"
   ],
   "last_completed_i": 110,
-  "last_checkpoint_at": "2026-12-07T16:52:14.592768+08:00",
+  "last_checkpoint_at": "2026-12-07T17:12:48.295887+08:00",
   "work_table_sha256": "fd446f91db28b456345a2c988659ef1e68ce017e21f2e649bc0b8bb8594ea12a",
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L13_review_r4_work.json",
   "review_initialized_at": "2026-12-06T22:53:04.300028+08:00",
@@ -735,7 +735,7 @@
     110
   ],
   "review_complete": false,
-  "review_work_sha256": "61ba276699da34a5ca758defc2eb36c004683d6e2e7cff7b019c98b2d37f1edb",
+  "review_work_sha256": "d5af06f148f3a1c9e26f8389920565e265d7fd76c73664346d4cdcc45f4c7bf3",
   "resumed_at": "2026-12-07T08:05:23.864667+08:00",
   "resume_check": {
     "SoT_sha256": "37c948420c07a30027fc6d01e401f315d6f4e13a2fd70686648a36b5b9fcb9b6",
@@ -752,7 +752,7 @@
   "review_completed": 0,
   "review_total": 96,
   "baseline_metric": "/tmp/l13_r4_metric.json",
-  "last_reviewed_i": 93,
+  "last_reviewed_i": 103,
   "review_batch_history": [
     {
       "indices": [
@@ -925,10 +925,27 @@
     },
     {
       "indices": [
-        93
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
       ],
-      "count": 1,
-      "accept": 1,
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "count": 5,
+      "accept": 5,
       "readback_valid": true
     }
   ]
