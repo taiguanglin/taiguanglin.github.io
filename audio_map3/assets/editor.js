@@ -1,7 +1,7 @@
 import { createAudioController } from './audio.js';
 import { getFile, getLastCommit, isConflict, putFile, testToken } from './github.js';
 import { parseRanges, secondsToTimecode, timecodeToSeconds } from './parser.js';
-import { areAllItemsConfirmed } from './review_status.js';
+import { areAllItemsConfirmed, recordReviewTimestamp } from './review_status.js';
 import {
     clearDraft,
     clearPat,
@@ -1564,8 +1564,8 @@ function renderSegmentCard(entry, segmentIndex) {
             updatePlayButton(playButton, timeInput.value, segmentIndex, title, zeroBox.checked);
             node.classList.toggle('zero-seg', zeroBox.checked);
             applySegmentEditability(node);
-            onSegmentEdit(segmentIndex);
-            // 勾選零長度＝確認此段（無音可聽，等同「已聽過」）；取消則須重新確認。
+            // 先完成 zero／lastPlayed 的最終狀態，再由共用的編輯流程判斷全講是否完成，
+            // 避免取消 zero 時被先前的 lastPlayed 誤判為仍已確認。
             const meta = ensureMeta(item);
             if (zeroBox.checked) {
                 // zero 段視為已確認，但不需要 lastPlayed 時間戳：確認判定已含 zero。
@@ -1573,10 +1573,7 @@ function renderSegmentCard(entry, segmentIndex) {
             } else {
                 meta.lastPlayed = '';
             }
-            const autoReviewed = autoMarkSessionReviewed();
-            refreshSegmentMetaChips(segmentIndex);
-            updateMetaStrip(sessionItems());
-            renderSessionList();
+            const autoReviewed = onSegmentEdit(segmentIndex);
             commitHistory();
             const zeroStatus = zeroBox.checked
                 ? '已標記本段「零長度」（師父未念）：起訖相等、不可點播，並確認此段'
@@ -2089,9 +2086,18 @@ function nowStamp() {
 }
 
 function onSegmentPlayed(segmentIndex) {
+    return onSegmentReview(segmentIndex, 'lastPlayed');
+}
+
+function onSegmentEdit(segmentIndex) {
+    return onSegmentReview(segmentIndex, 'lastEdited');
+}
+
+/** 播放或編輯都算是 review；更新時間戳後一律重新判斷是否可自動標記 reviewed。 */
+function onSegmentReview(segmentIndex, field) {
     const entry = sessionItems()[segmentIndex];
-    if (!entry) return;
-    ensureMeta(entry.item).lastPlayed = nowStamp();
+    if (!entry) return false;
+    recordReviewTimestamp(entry.item, field, nowStamp());
     const autoReviewed = autoMarkSessionReviewed();
     refreshSegmentMetaChips(segmentIndex);
     updateMetaStrip(sessionItems());
@@ -2101,28 +2107,21 @@ function onSegmentPlayed(segmentIndex) {
     if (autoReviewed) {
         setStatus('全部段落已確認，已自動勾選「本講已完成校對（reviewed）」', 'ok');
     }
-}
-
-function onSegmentEdit(segmentIndex) {
-    const entry = sessionItems()[segmentIndex];
-    if (!entry) return;
-    ensureMeta(entry.item).lastEdited = nowStamp();
-    refreshSegmentMetaChips(segmentIndex);
-    updateMetaStrip(sessionItems());
-    scheduleDraft();
-    recomputeDirty();
+    return autoReviewed;
 }
 
 function clearSegmentMeta(segmentIndex, field) {
     const entry = sessionItems()[segmentIndex];
     if (!entry) return;
     commitHistory();
-    const meta = ensureMeta(entry.item);
-    if (field === 'played') meta.lastPlayed = '';
-    if (field === 'edited') meta.lastEdited = '';
+    recordReviewTimestamp(entry.item, field === 'played' ? 'lastPlayed' : 'lastEdited', '');
+    const autoReviewed = autoMarkSessionReviewed();
     refreshSegmentMetaChips(segmentIndex);
     updateMetaStrip(sessionItems());
-    setStatus(field === 'played' ? '已清除最後播放時間' : '已清除最後編輯時間', 'ok');
+    const clearStatus = field === 'played' ? '已清除最後播放時間' : '已清除最後編輯時間';
+    setStatus(autoReviewed
+        ? `${clearStatus}；全部段落已確認，已自動勾選「本講已完成校對（reviewed）」`
+        : clearStatus, 'ok');
     commitHistory();
     renderSessionList();
 }

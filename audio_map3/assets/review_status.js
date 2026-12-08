@@ -13,3 +13,13 @@ export function areAllItemsConfirmed(items) {
         Boolean(item?.meta?.lastPlayed) || item?.zero === true
     ));
 }
+
+/** Record either review action so both follow the same completion check in the editor. */
+export function recordReviewTimestamp(item, field, timestamp) {
+    if (!item || typeof item !== 'object') throw new TypeError('review item is required');
+    if (field !== 'lastPlayed' && field !== 'lastEdited') {
+        throw new RangeError(`unsupported review timestamp: ${field}`);
+    }
+    if (!item.meta || typeof item.meta !== 'object') item.meta = {};
+    item.meta[field] = timestamp;
+}

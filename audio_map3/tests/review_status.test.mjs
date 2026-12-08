@@ -7,7 +7,7 @@ import { readFile } from 'node:fs/promises';
 // `node --test` without changing the site's module loading semantics.
 const source = await readFile(new URL('../assets/review_status.js', import.meta.url), 'utf8');
 const moduleUrl = `data:text/javascript;base64,${Buffer.from(source).toString('base64')}`;
-const { areAllItemsConfirmed } = await import(moduleUrl);
+const { areAllItemsConfirmed, recordReviewTimestamp } = await import(moduleUrl);
 
 test('an empty list is not a confirmed lecture', () => {
     assert.equal(areAllItemsConfirmed([]), false);
@@ -33,4 +33,24 @@ test('one unconfirmed item prevents lecture completion', () => {
         { meta: { lastPlayed: '2026-11-24 15:00' } },
         { meta: {} },
     ]), false);
+});
+
+test('editing alone does not confirm an unplayed item', () => {
+    const item = {};
+    recordReviewTimestamp(item, 'lastEdited', '2026-12-08 16:20');
+    assert.equal(item.meta.lastEdited, '2026-12-08 16:20');
+    assert.equal(areAllItemsConfirmed([item]), false);
+});
+
+test('play and edit timestamp changes both preserve the completion check', () => {
+    const items = [
+        { meta: { lastPlayed: '2026-12-08 16:00' } },
+        { meta: { lastPlayed: '2026-12-08 16:01' } },
+    ];
+    recordReviewTimestamp(items[0], 'lastEdited', '2026-12-08 16:20');
+    assert.equal(areAllItemsConfirmed(items), true);
+    recordReviewTimestamp(items[1], 'lastPlayed', '2026-12-08 16:21');
+    assert.equal(areAllItemsConfirmed(items), true);
+    assert.equal(items[0].meta.lastEdited, '2026-12-08 16:20');
+    assert.equal(items[1].meta.lastPlayed, '2026-12-08 16:21');
 });
