@@ -1,0 +1,646 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 20,
+  "status": "sandbox_validation_passed",
+  "mode": "root_only_recheck_not_independent_reviewer",
+  "correction_scope": "r2: 8 root-review replacements plus full reanchoring from collapsed old SoT; two ASR holes handled with clip text and physical boundaries",
+  "table_sha256": "223ba8f807c08814550f8e2246ed75fad4d0a851fc641573bd1234c9e2a1e933",
+  "review_sha256": "10e297de31e9570404ce1b7016735da59760e2da5f4c9ce25b6dfcdde0ad74d1",
+  "structural_sha256": "3948649f9a8920c8f1133a4de01e4cb429a311fdba24211c175a9642e9179a4e",
+  "apply_changes": [
+    115,
+    0,
+    0
+  ],
+  "apply_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "metric": {
+    "method": "seq_align.py --mode metric",
+    "before": {
+      "n": 18,
+      "within_0_3s": 14,
+      "within_0_7s": 14,
+      "median_d": 0.0,
+      "mean_d": -0.254,
+      "min_d": -2.11,
+      "max_d": 1.08
+    },
+    "after": {
+      "n": 66,
+      "within_0_3s": 29,
+      "within_0_7s": 50,
+      "median_d": -0.23,
+      "mean_d": -0.269,
+      "min_d": -2.22,
+      "max_d": 1.5
+    },
+    "residuals": [
+      {
+        "i": 9,
+        "after_d": -0.72,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 14,
+        "after_d": -0.79,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 18,
+        "after_d": -0.71,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 21,
+        "after_d": -0.71,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 28,
+        "after_d": 1.5,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 30,
+        "after_d": 1.11,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 47,
+        "after_d": 1.09,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 50,
+        "after_d": -0.95,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 52,
+        "after_d": -0.86,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 70,
+        "after_d": -0.71,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 90,
+        "after_d": -1.07,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 98,
+        "after_d": -2.22,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 99,
+        "after_d": -0.77,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 106,
+        "after_d": 1.14,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 108,
+        "after_d": -0.71,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      },
+      {
+        "i": 110,
+        "after_d": -1.41,
+        "classification": "accepted_metric_residual",
+        "reason": "Intentional strict/soft/contact lead-in or previous-paragraph hit after raw ownership review; no further timing change."
+      }
+    ],
+    "residual_count": 16,
+    "log_sha256": {
+      "before": "1bd47964c559700d7daea585fe964e463fe331eb0b050604ed9aee8201a5d899",
+      "after": "85affec03e10cb5eca5af42be4080c7b01e24c6db037dc92ef7e1f8ae6b476ef"
+    }
+  },
+  "batch": {
+    "before": {
+      "suspects": 52
+    },
+    "after": {
+      "suspects": 6
+    },
+    "before_indices": [
+      7,
+      22,
+      26,
+      28,
+      30,
+      32,
+      35,
+      37,
+      39,
+      41,
+      42,
+      45,
+      46,
+      47,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      63,
+      64,
+      65,
+      66,
+      68,
+      70,
+      72,
+      75,
+      77,
+      80,
+      81,
+      82,
+      83,
+      85,
+      87,
+      88,
+      90,
+      92,
+      93,
+      95,
+      97,
+      98,
+      99,
+      101,
+      102,
+      103,
+      105,
+      106,
+      108,
+      110
+    ],
+    "after_indices": [
+      22,
+      33,
+      34,
+      82,
+      88,
+      89
+    ],
+    "residuals": [
+      {
+        "i": 22,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      },
+      {
+        "i": 33,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      },
+      {
+        "i": 34,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      },
+      {
+        "i": 82,
+        "d": [
+          "late 0.3s → run-onset 1321.69"
+        ]
+      },
+      {
+        "i": 88,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      },
+      {
+        "i": 89,
+        "d": [
+          "fuzzy-early? -9.25s"
+        ]
+      }
+    ],
+    "log_sha256": {
+      "before": "d105bb9d5eed6c88bfe30287791169b7410e6fe36be673aeb7004bca8397d35f",
+      "after": "7114fb20266c6d11b1e175873ac9717ea8a6d55b45de9a76b13ffa91bccfd825"
+    }
+  },
+  "milli": {
+    "before_defects": 87,
+    "after_defects": 9,
+    "after_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      22,
+      33,
+      34,
+      88
+    ],
+    "residuals": [
+      {
+        "i": 0,
+        "d": [
+          "zero"
+        ]
+      },
+      {
+        "i": 1,
+        "d": [
+          "zero"
+        ]
+      },
+      {
+        "i": 2,
+        "d": [
+          "zero"
+        ]
+      },
+      {
+        "i": 3,
+        "d": [
+          "zero"
+        ]
+      },
+      {
+        "i": 4,
+        "d": [
+          "zero"
+        ]
+      },
+      {
+        "i": 22,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      },
+      {
+        "i": 33,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      },
+      {
+        "i": 34,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      },
+      {
+        "i": 88,
+        "d": [
+          "no-evidence（頭部逐字/拼音皆無窗內命中）"
+        ]
+      }
+    ],
+    "log_sha256": {
+      "before": "bc14e68700fcdc73f75f796b0afc2789b5ea68c3d13429c147453275dfa4c49a",
+      "after": "f1bdc0b572782dfc7778e4c3f1829e46785be7eacb246590492c4e9475b6b158"
+    }
+  },
+  "span": {
+    "verdicts": {
+      "skip_ok": 5,
+      "span_ok": 92,
+      "unknown": 14,
+      "span_bad": 5
+    },
+    "residual_count": 19,
+    "residuals": [
+      {
+        "pid": "p-sa3bad2cf",
+        "i": 22,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 390.463,
+        "end": 393.957,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.263,
+          "t_head": 390.82,
+          "d_blk": 0.228
+        }
+      },
+      {
+        "pid": "p-se18c194b",
+        "i": 23,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 393.957,
+        "end": 427.048,
+        "is_sutra": false,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.45,
+          "t_head": 396.3,
+          "d_blk": 0.212
+        }
+      },
+      {
+        "pid": "p-s345f6521",
+        "i": 24,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 427.048,
+        "end": 428.69,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.232,
+          "t_head": 427.37,
+          "d_blk": 0.232
+        }
+      },
+      {
+        "pid": "p-sfc0b9f30",
+        "i": 29,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 487.949,
+        "end": 489.911,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.455,
+          "t_head": 488.2,
+          "d_blk": 0.455
+        }
+      },
+      {
+        "pid": "p-s4413b5fc",
+        "i": 32,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 507.94,
+        "end": 515.544,
+        "is_sutra": false,
+        "verdict": "span_bad",
+        "ev": {
+          "d_head": 0.254,
+          "t_head": 503.56,
+          "d_blk": 0.165,
+          "probe": 0.358
+        }
+      },
+      {
+        "pid": "p-s5c26dccc",
+        "i": 33,
+        "method": "dtw-evid",
+        "conf": 0.8,
+        "start": 515.544,
+        "end": 536.41,
+        "is_sutra": false,
+        "verdict": "span_bad",
+        "ev": {
+          "d_head": 0.217,
+          "t_head": 506.68,
+          "d_blk": 0.016,
+          "probe": 0.251
+        }
+      },
+      {
+        "pid": "p-s81c016f0",
+        "i": 34,
+        "method": "dtw-evid",
+        "conf": 0.75,
+        "start": 536.41,
+        "end": 539.438,
+        "is_sutra": true,
+        "verdict": "span_bad",
+        "ev": {
+          "d_head": 0.513,
+          "t_head": 508.42,
+          "d_blk": 0.513,
+          "probe": 0.425
+        }
+      },
+      {
+        "pid": "p-sf3a75602",
+        "i": 40,
+        "method": "dtw-evid",
+        "conf": 0.8,
+        "start": 609.154,
+        "end": 611.56,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.294,
+          "t_head": 609.58,
+          "d_blk": 0.294
+        }
+      },
+      {
+        "pid": "p-sf0b3dbba",
+        "i": 51,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 800.013,
+        "end": 805.053,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.375,
+          "t_head": 800.94,
+          "d_blk": 0.206
+        }
+      },
+      {
+        "pid": "p-sa6810228",
+        "i": 53,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 849.95,
+        "end": 853.088,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.479,
+          "t_head": 848.96,
+          "d_blk": 0.242
+        }
+      },
+      {
+        "pid": "p-sbf9bced1",
+        "i": 57,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 912.242,
+        "end": 916.021,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.333,
+          "t_head": 912.64,
+          "d_blk": 0.333
+        }
+      },
+      {
+        "pid": "p-sb17e1b9c",
+        "i": 59,
+        "method": "dtw-evid",
+        "conf": 0.8,
+        "start": 955.03,
+        "end": 957.12,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.263,
+          "t_head": 955.03,
+          "d_blk": 0.263
+        }
+      },
+      {
+        "pid": "p-s98135602",
+        "i": 67,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 1106.891,
+        "end": 1111.732,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.441,
+          "t_head": 1107.5,
+          "d_blk": 0.441
+        }
+      },
+      {
+        "pid": "p-s64c6ec5c",
+        "i": 69,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 1132.082,
+        "end": 1134.211,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.214,
+          "t_head": 1132.66,
+          "d_blk": 0.214
+        }
+      },
+      {
+        "pid": "p-s9ec866d8",
+        "i": 71,
+        "method": "dtw-evid",
+        "conf": 0.8,
+        "start": 1166.166,
+        "end": 1172.0,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.544,
+          "t_head": 1165.78,
+          "d_blk": 0.544
+        }
+      },
+      {
+        "pid": "p-s0460fa26",
+        "i": 78,
+        "method": "dtw-evid",
+        "conf": 0.8,
+        "start": 1241.7,
+        "end": 1245.77,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.146,
+          "t_head": 1243.42,
+          "d_blk": 0.146
+        }
+      },
+      {
+        "pid": "p-s96d1b234",
+        "i": 88,
+        "method": "dtw-evid",
+        "conf": 0.8,
+        "start": 1413.978,
+        "end": 1431.212,
+        "is_sutra": false,
+        "verdict": "span_bad",
+        "ev": {
+          "d_head": 0.238,
+          "t_head": 1443.0,
+          "d_blk": 0.08,
+          "probe": 0.241
+        }
+      },
+      {
+        "pid": "p-s19dcd27c",
+        "i": 89,
+        "method": "dtw-evid",
+        "conf": 0.8,
+        "start": 1431.212,
+        "end": 1441.93,
+        "is_sutra": true,
+        "verdict": "span_bad",
+        "ev": {
+          "d_head": 0.471,
+          "t_head": 1441.48,
+          "d_blk": 0.382,
+          "probe": 0.632
+        }
+      },
+      {
+        "pid": "p-s6985cae1",
+        "i": 107,
+        "method": "dtw-evid",
+        "conf": 0.85,
+        "start": 1707.75,
+        "end": 1711.469,
+        "is_sutra": true,
+        "verdict": "unknown",
+        "ev": {
+          "d_head": 0.487,
+          "t_head": 1707.07,
+          "d_blk": 0.266
+        }
+      }
+    ],
+    "log_sha256": "044602abfb5cbd4e208878bec5b3d1130b7b5221c5854fb865bffee84af1bc9c"
+  },
+  "pin": {
+    "row_count": 0,
+    "bleed": 1,
+    "log_sha256": "854828408307068a37a991cecd4610ab44dee5f203fdefcb9a3e460c7a087f00"
+  },
+  "formal_sot_sha256": "5880bf025fc6cb68f6b30747fe461c0c5f7947b7de8f6241a53ad5df595862c4",
+  "residual_timing_changes": false,
+  "notes": [
+    "L20 mapping was largely collapsed and reanchored from full ASR, not adjusted near old values.",
+    "ASR holes 509.590–539.660 and 1411.980–1440.460 used overlapping clip text for ownership, with strict/soft/contact boundaries.",
+    "8 root-review replacements: 27,38,40,54,65,71,74,108; canonical metric residuals accepted after raw recheck."
+  ]
+}

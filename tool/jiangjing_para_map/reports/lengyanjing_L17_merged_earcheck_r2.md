@@ -24,7 +24,7 @@
 ## 工具殘餘
 
 - `span_audit`：i15 由 `span_bad` 降為 `unknown`；i14 的 `span_bad` 是 ASR 洞／低覆蓋，已由兩個切片窗與實停覆核。
-- batch 8 筆、milli 12 筆、span 15 筆、補助 metric 38 筆殘餘均在 `lengyanjing_L17_merged_sandbox_r2.json` 逐項列出，未造成新的時間修正。
+- batch 8 筆、milli 12 筆、span 15 筆殘餘均在 `lengyanjing_L17_merged_sandbox_r2.json` 逐項列出，未造成新的時間修正。canonical seq_align r2：52 段，±0.3s 21、±0.7s 37，15 個 accepted residuals；r3 另行修正 i68。
 - i48 的 `impossible rate` 是印字含有本 span 未宣讀的長段經文；本 span 只涵蓋「然我今日非無文殊，於中實無是非二相」。
 - pin 全系列 `bleed 0 → 0`；一個 exact pin 轉為合法 lead-in。
 - 末二字「吧啊」在主 dump 無時間戳；末 READ `end=duration 1911.959`，不捏造尾字時間。

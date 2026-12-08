@@ -2,11 +2,11 @@
   "schema_version": 2,
   "series": "lengyanjing",
   "workflow": "audio-boundary-review",
-  "status": "lecture_20_initial_adjudication_in_progress",
-  "current_lecture": 20,
+  "status": "lecture_21_initial_adjudication_in_progress",
+  "current_lecture": 21,
   "current_audio": "2026年3月4日Tai师父讲经·楞严经(18).opus",
-  "current_paragraph_count": 116,
-  "next_i": 90,
+  "current_paragraph_count": 122,
+  "next_i": 50,
   "completed_indices": [
     0,
     1,
@@ -57,47 +57,7 @@
     46,
     47,
     48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89
+    49
   ],
   "completed_lectures": [
     1,
@@ -118,30 +78,30 @@
     16,
     17,
     18,
-    19
+    19,
+    20
   ],
   "pending_lectures": [
-    20,
     21
   ],
   "baseline": {
-    "SoT": "/tmp/lengyanjing_before_L20_merged_r2.json",
-    "sha256": "59523936ed01ce7bc883983796639fd275b12313cd2a2188dfe2441f9452e03b",
-    "current_SoT_sha256": "59523936ed01ce7bc883983796639fd275b12313cd2a2188dfe2441f9452e03b"
+    "SoT": "/tmp/lengyanjing_before_L21_merged_r2.json",
+    "sha256": "5880bf025fc6cb68f6b30747fe461c0c5f7947b7de8f6241a53ad5df595862c4",
+    "current_SoT_sha256": "5880bf025fc6cb68f6b30747fe461c0c5f7947b7de8f6241a53ad5df595862c4"
   },
   "evidence": {
-    "asr": "/tmp/funasr_cache/lengyanjing/20.json",
-    "asr_sha256": "78270d018ca28a81875695563a709c264f61f35714972d0c8ed5ed273089fefe",
-    "pauses": "/tmp/lengyanjing_L20_pauses.json",
-    "pauses_sha256": "198fd47dd95be3212f6f7fab518d37a9fa5a58f8107405e1449789ee5dccd074",
-    "asr_gaps": "/tmp/lengyanjing_L20_asr_gaps.json",
-    "asr_gaps_sha256": "33d1593564133e05e9075b2084f01c217df8d46fc980ad5982202ee23c2389f9"
+    "asr": "/tmp/funasr_cache/lengyanjing/21.json",
+    "asr_sha256": "3ba0a4350ce72c8c94b5c84cf3b2923a57e79e3e38a4c80b61d01766d7d2b697",
+    "pauses": "/tmp/lengyanjing_L21_pauses.json",
+    "pauses_sha256": "8898520312c7b83a09332c4dd475575333831d58360a3451cd582012ec9d0731",
+    "asr_gaps": "/tmp/lengyanjing_L21_asr_gaps.json",
+    "asr_gaps_sha256": "2ae1d54d8c90faa1f248b971c186004f08fc2eb9b9c3c13789df9123038ebe01"
   },
-  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_adjudication_r2_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_adjudication_r2.json",
+  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_adjudication_r2_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_adjudication_r2.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "adjudicate_paragraph_90",
+  "next_action": "adjudicate_paragraph_50",
   "ordered_lectures": [
     1,
     2,
@@ -166,11 +126,11 @@
     21
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_review_r2_work.json",
+  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_review_r2_work.json",
   "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "updated_at": "2026-12-08T10:17:40.884304+08:00",
-  "last_checkpoint_at": "2026-12-08T10:17:40.884304+08:00",
-  "last_completed_i": 89,
+  "updated_at": "2026-12-08T17:33:49.773607+08:00",
+  "last_checkpoint_at": "2026-12-08T17:33:49.773607+08:00",
+  "last_completed_i": 49,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
   "merge_reset": {
@@ -9960,6 +9920,24 @@
       "SoT_sha256": "59523936ed01ce7bc883983796639fd275b12313cd2a2188dfe2441f9452e03b",
       "reviewed": false,
       "confirmed_count": 0
+    },
+    {
+      "lecture": 20,
+      "completed_at": "2026-12-08T15:09:38.177732+08:00",
+      "artifact": "r2_final_validation",
+      "table": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_adjudication_r2.json",
+      "review": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_review_r2.json",
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_structural_r2.json",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_sandbox_r2.json",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L20_merged_earcheck_r2.md",
+      "apply_changes": [
+        115,
+        0,
+        0
+      ],
+      "SoT_sha256": "5880bf025fc6cb68f6b30747fe461c0c5f7947b7de8f6241a53ad5df595862c4",
+      "reviewed": false,
+      "confirmed_count": 0
     }
   ],
   "last_reviewed_i": null,
@@ -9995,10 +9973,10 @@
     }
   ],
   "final_table_sha256": null,
-  "next_lecture": 21,
+  "next_lecture": null,
   "reviewed": false,
   "confirmed_count": 0,
-  "work_table_sha256": "7b9fb00aaf6187a2dcbe841b65282235055f7e070e3b81f230ac3bc8ef38f4a2",
+  "work_table_sha256": "cc723875663b894fca9560ebaa9a0020b400a63bf72ffb9f7e2d33786cbd8031",
   "batch_history": [
     {
       "lo": 0,
@@ -10114,100 +10092,12 @@
     },
     {
       "lo": 48,
-      "hi": 53,
-      "count": 6,
+      "hi": 49,
+      "count": 2,
       "readback_valid": true,
       "high_risk": [
         48,
-        49,
-        50,
-        51,
-        52,
-        53
-      ]
-    },
-    {
-      "lo": 54,
-      "hi": 59,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        54,
-        55,
-        56,
-        57,
-        58,
-        59
-      ]
-    },
-    {
-      "lo": 60,
-      "hi": 65,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        60,
-        61,
-        62,
-        63,
-        64,
-        65
-      ]
-    },
-    {
-      "lo": 66,
-      "hi": 71,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        66,
-        67,
-        68,
-        69,
-        70,
-        71
-      ]
-    },
-    {
-      "lo": 72,
-      "hi": 77,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        72,
-        73,
-        74,
-        75,
-        76,
-        77
-      ]
-    },
-    {
-      "lo": 78,
-      "hi": 83,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        78,
-        79,
-        80,
-        81,
-        82,
-        83
-      ]
-    },
-    {
-      "lo": 84,
-      "hi": 89,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        84,
-        85,
-        86,
-        87,
-        88,
-        89
+        49
       ]
     }
   ]
