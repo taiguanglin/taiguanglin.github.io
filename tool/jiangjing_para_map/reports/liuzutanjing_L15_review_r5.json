@@ -1,0 +1,758 @@
+[
+  {
+    "i": 10,
+    "verdict": "note_fix",
+    "reason": "root重讀主dump確認開場缺字，並以clip_probe 0–8/0–12兩窗重驗：曾(壇)@0.970/0.990、經@1.190，soft開場停頓0.399104–0.768333；start 0.950保留完整段頭，秒數不變，但切片證據不足以支持conf 0.95，降為0.75並列耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀主dump確認開場缺字，並以clip_probe 0–8/0–12兩窗重驗：曾(壇)@0.970/0.990、經@1.190，soft開場停頓0.399104–0.768333；start 0.950保留完整段頭，秒數不變，但切片證據不足以支持conf 0.95，降為0.75並列耳核。"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段九十七頁開始與嗯語尾；strict/soft 29.173–29.848同場碎停在導言與首次何名清淨法身佛之間，start=29.547；32.119–32.638已在首次經文內，不作白話邊界，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段活(佛)END34.510；COMM什@34.950、麼@35.110、是@35.290、清@35.490、淨@35.650、法@35.830、生@36.030、活@36.190，續呢是人性本清；活END至什onset無合法實停，contact=34.510，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段的@52.710–52.830、哈@52.830–53.070短收尾；COMM思@53.910、量@54.090、一@54.370、切@54.490、惡@54.750、事@54.910，續即生惡事思量一切善事；strict/soft 53.016–53.589在哈與思量一切惡事之間，start=53.333正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段做@85.170–85.390、哈@85.390–85.685；SUTRA而(如)@87.120、是@87.300、諸@87.580、法@87.720、在@87.980、自@88.200，續信性中摩天；strict/soft 85.593–86.712在哈與如是諸法之間，start=86.493正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段班(暗)END94.585，嗯語氣；COMM不(如)@96.910、是@97.110、珠(諸)@97.490、寶(法)@97.630、在@97.790，續進行中(自性中)；strict/soft 95.803–96.779同場碎停在班與如是諸法白話之間，start=96.344正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段的END138.200、啊短尾；SUTRA故(忽)@139.210、意(遇)@139.410、風@139.690、吹@139.870、雲@140.130、散@140.330，續上下之民；strict/soft 138.441–138.764在暗的與忽遇風吹雲散之間，start=138.589正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段民(明)END141.625；COMM我(如)@142.470、突@142.590、然@142.790、遇@143.390、到@143.470、這@143.670、個@143.750、風@143.950、吹@144.090，續把這個雲給吹散；舊soft未重現，民END至我onset無合法實停，contact=141.625，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段了END155.255；COMM世@156.170、人@156.390、性@156.590、诚(常)@156.790、乎(浮)@157.070、有(游)@157.250、如@157.590、比(彼)@157.730、天@157.990、云@158.130，續我們普通人的習性；strict/soft 155.105–155.469在了與世人性常浮游之間，start=155.272正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段也是END182.920，下一段哈短過場；SUTRA甚(善)@185.150、至(知)@185.430、是(識)@185.610、智@186.450、如@186.730、日@186.950，續慧如月智慧常明；strict/soft 183.202–184.230在是與善知識智如日之間，start=184.028正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段林(明)END189.195；COMM智@190.470、慧@190.670、呢@190.830、就@190.970、像@191.130、日@191.350、月@191.530，續一樣是；strict/soft 189.146–189.712在明與智慧就像日月之間，start=189.460正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段八END226.665（別妄想妄想不敗方）；SUTRA可(若)@227.180、必(遇)@227.340、上(善)@227.560、句(知)@227.740、是(識)@227.920、文(聞)@228.200、真@228.400、正@228.640、法@228.860，續四處迷惘；strict/soft 226.659–226.885在八與若遇善知識之間，start=226.763正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段限(現)END233.745；COMM如@234.540、果@234.620、味(遇)@234.820、道@234.900、散(善)@235.080，續就行我到政法；strict/soft 233.769–234.210在萬法皆現與如果遇到善知識之間，start=233.971正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段法END253.625；SUTRA見@254.560、信(性)@254.780、之@255.000、人@255.120、亦@255.360、不(復)@255.460、如@255.620、失(是)@255.800，續請您；strict/soft 253.577–254.574在法與見性之人之間，start=254.129正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段活(佛)END258.155；COMM見@258.720、信(性)@258.960、之@259.220、人@259.300，續知道真相的人；strict/soft 258.142–258.508在活與見性之人白話之間，start=258.310正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段活END274.235；COMM我@275.740、們@275.860、都@275.980、知@276.160、道@276.320，續你這個把(法)身；strict/soft 274.248–275.573在清淨法身佛收尾與我們都知道法身之間，start=275.313正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段啊下一段過場；SUTRA善@302.250、就@302.530、是@302.650、自@302.950、心@303.130、皈@303.410、依@303.550、自@303.810、信(性)@303.950，續是皈依真佛；strict/soft 301.053–302.042同場碎停在過場與自心皈依自性之間，start=301.601正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段佛END305.390；COMM這@306.270、些@306.490、自@306.690、己@306.830、內@307.050、心@307.370、皈@307.530、依@307.730，續自己的自信；strict/soft 305.450–305.739在佛與這些自己內心皈依之間，start=305.582正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "note_fix",
+    "reason": "root重讀[27]/[28]原字流與r5 strict/soft：前段想END327.370，本段所@327.610、以@328.170、下@328.390、面@328.550；兩內容字之間無實停，較早停頓仍在前段，維持contact=327.370，僅補齊早段頭取捨證據。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀[27]/[28]原字流與r5 strict/soft：前段想END327.370，本段所@327.610、以@328.170、下@328.390、面@328.550；兩內容字之間無實停，較早停頓仍在前段，維持contact=327.370，僅補齊早段頭取捨證據。"
+  },
+  {
+    "i": 29,
+    "verdict": "note_fix",
+    "reason": "root重讀原字流：本段先重引其(及)@361.350、一@361.610、切@361.750、之(時)@362.010，後才有下面是行為白話；前段興END360.955至其之間無實停，363.464–364.114已在重引後，維持contact=360.955。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀原字流：本段先重引其(及)@361.350、一@361.610、切@361.750、之(時)@362.010，後才有下面是行為白話；前段興END360.955至其之間無實停，363.464–364.114已在重引後，維持contact=360.955。"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段式END388.670；COMM不@390.080、說@390.240、他@390.500、人@390.640、好@390.820，續這個是一個修行人重要品質；strict/soft 388.892–389.846在式與不說他人好惡之間，start=389.421正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段的END414.315，啊短尾；COMM如@414.750、果@414.850、你@415.030、的@415.130、身@415.270、份@415.470，續你的確是；strict/soft 414.219–414.635在的與如果你的身份之間，start=414.410正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段點END435.865；COMM哪@436.620、怕@436.740、你@436.900、心@437.040、裡@437.180、產@437.320、生@437.460，續了對方是；strict/soft 435.873–436.303在點與哪怕你心裡產生之間，start=436.069正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段夠END454.305；SUTRA長(常)@456.000、虛(須)@456.260、下@456.580、行(心)@456.860，續我們繼續看長虛下行；strict/soft 454.259–455.994同場雙停在夠與常須下心之間，start=455.654正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "note_fix",
+    "reason": "root重讀[33]/[34]原字流與新實停：前段一(依)END464.925，COMM嘗(常)@465.840、試(須)@466.060、下@466.240；strict在465.x無對應停頓，soft 465.193625–465.504208成立，g=0.310583，取465.336不變。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀[33]/[34]原字流與新實停：前段一(依)END464.925，COMM嘗(常)@465.840、試(須)@466.060、下@466.240；strict在465.x無對應停頓，soft 465.193625–465.504208成立，g=0.310583，取465.336不變。"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段然後開始下一段講@484.860–486.135過場；SUTRA農(何)@486.430、民(名)@486.530、圓@486.790、滿@486.930、報@487.110、盛(身)@487.270，續什麼叫圓滿報身；strict/soft 484.183–484.934在過場與何名圓滿報身之間，start=484.599正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段盛(身)END487.510、啊語氣；COMM什@488.110、麼@488.210、叫@488.310、圓@488.450、滿@488.590、報@488.710、身@488.870，續譬如一燈能除千年暗；strict/soft 487.798–488.114在盛與什麼叫圓滿報身之間，start=487.943正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段创(除)END519.425；SUTRA莫@520.500、斯(思)@520.740、向@520.980、前@521.180，續几过不可得；strict/soft 519.425–520.546在灭除與莫思向前之間，start=520.326正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段得END522.855；COMM不@524.070、要@524.230、再@524.490，續想前面；strict/soft 522.870–523.781同場碎停在得與不要再想前面之間，start=523.375正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段到END533.855，啊短尾；COMM但@534.410、是@534.630、大@534.710、家@534.810、要@534.910、清@535.050、楚@535.210，續你做作業對別人；strict/soft 533.800–534.294在到與但是大家要清楚之間，start=534.026正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段在END554.440；COMM那@555.300、麼@555.500、對@555.600、於@555.760、我@555.880、們@556.000，續修行人來說；strict/soft 554.398–554.934在在與那麼對於我們之間，start=554.695正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段下一句啊@591.670–591.990短過場；COMM嘗(常)@592.510、思@592.830、以(於)@593.050、後@593.310、念@593.470、念@593.870、人(圓)@594.070、民(明)@594.330，續他；strict/soft 590.452–591.701在下一句與常思於後念念圓明之間，start=591.456正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段哈END616.860，再下一句過場；COMM自@618.920、見@619.120、本@619.480、性@619.720，續善惡誰出；strict/soft 616.754–618.041在哈與自見本性之間，start=617.790正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段的END648.870；SUTRA的@649.390、無@649.590、恶@649.910、之@650.010、性@650.370，續因為失性；strict/soft 648.954–649.535在的與無二之性之間，start=649.276正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段過(佛)END655.050；COMM過@655.530、無@655.710、二@655.950、之@656.070、性@656.510，續就是在沒有分別性的狀態裡；strict/soft 655.124–655.494在過與無二之性白話之間，start=655.293正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段房END679.065，接著看下一段過場；SUTRA自@682.130、信(性)@682.330、企(起)@682.590、义@682.790、链(念)@682.970、路(惡)@683.150，續滅萬劫善因；strict/soft 678.964–680.406在房與接著看下一段之間，start=680.123正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段因END685.465；COMM在@685.900、我@686.140、們@686.240、自@686.440、行(性)@686.540、當@686.720、中@686.880，續升起一定惡習的；strict/soft 685.460–685.710在因與在我們自性當中之間，start=685.575正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段了END711.015；SUTRA自@711.950、信(性)@712.130、起@712.370、义@712.530、面@712.710、善@712.870，續好好；strict/soft 711.351–711.651在了與自性起一念善之間，start=711.517正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段境(盡)END715.495；COMM如@715.940、果@716.060、是@716.220，續其實你算生；strict/soft 715.478–715.747在境與如果是之間，start=715.601正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段哈END732.355；SUTRA持@732.950、至@733.130、無@733.350、上@733.490、菩@733.750、提@733.890，續念念自見；strict/soft 732.317–732.681在哈與直至無上菩提之間，start=732.484正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段生(身)END737.435；COMM到@738.650、無@738.910、上@739.070、普(菩)@739.270、及(提)@739.430、為@739.630、止@739.790，續就是成佛為止；strict/soft 737.920–738.689同場碎停在生與到無上菩提為止之間，start=738.346正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段嗎END750.945，往下一段啊過場；SUTRA和(何)@752.980、名@753.160、千@753.420、代(百)@753.560、易(億)@753.780、化@754.040、身@754.180，續什麼叫千百億化身；strict/soft 750.866–751.367在嗎與何名千百億化身之間，start=751.144正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段身END754.505、啊語氣；COMM什@755.340、麼@755.460、叫@755.620、千@755.820、百@755.960、億@756.140、花(化)@756.260、生(身)@756.360，續呢若不思萬法；strict/soft 754.494–755.147在身與什麼叫千百億化身之間，start=754.856正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段樣END772.345；COMM營(一)@772.750、念@772.890、質(思)@773.130、量@773.290、因(名)@773.570、為@773.690、變@773.890、化@774.030，續你；舊合併soft未重現，樣END至營onset無合法實停，contact=772.345，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段啊END792.165；COMM適(思)@793.040、量@793.220、惡@793.500、事@793.700、化@794.100、為@794.280、地@794.460、域(獄)@794.640，續思量善事化為天堂；strict/soft 792.130–792.857在啊與思量惡事之間，start=792.532正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段上(蛇)END816.075；COMM還@817.330、有@817.470、這@817.570、種@817.670、無(物)@818.520、類@818.600，續這個在《楞嚴經》裡；strict/soft 816.099–816.783在上與還有這種物類之間，start=816.479正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段了END853.305；COMM慈@853.740、悲@853.920、化@854.180、為@854.320、菩@854.520、薩@854.660，續我；strict/soft 853.475–853.744在了與慈悲化為菩薩之間，start=853.599正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段都END910.905，繼續我們往下看@911.890–912.980過場；SUTRA自@913.170、信(性)@913.370、變@913.650、化@913.850、甚@914.110、多@914.250，續迷人不能省覺；strict/soft 910.814–911.698在都與繼續過場之間，start=911.525正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段覺END916.450、啊語氣；COMM自@917.580、信(性)@917.800，續對我們的自性也說出來的旺盛；舊strict未重現，覺END至自onset無合法實停，contact=916.450，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段化END944.805；COMM就@945.280、像@945.420、我@945.540、們@945.640、住(坐)@945.820、在@945.940、這@946.120、裡@946.220，續哪怕是打坐；strict/soft 944.747–945.315在化與就像我們坐在這裡之間，start=945.062正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段果END979.500、哈END979.680、念@979.680–979.920短尾；SUTRA念@981.340、其(起)@981.600、惡@981.860，續尝行惡道回；strict/soft 979.791–981.385在結果與念念起惡之間，start=981.073正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段生END986.580；COMM念@987.120、念@988.040、其(起)@988.320、惡@988.560、的@988.720、話@988.980，續就會誠信惡道；strict/soft 986.836–987.127在生與念念起惡的話之間，start=986.969正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段佛END1012.030；SUTRA先有善@1012.030、法@1013.130短起，後完整善@1013.990、人(知)@1014.270、之(識)@1014.430、志@1014.570，續法身本具；strict/soft 1012.251–1012.583在佛與首次善起之間，start=1012.403正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段活END1021.455；COMM法@1022.350、身@1022.570、呢@1022.750，續本來就具有；strict/soft 1021.408–1022.114同場碎停在活與法身呢之間，start=1021.799正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段哈END1048.500；COMM倒(報)@1049.500、車(身)@1049.700、和@1049.860、挂(化)@1050.060、車(身)@1050.220、有@1050.420、啥@1050.560、區@1050.820、別@1050.960、呢@1051.140，續我們以前講過；strict/soft 1048.489–1049.145在哈與報身和化身有什麼區別之間，start=1048.852正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段著END1083.375，嗯短尾；COMM比@1084.520、如@1084.680、說@1084.800、我@1084.920，續前世曾曾經；strict/soft 1083.365–1084.112在著與比如我前世之間，start=1083.779正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段了END1109.145，啊短尾；COMM所@1109.680、以@1109.860、是@1110.120、根@1110.340、據@1110.500、其@1110.760，續他眾生指；舊soft未重現，了END至所onset無合法實停，contact=1109.145，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段身END1133.760，放下一句啊過場；COMM自@1136.000、務(悟)@1136.260、自@1136.600、修@1136.800，續自性公德是真皈依；strict/soft 1133.953–1135.084在身與自悟自修自性功德之間，start=1134.862正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段的END1171.440；COMM接@1172.630、着@1172.730、看@1172.830，續皮肉是色身色身是舍宅；strict/soft 1171.882–1172.502在普及收尾與接著看之間，start=1172.166正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段也END1177.645；COMM我@1178.110、們@1178.190、的@1178.310、這@1178.430、個@1178.530、肉@1178.670、身@1178.810，續呢是個射身這個我們；strict/soft 1177.662–1177.918在也與我們的肉身是色身之間，start=1177.779正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段我記一下啊@1213.180–1213.660；SUTRA吾@1214.400、有@1214.540、為(一)@1214.760、無@1214.900、勝(相)@1215.060、誦(頌)@1215.280，續不能誦詞；strict/soft 1213.995-1214.435在我記一下啊與吾有一無相頌之間，start=1214.197正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段滅END1223.025，COMM下@1224.080、面@1224.220、講@1224.700、的@1224.820；r5 soft 1223.725021–1223.939208為合法轉場停頓，g=0.214187，取1223.725021+0.214187×0.458=1223.823119→1223.823。strict無對應，conf降0.8；r4誤取contact 1223.025，replace後移0.798秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1223.823,
+    "adjudication_note": "前段尾=[70]SUTRA首次宣讀至滅精確END1223.025；own_first=COMM完整白話頭下@1224.080、面@1224.220、講@1224.700、的@1224.820、這@1225.000、個@1225.080、寄(偈)@1225.180、語@1225.400，續大@1225.540、家@1225.700、一@1225.900、起@1226.000，對應下面講的這個偈語大家平時多誦持的話；SUTRA首次1214.400與COMM1224.080分列；較早完整段頭=下@1224.080，現選段頭同此，兩者取捨=1220.549–1220.798仍切首次經句，1224.080後已進本段白話；r5 strict在選點附近無對應停頓，soft 1223.725021–1223.939208為前段滅在左、本段下面在右的合法轉場停頓，g=0.214187，1223.725021+0.214187×0.458=1223.823119→1223.823；r4 contact 1223.025因誤判無實停而廢棄，改+0.798s；R存在且所有權=本段白話R自1224.080成立，不拿[70]首次SUTRA當COMM，READ/zero:false；舊值1223.678，Δ=+0.145；限制=僅soft實停支持，conf 0.8并列高風險覆核。"
+  },
+  {
+    "i": 72,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段的END1238.735，本段語義引子這@1240.420、個@1240.580，接印字我@1241.200、认@1241.380、為@1241.520；r5 strict 1239.317771–1239.959875、soft 1239.317063–1239.962708是合法轉場停頓，以soft g=0.645645取1239.317063+0.645645×0.554=1239.674750→1239.675。r4誤取contact 1238.735，replace後移0.940秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1239.675,
+    "adjudication_note": "前段尾=[71]只要修行過去的罪就能一時消滅這種說法至的精確END1238.735；own_first=COMM語義引子這@1240.420、個@1240.580，接印字我@1241.200、认@1241.380、為@1241.520、這@1241.700、這@1241.940，續當下滅罪都是方便法的新解說；前段印字在罪都會消滅已結束，這個我認為已進入評論，故引子歸[72]；較早完整段頭=這@1240.420，現選段頭同此，兩者取捨=我@1241.200雖是印字首字但會漏掉這個引子，1237.x停頓仍在前段消滅收尾，均不取；r5 strict 1239.317771–1239.959875、soft 1239.317063–1239.962708為前段說法在左、本段這個我認為在右的內容轉場停頓，以soft g=0.645645取1239.317063+0.645645×0.554=1239.674750→1239.675；r4 contact 1238.735因誤判無實停而廢棄，改+0.940s；R存在且所有權=這個我認為與當下滅罪方便法白話R歸[72]，前段消滅收尾不混配，READ/zero:false；舊值1239.593，Δ=+0.082；限制=同音白話頭、未印語義引子與新實停，列高風險覆核。"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段法END1266.380；COMM但@1267.640、是@1267.820、呢@1267.920、如@1268.550、果@1268.630、你@1268.710，續刚才要看是不是；strict/soft 1266.611–1267.351在法與但是呢如果你之間，start=1267.021正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段录END1302.590；SUTRA為(迷)@1303.710、人@1303.910、修@1304.150、福@1304.390、歸(不)@1304.630、修@1304.790、道@1304.970，續只言修福；strict/soft 1302.984–1303.294在录與迷人修福不修道之間，start=1303.126正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段道END1306.815；群讀不@1307.580、需@1307.720、供@1308.020、养@1308.140、多@1308.460、边@1308.660、心@1308.920、中@1309.060、山@1309.320、河@1309.480、人@1309.720、来@1309.820、照@1310.000，再到本段白話迷@1310.810、人@1310.990、呢@1311.170；strict/soft 1306.839–1307.630同場碎停在道與群讀之間，start=1307.277正確，群讀不當本段白話。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "note_fix",
+    "reason": "root重讀兩次宣讀：本段獨立短R為後(布)@1325.770、续(施)@1325.910、供@1326.110、養@1326.250、服(福)@1326.490、務(無)@1326.590、邊@1326.690；前段為END1325.350至後onset無strict/soft實停，維持contact=1325.350與conf 0.65。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀兩次宣讀：本段獨立短R為後(布)@1325.770、续(施)@1325.910、供@1326.110、養@1326.250、服(福)@1326.490、務(無)@1326.590、邊@1326.690；前段為END1325.350至後onset無strict/soft實停，維持contact=1325.350與conf 0.65。"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段邊END1327.015；COMM不@1327.920、適(施)@1328.140、合(和)@1328.280、供@1328.480、養@1328.620，續還有這個服務；strict/soft 1327.061–1327.584在邊與布施和供養白話之間，start=1327.351正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段化END1340.865；SUTRA你(擬)@1342.060、將@1342.280、修@1342.620、補(福)@1342.880、玉(欲)@1343.060、滅@1343.220、罪@1343.460，續后；strict/soft 1340.891–1342.056在化與擬將修福欲滅罪之間，start=1341.827正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段哉(在)END1345.725；COMM他@1346.920、們@1347.040、都@1347.160、希@1347.380、望@1347.580、用@1347.860、靠@1347.980，續修佛來滅；strict/soft 1345.688–1346.165在哉與他們都希望用靠修福之間，start=1345.906正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段在END1359.395，嗯短尾；SUTRA但@1360.450、向@1360.670、心@1361.010、中@1361.130、除@1361.430、罪@1361.610、緣@1361.830，續名自性中真懺悔；strict/soft 1359.386–1360.109同場碎停在在與但向心中除罪緣之間，start=1359.786正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段悔END1364.515；COMM在@1365.650、心@1365.870、中@1366.030、负(除)@1366.250、罪@1366.430、人(緣)@1366.590，續就是往裡；strict/soft 1364.531–1364.806在悔與在心中除罪緣之間，start=1364.657正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段悔END1377.735；SUTRA忽@1378.960、悟@1379.200、大@1379.500、成(乘)@1379.720、真@1379.960，續相回除邪行正；strict/soft 1377.804–1378.989在悔與忽悟大乘真懺悔之間，start=1378.757正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段罪END1382.835；COMM忽@1383.420、然@1383.520、悟@1383.720、到@1383.940、了@1384.060，續這種大虫的；strict/soft 1382.863–1383.096在罪與你忽然悟到了之間，start=1382.970正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段罪END1392.620、啊語氣；SUTRA學@1394.380、到(道)@1394.580、成(常)@1394.840、為(於)@1395.000、正@1395.240、景(觀)@1395.340、观@1395.580，續即與諸佛同一類；strict/soft 1392.794–1394.069在罪與學道常於自性觀之間，start=1393.819正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段類END1397.545；COMM隨(所)@1398.420、道(以)@1398.620、我@1398.900、們@1399.040、修@1399.180、行@1399.320，續呢常有自信观反；strict/soft 1397.689–1398.403在類與所以我們修行之間，start=1398.085正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段體END1410.965；SUTRA五(吾)@1411.860、組(祖)@1412.060，先短念吾祖；strict/soft 1410.955–1411.423在體與吾祖之間，start=1411.168正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段組(祖)精確END=1412.335，COMM努(我)@1412.890、力(應)@1413.010、的@1413.190、从(說)@1413.330；strict/soft在組END至努onset無實停，r4 start 1412.325與自己的contact證據差0.010秒，replace為精確END 1412.335。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1412.335,
+    "adjudication_note": "前段尾=[86]短首次宣讀吾祖至組(祖)精確END1412.335；own_first=COMM完整白話頭努(我)@1412.890、力(應)@1413.010、的@1413.190、从(說)@1413.330、达@1413.570、摩@1413.710、組@1413.950、织@1414.050，續开@1414.290、始@1414.390、的@1414.570、或@1415.120，對應我應該說達摩祖師或者也有可能釋迦牟尼佛；SUTRA首次1411.860與COMM1412.890分列；較早完整段頭=1412.890，現選段頭同此，兩者取捨=1411.860是[86]吾祖首次短R而非本段白話，1425.606落在後到普願經句中，厅@1426.890是同一体而非白話開頭；r5 strict/soft在組END1412.335至努onset1412.890無實停，取contact=前段末內容字組END1412.335，r4舊候選1412.325因與精確END差0.010而改正；後到惟傳此頓法@1422.510起與普願見性同一體@1425.850起由白話段攜帶；R存在且所有權=[86]短R與[87]白話R各自成立，不因經句交錯互改zero，READ/zero:false；舊值1412.325，Δ=+0.010；限制=同音白話頭與contact，列高風險覆核。"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段示END1433.110，嗯短尾；COMM我@1434.220、們@1434.320、說@1434.420、的@1434.560、啊@1434.780，續我不知道這句話是；舊strict未重現，示END至我onset無合法實停，contact=1433.110，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段題END1449.170；SUTRA不(若)@1450.600、欲@1450.800、當@1451.000、來@1451.140、覓@1451.380、法@1451.540、身@1451.700，續離出法；strict/soft 1449.261–1450.353在題與若欲當來覓法身之間，start=1450.139正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段喜(洗)END1454.165；COMM如@1455.750、果@1455.910、未@1456.390、來@1456.630、有@1456.750，續這個寻；strict/soft 1454.303–1455.150在喜與你如果未來有之間，start=1454.772正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段做END1471.295；SUTRA努@1472.220、力@1472.460、自@1472.720、薦(見)@1472.920、莫@1473.160、悠@1473.340、悠@1473.540，續後念忽絕一世休；strict/soft 1471.311–1471.545在做與努力自見莫悠悠之間，start=1471.418正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段修(休)END1476.200，COMM大@1477.520、家@1477.620、要@1477.800、努@1477.920、力@1478.080、自@1478.280、薦(見)@1478.420；r5 strict 1477.080687–1477.280958、soft 1477.038687–1477.297979為合法轉場停頓，以soft g=0.259292取1477.038687+0.259292×0.458=1477.157443→1477.157。r4誤取contact 1476.200，replace後移0.957秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1477.157,
+    "adjudication_note": "前段尾=[91]SUTRA首次宣讀至修(休)精確END1476.200；own_first=COMM完整白話頭大@1477.520、家@1477.620、要@1477.800、努@1477.920、力@1478.080、自@1478.280、薦(見)@1478.420，續努力自己見到自己的自性莫悠悠；SUTRA首次1472.220與COMM1477.520分列；較早完整段頭=大@1477.520，現選段頭同此，兩者取捨=1473.84–1474.14仍切前段莫悠悠後念忽絕經句，1478.816以後已進本段白話，均淘汰；r5 strict 1477.080687–1477.280958、soft 1477.038687–1477.297979為前段休在左、本段大家在右的合法內容轉場停頓，以soft g=0.259292取1477.038687+0.259292×0.458=1477.157443→1477.157；r4 contact 1476.200因誤判無實停而廢棄，改+0.957s；R存在且所有權=本段白話R自1477.520成立，不拿[91]首次SUTRA當COMM，READ/zero:false；舊值1477.123，Δ=+0.034；限制=同音白話頭與新實停，列高風險覆核。"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段了END1496.335；SUTRA格(若)@1497.410、物(悟)@1497.630、大@1497.870、成(乘)@1498.030、得@1498.370、見@1498.610、信(性)@1498.830，續請供；strict/soft 1496.264–1497.442同場碎停在了與若悟大乘得見性之間，start=1497.211正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段球(求)END1501.325；COMM悟@1502.310、到@1502.490、了@1502.610、大@1502.750、冲(乘)@1502.970，續的之後悟到大冲管；strict/soft 1501.372–1502.281在球與悟到大乘法之後之間，start=1501.876正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "replace",
+    "reason": "root以Stream.t_end_of重查：前段去(求)onset1516.370、精確END=1516.665；COMM剛@1517.320、才@1517.480、已@1517.660。strict/soft在兩者之間無實停，r4 start 1516.645比精確END早0.020秒，replace為1516.665。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1516.665,
+    "adjudication_note": "前段尾=[94]虔誠恭敬地向自己內心求至去(求)精確END1516.665，啊@1517.110–1517.330為語氣尾；own_first=COMM完整頭剛@1517.320、才@1517.480、已@1517.660、經@1517.740、叫@1517.940、大@1518.140、家@1518.240，續过@1518.440、于@1518.600、以@1518.860，對應剛才已經教大家皈依自性中的三身佛；較早完整段頭=剛@1517.320，現選段頭同此，兩者取捨=1512.393083–1512.882667仍在虔誠恭敬解說中，1517.320後已進本段白話，1517.029所用dump gap沒有實停支持，不作假hosting；r5 strict/soft在去(求)END1516.665與剛onset1517.320之間均無實停，取contact=前段末內容字去(求)END1516.665，r4舊候選1516.645與精確END差0.020而改正；R存在且所有權=剛才已經教大家白話R歸[95]，前段向內心求收尾不混配，READ/zero:false；舊值1516.645，Δ=+0.020；限制=同音白話頭與contact，列高風險覆核。"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段萨END1532.485，然後最後一句啊@1534.020–1535.020過場；SUTRA誓(師)@1535.980、言@1536.180，續善之；strict/soft 1532.549–1533.049在萨與師言善知識之間，start=1532.778正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段是(識)END1537.420；COMM總@1537.660、需(須)@1537.880、送(誦)@1538.160、去(取)@1538.360，續一此修行；舊soft未重現，是END至總onset無合法實停，contact=1537.420，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段邊END1569.085；COMM你(於)@1569.490、此@1569.690、言@1569.890、下@1570.030、不@1570.270、誤(悟)@1570.430，續請對面千；舊strict未重現，邊END至你onset無合法實停，contact=1569.085，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段情(去)END1602.590；SUTRA一@1603.380、眾@1603.540、玩(聞)@1603.820、法@1604.000，續一步客戶歡系奉行；舊strict未重現，情END至一onset無合法實停，contact=1602.590，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段行END1606.265；COMM大@1606.890、家@1607.030、進(聽)@1607.820、到@1607.940，續廣州呢廣州；strict/soft 1606.245–1606.597在行與大家聽到法之後之間，start=1606.406正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段哈END1617.345；COMM這@1618.060、一@1618.180、段@1618.320、咱@1618.500、們@1618.600、總@1618.860、結@1619.000，續一下這個品；strict/soft 1617.228–1617.717在哈與這一段總結之間，start=1617.452正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段話END1653.225；COMM在@1654.220、這@1654.440、裡@1654.560、我@1654.860、們@1654.960、要@1655.060、知@1655.180、道@1655.320，續這個成；strict/soft 1653.012–1654.013在話與在這裡我們要知道之間，start=1653.567正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段回(悔)END1680.895；COMM在@1681.550、這@1681.750、一@1681.890、句@1682.010、裡@1682.190、也@1682.290、提@1682.430、到@1682.590、了@1682.690，續哈最；strict/soft 1680.866–1681.340在回與在這一句裡之間，start=1681.083正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段的END1705.275；COMM興(心)@1705.970、亡@1706.130、墜(罪)@1706.410、淚(滅)@1706.550、兩@1706.750、句(俱)@1706.910、空@1707.070，續那就把；strict/soft 1705.229–1705.503在的與心亡罪滅兩俱空之間，start=1705.355正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "note_fix",
+    "reason": "root重讀原字流與r5實停：前段脫END1725.100，COMM繼(即)@1726.110、承(身)@1726.270、重(成)@1726.470、复(佛)@1726.630；兩者之間strict/soft無實停，維持contact=1725.100，補齊後半早段頭取捨。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀原字流與r5實停：前段脫END1725.100，COMM繼(即)@1726.110、承(身)@1726.270、重(成)@1726.470、复(佛)@1726.630；兩者之間strict/soft無實停，維持contact=1725.100，補齊後半早段頭取捨。"
+  },
+  {
+    "i": 106,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段便END1752.150，COMM但@1752.960、是@1753.060、呢@1753.220、我@1753.720、自@1753.920、己@1754.080；r5 strict 1752.402833–1752.760375、soft 1752.387958–1752.762146在便與但之間，為合法轉場停頓，以soft g=0.374188取1752.387958+0.374188×0.458=1752.559336→1752.559。r4誤取contact 1752.150，replace後移0.409秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1752.559,
+    "adjudication_note": "前段尾=[105]這應該是方便法至便精確END1752.150、啊END1753.840為後續語氣；own_first=COMM完整白話頭但@1752.960、是@1753.060、呢@1753.220、我@1753.720、自@1753.920、己@1754.080，續他@1754.710、又@1754.870、献@1755.030、出@1755.230、了@1755.390、不@1755.590、少@1755.690、这@1755.930，對應但是呢我自己佛又現出不少受報的相；較早完整段頭=但@1752.960，現選段頭同此，兩者取捨=1754.335–1754.701已切本段我呢我自己，1750.753與该@1751.950仍在前段應該是方便法，均淘汰；r5 strict 1752.402833–1752.760375、soft 1752.387958–1752.762146為前段便在左、本段但是在右的合法內容轉場停頓，以soft g=0.374188取1752.387958+0.374188×0.458=1752.559336→1752.559；r4 contact 1752.150因誤判無實停而廢棄，改+0.409s；R存在且所有權=但是佛自己受報白話R歸[106]，前段方便法收尾不混配，READ/zero:false；舊值1753.644，Δ=-1.085；限制=同音白話頭與新實停，列高風險覆核。"
+  },
+  {
+    "i": 107,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段王onset1800.930、END1801.255，COMM所@1803.060、以@1803.220、總@1803.440、的@1803.640、來@1803.780、說@1803.940；r5 soft 1801.210646–1802.926896為內容轉場停頓，g=1.716250，取1801.210646+1.716250×0.804=1802.590511→1802.591。r4誤寫無實停並取contact 1801.255，replace後移1.336秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1802.591,
+    "adjudication_note": "前段尾=[106]琉璃王來滅佛陀祖國的那個國王至王精確END1801.255，啊END1803.770為語氣尾；own_first=COMM完整語義頭所@1803.060、以@1803.220、總@1803.440、的@1803.640、來@1803.780、說@1803.940，續他@1804.780、是@1804.940、還@1805.200、是@1805.420、暗@1805.580、示@1805.780，對應所以總的來說他還是暗示業報存在；較早完整段頭=所@1803.060，現選段頭同此，兩者取捨=1804.930的总來說後字不是完整開頭，1799.310062–1799.561604與1795.x停頓仍在前段國王敘述中，均淘汰；r5 strict 1801.223792–1802.926187、soft 1801.210646–1802.926896為前段王在左、本段所以在右的合法內容轉場停頓，以soft g=1.716250取1801.210646+1.716250×0.804=1802.590511→1802.591；r4 contact 1801.255因誤判無實停而廢棄，改+1.336s；R存在且所有權=總的來說白話R歸[107]，前段國王收尾不混配，READ/zero:false；舊值1803.630，Δ=-1.039；限制=同音白話頭與停頓起點略早於字END 0.044s，列高風險覆核。"
+  },
+  {
+    "i": 108,
+    "verdict": "note_fix",
+    "reason": "root重讀前／本／後段：前段受報必須有至有END1841.780；本段語義引子只@1842.180、不@1842.280、過@1842.380、這@1843.450、個@1843.590、報@1843.710、呢@1843.890，接印字如@1844.130、果@1844.230、你@1844.350、走@1844.490。引子已轉入受報如何安排，歸[108]；strict/soft無實停，維持contact=1841.780。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀前／本／後段：前段受報必須有至有END1841.780；本段語義引子只@1842.180、不@1842.280、過@1842.380、這@1843.450、個@1843.590、報@1843.710、呢@1843.890，接印字如@1844.130、果@1844.230、你@1844.350、走@1844.490。引子已轉入受報如何安排，歸[108]；strict/soft無實停，維持contact=1841.780。"
+  },
+  {
+    "i": 109,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段果END1883.640，本段如@1884.900、果@1885.020、一@1885.200、個@1885.300、人@1885.380、惡@1885.520；r5 strict 1883.912458–1884.745688、soft 1883.902250–1884.748021是合法轉場停頓，soft g=0.845771，取1883.902250+0.845771×0.554=1884.370807→1884.371。r4誤取contact 1883.640，replace後移0.731秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1884.371,
+    "adjudication_note": "前段尾=[108]善報惡報相互對沖的結果至果精確END1883.640、啊END1885.380為後續語氣；own_first=COMM完整頭如@1884.900、果@1885.020、一@1885.200、個@1885.300、人@1885.380、惡@1885.520，續报@1885.620、太@1885.840、多@1885.980、他@1887.080、都@1887.240、沒@1887.440、有@1887.540，對應如果一個人惡報太多沒有善報對沖；較早完整段頭=如@1884.900，現選段頭同此，兩者取捨=1881.142292–1881.597167與1882.286312–1882.520979仍在前段相互對沖，1886.892583–1887.232146已在本段惡報太多之後，均淘汰；r5 strict 1883.912458–1884.745688、soft 1883.902250–1884.748021為前段果在左、本段如果在右的內容轉場停頓，以soft g=0.845771取1883.902250+0.845771×0.554=1884.370807→1884.371；r4 contact 1883.640因誤判無實停而廢棄，改+0.731s；R存在且所有權=如果一個人惡報太多白話R歸[109]，前段對沖結果不混配，READ/zero:false；舊值1885.280，Δ=-0.909；限制=同音白話頭與新實停，列高風險覆核。"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段正END1920.925；COMM王(是)@1921.600、俊(做)@1921.760、聪(工)@1921.940、都@1922.120、是@1922.260，續都是一點一點積累；strict/soft 1920.883–1921.157在正與是做工整玩之間，start=1921.008正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段變END1929.025，本段就@1929.480、要@1929.620、放@1929.780、顺@1929.860、眼@1930.080–1930.260；r5 strict 1929.035771–1929.325229、soft 1929.030375–1929.359187是合法轉場停頓，以soft g=0.328812取1929.030375+0.328812×0.458=1929.180971→1929.181。r4誤取contact 1929.025，replace後移0.156秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1929.181,
+    "adjudication_note": "前段尾=[110]量變到一定程度就會發生質變至變精確END1929.025；own_first=COMM完整語音頭就@1929.480、要@1929.620、放@1929.780、顺@1929.860、眼@1930.080–1930.260，續每@1930.790、天@1930.990、每@1931.730、個@1931.910，對應就像放生每個月放生兩次一次十塊二十塊；較早完整段頭=就@1929.480，現選段頭同此，兩者取捨=生@1929.470是前段會的後續音而非就像，1931.158583–1931.573187已進本段放生內容，1922.583104–1923.132146仍屬[110]積累解說，均淘汰；r5 strict 1929.035771–1929.325229、soft 1929.030375–1929.359187為前段質變在左、本段就像在右的內容轉場停頓，以soft g=0.328812取1929.030375+0.328812×0.458=1929.180971→1929.181；r4 contact 1929.025因誤判無實停而廢棄，改+0.156s；R存在且所有權=就像放生白話R歸[111]，前段質變收尾不混配，READ/zero:false；舊值1929.910，Δ=-0.729；限制=同音白話頭與新實停，列高風險覆核。"
+  },
+  {
+    "i": 112,
+    "verdict": "note_fix",
+    "reason": "root重讀原字流：前段去END1959.415，本段先以就@1959.710、是@1959.810、國(佛)@1959.950、服(菩)@1960.050、在@1960.210重起，再从@1960.450、從@1960.690進入完整印字；strict/soft在去END與重起之間無實停，維持contact=1959.415及conf 0.75，補齊早段頭取捨。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "note_fix": "root重讀原字流：前段去END1959.415，本段先以就@1959.710、是@1959.810、國(佛)@1959.950、服(菩)@1960.050、在@1960.210重起，再从@1960.450、從@1960.690進入完整印字；strict/soft在去END與重起之間無實停，維持contact=1959.415及conf 0.75，補齊早段頭取捨。"
+  },
+  {
+    "i": 113,
+    "verdict": "replace",
+    "reason": "root重讀原字流：前段掉END1972.525；好@1974.360與這@1974.780是引子／打結，完整收尾段頭為這@1975.080、一@1975.240、期@1975.320、讲@1975.560、就@1975.800、讲@1976.100、到@1976.240、這@1976.440、里@1976.600。r5 strict 1972.522562–1974.041875、soft 1972.516229–1974.042125是合法轉場停頓，以soft g=1.525896取1972.516229+1.525896×0.804=1973.743049→1973.743。r4誤取contact 1972.525，replace後移1.218秒。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1973.743,
+    "adjudication_note": "前段尾=[112]眾生信心很脆弱很容易被斷掉至掉精確END1972.525；own_first=COMM完整收尾這@1975.080、一@1975.240、期@1975.320、讲@1975.560、就@1975.800、讲@1976.100、到@1976.240、這@1976.440、里@1976.600，對應這一期就講到這裡；好@1974.360與這@1974.780為未印引子／打結，不單獨充當完整段頭；較早完整段頭=這@1975.080，現選段頭同此，兩者取捨=掉@1972.260是前段斷掉而非本段，1976.x已進完整收尾句，均不取；r5 strict 1972.522562–1974.041875、soft 1972.516229–1974.042125為前段斷掉在左、本段完整收尾在右的內容轉場停頓，以soft g=1.525896取1972.516229+1.525896×0.804=1973.743049→1973.743；r4 contact 1972.525因誤判無實停而廢棄，改+1.218s；末READ end由鏈接duration=1977.640，講@1976.710–1977.005與尾部無時基字不影響本邊界；R存在且所有權=這一期就講到這裡白話R歸[113]，前段斷掉收尾不混配，READ/zero:false；舊值1975.190，Δ=-1.447；限制=新實停、收尾打結與末段尾部，列高風險覆核。"
+  }
+]
