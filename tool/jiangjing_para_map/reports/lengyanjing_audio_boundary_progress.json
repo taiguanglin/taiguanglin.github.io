@@ -6,7 +6,7 @@
   "current_lecture": 21,
   "current_audio": "2026年3月4日Tai师父讲经·楞严经(18).opus",
   "current_paragraph_count": 122,
-  "next_i": 50,
+  "next_i": 72,
   "completed_indices": [
     0,
     1,
@@ -57,7 +57,29 @@
     46,
     47,
     48,
-    49
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
   ],
   "completed_lectures": [
     1,
@@ -101,7 +123,7 @@
   "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_adjudication_r2.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "adjudicate_paragraph_50",
+  "next_action": "adjudicate_paragraph_72",
   "ordered_lectures": [
     1,
     2,
@@ -128,9 +150,9 @@
   "source_json": "audio_map3/lengyanjing.json",
   "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_review_r2_work.json",
   "review_work_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "updated_at": "2026-12-08T17:33:49.773607+08:00",
-  "last_checkpoint_at": "2026-12-08T17:33:49.773607+08:00",
-  "last_completed_i": 49,
+  "updated_at": "2026-12-08T19:08:31.666283+08:00",
+  "last_checkpoint_at": "2026-12-08T19:08:31.666283+08:00",
+  "last_completed_i": 71,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
   "merge_reset": {
@@ -9976,7 +9998,7 @@
   "next_lecture": null,
   "reviewed": false,
   "confirmed_count": 0,
-  "work_table_sha256": "cc723875663b894fca9560ebaa9a0020b400a63bf72ffb9f7e2d33786cbd8031",
+  "work_table_sha256": "dd0b7783531de36c438c40c34c12a441617c35d73442a6f736686ef92b85a730",
   "batch_history": [
     {
       "lo": 0,
@@ -10092,12 +10114,58 @@
     },
     {
       "lo": 48,
-      "hi": 49,
-      "count": 2,
+      "hi": 53,
+      "count": 6,
       "readback_valid": true,
       "high_risk": [
         48,
-        49
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "lo": 54,
+      "hi": 59,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "lo": 60,
+      "hi": 65,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "lo": 66,
+      "hi": 71,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
       ]
     }
   ]
