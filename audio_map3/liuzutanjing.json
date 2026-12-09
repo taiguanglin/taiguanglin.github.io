@@ -1,7 +1,7 @@
 {
   "series": "liuzutanjing",
   "book_number": 9,
-  "generated_at": "2026-12-08T11:05:58.510Z",
+  "generated_at": "2026-12-09T05:55:35.854Z",
   "lectures": {
     "1": {
       "audio": "2025年7月7日Tai师父讲经·六祖坛经(1).opus",
@@ -13038,18 +13038,20 @@
         {
           "pid": "p-scce9fb0c",
           "text": "《坛经》第十五期，上一期讲到四弘誓愿，以及皈依自性三宝，惠能让大家先皈依一体三身自性佛。上一期讲了第一个皈依清净法身佛，这一期从九十七页开始。",
-          "start": 0.95,
-          "end": 29.547,
+          "start": 0.65,
+          "end": 32.584,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd8542f95",
           "text": "何名清净法身佛？世人性本清净，万法从自性生。思量一切恶事，即生恶行；思量一切善事，即生善行。",
-          "start": 29.547,
+          "start": 32.584,
           "end": 34.51,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sa07c0cc7",
@@ -13057,7 +13059,8 @@
           "start": 34.51,
           "end": 53.333,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sa2708865",
@@ -13065,23 +13068,26 @@
           "start": 53.333,
           "end": 86.493,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sa36aecad",
           "text": "如是诸法在自性中，如天常清，日月常明，为浮云盖覆，上明下暗。",
           "start": 86.493,
-          "end": 96.344,
+          "end": 96.244,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s623b27d6",
           "text": "“如是”就是这样。“诸法”是妄想、分别、执着的统称。“诸法在自性中”，诸法都是在自性中生出。“如天常清，日月常明”，就像天一直清着，日和月一直明亮。“为浮云盖覆，上明下暗”，有云彩盖住了日月之后，以这个云彩作为界限，云彩的上面是明的，下面是暗的。",
-          "start": 96.344,
+          "start": 96.244,
           "end": 138.589,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-se78512c0",
@@ -13089,7 +13095,8 @@
           "start": 138.589,
           "end": 141.625,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sa15c1f94",
@@ -13097,23 +13104,26 @@
           "start": 141.625,
           "end": 155.272,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s8b2f30b3",
           "text": "“世人性常浮游，如彼天云”，这里的“性”不是“自性”的“性”，应该指我们打妄想的习气，即性格。我们的妄想、分别、执着，或者我们打妄想的习气就像浮游一样，又像天上的云一样。",
           "start": 155.272,
-          "end": 184.028,
+          "end": 184.728,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s0f9dc38e",
           "text": "善知识！智如日，慧如月，智慧常明。于外著境，被妄念浮云盖覆自性，不得明朗。",
-          "start": 184.028,
+          "start": 184.728,
           "end": 189.46,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s8ecb9420",
@@ -13121,7 +13131,8 @@
           "start": 189.46,
           "end": 226.763,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s21c7ce62",
@@ -13129,23 +13140,26 @@
           "start": 226.763,
           "end": 233.971,
           "conf": 0.65,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s322b983e",
           "text": "如果遇到善知识，闻到正法的话，就可以自己修行灭掉妄想、分别、执着。这样一切都明亮了，就能看到自己自性中生出的万法。",
           "start": 233.971,
-          "end": 254.129,
+          "end": 253.829,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-scd6a0667",
           "text": "见性之人，亦复如是；此名清净法身佛。",
-          "start": 254.129,
+          "start": 253.829,
           "end": 258.31,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sdace9d3e",
@@ -13153,7 +13167,8 @@
           "start": 258.31,
           "end": 275.313,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sde0aa035",
@@ -13161,7 +13176,8 @@
           "start": 275.313,
           "end": 301.601,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sea4fe650",
@@ -13169,23 +13185,26 @@
           "start": 301.601,
           "end": 305.582,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sf51ff304",
           "text": "“自心皈依自性，是皈依真佛”，自己内心皈依自己的自性——本来恒常存在的第八识阿赖耶识，这就是皈依真佛。“自皈依者，除却自性中不善心”，自己皈依自己的自性之后，就要除却自性中升起的很多不好的妄想。",
           "start": 305.582,
-          "end": 327.37,
+          "end": 327.77,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s197a5074",
           "text": "所以下面讲的都是产生的不好的妄想。“不善心”是恶心。“慢他心”，轻慢他人，即贡高我慢心。“邪见”是错误的见解。“贡高心”是把自己看得比谁都高的傲慢心。",
-          "start": 327.37,
+          "start": 327.77,
           "end": 360.955,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sedfec23e",
@@ -13193,7 +13212,8 @@
           "start": 360.955,
           "end": 389.421,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s8d7e1add",
@@ -13201,7 +13221,8 @@
           "start": 389.421,
           "end": 414.41,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sbca35fe2",
@@ -13209,119 +13230,134 @@
           "start": 414.41,
           "end": 436.069,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s7f78714f",
           "text": "哪怕你心里产生对方错了这样的想法，这本身也是你境界不到的问题。所以在这里说于外离相，没有善恶的境界；看到人的善恶，这本身就说明你的境界不够。",
           "start": 436.069,
-          "end": 455.654,
+          "end": 455.554,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sea8dd8f8",
           "text": "常须下心，普行恭敬，即是见性通达，更无滞碍，是自皈依。",
-          "start": 455.654,
+          "start": 455.554,
           "end": 465.336,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sca43a8b3",
           "text": "“常须下心”，放低自己，恭敬所有人。“普行恭敬，即是见性通达”，见到了自己的自性，在义理上已经通达了。“更无滞碍”，没有什么障碍。“是自皈依”，这就叫自皈依。",
           "start": 465.336,
-          "end": 484.599,
+          "end": 486.064,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s31b85f4c",
           "text": "何名圆满报身？譬如一灯能除千年暗，一智能灭万年愚。",
-          "start": 484.599,
-          "end": 487.943,
+          "start": 486.064,
+          "end": 487.743,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-see430222",
           "text": "“何名圆满报身？”什么叫圆满报身？“譬如一灯能除千年暗，一智能灭万年愚”，这是比喻。智慧生起的话，不管之前有多久的愚昧，都可以灭掉，所以叫“一智能灭万年愚”。就算前面千万年的愚痴和暗昧，都可以被一盏灯或者生起的智慧灭除。",
-          "start": 487.943,
-          "end": 520.326,
+          "start": 487.743,
+          "end": 520.026,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sa5b5eefa",
           "text": "莫思向前，己过不可得，常思于后，念念圆明，自见本性，善恶虽殊，本性无二。",
-          "start": 520.326,
+          "start": 520.026,
           "end": 523.375,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sddbfd3f1",
           "text": "“莫思向前，己过不可得”，不要再想前面的事，也不要再想过去的事了；你所犯的那些过错，本身都是虚妄的、不可得的。",
           "start": 523.375,
-          "end": 534.026,
+          "end": 533.926,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s349886aa",
           "text": "但是大家要清楚，你造的业对其他众生产生的影响是一直存在的，所以业报也会存在。因为大部分众生不学佛、不信佛，他心心念念的还是过去那些不好的事情，所以他们的报复心一直存在。",
-          "start": 534.026,
+          "start": 533.926,
           "end": 554.695,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s37131d4d",
           "text": "对于我们修行人来说，曾经被人伤害过的事情应该放下了——理论上应该放下。但是果报会不会来呢？我们会不会在未来的命运中，还遇到那个曾经伤害过我的人，再进行报复呢？这是业的问题。就算你报复，但到时候也不应该以真正报复的心态去做，而应该以消业的心态、慈悲心，或者度人的心态来做这个事。",
           "start": 554.695,
-          "end": 591.456,
+          "end": 592.256,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s8d21bebc",
           "text": "“常思于后，念念圆明”，不要想过去的事，而是多想后边的事，这种时候要做到“念念圆明”。让每一个念头都能圆满地符合正法，不要起邪念，而是反思自己，然后灭妄想、分别、执着，往这个方向努力。",
-          "start": 591.456,
-          "end": 617.79,
+          "start": 592.256,
+          "end": 618.69,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s5ae96aa2",
           "text": "“自见本性”，要自己见到自己这个永恒存在的自性是本来清净的。“善恶虽殊”，生起的妄想可以有善、有恶。但是“本性无二”，它们的本性是一样的，都是从自性里生出的妄想，从这个性质上来说善恶本来都是一样的。",
-          "start": 617.79,
-          "end": 649.276,
+          "start": 618.69,
+          "end": 648.976,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s986c1dfb",
           "text": "无二之性，名为实性，于实性中，不染善恶，此名圆满报身佛。",
-          "start": 649.276,
-          "end": 655.293,
+          "start": 648.976,
+          "end": 655.093,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s06ba8167",
           "text": "“无二之性”，在没有分别心的状态里，所有的妄想都没有什么区别。“名为实性”，这就是真相、本质。“于实性中，不染善恶”，在这种状态里，不被善恶所污染，即不要执着。“此名圆满报身佛”，这叫圆满报身佛。",
-          "start": 655.293,
-          "end": 680.123,
+          "start": 655.093,
+          "end": 681.823,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sbcc68aaa",
           "text": "自性起一念恶，灭万劫善因。",
-          "start": 680.123,
+          "start": 681.823,
           "end": 685.575,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s851fff7f",
@@ -13329,7 +13365,8 @@
           "start": 685.575,
           "end": 711.517,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sa91e039e",
@@ -13337,7 +13374,8 @@
           "start": 711.517,
           "end": 715.601,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sfbcca489",
@@ -13345,31 +13383,35 @@
           "start": 715.601,
           "end": 732.484,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sb65efd6f",
           "text": "直至无上菩提，念念自见，不失本念，名为报身。",
           "start": 732.484,
-          "end": 738.346,
+          "end": 738.246,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd14e63a7",
           "text": "到成佛为止，我们要不停地观照自己，看到自己的每一个妄想，要守住这个本念，这就叫报身。",
-          "start": 738.346,
-          "end": 751.144,
+          "start": 738.246,
+          "end": 752.621,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s36fbf6da",
           "text": "何名千百亿化身？若不思万法，性本如空。一念思量，名为变化。思量恶事，化为地狱，思量善事，化为天堂；毒害化为龙蛇，慈悲化为菩萨；智慧化为上界，愚痴化为下方。",
-          "start": 751.144,
+          "start": 752.621,
           "end": 754.856,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-se8d86c54",
@@ -13377,87 +13419,98 @@
           "start": 754.856,
           "end": 772.345,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s1bf701e2",
           "text": "“一念思量，名为变化”，你只要生起妄想，它称之为变化。这是从佛的境界来说的。佛的妄想肯定与度人有关，所以其他众生看起来就是佛在显化身。",
           "start": 772.345,
-          "end": 792.532,
+          "end": 792.332,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s78cb08ac",
           "text": "“思量恶事，化为地狱，思量善事，化为天堂”，如果我们普通人想坏的事情，就会变成地狱，想好事就变成天堂。“毒害化为龙蛇”，有毒害之心的人会变成龙蛇。",
-          "start": 792.532,
+          "start": 792.332,
           "end": 816.479,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-scb2c5036",
           "text": "在《楞严经》里提到，毒类的一个特征就是报复心很强。你碰一下蛇，它咬你，你可能一下就死掉了。它既不是对等报复，也不是两倍、三倍的报复，而是直接要你命。这种报复心极强的害人的心态，容易投胎为毒类，这就是“毒害化为龙蛇”。",
           "start": 816.479,
-          "end": 853.599,
+          "end": 853.399,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s842c74fe",
           "text": "“慈悲化为菩萨”，想度人的心态或者拔苦予乐的心态，会让你成为菩萨。“智慧化为上界”，我们的智慧让妄想、分别、执着尽量减少的话，就会生到天界或者上边的世界。“愚痴化为下方”，对凡夫而言，“愚痴”指不信因果；妄想、分别、执着多了，不信因果，做很多坏事，就可能堕入下三途。“上界”指与下界对称的天界，即欲界、色界、无色界。“下方”指下三途——地狱、饿鬼、畜生三恶道。",
-          "start": 853.599,
-          "end": 911.525,
+          "start": 853.399,
+          "end": 912.911,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s76ee5369",
           "text": "自性变化甚多，迷人不能省觉。",
-          "start": 911.525,
+          "start": 912.911,
           "end": 916.45,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s99f80284",
           "text": "我们自性里生出来的妄想，其变化非常之多。这里的“自性变化甚多”，不是说我们的自性会发生变化——自性唯一的变化就是能生出妄想，但它的本体不变。所以，我们应该理解为自性里生出的妄想有很多变化。“迷人不能省觉”，迷掉的人无法感知到妄想的变化。",
           "start": 916.45,
-          "end": 945.062,
+          "end": 944.762,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sf86e469f",
           "text": "我们坐在这里，哪怕是打坐，也可以感受到身体的感觉一直在变化，衣服和身体的摩擦也在变化。如果你不打坐，就静静地坐着，还不能入定，那身体摇晃，听到什么声音，这些都是你的妄想在变化的结果。哪怕你的身体和意识都不动，但是你听到的声音在变化，你睁着眼睛看到前面有个东西飞过去，你感知到了，这也是你的妄想在变化的结果。",
-          "start": 945.062,
-          "end": 981.073,
+          "start": 944.762,
+          "end": 980.773,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd01b40b8",
           "text": "念念起恶，常行恶道；回一念善，智慧即生。此名自性化身佛。",
-          "start": 981.073,
-          "end": 986.969,
+          "start": 980.773,
+          "end": 993,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-se49854a4",
           "text": "如果经常生起不好的念头，就会堕落到恶道。如果开始想好事，多生起善念，智慧就会生起来。这叫自性化身佛。",
-          "start": 986.969,
-          "end": 1012.403,
+          "start": 993,
+          "end": 1013.703,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-seecd1afa",
           "text": "善知识！法身本具，念念自性自见，即是报身佛；从报身思量，即是化身佛；自悟自修自性功德，是真皈依。",
-          "start": 1012.403,
+          "start": 1013.703,
           "end": 1021.799,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd9c7ec57",
@@ -13465,7 +13518,8 @@
           "start": 1021.799,
           "end": 1048.852,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s434213cc",
@@ -13473,7 +13527,8 @@
           "start": 1048.852,
           "end": 1083.779,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-se1b0682e",
@@ -13481,63 +13536,71 @@
           "start": 1083.779,
           "end": 1109.145,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s84eef902",
           "text": "所以根据其他众生指向我的执着而变出来的这个身体，称之为报身。我们现在的这个肉身肯定是报身，是根据我们的妄想、分别、执着，以及其他众生指向我的执着，混合起来产生的。",
           "start": 1109.145,
-          "end": 1134.862,
+          "end": 1135.762,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s22997ccf",
           "text": "“自悟自修自性功德，是真皈依”，“自悟”，自己觉悟。“自修”，自己修行。自悟自修自性里的功德，这叫真皈依。他一再强调自己修行，向自己内心的佛皈依。这应该和当时的普遍认识相反，当时应该都是佛度、僧度，都是向身外的佛皈依，这种理论很普及。",
-          "start": 1134.862,
-          "end": 1172.166,
+          "start": 1135.762,
+          "end": 1173.066,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s708c8e62",
           "text": "皮肉是色身，色身是舍宅，不言皈依也。但悟自性三身，即识自性佛。",
-          "start": 1172.166,
+          "start": 1173.066,
           "end": 1177.779,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s3edd3a89",
           "text": "我们的皮囊、肉身是色身，就像房子一样，是暂时居住的住宅。所以对这个色身，我们不说皈依它，就悟到了自性三身——前面讲的自己自性中存在的三身佛，就认识到了自性佛。",
           "start": 1177.779,
-          "end": 1214.197,
+          "end": 1213.997,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sa7c2c0df",
           "text": "吾有一无相颂，若能诵持，言下令汝积劫迷罪，一时销灭。",
-          "start": 1214.197,
-          "end": 1223.823,
+          "start": 1213.997,
+          "end": 1223.623,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sb0b8739a",
           "text": "下面讲的偈语，大家平时多诵持的话，长时间积累下来的罪都会消灭。",
-          "start": 1223.823,
-          "end": 1239.675,
+          "start": 1223.623,
+          "end": 1240.175,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s776e6bfe",
           "text": "我认为，这种当下灭除什么罪的说法都是方便法。如果你不这么说，很多人就退却了。已经造下的业那么多，从现在开始修行，那也是漫漫长日，不知道什么时候解脱，所以可能就躺平了。因此就强调，只要你修行了，过去的罪就能一时消灭。",
-          "start": 1239.675,
+          "start": 1240.175,
           "end": 1267.021,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd417aa12",
@@ -13545,7 +13608,8 @@
           "start": 1267.021,
           "end": 1303.126,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s55cedb9c",
@@ -13553,7 +13617,8 @@
           "start": 1303.126,
           "end": 1307.277,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s705fe2d1",
@@ -13561,7 +13626,8 @@
           "start": 1307.277,
           "end": 1325.35,
           "conf": 0.65,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sdd5f3243",
@@ -13569,7 +13635,8 @@
           "start": 1325.35,
           "end": 1327.351,
           "conf": 0.65,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s40ca8546",
@@ -13577,7 +13644,8 @@
           "start": 1327.351,
           "end": 1341.827,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sac5c10e4",
@@ -13585,7 +13653,8 @@
           "start": 1341.827,
           "end": 1345.906,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s6af42e39",
@@ -13593,7 +13662,8 @@
           "start": 1345.906,
           "end": 1359.786,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s984aa0d1",
@@ -13601,7 +13671,8 @@
           "start": 1359.786,
           "end": 1364.657,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7db1fe40",
@@ -13609,7 +13680,8 @@
           "start": 1364.657,
           "end": 1378.757,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s771aa91f",
@@ -13617,7 +13689,8 @@
           "start": 1378.757,
           "end": 1382.97,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s50629219",
@@ -13625,7 +13698,8 @@
           "start": 1382.97,
           "end": 1393.819,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7b8acaea",
@@ -13633,7 +13707,8 @@
           "start": 1393.819,
           "end": 1398.085,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sed48f05e",
@@ -13641,7 +13716,8 @@
           "start": 1398.085,
           "end": 1411.168,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-se9ed8480",
@@ -13649,7 +13725,8 @@
           "start": 1411.168,
           "end": 1412.335,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sc2ddfe61",
@@ -13657,7 +13734,8 @@
           "start": 1412.335,
           "end": 1433.11,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa5ce446e",
@@ -13665,7 +13743,8 @@
           "start": 1433.11,
           "end": 1450.139,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa84889f0",
@@ -13673,7 +13752,8 @@
           "start": 1450.139,
           "end": 1454.772,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s861ccbf0",
@@ -13681,7 +13761,8 @@
           "start": 1454.772,
           "end": 1471.418,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sbc2fda30",
@@ -13689,7 +13770,8 @@
           "start": 1471.418,
           "end": 1477.157,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s24d33e10",
@@ -13697,7 +13779,8 @@
           "start": 1477.157,
           "end": 1497.211,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s9cbc6e0d",
@@ -13705,7 +13788,8 @@
           "start": 1497.211,
           "end": 1501.876,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-scc937598",
@@ -13713,7 +13797,8 @@
           "start": 1501.876,
           "end": 1516.665,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s56ae56c6",
@@ -13721,7 +13806,8 @@
           "start": 1516.665,
           "end": 1532.778,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sc0e8bd90",
@@ -13729,7 +13815,8 @@
           "start": 1532.778,
           "end": 1537.42,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s4e4391be",
@@ -13737,7 +13824,8 @@
           "start": 1537.42,
           "end": 1569.085,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s31ebdd87",
@@ -13745,7 +13833,8 @@
           "start": 1569.085,
           "end": 1602.59,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s33c781db",
@@ -13753,7 +13842,8 @@
           "start": 1602.59,
           "end": 1606.406,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s4f00b0de",
@@ -13761,7 +13851,8 @@
           "start": 1606.406,
           "end": 1617.452,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa4fbc60d",
@@ -13769,7 +13860,8 @@
           "start": 1617.452,
           "end": 1653.567,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sbdb4481d",
@@ -13777,7 +13869,8 @@
           "start": 1653.567,
           "end": 1681.083,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s1577816e",
@@ -13785,7 +13878,8 @@
           "start": 1681.083,
           "end": 1705.355,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s477e6c31",
@@ -13793,7 +13887,8 @@
           "start": 1705.355,
           "end": 1725.1,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sf02a2734",
@@ -13801,7 +13896,8 @@
           "start": 1725.1,
           "end": 1752.559,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s04ab5532",
@@ -13809,7 +13905,8 @@
           "start": 1752.559,
           "end": 1802.591,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s34c3bbb3",
@@ -13817,7 +13914,8 @@
           "start": 1802.591,
           "end": 1841.78,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-se970acc3",
@@ -13825,7 +13923,8 @@
           "start": 1841.78,
           "end": 1884.371,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s06167b91",
@@ -13833,7 +13932,8 @@
           "start": 1884.371,
           "end": 1921.008,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sd506b911",
@@ -13841,7 +13941,8 @@
           "start": 1921.008,
           "end": 1929.181,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s571ea33f",
@@ -13849,7 +13950,8 @@
           "start": 1929.181,
           "end": 1959.415,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s5408f63a",
@@ -13857,7 +13959,8 @@
           "start": 1959.415,
           "end": 1973.743,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s9ab71305",
@@ -13865,7 +13968,8 @@
           "start": 1973.743,
           "end": 1977.64,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         }
       ]
     },
