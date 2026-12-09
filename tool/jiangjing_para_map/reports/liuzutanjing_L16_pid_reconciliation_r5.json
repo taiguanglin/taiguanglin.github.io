@@ -1,0 +1,1160 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 16,
+  "from_round": 4,
+  "to_round": 5,
+  "created_at": "2026-12-09T14:57:18.578819+08:00",
+  "reason": "L15 recited-together merge changed downstream pids; preserve durable L16 adjudication/review only after exact text/time/protection reconciliation",
+  "previous_SoT_sha256": "159e3c91e5bf7abc30c219c6f67ff76f08cdcbaca74e0535a43418845ef93699",
+  "current_SoT_sha256": "cf55ad204984c966c4fe537c9720ba5b81fff23bd845b1e57594a0fcbf5138ed",
+  "source_work": "tool/jiangjing_para_map/reports/liuzutanjing_L16_adjudication_r4_work.json",
+  "source_work_sha256": "0b35f4640015b2ae73195575cd9a7c94fb7d8eeba921d9dc8fe95e56449e41ca",
+  "source_review": "tool/jiangjing_para_map/reports/liuzutanjing_L16_review_r4_work.json",
+  "source_review_sha256": "43e17cba010f250a0af69298b7f31afe7c28dc711e53d9a01567174bfec17254",
+  "target_work": "tool/jiangjing_para_map/reports/liuzutanjing_L16_adjudication_r5_work.json",
+  "target_review": "tool/jiangjing_para_map/reports/liuzutanjing_L16_review_r5_work.json",
+  "checks": {
+    "rows": 113,
+    "text_identical": true,
+    "old_start_identical": true,
+    "end_identical": true,
+    "confirmed_unchanged": true,
+    "pid_refreshed": 113,
+    "review_rows_preserved": 58,
+    "first_pending_review_i": 73,
+    "old_files_preserved": true
+  },
+  "rows": [
+    {
+      "i": 15,
+      "old_pid": "p-s81e9399f",
+      "new_pid": "p-s3dc13d1e",
+      "text_sha256": "181d866d7fb98d296a5326d9ff4731928b5bb945adbe77dbfd118b158dfdf042",
+      "old_start": 0.87,
+      "current_start": 0.87,
+      "decision_start": 0.87,
+      "zero": false
+    },
+    {
+      "i": 16,
+      "old_pid": "p-s8d7e294e",
+      "new_pid": "p-s1f2d18fa",
+      "text_sha256": "24de2b0d09538f30db9e01f6570e377beadd6ae6b6a8f71e587d3561a03078eb",
+      "old_start": 49.369,
+      "current_start": 49.369,
+      "decision_start": 49.388,
+      "zero": false
+    },
+    {
+      "i": 17,
+      "old_pid": "p-s4a7dae6f",
+      "new_pid": "p-s6735f680",
+      "text_sha256": "dd57247a562c2299d72c21dfe0ecfc0ed5cc1f1ea9021ee75bd34f6ebe493586",
+      "old_start": 55.469,
+      "current_start": 55.469,
+      "decision_start": 55.47,
+      "zero": false
+    },
+    {
+      "i": 18,
+      "old_pid": "p-s9314c584",
+      "new_pid": "p-sc00ac2b4",
+      "text_sha256": "0535e871a5831d587a7354d88097d2fa849abc5ab62e0dfeb81bf89cd18c708e",
+      "old_start": 71.83,
+      "current_start": 71.83,
+      "decision_start": 71.762,
+      "zero": false
+    },
+    {
+      "i": 19,
+      "old_pid": "p-s5821c4e2",
+      "new_pid": "p-sbc214ccd",
+      "text_sha256": "9b46687440fcab20935f7ab1b1e3f19219559f3b1cf04bcb2c180bcdd133ca9a",
+      "old_start": 75.022,
+      "current_start": 75.022,
+      "decision_start": 75.023,
+      "zero": false
+    },
+    {
+      "i": 20,
+      "old_pid": "p-s02f3ad60",
+      "new_pid": "p-sc86a5f93",
+      "text_sha256": "08ad5a42c54bc47dd9ce3d1e55c7133659debbecb5fad7dd9cb2f12d1f8f6048",
+      "old_start": 109.028,
+      "current_start": 109.028,
+      "decision_start": 109.169,
+      "zero": false
+    },
+    {
+      "i": 21,
+      "old_pid": "p-sd6e32edf",
+      "new_pid": "p-sce4def73",
+      "text_sha256": "270786c80d680918fa785c346beb609684dee89d9cea8efd2b7f1a3b0d67e87f",
+      "old_start": 138.475,
+      "current_start": 138.475,
+      "decision_start": 138.466,
+      "zero": false
+    },
+    {
+      "i": 22,
+      "old_pid": "p-se484e663",
+      "new_pid": "p-scef17792",
+      "text_sha256": "ba142d3313db324dd8b75fd5751380941ee29c2517add92fc098c69aee2038fc",
+      "old_start": 144.609,
+      "current_start": 144.609,
+      "decision_start": 144.598,
+      "zero": false
+    },
+    {
+      "i": 23,
+      "old_pid": "p-sa3dfff44",
+      "new_pid": "p-s67e6928a",
+      "text_sha256": "8bd51279b3520032ec5e0b8238135fa0083ccfecb67f6d7c9b71caa1c4bf4e96",
+      "old_start": 164.594,
+      "current_start": 164.594,
+      "decision_start": 164.595,
+      "zero": false
+    },
+    {
+      "i": 24,
+      "old_pid": "p-s4561d747",
+      "new_pid": "p-s2a8aa77e",
+      "text_sha256": "f03f01608fddbbfb401b6da38ac3ed74c63e8b7187b7689985c522953720b669",
+      "old_start": 168.026,
+      "current_start": 168.026,
+      "decision_start": 168.029,
+      "zero": false
+    },
+    {
+      "i": 25,
+      "old_pid": "p-s4570352e",
+      "new_pid": "p-s988ff455",
+      "text_sha256": "026afaea4c9c4f0b71e7d71e8f3867ef7e8eed4212f967afb9c01e9d89e7a9f2",
+      "old_start": 183.445,
+      "current_start": 183.445,
+      "decision_start": 183.448,
+      "zero": false
+    },
+    {
+      "i": 26,
+      "old_pid": "p-s54d1b42b",
+      "new_pid": "p-s153c12bb",
+      "text_sha256": "a47d6dccdfbcfe39427c885136cf1045a21cefcac6c4a2d8991fc9fb0bd4f88e",
+      "old_start": 186.861,
+      "current_start": 186.861,
+      "decision_start": 186.869,
+      "zero": false
+    },
+    {
+      "i": 27,
+      "old_pid": "p-sff54fea1",
+      "new_pid": "p-s3bcb7ca3",
+      "text_sha256": "d84d78dde370772e3777b9313e8f3ab650c9e8b7841042a75dc69ae7e6f4f28c",
+      "old_start": 224.863,
+      "current_start": 224.863,
+      "decision_start": 224.864,
+      "zero": false
+    },
+    {
+      "i": 28,
+      "old_pid": "p-s0336d808",
+      "new_pid": "p-s595592be",
+      "text_sha256": "16e03ba0d88439111fa61a0bfa5519683c0a4ca9406143c96a20baaa9355b648",
+      "old_start": 231.359,
+      "current_start": 231.359,
+      "decision_start": 231.358,
+      "zero": false
+    },
+    {
+      "i": 29,
+      "old_pid": "p-s2c420b30",
+      "new_pid": "p-s13db23d9",
+      "text_sha256": "34c9b8e598afa4f3ccdbaceccc53784ece7a7953b81cf1d14669a1128668ad97",
+      "old_start": 270.117,
+      "current_start": 270.117,
+      "decision_start": 269.81,
+      "zero": false
+    },
+    {
+      "i": 30,
+      "old_pid": "p-s3eafcd75",
+      "new_pid": "p-s05f9b8d7",
+      "text_sha256": "c042a7f332b4bb73c76988d286b8a5c07c637893c0e46144cefb32d13ceab030",
+      "old_start": 286.092,
+      "current_start": 286.092,
+      "decision_start": 286.101,
+      "zero": false
+    },
+    {
+      "i": 31,
+      "old_pid": "p-s07456990",
+      "new_pid": "p-s854ebb04",
+      "text_sha256": "0321f65fdb84d413fe22187f9fb1580cf5bdaf2d5e412831303762620ea1ecb8",
+      "old_start": 311.314,
+      "current_start": 311.314,
+      "decision_start": 311.319,
+      "zero": false
+    },
+    {
+      "i": 32,
+      "old_pid": "p-sac02c9ae",
+      "new_pid": "p-s68ee5363",
+      "text_sha256": "94b5ec0a9f3518505af5e86cc6e0a06ec6b0490df8d68e7f0f417742c514241b",
+      "old_start": 319.003,
+      "current_start": 319.003,
+      "decision_start": 319.005,
+      "zero": false
+    },
+    {
+      "i": 33,
+      "old_pid": "p-s9cb82df8",
+      "new_pid": "p-s88500f3b",
+      "text_sha256": "f3ed88a62afc1a566028c397fa72e1bbc268770cd0bf47c172bf1ba0122fe2c6",
+      "old_start": 333.217,
+      "current_start": 333.217,
+      "decision_start": 333.222,
+      "zero": false
+    },
+    {
+      "i": 34,
+      "old_pid": "p-sef4e2106",
+      "new_pid": "p-s90d0ccc1",
+      "text_sha256": "fe5b85f912be7c9a32e42cc1c9cb21b80f86e522ecb74a48c1cfd7412e3047d9",
+      "old_start": 378.781,
+      "current_start": 378.781,
+      "decision_start": 378.817,
+      "zero": false
+    },
+    {
+      "i": 35,
+      "old_pid": "p-s7fd80b84",
+      "new_pid": "p-s8cc4ca62",
+      "text_sha256": "e3db58604d85d6cce157ca035dfee229adbac8e11f3bd1186200f83b8929f691",
+      "old_start": 405.668,
+      "current_start": 405.668,
+      "decision_start": 405.578,
+      "zero": false
+    },
+    {
+      "i": 36,
+      "old_pid": "p-s7f6b8382",
+      "new_pid": "p-se9a7ccde",
+      "text_sha256": "08b5061266186a61af19e0bf6ccef397404d374dbee088950dc19e6a9208f7dd",
+      "old_start": 413.596,
+      "current_start": 413.596,
+      "decision_start": 413.596,
+      "zero": false
+    },
+    {
+      "i": 37,
+      "old_pid": "p-sf6e1882a",
+      "new_pid": "p-sf5d6aa13",
+      "text_sha256": "9de59d54db8b0d8dd8e0c8519b83b0152e268229e76112088483326a3111147e",
+      "old_start": 430.485,
+      "current_start": 430.485,
+      "decision_start": 430.481,
+      "zero": false
+    },
+    {
+      "i": 38,
+      "old_pid": "p-s9b2c7b93",
+      "new_pid": "p-s1edde1f6",
+      "text_sha256": "18872250683d033c09d1a9e06cb1d2ec84b61f43cc094f4697c8b0f1202ee359",
+      "old_start": 437.924,
+      "current_start": 437.924,
+      "decision_start": 437.976,
+      "zero": false
+    },
+    {
+      "i": 39,
+      "old_pid": "p-s6f390b83",
+      "new_pid": "p-sb496713f",
+      "text_sha256": "b5b16d881b2efac2eee0481ce07963fbec794c0a65cf743ba7620629968f36aa",
+      "old_start": 457.153,
+      "current_start": 457.153,
+      "decision_start": 457.157,
+      "zero": false
+    },
+    {
+      "i": 40,
+      "old_pid": "p-s89ec0d13",
+      "new_pid": "p-s9b81c69d",
+      "text_sha256": "8f5bd821b6579baceb8ca69b6220bf7afce764e70f14ff4b4dd773a522cd3bf6",
+      "old_start": 463.205,
+      "current_start": 463.205,
+      "decision_start": 462.15,
+      "zero": false
+    },
+    {
+      "i": 41,
+      "old_pid": "p-sc5526e35",
+      "new_pid": "p-sa700a528",
+      "text_sha256": "c39a5f025d1c55f95541e71d0871e1af37c7d1f1ec462f54fb8dd9970f241dd9",
+      "old_start": 481.303,
+      "current_start": 481.303,
+      "decision_start": 481.24,
+      "zero": false
+    },
+    {
+      "i": 42,
+      "old_pid": "p-s6fa314b1",
+      "new_pid": "p-s1ad0b367",
+      "text_sha256": "6c47ae86f9f7c1f6cdcfe07c94e555b4d2293f4fda0b98780b681262134c4e27",
+      "old_start": 486.379,
+      "current_start": 486.379,
+      "decision_start": 486.379,
+      "zero": false
+    },
+    {
+      "i": 43,
+      "old_pid": "p-s056d0773",
+      "new_pid": "p-s879c571d",
+      "text_sha256": "67e209ce31ae357849332a5a36004845aec2b707a74623810ee1b35d3aecd52d",
+      "old_start": 519.665,
+      "current_start": 519.665,
+      "decision_start": 519.665,
+      "zero": false
+    },
+    {
+      "i": 44,
+      "old_pid": "p-s2e74931f",
+      "new_pid": "p-s9ac0f154",
+      "text_sha256": "14f4b7acaf1e8a702e9a132c19fe946555582c28ee8c623c9eeafeac7403809b",
+      "old_start": 552.516,
+      "current_start": 552.516,
+      "decision_start": 552.523,
+      "zero": false
+    },
+    {
+      "i": 45,
+      "old_pid": "p-s9a57af55",
+      "new_pid": "p-s3cf0eb1d",
+      "text_sha256": "2311b8f4e491dbb52651c831385dc61c4d7e47c5875f5e1868e8df58f76f7305",
+      "old_start": 590.796,
+      "current_start": 590.796,
+      "decision_start": 590.67,
+      "zero": false
+    },
+    {
+      "i": 46,
+      "old_pid": "p-sb944bf53",
+      "new_pid": "p-s10c8152b",
+      "text_sha256": "6f745c352ee2ba1a8a4a19910ba2ed9316f81b9ea21f7bf7b381ad120a8fd71e",
+      "old_start": 634.175,
+      "current_start": 634.175,
+      "decision_start": 634.177,
+      "zero": false
+    },
+    {
+      "i": 47,
+      "old_pid": "p-sa1c62f9a",
+      "new_pid": "p-s36aa1a3c",
+      "text_sha256": "4b3cad3bf6285a986eb1470e1bc9826aa0ea00ca7b45fe03e46b5f7abbf08c1a",
+      "old_start": 661.76,
+      "current_start": 661.76,
+      "decision_start": 661.76,
+      "zero": false
+    },
+    {
+      "i": 48,
+      "old_pid": "p-s0534e640",
+      "new_pid": "p-s681f2ce2",
+      "text_sha256": "9e968986863ca64bc9a98f88ba891d109024243e514fea83eaf211659fa64dbd",
+      "old_start": 682.813,
+      "current_start": 682.813,
+      "decision_start": 682.814,
+      "zero": false
+    },
+    {
+      "i": 49,
+      "old_pid": "p-sc900cac5",
+      "new_pid": "p-s03c5bd88",
+      "text_sha256": "f8399c67e1135b6a292583ecdfc7852ff6cd10fdc95b4c280541a1c58783e006",
+      "old_start": 703.297,
+      "current_start": 703.297,
+      "decision_start": 703.3,
+      "zero": false
+    },
+    {
+      "i": 50,
+      "old_pid": "p-sdacb0a57",
+      "new_pid": "p-s22723d24",
+      "text_sha256": "225cfbfa390a76b6341fda8f0338b8cf86da7c175cc79355bdfd04982671e043",
+      "old_start": 715.734,
+      "current_start": 715.734,
+      "decision_start": 715.734,
+      "zero": false
+    },
+    {
+      "i": 51,
+      "old_pid": "p-s9b1e90af",
+      "new_pid": "p-sf747abfd",
+      "text_sha256": "d97bf8dbab06a94867e058345603847cb13e526596a1afd4ca5315914acb2748",
+      "old_start": 741.919,
+      "current_start": 741.919,
+      "decision_start": 741.921,
+      "zero": false
+    },
+    {
+      "i": 52,
+      "old_pid": "p-sc16301c3",
+      "new_pid": "p-s3a029f5e",
+      "text_sha256": "d1eb50f6ec3d5a78931fe3b96289bcb7621d742dc431c80c8a73c0317c9686ed",
+      "old_start": 778.784,
+      "current_start": 778.784,
+      "decision_start": 778.782,
+      "zero": false
+    },
+    {
+      "i": 53,
+      "old_pid": "p-sff7329c8",
+      "new_pid": "p-s50660889",
+      "text_sha256": "09ee316953ad5724f9a00b25529d764ec014667ea79d85a0e0fc8fd7a57afe47",
+      "old_start": 790.751,
+      "current_start": 790.751,
+      "decision_start": 790.752,
+      "zero": false
+    },
+    {
+      "i": 54,
+      "old_pid": "p-s4beee52d",
+      "new_pid": "p-s9ee348a4",
+      "text_sha256": "d97ea1dc9bdeca2505b5d939f66d302f826e9085efdd9372c83440557bdc798f",
+      "old_start": 798.76,
+      "current_start": 798.76,
+      "decision_start": 798.46,
+      "zero": false
+    },
+    {
+      "i": 55,
+      "old_pid": "p-se55f58af",
+      "new_pid": "p-s0f75decf",
+      "text_sha256": "517a4832915e2d96120019bee3aa11b1ab41f83058dca30f65ebab4c950875d1",
+      "old_start": 813.055,
+      "current_start": 813.055,
+      "decision_start": 813.058,
+      "zero": false
+    },
+    {
+      "i": 56,
+      "old_pid": "p-sdc762202",
+      "new_pid": "p-s27dd573d",
+      "text_sha256": "da412d27a8e6349f78eff3b2c16bf3f7b454b10a4d2c4d213b30e95792306ec0",
+      "old_start": 815.085,
+      "current_start": 815.085,
+      "decision_start": 815.085,
+      "zero": false
+    },
+    {
+      "i": 57,
+      "old_pid": "p-s4dc79e98",
+      "new_pid": "p-s20dd8eaf",
+      "text_sha256": "2862b42b85be48cd3993aa69b60a42ec71fb8c8fac6e5f012c53dbcd4595276a",
+      "old_start": 820.925,
+      "current_start": 820.925,
+      "decision_start": 820.925,
+      "zero": false
+    },
+    {
+      "i": 58,
+      "old_pid": "p-s5b441ffe",
+      "new_pid": "p-s212a0372",
+      "text_sha256": "2db7e4c0f40feac0fd537ca8d847f8055c5e864d80ba39bbab5f06babcaa7e9d",
+      "old_start": 824.369,
+      "current_start": 824.369,
+      "decision_start": 824.37,
+      "zero": false
+    },
+    {
+      "i": 59,
+      "old_pid": "p-s4bd0a86e",
+      "new_pid": "p-s86521214",
+      "text_sha256": "63e812aadd829225f65b9a33d59df87df84d86c9e5131584314bfeee816c7068",
+      "old_start": 859.645,
+      "current_start": 859.645,
+      "decision_start": 859.712,
+      "zero": false
+    },
+    {
+      "i": 60,
+      "old_pid": "p-sbbb62911",
+      "new_pid": "p-sd784aaea",
+      "text_sha256": "e299491ecfd5421199b12d9c1eee7d24b20365b5d7b13b8ac65bc747979925f1",
+      "old_start": 862.649,
+      "current_start": 862.649,
+      "decision_start": 862.65,
+      "zero": false
+    },
+    {
+      "i": 61,
+      "old_pid": "p-s9a766ada",
+      "new_pid": "p-sa9e8b0d1",
+      "text_sha256": "f93352a3d1eab2de1837d8f46bbe4f9e488362ce5998e63b7774283eb003753e",
+      "old_start": 900.486,
+      "current_start": 900.486,
+      "decision_start": 900.486,
+      "zero": false
+    },
+    {
+      "i": 62,
+      "old_pid": "p-s79a0f21a",
+      "new_pid": "p-s39d8f345",
+      "text_sha256": "331e65088fb1c37fa56e5b4b2f7cde2e725c8bb7d3bc3b41f2bfa95de8aa94a1",
+      "old_start": 903.39,
+      "current_start": 903.39,
+      "decision_start": 903.39,
+      "zero": false
+    },
+    {
+      "i": 63,
+      "old_pid": "p-s990e1ed6",
+      "new_pid": "p-s784ed472",
+      "text_sha256": "5eae4334f132d9a6691b076745e23a00f66cbc8f241c0a17b84a27d66be210c6",
+      "old_start": 905.575,
+      "current_start": 905.575,
+      "decision_start": 905.575,
+      "zero": false
+    },
+    {
+      "i": 64,
+      "old_pid": "p-sa82b6725",
+      "new_pid": "p-s3be27685",
+      "text_sha256": "759434023e9e8a48478f9f3361272dfb2480411f3ef27ea3b119ac465924b07e",
+      "old_start": 908.069,
+      "current_start": 908.069,
+      "decision_start": 907.66,
+      "zero": false
+    },
+    {
+      "i": 65,
+      "old_pid": "p-s242a466f",
+      "new_pid": "p-seb401462",
+      "text_sha256": "77ca461a4ce79b7571bb3ffd77dba480e10e3e2aba282924394a38054b1c612e",
+      "old_start": 922.692,
+      "current_start": 922.692,
+      "decision_start": 922.688,
+      "zero": false
+    },
+    {
+      "i": 66,
+      "old_pid": "p-sddedaecd",
+      "new_pid": "p-se02dcfc7",
+      "text_sha256": "7381e70de3ecd9d0cd92bf4d12ff9df517b13b4dcf35ae7cd609462288e7536f",
+      "old_start": 925.925,
+      "current_start": 925.925,
+      "decision_start": 925.705,
+      "zero": false
+    },
+    {
+      "i": 67,
+      "old_pid": "p-s002d4742",
+      "new_pid": "p-s47679a5b",
+      "text_sha256": "b8c59d5eeccfb79b040190320c000995db5022f8a123c6816066dccb9f93f149",
+      "old_start": 967.053,
+      "current_start": 967.053,
+      "decision_start": 967.062,
+      "zero": false
+    },
+    {
+      "i": 68,
+      "old_pid": "p-s8f4eb6d5",
+      "new_pid": "p-s7793dc09",
+      "text_sha256": "e508451df7cd5fab35cb4cf161d92fc8f236b29b8601036f5f41a6cadbed656d",
+      "old_start": 974.767,
+      "current_start": 974.767,
+      "decision_start": 974.766,
+      "zero": false
+    },
+    {
+      "i": 69,
+      "old_pid": "p-sc72588ba",
+      "new_pid": "p-s3c732b14",
+      "text_sha256": "b9e888f920a93da0d6423f0ac542ab9bfdf56bb75db31cb8b9e9b9c25b8a6f09",
+      "old_start": 998.522,
+      "current_start": 998.522,
+      "decision_start": 998.519,
+      "zero": false
+    },
+    {
+      "i": 70,
+      "old_pid": "p-s14f2e73c",
+      "new_pid": "p-sd06e9a39",
+      "text_sha256": "885b3aff24b6e3d84c5b5ce88e1aa3c11d245939b5c5d367bcd9b42628a69a25",
+      "old_start": 1000.087,
+      "current_start": 1000.087,
+      "decision_start": 1000.09,
+      "zero": false
+    },
+    {
+      "i": 71,
+      "old_pid": "p-s86d810e4",
+      "new_pid": "p-sd8d0a6b8",
+      "text_sha256": "fcfa7f294a153ea4e327b078ced64639e071fd9815d3178fb54a738a10791e0c",
+      "old_start": 1034.892,
+      "current_start": 1034.892,
+      "decision_start": 1034.916,
+      "zero": false
+    },
+    {
+      "i": 72,
+      "old_pid": "p-sbf996797",
+      "new_pid": "p-sf9451c05",
+      "text_sha256": "70ed8a597e481a73c49ce471ce8015ba8f337f4b9f79caf4e49ba8e836dd63a8",
+      "old_start": 1041.356,
+      "current_start": 1041.356,
+      "decision_start": 1041.358,
+      "zero": false
+    },
+    {
+      "i": 73,
+      "old_pid": "p-scb9cf053",
+      "new_pid": "p-sce9ae552",
+      "text_sha256": "caedfc5781ceab8e9df1f5000501e9eb7aaaf5502cca742323a631c510d23415",
+      "old_start": 1066.102,
+      "current_start": 1066.102,
+      "decision_start": 1066.532,
+      "zero": false
+    },
+    {
+      "i": 74,
+      "old_pid": "p-sa5acdf1f",
+      "new_pid": "p-s3daa7487",
+      "text_sha256": "1994f0c12d5125f3bbf2f3c1a4659b575bcf23885030de08b414cdd2f52c63b1",
+      "old_start": 1080.305,
+      "current_start": 1080.305,
+      "decision_start": 1080.307,
+      "zero": false
+    },
+    {
+      "i": 75,
+      "old_pid": "p-s25081405",
+      "new_pid": "p-s3c0d202c",
+      "text_sha256": "5fa2c1051b1b311d1a3f97063f0724161329b2ef7e47466de5625874b6974f55",
+      "old_start": 1087.798,
+      "current_start": 1087.798,
+      "decision_start": 1087.35,
+      "zero": false
+    },
+    {
+      "i": 76,
+      "old_pid": "p-s5f679e53",
+      "new_pid": "p-sf48bc3e4",
+      "text_sha256": "b828051aab1735679b83aafcfb55905caec95d13360054d1a77c7df2d9b31a13",
+      "old_start": 1124.647,
+      "current_start": 1124.647,
+      "decision_start": 1124.65,
+      "zero": false
+    },
+    {
+      "i": 77,
+      "old_pid": "p-scc501b99",
+      "new_pid": "p-s0614bf85",
+      "text_sha256": "8f7c8bbc91aab32faac707014a4daef9c7dd0a37d9054a459a0c2cd9459409b3",
+      "old_start": 1131.743,
+      "current_start": 1131.743,
+      "decision_start": 1131.744,
+      "zero": false
+    },
+    {
+      "i": 78,
+      "old_pid": "p-s6f10cc3e",
+      "new_pid": "p-sa4b388a3",
+      "text_sha256": "b6bd6f6dc9a9ca4e6c82cf4c201b4c8222d50d185c4f81a575f1cbd585e3c133",
+      "old_start": 1167.1,
+      "current_start": 1167.1,
+      "decision_start": 1167.34,
+      "zero": false
+    },
+    {
+      "i": 79,
+      "old_pid": "p-s43a6481f",
+      "new_pid": "p-s4229eebf",
+      "text_sha256": "6d9d7370d251a182af743cdf375512af7a3da8a5429d5af14e8082542eaad670",
+      "old_start": 1199.77,
+      "current_start": 1199.77,
+      "decision_start": 1199.789,
+      "zero": false
+    },
+    {
+      "i": 80,
+      "old_pid": "p-sb7d5e030",
+      "new_pid": "p-s166b1f44",
+      "text_sha256": "4b4c0a25f4059ffeef6b9e78bf2493f16e57293fc847db5cb2d08016a93d819c",
+      "old_start": 1201.87,
+      "current_start": 1201.87,
+      "decision_start": 1202.13,
+      "zero": false
+    },
+    {
+      "i": 81,
+      "old_pid": "p-s47f86ced",
+      "new_pid": "p-sa95c55c5",
+      "text_sha256": "e1e0d13a5d49c7aed96e3e4e14f4c33533d0d23c82b06bdba9a22bf1df6938a6",
+      "old_start": 1221.754,
+      "current_start": 1221.754,
+      "decision_start": 1221.756,
+      "zero": false
+    },
+    {
+      "i": 82,
+      "old_pid": "p-s917e6dd6",
+      "new_pid": "p-sf4c395a5",
+      "text_sha256": "4c637fe7ad7e87f804cf833644dcf40b3695c588bcab7621aa7aa0a4399cd33e",
+      "old_start": 1225.094,
+      "current_start": 1225.094,
+      "decision_start": 1225.103,
+      "zero": false
+    },
+    {
+      "i": 83,
+      "old_pid": "p-s21155ec8",
+      "new_pid": "p-sbe8e22b9",
+      "text_sha256": "4880de20056f566b1b4c5e64bd11869defc61f6a606557814fe9f7633a609d28",
+      "old_start": 1230.708,
+      "current_start": 1230.708,
+      "decision_start": 1230.736,
+      "zero": false
+    },
+    {
+      "i": 84,
+      "old_pid": "p-s6214617e",
+      "new_pid": "p-sc62674db",
+      "text_sha256": "b366787306be5d550a272aa770cbef9373919ae9ad3910c3f844bd90aa669e6b",
+      "old_start": 1234.02,
+      "current_start": 1234.02,
+      "decision_start": 1234.02,
+      "zero": false
+    },
+    {
+      "i": 85,
+      "old_pid": "p-s70ef23d1",
+      "new_pid": "p-sbcb1bb42",
+      "text_sha256": "8aee5fe7a4a693b2385e730a7b5e318100fe419490577a5445e6c92a4d26f701",
+      "old_start": 1260.127,
+      "current_start": 1260.127,
+      "decision_start": 1260.135,
+      "zero": false
+    },
+    {
+      "i": 86,
+      "old_pid": "p-sba6ed1da",
+      "new_pid": "p-s52e74909",
+      "text_sha256": "d7c5fbf7092dd18237b993366d727eb417c3c8693bc654ec28da65e926839bb6",
+      "old_start": 1262.29,
+      "current_start": 1262.29,
+      "decision_start": 1262.29,
+      "zero": false
+    },
+    {
+      "i": 87,
+      "old_pid": "p-sc2efde25",
+      "new_pid": "p-s28d27901",
+      "text_sha256": "a9d8aebf210ea89feb5b56af31cad292f0e10a84d64b960d74ceac39bccab086",
+      "old_start": 1264.502,
+      "current_start": 1264.502,
+      "decision_start": 1264.165,
+      "zero": false
+    },
+    {
+      "i": 88,
+      "old_pid": "p-s80c19c09",
+      "new_pid": "p-sbee2a139",
+      "text_sha256": "5204ce1cc5a7847c40a48e7ba2f9c37574d4ebdb9ccd782f5ee280a230f931a6",
+      "old_start": 1267.202,
+      "current_start": 1267.202,
+      "decision_start": 1267.202,
+      "zero": false
+    },
+    {
+      "i": 89,
+      "old_pid": "p-s0ffa4031",
+      "new_pid": "p-s9d5a2924",
+      "text_sha256": "89876bacc3ce8dac2e10dbd5abac934294ad04238702c561a6e3febae722dc10",
+      "old_start": 1288.846,
+      "current_start": 1288.846,
+      "decision_start": 1288.852,
+      "zero": false
+    },
+    {
+      "i": 90,
+      "old_pid": "p-s1452b98e",
+      "new_pid": "p-s50015653",
+      "text_sha256": "d320259a2bd4508248d4458b7716c7db1c1ca204b9687a7cf3fbc807adfa5e0f",
+      "old_start": 1299.22,
+      "current_start": 1299.22,
+      "decision_start": 1299.222,
+      "zero": false
+    },
+    {
+      "i": 91,
+      "old_pid": "p-sea5e5202",
+      "new_pid": "p-s63b686c6",
+      "text_sha256": "895e10e7d90569e02669e02bd8492da010f712fca2d85461f8a74125fa1ae4a0",
+      "old_start": 1304.589,
+      "current_start": 1304.589,
+      "decision_start": 1304.6,
+      "zero": false
+    },
+    {
+      "i": 92,
+      "old_pid": "p-s68245c47",
+      "new_pid": "p-s05ccd7c4",
+      "text_sha256": "bcf421c29ea5ccdf02157b62cafcd83a7d3e6996bf7dfe43decf82a185441bcd",
+      "old_start": 1314.998,
+      "current_start": 1314.998,
+      "decision_start": 1314.735,
+      "zero": false
+    },
+    {
+      "i": 93,
+      "old_pid": "p-sa98ad6cb",
+      "new_pid": "p-saff9f820",
+      "text_sha256": "b9fd90d8829ae17273e78572c715464551a757d248d8940e7073a738144c1c8e",
+      "old_start": 1327.272,
+      "current_start": 1327.272,
+      "decision_start": 1326.964,
+      "zero": false
+    },
+    {
+      "i": 94,
+      "old_pid": "p-s0e994b78",
+      "new_pid": "p-se70d0000",
+      "text_sha256": "c8225bf58497c37bf24bf19f5ce50c44e58e1a9f1f1e917b09fb30eadd94ac46",
+      "old_start": 1332.456,
+      "current_start": 1332.456,
+      "decision_start": 1332.457,
+      "zero": false
+    },
+    {
+      "i": 95,
+      "old_pid": "p-s5ccb96e2",
+      "new_pid": "p-s9e5cec43",
+      "text_sha256": "2454051a7354cedcee3b69ab1e9e26e84230440752e9840bcd69b0e284730c79",
+      "old_start": 1354.273,
+      "current_start": 1354.273,
+      "decision_start": 1354.271,
+      "zero": false
+    },
+    {
+      "i": 96,
+      "old_pid": "p-s664b81ec",
+      "new_pid": "p-sf2f052ef",
+      "text_sha256": "8915c0ebac8f57af1322c55fcffe5ace61c587dc4fadadddbf17f7de09406643",
+      "old_start": 1361.492,
+      "current_start": 1361.492,
+      "decision_start": 1360.982,
+      "zero": false
+    },
+    {
+      "i": 97,
+      "old_pid": "p-sbbdee847",
+      "new_pid": "p-s7da3b01c",
+      "text_sha256": "74087ae869749160cdca10ee479a5306e903900429520fdbdf7e54de85590c49",
+      "old_start": 1434.607,
+      "current_start": 1434.607,
+      "decision_start": 1434.23,
+      "zero": false
+    },
+    {
+      "i": 98,
+      "old_pid": "p-saece02d4",
+      "new_pid": "p-s2879ba93",
+      "text_sha256": "618fb2608cf6a9b2269559b58d169ec8ba6f30033b829e20a2ad337e3bbe36b4",
+      "old_start": 1437.07,
+      "current_start": 1437.07,
+      "decision_start": 1437.07,
+      "zero": false
+    },
+    {
+      "i": 99,
+      "old_pid": "p-sc333dba7",
+      "new_pid": "p-sdea90ca1",
+      "text_sha256": "6d3684ec9085d32deab2c42fe32d3306a6d411c995d8467379b6adcc8f45d7f3",
+      "old_start": 1469.87,
+      "current_start": 1469.87,
+      "decision_start": 1470.105,
+      "zero": false
+    },
+    {
+      "i": 100,
+      "old_pid": "p-s1a07c576",
+      "new_pid": "p-scb991907",
+      "text_sha256": "d4ae364cd3786ea9962f40a9bd5ccfed69b750a4e86c5e411330eecddca3f209",
+      "old_start": 1472.37,
+      "current_start": 1472.37,
+      "decision_start": 1472.37,
+      "zero": false
+    },
+    {
+      "i": 101,
+      "old_pid": "p-sf628592b",
+      "new_pid": "p-s008517b8",
+      "text_sha256": "717132ee1b390a467ca1895db063152d2666631bd58258dd0896bba4223fccb0",
+      "old_start": 1497.146,
+      "current_start": 1497.146,
+      "decision_start": 1497.149,
+      "zero": false
+    },
+    {
+      "i": 102,
+      "old_pid": "p-sdddb5502",
+      "new_pid": "p-s96652868",
+      "text_sha256": "e252a2612983c1073589697637decfa6541ea406cc4a44bf1550ad8be8421bf2",
+      "old_start": 1500.801,
+      "current_start": 1500.801,
+      "decision_start": 1500.832,
+      "zero": false
+    },
+    {
+      "i": 103,
+      "old_pid": "p-sbd01727c",
+      "new_pid": "p-s6e909d89",
+      "text_sha256": "42b618df7dc1ee7e668ff7ddb8d09b8d1d58380fc7531fa2c8d6e2b737e8d57f",
+      "old_start": 1515.526,
+      "current_start": 1515.526,
+      "decision_start": 1515.526,
+      "zero": false
+    },
+    {
+      "i": 104,
+      "old_pid": "p-s87ffe761",
+      "new_pid": "p-s3ee0ef16",
+      "text_sha256": "e8bb1ae3b2e468b78f659fa0b3eb3c333f52c4a14381137b2ee26b51f05b619e",
+      "old_start": 1541.198,
+      "current_start": 1541.198,
+      "decision_start": 1541.154,
+      "zero": false
+    },
+    {
+      "i": 105,
+      "old_pid": "p-sdc68ce11",
+      "new_pid": "p-s3f04f8c9",
+      "text_sha256": "6e341645f3a8f4d8fd55eb1a47c6c035a4ea89d2619d83a1abc751811f1e5ac6",
+      "old_start": 1556.277,
+      "current_start": 1556.277,
+      "decision_start": 1556.275,
+      "zero": false
+    },
+    {
+      "i": 106,
+      "old_pid": "p-sc55515db",
+      "new_pid": "p-sd33f6b53",
+      "text_sha256": "c1c0ae0eb503455026561f08c207507ce35eee4de7ccfa7e025ba912cc38c1d3",
+      "old_start": 1557.982,
+      "current_start": 1557.982,
+      "decision_start": 1557.983,
+      "zero": false
+    },
+    {
+      "i": 107,
+      "old_pid": "p-sc5c5592c",
+      "new_pid": "p-s43dc4908",
+      "text_sha256": "1c9fdc477186279e38e02b72b2227cab6c42c7aaee8d0f952e5a2fd1a19cb8c7",
+      "old_start": 1580.258,
+      "current_start": 1580.258,
+      "decision_start": 1580.36,
+      "zero": false
+    },
+    {
+      "i": 108,
+      "old_pid": "p-s1c7ed2d2",
+      "new_pid": "p-s5fb63de6",
+      "text_sha256": "df8e0627ccb3a12dee659fb4b8bdf4b5a83782619c6ef0abf4fb26e8bf60565c",
+      "old_start": 1623.466,
+      "current_start": 1623.466,
+      "decision_start": 1623.467,
+      "zero": false
+    },
+    {
+      "i": 109,
+      "old_pid": "p-s767f770d",
+      "new_pid": "p-sa718e7a1",
+      "text_sha256": "7054adbde58636d1348b34e5e47d7e4ffd3925ad7e9ca936981d2140b2517aaf",
+      "old_start": 1630.599,
+      "current_start": 1630.599,
+      "decision_start": 1630.699,
+      "zero": false
+    },
+    {
+      "i": 110,
+      "old_pid": "p-s0c8cb22f",
+      "new_pid": "p-se6399901",
+      "text_sha256": "621f1dd9c2be14f68730636846297c2fd3872997fe04576368c57d7de1bcf4e6",
+      "old_start": 1655.46,
+      "current_start": 1655.46,
+      "decision_start": 1656.41,
+      "zero": false
+    },
+    {
+      "i": 111,
+      "old_pid": "p-s45202009",
+      "new_pid": "p-s96a6e68f",
+      "text_sha256": "9cc71f7bb4989ef5dbed3bbd16d547809e377817ed10b59a82a85f7b9649c9ef",
+      "old_start": 1660.889,
+      "current_start": 1660.889,
+      "decision_start": 1660.892,
+      "zero": false
+    },
+    {
+      "i": 112,
+      "old_pid": "p-s34098244",
+      "new_pid": "p-s14d35164",
+      "text_sha256": "a5b783e510e9b383ac0d3466ce1eef84878b80e3379cebc479fc080e0e242f5b",
+      "old_start": 1688.052,
+      "current_start": 1688.052,
+      "decision_start": 1688.052,
+      "zero": false
+    },
+    {
+      "i": 113,
+      "old_pid": "p-sae2d6e67",
+      "new_pid": "p-s145cf864",
+      "text_sha256": "82ae9e5d3f073a4ddf76bbc4d0e361e53da123abebcfe1d30360af0bfde6957d",
+      "old_start": 1696.593,
+      "current_start": 1696.593,
+      "decision_start": 1696.592,
+      "zero": false
+    },
+    {
+      "i": 114,
+      "old_pid": "p-s16334693",
+      "new_pid": "p-s1370a070",
+      "text_sha256": "9e516dbb5d00b4eb968ae5ba346c4e6682e81a3c4150726286e2e780017af1bb",
+      "old_start": 1722.93,
+      "current_start": 1722.93,
+      "decision_start": 1722.928,
+      "zero": false
+    },
+    {
+      "i": 115,
+      "old_pid": "p-s79e503fb",
+      "new_pid": "p-s7f204669",
+      "text_sha256": "357cfc93d0dffe3ce8990565fc687ebe49cead34291e451382118b0144df2af2",
+      "old_start": 1753.005,
+      "current_start": 1753.005,
+      "decision_start": 1753.005,
+      "zero": false
+    },
+    {
+      "i": 116,
+      "old_pid": "p-sdd7fb011",
+      "new_pid": "p-s5a671d8d",
+      "text_sha256": "5fcffb7ca3232a40a034dcbc280a77ab317b9a257616a6a68dc466b5a4dff755",
+      "old_start": 1775.66,
+      "current_start": 1775.66,
+      "decision_start": 1775.664,
+      "zero": false
+    },
+    {
+      "i": 117,
+      "old_pid": "p-sdc3607f7",
+      "new_pid": "p-s96c80d50",
+      "text_sha256": "d4b4214437a865b3188527a73f5617e10402f4735baeac004f04d923f02e66a8",
+      "old_start": 1801.387,
+      "current_start": 1801.387,
+      "decision_start": 1801.391,
+      "zero": false
+    },
+    {
+      "i": 118,
+      "old_pid": "p-s4279f67b",
+      "new_pid": "p-sc7216653",
+      "text_sha256": "f5722bd0c21d60b2c00c4f2f09f6873d994980cc3f9b6159186090e267db47e7",
+      "old_start": 1808.546,
+      "current_start": 1808.546,
+      "decision_start": 1808.549,
+      "zero": false
+    },
+    {
+      "i": 119,
+      "old_pid": "p-sdc2ddcce",
+      "new_pid": "p-s260a61b4",
+      "text_sha256": "ff7542a079dd8ca6b887721ead20e4c893d9034d164c2941613ae79fc1758155",
+      "old_start": 1850.656,
+      "current_start": 1850.656,
+      "decision_start": 1850.658,
+      "zero": false
+    },
+    {
+      "i": 120,
+      "old_pid": "p-s69705021",
+      "new_pid": "p-s635afe5b",
+      "text_sha256": "efbd5c1b95a872c87c38f45840b16887b4498df6c7836d3208ecf550ee0d46ae",
+      "old_start": 1855.935,
+      "current_start": 1855.935,
+      "decision_start": 1855.938,
+      "zero": false
+    },
+    {
+      "i": 121,
+      "old_pid": "p-s05ba5509",
+      "new_pid": "p-se31e9782",
+      "text_sha256": "f4cefb47d7c51f28793d8c4b01412b7176b5e9b10852914fb495e111a537678b",
+      "old_start": 1910.812,
+      "current_start": 1910.812,
+      "decision_start": 1910.645,
+      "zero": false
+    },
+    {
+      "i": 122,
+      "old_pid": "p-s64076a12",
+      "new_pid": "p-sb716feb6",
+      "text_sha256": "876348b9d295de891525b9466db0b6d983955d28298e85c1b64cf993c0ed0e1f",
+      "old_start": 1916.654,
+      "current_start": 1916.654,
+      "decision_start": 1916.66,
+      "zero": false
+    },
+    {
+      "i": 123,
+      "old_pid": "p-s942a2c64",
+      "new_pid": "p-sf5789914",
+      "text_sha256": "128f5eb8510e51387f020d6396c57ed86d16ea0047be1a9dcb0af7216329b1b9",
+      "old_start": 1938.365,
+      "current_start": 1938.365,
+      "decision_start": 1938.362,
+      "zero": false
+    },
+    {
+      "i": 124,
+      "old_pid": "p-s233d2ac5",
+      "new_pid": "p-sa0ed43b4",
+      "text_sha256": "70d7b53767e91a8b22f48a375d44fa09d41b5fae7d4f4bb90cbd9d3cab4d4a5d",
+      "old_start": 1946.667,
+      "current_start": 1946.667,
+      "decision_start": 1946.535,
+      "zero": false
+    },
+    {
+      "i": 125,
+      "old_pid": "p-s32b5503e",
+      "new_pid": "p-sa7f02199",
+      "text_sha256": "cc6e0886358330a83d40660995432535cc8de5e241f6ef1834aeefa8ed1d6f10",
+      "old_start": 1988.382,
+      "current_start": 1988.382,
+      "decision_start": 1988.393,
+      "zero": false
+    },
+    {
+      "i": 126,
+      "old_pid": "p-sdcf4605e",
+      "new_pid": "p-sd6c2175d",
+      "text_sha256": "88355612c48a4ba3ac666d32c795ae4e78c08e687933e96674e02643f086935c",
+      "old_start": 1993.68,
+      "current_start": 1993.68,
+      "decision_start": 1993.389,
+      "zero": false
+    },
+    {
+      "i": 127,
+      "old_pid": "p-s6097ebe5",
+      "new_pid": "p-s8bd5d230",
+      "text_sha256": "7f02aa3c6cc294b2bb25e127a632bc78334db8746b8cdf916d36a92cc87f218d",
+      "old_start": 2018.153,
+      "current_start": 2018.153,
+      "decision_start": 2017.675,
+      "zero": false
+    }
+  ]
+}

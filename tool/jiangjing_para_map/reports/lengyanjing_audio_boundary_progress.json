@@ -6,14 +6,20 @@
   "current_lecture": 3,
   "current_audio": "2025年12月13日Tai师父讲经·楞严经(3).opus",
   "current_paragraph_count": 101,
-  "next_i": 57,
+  "next_i": 63,
   "completed_indices": [
     51,
     52,
     53,
     54,
     55,
-    56
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
   ],
   "completed_lectures": [
     1,
@@ -113,14 +119,14 @@
   "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L3_adjudication_r3.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "adjudicate_paragraph_57",
+  "next_action": "adjudicate_paragraph_63",
   "ordered_lectures": [
     3
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "updated_at": "2026-12-09T14:25:50.614633+08:00",
-  "last_checkpoint_at": "2026-12-09T14:25:50.614633+08:00",
-  "last_completed_i": 56,
+  "updated_at": "2026-12-09T15:09:58.320237+08:00",
+  "last_checkpoint_at": "2026-12-09T15:09:58.320237+08:00",
+  "last_completed_i": 62,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
   "merge_reset": {
@@ -10344,7 +10350,7 @@
   "next_lecture": null,
   "reviewed": false,
   "confirmed_count": 0,
-  "work_table_sha256": "a12c7095343c43ca3c597b0d1fa4fe2a6fbc5a1d691c361a7d4d43c2bc4a3377",
+  "work_table_sha256": "807e9ecb4c3c4730f210866d1572c16fafe47aeb460fd88c4da02bfcd6f3262a",
   "batch_history": [
     {
       "lo": 51,
@@ -10358,6 +10364,18 @@
         54,
         55,
         56
+      ]
+    },
+    {
+      "lo": 57,
+      "hi": 62,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        57,
+        58,
+        60,
+        62
       ]
     }
   ],

@@ -1,0 +1,495 @@
+[
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "root重讀clip 0–8／0–12：南(壇)@0.870/0.850、經@1.170、第@1.550/1.530、十@1.890、六@2.130、期@2.470/2.490，主dump開場時基不同故不覆蓋；strict/soft開場停皆止0.829708前，0.870保留完整講首，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "root重讀46–60／48–64切片：诗(師)@50.090/50.130、自@50.630/50.670、黄@51.090/51.110、雷(梅)@51.270/51.310、德(得)@51.530/51.570、法@51.690/51.730；strict 48.934625–49.753292，g=0.818667，取49.388，soft同場，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段者@54.670/54.690，COMM啊@55.510/呃@55.530、這@55.590/55.810、個@55.850/55.950，後接惠能得法；選後段strict 55.287583–55.685708，g=0.398125，55.287583+0.398125×0.458=55.469924→55.470，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段历@70.970–71.270，SUTRA有@72.080、毒(儒)@72.320、是(士)@72.560、有(劉)@73.020、智(志)@73.260、力(略)@73.420；strict同場碎停，soft連續71.345708–72.097146，g=0.751438，取71.762，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段逅(厚)@74.540–74.835，COMM我@75.270、有@75.450、一@75.630、个@75.730、如(儒)@75.870、是@76.070；strict 74.818750–75.281479與soft 74.802021–75.284792互證，以soft g=0.482771取75.023，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段經名至金(經)END107.890，好@108.830–109.100過場；COMM重起大@109.270、捏@109.530、盆@109.790、经@110.010、这@110.390、个@110.590；選soft 109.066750–109.290833，g=0.224083，取109.169，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段看@136.950–137.070，SUTRA織(師)@139.630、战(暫)@139.870、经(聽)@140.090、计(即)@140.830、之(知)@140.990、妙@141.230；strict 137.330938–138.743292，g=1.412354，取138.466，soft同場，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段说@142.490–142.880，COMM這@144.940、个@145.080、慧(惠)@145.400、龙(能)@145.600、在@145.740、旁@145.920、边@146.060；合併soft 143.720667–144.812479，g=1.091812，取144.598，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段字@163.830–164.190，SUTRA是(師)@164.890、男(曰)@165.090、自@165.760、己@165.960、不@166.240、是(識)@166.400，續義即請問；strict/soft互證，以soft 164.205875–164.908917，g=0.703042，取164.595，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段闻@167.610–167.910，COMM哪@168.210、的@168.310、有@168.710、人@168.850、回@169.010、答@169.150、说@169.270、我@169.750、不@169.910、识@170.110；strict無對應，soft 167.936854–168.137833，g=0.200979，取168.029並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段呢@182.030–182.290，SUTRA是(師)@183.960、因(曰)@184.120、为@184.220、诸@184.930、佛@185.130、庙(妙)@185.330、里(理)@185.530；strict同場碎停，soft連續182.220083–183.747333，g=1.527250，取183.448，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "root重讀原字流：前段字@186.450–186.810，COMM我@187.470、所@187.650、说@187.810、的@187.970、庙(妙)@188.110、龄(理)@188.250；strict/soft互證，以soft 186.768313–186.987792，g=0.219479，取186.869，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "root重讀220–234／223–237切片：完整段頭第二個有@224.970、魏@225.250/225.290、武@225.450/225.490、侯@225.630/225.670、玄@225.970/225.990；前有@224.37是單字過場，strict/soft互證，以soft 224.677437–225.085521，g=0.408084，取224.864，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段里(禮)@230.220/230.190、民(嗯)@230.720/230.730，COMM還@231.460/231.390、有@231.580/231.570、这@231.740/231.710、个@231.880/231.850、叫@232.000/231.970、曹@232.240/232.230；strict/soft互證，以soft 231.187625–231.560542，g=0.372917，取231.358，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "root重讀266–280／269–283切片：前段能@269.790/269.810，SUTRA啊(時)@270.150/270.190、老@270.510/能@270.490、师@270.750/270.710、宝@271.570/271.590、林@271.870/271.890；strict/soft在能END至啊onset無合法實停，舊soft未重現，contact=269.810並維持conf 0.65，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "root重讀283–296／286–300切片：前段房@285.660，COMM嗯@286.240/286.300、当@286.580/286.620、时@286.840/286.880、这@287.040/287.080、个@287.200/287.240、保@287.600/287.640、林@287.780/287.840；strict/soft互證，以soft 285.991583–286.229833，g=0.238250，取286.101，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "root重讀307–321／310–324切片：前段哈@309.470，SUTRA诗(師)@311.760/311.770、作(住)@312.040/312.050、九@312.440/312.430、月@312.640/312.650、一(餘)@312.960/312.970、日@313.180/313.130；strict同場碎停，soft連續309.640417–311.728583，g=2.088166，取311.319，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "root重讀四個切片窗：前段山@318.220/318.190，COMM啊@319.240–319.380、这@319.520–319.580、个@319.660–319.740、惠@320.500；strict 318.554812–319.368083，g=0.813271，取319.005，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "root重讀329–342／332–345切片：前段吧@332.070/332.130，COMM所@333.390/333.410、以@333.570/333.590、说@333.690/333.710、任@334.250/334.370、何@334.410/334.370、东@334.590/334.570、西@334.690/334.730；strict 332.274000–333.453521，g=1.179521，取333.222，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "root重讀374–388／377–391切片：前段的@375.930、啊@376.050，COMM嗯@378.870/378.960、设(所)@379.310/所@379.320、计(以)@379.530/以@379.520、师@379.650/诗@379.740、呢@379.870/379.940；strict/soft互證，以soft 378.058083–379.002500，g=0.944417，取378.817並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "root重讀401–416／404–418切片：前段死@405.190/405.270，SUTRA是(石)@405.850/405.870、石/时(今)@406.430/406.470、今@406.690/406.750、有@406.950、尸(師)@407.170；strict/soft互證，以soft 405.466854–405.709021，g=0.242167，取405.578並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段士(石)@413.040/413.010，啊@413.680/413.670與可以短轉場；COMM那@414.340/414.520、里@414.420/414.620、还@414.580/414.740、有@414.700/414.860、个@414.920/415.080、石@415.100/415.260、头@415.240/415.440；strict/soft互證，以soft 413.420312–413.804188，g=0.383876，取413.596，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "root重讀426–440／429–443切片：前段了(石)@430.170/430.210，SUTRA失(師)@430.770/是@430.790、意(憶)@431.030/异@431.050、无(五)@431.230、主(祖)@431.450/431.470、我@432.110、怀@432.510；strict/soft互證，以soft 430.316708–430.674521，g=0.357813，取430.481並維持conf 0.75，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "root重讀434–448／437–451切片：前段n(焉)@436.980/436.970，COMM這@438.680/438.710、个@438.880/438.890、会(惠)@439.460/439.470、能@439.580/439.610、想@439.760/439.870、起@440.040/440.010；選後段strict 437.658771–438.232167，g=0.573396，取437.976，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "root重讀453–467／456–470切片：前段啊@456.730/456.750，SUTRA深(僧)@457.730/生@457.770、法@458.050/458.110、海@458.330/458.370、邵@459.050/459.070、州@459.350/459.370、曲@459.670/459.690、江@459.950/459.970；strict/soft互證，以soft 456.865896–457.391604，g=0.525708，取457.157，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段诗(師)@461.670/461.690，啊這個@462.190–462.650為轉場，COMM啊@463.280/463.190、法@463.480/463.470、名@463.620/463.610、叫@463.780/463.790；舊soft未重現，新strict 462.048417–462.296312與soft 462.021792–462.301312為合法轉場，以soft g=0.279520取462.150，接受舊463.205的-1.055s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "root重讀477–491／480–494切片：前段啊@480.970/480.990，SUTRA是(師)@481.490/481.510、前@482.250/482.290、念@482.510/482.550、不@482.830/482.850、生@482.930/482.950、记(即)@483.210、心@483.390/483.430、后@483.750/483.770；strict/soft互證，以soft 481.128500–481.370958，g=0.242458，取481.240，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段佛@484.950/484.970，嗯@486.490/486.530，COMM這@487.120/487.010、一@487.280/487.250、句@487.400/487.370、话@487.580/487.550；strict/soft同場碎停，合併soft 485.258833–486.651854，g=1.393021，取486.379，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "root重讀四窗：518–532／519–533後兩窗但@519.710/519.730、是@519.950/519.990、我@520.070/520.350、认@520.590/520.650，早窗時基互斥；strict/soft 518.576771–518.792375在前段解释之前會吞尾，現值519.665不切前段且貼後兩窗段頭，無合法實停不冒稱hosting/contact，接受並維持conf 0.50與最高優先耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "root重讀548–562／551–565切片：前段起@552.090/552.120，COMM啊@552.530/552.620、原文@552.810–552.990，續惠能本意@554.250/554.440、本@554.630/554.720、意@554.790/554.880；strict無對應，soft 552.414083–552.652292，g=0.238209，取552.523並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "root重讀586–600／589–603切片：前段释@589.490/589.510，所以@590.270/590.290、以@590.450/590.470，字尾約590.650/590.670；COMM而@591.030、且@591.170/591.190、他@591.350/591.390、所@591.970/591.990；舊soft未重現，所以留左，contact=590.670並維持conf 0.75，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "root重讀630–644／633–647切片：前段哈@632.950、嗯@633.050，COMM那@634.590/也@634.710、有@634.730/634.850、别@635.210、的@635.350/635.330、地@635.550/635.530、方@635.710/635.670；strict 633.241812–634.405354，g=1.163542，取634.177，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "root重讀657–671／660–674切片：前段的END661.760，後那@661.780/661.830短轉場；COMM那@662.260/662.290、么@662.480/662.470、这@662.600/662.610、个@662.760/662.770、问@663.560/663.590、的@663.780/663.790、人@663.860/663.910、又@664.020/664.030、反@664.160/664.170、问@664.320/664.330；strict/soft無實停，contact=661.760，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "root重讀678–692／681–695切片：前段么@681.770/681.790、啊@682.330/682.370，COMM我@682.870/682.890、们@683.030/683.050、当@683.310/683.330、下@683.490/683.530、啊@683.910/683.950、是@684.070/684.090、执@684.270/684.290、着@684.450/684.490；strict/soft互證，以soft 682.670333–682.984042，g=0.313709，取682.814，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "root重讀698–712／701–715切片：前段啊@702.170/702.150，COMM所@704.210/704.150、以@704.310/704.290、这@704.510/704.470、句@704.670/704.650、话@704.850/704.830、我@704.990/704.950、还@705.130、是@705.250、认@705.390、为@705.490；strict 702.355958–703.529521，g=1.173563，取703.300並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "root重讀711–725／714–728切片：前段啊@715.090/715.110，嗯@716.070，COMM诚(成)@717.010/717.030、一@717.290、切@717.410/717.430、向(相)@717.610、其(即)@717.890/717.910、心@718.050/718.090，續离一切相即佛；strict/soft互證，以soft 715.182542–716.177771，g=0.995229，取715.734，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "root重讀737–751／740–754切片：前段哈@741.490/741.580，COMM所@742.210/742.280、以@742.390/742.480、乘(成)@742.530/742.620、以@742.690/742.780、这@742.890/742.980、相@743.050/743.140；strict 741.773646–742.094500，g=0.320854，取741.921，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "root重讀774–788／777–791切片：前段啊@778.270、哈@778.950，COMM乌(吾)@779.490/779.530、若@779.710/洛@779.730、据(具)@779.990/780.010、说@780.130/780.150、重(窮)@780.470、叠(劫)@780.610/接@780.630、不@780.850/780.870、尽@780.970/780.990；strict/soft互證，以soft 778.412729–779.079125，g=0.666396，取778.782，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "root重讀787–801／790–804切片：前段记(偈)@790.210/790.220，第一遍记(即)@791.290、心@791.530、名@791.790、讳(慧)@791.950/慧@791.930、记(即)@793.110/793.030、佛@793.490、乃@793.830、定@793.970/793.950；不取第二遍797.740，strict/soft互證，以soft 790.522396–791.023396，g=0.501000，取790.752，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "root重讀三個切片窗：第二遍慧@798.240/798.280，字尾約798.420/798.460；COMM啊@798.820/798.870/798.900、新(心)@799.260/799.290/799.310、的@799.500/799.520/799.530、名@799.640/799.660/799.670、字@799.800/799.820/799.890；舊soft未重現，800.482687–800.776458已吞心的名字就是慧，contact=798.460並維持conf 0.65，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "root重讀809–821／812–826切片：前段的@812.770/812.750，啊@813.370/812.890短轉場；SUTRA定@813.530/813.430、会(慧)@813.610/813.590、等@813.870/813.850、值(持)@814.010/是@814.010、意@814.270、中@814.430、清@814.710、净@814.850；strict無對應，soft 812.956458–813.178958，g=0.222500，取813.058並維持conf 0.85，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段近(净)END815.085（clip净@814.850、字尾約815.05），COMM定@815.470/815.610、和@815.630/815.770、会(慧)@815.790/815.970、一@815.990/816.070、样@816.090；strict/soft在净END至定onset無實停，後段816.301875–816.555125已吞定和慧一樣，contact=815.085，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "root重讀816–830／819–833切片：前段你(妄念)@820.670/820.710，字尾約820.85–820.925；SUTRA悟@821.350/821.390、此@821.570/赐@821.610、法@821.830/821.870、门@821.990/822.010、犹@822.190/822.230、如@822.350/822.370、细(習)@822.550/822.570、心(性)@822.690/822.730；strict無實停，contact=820.925，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段性@822.690/822.730，嗯@823.530/823.570，COMM这@824.490/824.530、个@824.670/824.710、你@824.790/824.850、能@824.970/825.010、悟@825.090/825.130、到@825.210/825.230、这@825.350/825.370、个@825.510/825.530、法@825.630/825.650、门@825.750/825.770；strict 824.059333–824.619229，g=0.559896，取824.370，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "root重讀855–869／858–872／859–873切片：前段方@858.330/858.370、法@858.690/858.710、面@858.850/858.870、的@859.010/859.030；SUTRA用@859.750/859.790/859.840、本@860.030/860.050/860.080、无@860.270/860.310/860.340、声(生)@860.390/860.440；選後段soft 859.581208–859.865750，g=0.284542，取859.712，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "root重讀862–876切片：前段在(正)@861.350/861.400，COMM用@862.810/862.840/862.920、是@863.130/863.150/863.180、体@863.990/864.010/864.020/864.060、用@864.270/864.290/864.320/864.380、的@864.510/864.550/864.560；strict/soft互證，以soft 861.639729–862.896292，g=1.256563，取862.650，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "root重讀896–910／899–913切片：前段哈@899.850/899.870，SUTRA法@901.130/901.190、海@901.330/901.370、沿(言)@901.590/901.630、线(下)@901.750/901.790、的@901.930/901.970、大@902.030/902.070、雾(悟)@902.210、以@902.430/902.470、记(偈)@902.630/902.670、载(贊)@902.830/902.870、明(曰)@902.990/903.030；strict/soft互證，以soft 900.042625–900.842250，g=0.799625，取900.486，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段明(曰)@902.990/903.030，COMM法@903.490/903.770、海@903.790/903.930、道(大)@903.950/904.070、啊@904.070/904.290、他@904.290、也@904.490、说@904.650/904.630、了@904.770/904.870、一@904.890/904.990、个@905.010/905.110；strict無對應，soft 903.284958–903.513854，g=0.228896，取903.390並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "root重讀901–915／904–918切片：前段得(偈)@905.350/905.390，字尾約905.55/905.575；SUTRA信(即)@905.730/905.770、心@905.810/905.930、源(元)@905.950/906.170、是@906.210/906.350、佛@906.370/906.510，續不悟而自屈；strict/soft無實停，contact=905.575，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段趋(屈)@907.330/君@907.410，字尾約907.59/907.660；COMM心@907.790/907.770、就@908.230/908.190、是@908.490/908.450、佛@908.690/908.650、啊@908.790/908.770，原@909.290/909.43是後方重述；舊soft未重現且舊start 908.069切在心與就是之間，contact=907.660並維持conf 0.75，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "root重讀918–932／921–935切片：前段哈@922.310/922.350，SUTRA我@923.270/923.290、知@923.510/923.530、定@923.730/923.750、慧@923.930/923.950、因@924.110/音@924.130、双@924.410、书(修)@924.590/休@924.610、离@924.870、著(諸)@925.010；strict 922.409187–922.911833，g=0.502646，取922.688，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段著(諸)@925.010，哦(嗯)@925.490–925.705為轉場尾；COMM我@925.890/925.910、已@926.090/926.110、经@926.190/926.210、知@926.330/926.350、道@926.490/926.510、了@926.610、定@926.750、慧@926.970；舊soft未重現，927.821354–928.422021已在白話中，contact=925.705並維持conf 0.75，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "root重讀963–977／966–980切片：前段下一段歌曲過場止@965.790，SUTRA僧@967.310/967.390、法@967.730、达@967.990/968.030、洪@968.530/968.550、州@968.830/968.870、人@969.070/969.110、七@969.510/969.530、岁@969.730/969.710、出@969.990、家@970.150/970.130；strict同場碎停，soft連續965.887687–967.348542，g=1.460855，取967.062，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "root重讀970–984／973–987切片：前段地@974.370/974.410/974.450，啊@974.900/974.790，COMM有@975.080/975.010、一@975.260/975.210、个@975.360/975.290、申(僧)@975.500/975.450、法@975.700/975.650，續法達法名叫法達；strict 974.670271–974.879625，g=0.209354，取974.766，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "root重讀994–1008／997–1011切片：前段己(地)@998.130/998.170，嗯@998.670，SUTRA是(師)@999.190/999.210、何(訶)@999.450/999.490、为(曰)@999.630/999.670；strict/soft互證，以soft 998.314062–998.760604，g=0.446542，取998.519並維持conf 0.75，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段为(曰)@999.630/999.670，COMM呃@1000.210/贺@1000.290、是@1000.450/1000.430、歌(訶)@1001.150/1001.110、者(責)@1001.790/1001.770、还@1002.010/1002.310、是@1002.330/1002.470、贺(訶)@1002.490/1003.070、问@1003.090/1003.310；strict/soft互證，以soft 999.978625–1000.221687，g=0.243062，取1000.090，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "root重讀1030–1044／1033–1047切片：前段呢END1033.575（1030–1044早窗呢@1035.130有局部時基異常，1033–1047較一致）；SUTRA敘事這@1035.190/1035.470、這@1035.510/1035.610、个@1035.650/1035.950、法@1036.010/1036.170、大(達)@1036.210/1036.410、回@1036.450/1036.570、答@1036.610/1036.690、说@1036.710/1037.030，續念法華經；合併soft 1034.432063–1035.305604，g=0.873541，取1034.916並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "root重讀兩切片：前段部@1040.070/步@1040.300、啊@1040.230/1040.660，COMM對(所)@1041.500/这@1041.490、这@1041.820/1041.850、三@1042.080/1042.070、千@1042.240/1042.170、步(部/多)@1042.400/1042.410、啊@1042.520/1042.510；strict/soft互證，以soft 1041.065187–1041.593146，g=0.527959，取1041.358並維持conf 0.80，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "root重讀1062–1079兩切片：前段業績了吧1065.910，COMM現1066.890/1066.950、在、我、一直教大家；較早1064.585與1062.985仍屬前段。strict/soft三個碎停覆蓋同一轉場，合併soft 1066.014021–1066.949771，g=0.935750，取1066.532，lead約0.36s，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "root重讀1076–1093兩切片：前段沒必要到處說至刷1079.550/1079.570，SUTRA首次是(師)1081.230/1081.270、曰、汝、若、念、至、萬部；不是後段如果白話。strict 1079.854250–1080.671063，g=0.816813，取1080.307；較晚1081.795停會切師曰汝若，淘汰，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "root重讀1083–1100兩切片：前段則與吾偕行及語氣啊至END 1087.310/1087.350，COMM如果1087.850/1087.890、你念念到一萬部。soft 1086.983187–1087.186708在語氣啊結束前，並非啊END至如果之間的合法轉場；strict無停，contact取雙窗啊END上限1087.350，修正舊晚切-0.448s，接受並維持conf 0.75耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "root重讀1120–1137兩切片：前段說了一個偈至號1124.250/1124.270，SUTRA首次敌(禮)1125.170、本、折、慢、幢；1131.38後已是白話。strict 1124.501792–1124.826271，g=0.324479，取1124.650，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "root重讀1123–1137兩切片：前段亡功福無比至比1131.160/1131.130；COMM先分辨李(禮)1131.930/1131.960、的，再接這個行禮的禮與禮本折慢幢，不是到1136重引才起。strict同場碎停1131.514104–1132.015458，合併g=0.501354，取1131.744，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "root重讀1163–1180兩切片：前段我慢幢解說與語氣啊至END1167.340，COMM頭奚不至地自投(頭)1167.350/1167.390起；strict/soft在啊END至頭onset無實停，後段1170.337後已吞引文，contact=1167.340，修正舊值切在語氣尾前的+0.240s，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "root重讀1195–1212兩切片：前段功德福報意思至思1199.170，SUTRA首次是(師)1200.370/1200.410、又問汝名什麼；1194.452仍屬前段，1202.310已是COMM。strict 1199.369937–1200.126479，g=0.756542，取1199.789，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "root重讀1198–1212兩切片：前段汝名什麼與語氣啊至END1202.130，COMM這個不能問他／你叫什麼自1202.270/1202.310起；strict/soft在啊END至這onset無實停，1206.054後已吞完整白話，contact=1202.130，接受+0.260s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "root重讀1217–1234切片：前段然後又說偈至言1220.620/1220.670，SUTRA首次如(汝)1221.900/1221.950、今名法達勤誦未休歇；strict 1220.857771–1221.974937，g=1.117166，取1221.756，soft互證，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "root重讀1217–1234切片：前段勤誦未休歇至写1224.600/1224.690，COMM你叫法達自1225.520/1225.550起，與SUTRA首次1221.900分列；strict/soft互證，以soft 1225.002542–1225.222083，g=0.219541，取1225.103，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "root重讀1220–1243三切片：前段從來沒有休息過及語氣啊，SUTRA首次空1230.970–1231.010、誦但循聲明心號菩薩；strict/soft互證，以soft 1230.578708–1230.922792，g=0.344084，取1230.736，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "replace",
+    "start": 1233.575,
+    "conf": 0.75,
+    "reason": "root覆核推翻原contact：主dump在1230–1238無字，原note的「薩END1234.020」沒有可重現字尾依據；兩切片雖標啊1233.700/1233.730，但該字落在實測soft靜音1233.368958–1233.819146內，證明切片時基不可拿來否決此停頓。左側文字是空誦但循聲明心號菩薩，右側是啊這個應該是修行方法，實體停頓正是內容轉場；改取1233.575，保留完整啊這個引子並避免舊值晚切0.445s。",
+    "adjudication_note": "前段尾=[83]SUTRA空誦但循聲明心號菩薩，clip萨@1233.100/1233.130/1233.150，主dump本區無字，不虛構精確萨END；own_first=COMM啊這個應該是修行方法，clip啊@1233.700/1233.730/1233.750、這@1233.990/1234.010、個@1234.130/1234.170、应@1234.250/1234.290，續該是修行方法與空誦解說；較早完整段頭=啊這個引子，現選段頭同此，兩者取捨=原1234.020會落在這onset後且丟啊，1235.499417後更吞完整白話，均不取；clip啊的標稱時間落在實體靜音內，只信文字順序不信該時間；strict 1233.379792–1233.812896與soft 1233.368958–1233.819146互證內容轉場，以soft g=0.450188取1233.368958+0.450188×0.458=1233.575144→1233.575；淘汰原contact=1234.020，因主dump無字且原END無證據；R存在且所有權=本段白話啊這個應該是修行方法歸[84]，READ/zero:false；舊值1234.020，Δ=-0.445；限制=切片時基與實停衝突，依Skill以實體停頓仲裁，conf 0.75列最高優先耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

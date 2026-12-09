@@ -33,6 +33,10 @@
   對應元素，不會報錯。已發生過：`2251ec4`（時間戳／冒號格式掃描）改了十來段文字（`67 年`→
   `67年`、`A 和B 不一样`→`A和B不一样`），四十二章就有 **10 個 confirmed 段**在重建時失去
   `data-start`。
+- ⚠️ **改動段落切分（併段）同理**：少一段就讓後面全部換 pid，而 `sync_para_pids.py` **只**能處理
+  「文字不變、段序位移」，救不了「新段＝舊兩段串接」。六祖壇經 L15〈無相頌〉前兩首是連念
+  （書面 S1E1S2E2／音檔 S1S2E1E2）→ 先在產生器併段、再一次性對齊時間，流程見
+  [`skills/liuzutanjing-milli-align/SKILL.md`](skills/liuzutanjing-milli-align/SKILL.md) §5B。
 - **校稿／重建之後的固定三步**（`ebook/` 不重建＝讀者看不到新校對成果）：
   ```bash
   V=tool/word_audio_map2/.venv/bin/python
