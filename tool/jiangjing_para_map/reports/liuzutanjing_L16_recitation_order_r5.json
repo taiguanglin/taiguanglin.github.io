@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 16,
+  "created_at": "2026-12-09T15:56:16.282894+08:00",
+  "source": "ebook/09.html paragraph classes + r5 adjudicated own_start sequence",
+  "ebook_SoT_pid_text_match": true,
+  "paragraphs": 128,
+  "sutra_segments_checked": 43,
+  "consecutive_unprotected_sutra_pairs": [],
+  "start_inversions": [],
+  "recited_together_candidates": [],
+  "decision": "no_merge_required",
+  "reason": "Every adjustable SUTRA segment is followed by COMM in chronological order; no S1S2E1E2 reversal was found. Do not change parser, text, pids, or paragraph count.",
+  "registered_merge_constant": "tool/books2ebook/parsers.py::_LZ_RECITED_TOGETHER remains L15 only",
+  "sutra_order": [
+    {
+      "i": 16,
+      "pid": "p-s1f2d18fa",
+      "head": "师自黄梅得法，回至韶州曹侯村，人无知者。",
+      "own_start": 49.388,
+      "next_i": 17,
+      "next_kind": "COMM",
+      "next_start": 55.47
+    },
+    {
+      "i": 18,
+      "pid": "p-sc00ac2b4",
+      "head": "有儒士刘志略，礼遇甚厚。志略有姑为尼，名无尽藏，",
+      "own_start": 71.762,
+      "next_i": 19,
+      "next_kind": "COMM",
+      "next_start": 75.023
+    },
+    {
+      "i": 21,
+      "pid": "p-sce4def73",
+      "head": "师暂听，即知妙义，遂为解说。尼乃执卷问字。",
+      "own_start": 138.466,
+      "next_i": 22,
+      "next_kind": "COMM",
+      "next_start": 144.598
+    },
+    {
+      "i": 23,
+      "pid": "p-s67e6928a",
+      "head": "师曰：“字即不识，义即请问。”尼曰：“字尚不识，",
+      "own_start": 164.595,
+      "next_i": 24,
+      "next_kind": "COMM",
+      "next_start": 168.029
+    },
+    {
+      "i": 25,
+      "pid": "p-s988ff455",
+      "head": "师曰：“诸佛妙理，非关文字。”尼惊异之。遍告里中",
+      "own_start": 183.448,
+      "next_i": 26,
+      "next_kind": "COMM",
+      "next_start": 186.869
+    },
+    {
+      "i": 27,
+      "pid": "p-s3bcb7ca3",
+      "head": "有魏武侯玄孙曹叔良及居民，竞来瞻礼。",
+      "own_start": 224.864,
+      "next_i": 28,
+      "next_kind": "COMM",
+      "next_start": 231.358
+    },
+    {
+      "i": 29,
+      "pid": "p-s13db23d9",
+      "head": "时，宝林古寺自隋末兵火，已废。遂于故基重建梵宇，",
+      "own_start": 269.81,
+      "next_i": 30,
+      "next_kind": "COMM",
+      "next_start": 286.101
+    },
+    {
+      "i": 31,
+      "pid": "p-s854ebb04",
+      "head": "师住九月余日，又为恶党寻逐，师乃遁于前山，被其纵",
+      "own_start": 311.319,
+      "next_i": 32,
+      "next_kind": "COMM",
+      "next_start": 319.005
+    },
+    {
+      "i": 35,
+      "pid": "p-s8cc4ca62",
+      "head": "石今有师趺坐膝痕，及衣布之纹，因名“避难石”。",
+      "own_start": 405.578,
+      "next_i": 36,
+      "next_kind": "COMM",
+      "next_start": 413.596
+    },
+    {
+      "i": 37,
+      "pid": "p-sf5d6aa13",
+      "head": "师忆五祖怀会止藏之嘱，遂行隐于二邑焉。",
+      "own_start": 430.481,
+      "next_i": 38,
+      "next_kind": "COMM",
+      "next_start": 437.976
+    },
+    {
+      "i": 39,
+      "pid": "p-sb496713f",
+      "head": "僧法海，韶州曲江人也。初参祖师。问曰：“即心即佛",
+      "own_start": 457.157,
+      "next_i": 40,
+      "next_kind": "COMM",
+      "next_start": 462.15
+    },
+    {
+      "i": 41,
+      "pid": "p-sa700a528",
+      "head": "师曰：“前念不生即心，后念不灭即佛；成一切相即心",
+      "own_start": 481.24,
+      "next_i": 42,
+      "next_kind": "COMM",
+      "next_start": 486.379
+    },
+    {
+      "i": 53,
+      "pid": "p-s50660889",
+      "head": "即心名慧，即佛乃定；",
+      "own_start": 790.752,
+      "next_i": 54,
+      "next_kind": "COMM",
+      "next_start": 798.46
+    },
+    {
+      "i": 55,
+      "pid": "p-s0f75decf",
+      "head": "定慧等持，意中清净。",
+      "own_start": 813.058,
+      "next_i": 56,
+      "next_kind": "COMM",
+      "next_start": 815.085
+    },
+    {
+      "i": 57,
+      "pid": "p-s20dd8eaf",
+      "head": "悟此法门，由汝习性。",
+      "own_start": 820.925,
+      "next_i": 58,
+      "next_kind": "COMM",
+      "next_start": 824.37
+    },
+    {
+      "i": 59,
+      "pid": "p-s86521214",
+      "head": "用本无生，双修是正。",
+      "own_start": 859.712,
+      "next_i": 60,
+      "next_kind": "COMM",
+      "next_start": 862.65
+    },
+    {
+      "i": 61,
+      "pid": "p-sa9e8b0d1",
+      "head": "法海言下大悟，以偈赞曰：",
+      "own_start": 900.486,
+      "next_i": 62,
+      "next_kind": "COMM",
+      "next_start": 903.39
+    },
+    {
+      "i": 63,
+      "pid": "p-s784ed472",
+      "head": "即心元是佛，不悟而自屈；",
+      "own_start": 905.575,
+      "next_i": 64,
+      "next_kind": "COMM",
+      "next_start": 907.66
+    },
+    {
+      "i": 65,
+      "pid": "p-seb401462",
+      "head": "我知定慧因，双修离诸物。",
+      "own_start": 922.688,
+      "next_i": 66,
+      "next_kind": "COMM",
+      "next_start": 925.705
+    },
+    {
+      "i": 67,
+      "pid": "p-s47679a5b",
+      "head": "僧法达，洪州人，七岁出家，常诵法华经。来礼祖师，",
+      "own_start": 967.062,
+      "next_i": 68,
+      "next_kind": "COMM",
+      "next_start": 974.766
+    },
+    {
+      "i": 69,
+      "pid": "p-s3c732b14",
+      "head": "师诃曰：“礼不投地，何如不礼？汝心中必有一物，蕴",
+      "own_start": 998.519,
+      "next_i": 70,
+      "next_kind": "COMM",
+      "next_start": 1000.09
+    },
+    {
+      "i": 71,
+      "pid": "p-sd8d0a6b8",
+      "head": "曰：“念法华经已及三千部。”",
+      "own_start": 1034.916,
+      "next_i": 72,
+      "next_kind": "COMM",
+      "next_start": 1041.358
+    },
+    {
+      "i": 74,
+      "pid": "p-s3daa7487",
+      "head": "师曰：“汝若念至万部，得其经意，不以为胜，则与吾",
+      "own_start": 1080.307,
+      "next_i": 75,
+      "next_kind": "COMM",
+      "next_start": 1087.35
+    },
+    {
+      "i": 76,
+      "pid": "p-sf48bc3e4",
+      "head": "礼本折慢幢，头奚不至地；有我罪即生，亡功福无比。",
+      "own_start": 1124.65,
+      "next_i": 77,
+      "next_kind": "COMM",
+      "next_start": 1131.744
+    },
+    {
+      "i": 79,
+      "pid": "p-s4229eebf",
+      "head": "师又问：“汝名什么？”曰：“法达。”师曰：“汝名",
+      "own_start": 1199.789,
+      "next_i": 80,
+      "next_kind": "COMM",
+      "next_start": 1202.13
+    },
+    {
+      "i": 81,
+      "pid": "p-sa95c55c5",
+      "head": "汝今名法达，勤诵未休歇；",
+      "own_start": 1221.756,
+      "next_i": 82,
+      "next_kind": "COMM",
+      "next_start": 1225.103
+    },
+    {
+      "i": 83,
+      "pid": "p-sbe8e22b9",
+      "head": "空诵但循声，明心号菩萨。",
+      "own_start": 1230.736,
+      "next_i": 84,
+      "next_kind": "COMM",
+      "next_start": 1233.575
+    },
+    {
+      "i": 85,
+      "pid": "p-sbcb1bb42",
+      "head": "汝今有缘故，吾今为汝说；",
+      "own_start": 1260.135,
+      "next_i": 86,
+      "next_kind": "COMM",
+      "next_start": 1262.29
+    },
+    {
+      "i": 87,
+      "pid": "p-s28d27901",
+      "head": "但信佛无言，莲华从口发。",
+      "own_start": 1264.165,
+      "next_i": 88,
+      "next_kind": "COMM",
+      "next_start": 1267.202
+    },
+    {
+      "i": 89,
+      "pid": "p-s9d5a2924",
+      "head": "达闻偈，悔谢曰：“而今而后，当谦恭一切。弟子诵法",
+      "own_start": 1288.852,
+      "next_i": 90,
+      "next_kind": "COMM",
+      "next_start": 1299.222
+    },
+    {
+      "i": 93,
+      "pid": "p-saff9f820",
+      "head": "师曰：“法达！法即甚达，汝心不达。经本无疑，汝心",
+      "own_start": 1326.964,
+      "next_i": 94,
+      "next_kind": "COMM",
+      "next_start": 1332.457
+    },
+    {
+      "i": 95,
+      "pid": "p-s9e5cec43",
+      "head": "达曰：“学人根性暗钝，从来但依文诵念，岂知宗趣！",
+      "own_start": 1354.271,
+      "next_i": 96,
+      "next_kind": "COMM",
+      "next_start": 1360.982
+    },
+    {
+      "i": 97,
+      "pid": "p-s7da3b01c",
+      "head": "法达即高声念经，至譬喻品。师曰：“止！此经元来以",
+      "own_start": 1434.23,
+      "next_i": 98,
+      "next_kind": "COMM",
+      "next_start": 1437.07
+    },
+    {
+      "i": 99,
+      "pid": "p-sdea90ca1",
+      "head": "何者因缘？经云：‘诸佛世尊，唯以一大事因缘，出现",
+      "own_start": 1470.105,
+      "next_i": 100,
+      "next_kind": "COMM",
+      "next_start": 1472.37
+    },
+    {
+      "i": 101,
+      "pid": "p-s008517b8",
+      "head": "世人外迷著相，内迷著空。若能于相离相，于空离空，",
+      "own_start": 1497.149,
+      "next_i": 102,
+      "next_kind": "COMM",
+      "next_start": 1500.832
+    },
+    {
+      "i": 105,
+      "pid": "p-s3f04f8c9",
+      "head": "佛，犹觉也。分为四门：开觉知见，示觉知见，悟觉知",
+      "own_start": 1556.275,
+      "next_i": 106,
+      "next_kind": "COMM",
+      "next_start": 1557.983
+    },
+    {
+      "i": 108,
+      "pid": "p-s5fb63de6",
+      "head": "汝慎勿错解经意：见他道开示悟入，自是佛之知见，我",
+      "own_start": 1623.467,
+      "next_i": 109,
+      "next_kind": "COMM",
+      "next_start": 1630.699
+    },
+    {
+      "i": 110,
+      "pid": "p-se6399901",
+      "head": "彼既是佛，已具知见，何用更开？汝今当信佛知见者，",
+      "own_start": 1656.41,
+      "next_i": 111,
+      "next_kind": "COMM",
+      "next_start": 1660.892
+    },
+    {
+      "i": 112,
+      "pid": "p-s14d35164",
+      "head": "盖为一切众生，自蔽光明，贪爱尘境，外缘内扰，甘受",
+      "own_start": 1688.052,
+      "next_i": 113,
+      "next_kind": "COMM",
+      "next_start": 1696.592
+    },
+    {
+      "i": 117,
+      "pid": "p-s96c80d50",
+      "head": "吾亦劝一切人，于自心中，常开佛之知见。世人心邪，",
+      "own_start": 1801.391,
+      "next_i": 118,
+      "next_kind": "COMM",
+      "next_start": 1808.549
+    },
+    {
+      "i": 121,
+      "pid": "p-se31e9782",
+      "head": "若能正心，常生智慧，观照自心，止恶行善，是自开佛",
+      "own_start": 1910.645,
+      "next_i": 122,
+      "next_kind": "COMM",
+      "next_start": 1916.66
+    },
+    {
+      "i": 123,
+      "pid": "p-sf5789914",
+      "head": "汝须念念开佛知见，勿开众生知见，开佛知见，即是出",
+      "own_start": 1938.362,
+      "next_i": 124,
+      "next_kind": "COMM",
+      "next_start": 1946.535
+    },
+    {
+      "i": 125,
+      "pid": "p-sa7f02199",
+      "head": "汝若但劳劳执念，以为功课者，何异犛牛爱尾？",
+      "own_start": 1988.393,
+      "next_i": 126,
+      "next_kind": "COMM",
+      "next_start": 1993.389
+    }
+  ]
+}

@@ -78,8 +78,10 @@ def test_merge_table_only_targets_lecture_15():
 
 def test_built_ebook_has_merged_verses(ebook_dir):
     html = book_html(ebook_dir, "09")
-    paras = re.findall(r'<p id="p-[^"]+" class="para-block[^"]*">(.*?)</p>', html, re.S)
-    sutras = re.findall(r'<div class="sutra-text para-block[^"]*" id="p-[^"]+">(.*?)</div>', html, re.S)
+    # reviewed 講次會注入 data-start／data-end，zero 段也有 data-para-zero；
+    # 這些合法屬性不得讓併段守門誤判為「段落不存在」。
+    paras = re.findall(r'<p id="p-[^"]+" class="para-block[^"]*"[^>]*>(.*?)</p>', html, re.S)
+    sutras = re.findall(r'<div class="sutra-text para-block[^"]*" id="p-[^"]+"[^>]*>(.*?)</div>', html, re.S)
     flat = [re.sub(r"<[^>]+>", "", t) for t in paras + sutras]
     assert VERSE1 + VERSE2 in flat
     assert EXPL1 + EXPL2 in flat

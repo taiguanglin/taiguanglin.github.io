@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "at": "2026-12-09T15:52:10.491330+08:00",
+  "reason": "external human update after L16 root review; preserve new L26 golden before sandbox",
+  "previous_SoT_sha256": "d223ca5e8011fdd88d76e65df78ffbdec420df218cf0e7e39d24ddcd4680fdcc",
+  "current_SoT_sha256": "b937cf26d631b6dda43883a93f397ff178d90d1709356f8d75731bcda310a9c0",
+  "changed_lectures": [
+    26
+  ],
+  "target_L16_identical": true,
+  "all_non26_lectures_identical": true,
+  "L26": {
+    "before_reviewed": false,
+    "after_reviewed": true,
+    "before_confirmed": 7,
+    "after_confirmed": 105,
+    "paragraphs": 105,
+    "protection": "latest human golden; do not modify or apply old agent tables"
+  }
+}

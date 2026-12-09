@@ -18,7 +18,21 @@ description: >-
 3. **confirmed 段尾也是鐵錨**：調整下一個未確認段 start 會改前一 confirmed 段 end 時，該邊界不可動。此段仍可核 own_first、zero 與右邊界，note 明記左邊界受保護。
 4. 只動指定的未確認段；其他講次與非目標段 canonical JSON byte-identical。agent 永不代勾 `confirmed`／`reviewed`。
 5. `method=ngram` 可能只是 UI 存回格式，不能据它推斷證據或演算法。
-6. 預設不啟用並行 agent；若使用者禁止 subagent，全程 root 逐段初裁＋另一輪原始證據自我覆核，並記 `review_mode=root_only_recheck_not_independent_reviewer`，不得冒充獨立 reviewer。
+6. **全程不啟用 subagent**：root 逐段初裁＋另一輪原始證據自我覆核，並記 `review_mode=root_only_recheck_not_independent_reviewer`，不得冒充獨立 reviewer。
+
+### 1A. 全系列順序與新 session 接手
+
+1. 依各講 `audio` 檔名解析日期，**日期升冪、同日期再依講次數字升冪**；講內依 `paragraphs[]` 索引逐一處理，不跳講、不跳段、不由最新日期倒做。使用者人工 confirmed 段只保護與對帳，不重裁。
+2. 總進度固定為 `tool/jiangjing_para_map/reports/lengyanjing_audio_boundary_progress.json`；當講完整累積工作表為 `lengyanjing_L<N>_adjudication_rN_work.json`。每段 commit 後立即更新 `current_lecture/current_audio/next_i/completed_indices/completed_lectures/pending_lectures/baseline/evidence/work_table/final_table`、兩份 SHA 與 `readback_valid`。
+3. 每講依序完成：逐段初裁 → root 高風險覆核 → 正式表 → structural／sandbox／earcheck → SoT 三次冪等套用。全部齊備才把該講列入 `completed_lectures`，再初始化下一個日期的講次；舊 rN 與 `lecture_history` 永不覆寫。
+4. 新 session 先讀本 skill、`../audio-boundary-review/SKILL.md` §0.1、總進度與工作表，再執行：
+   ```bash
+   python3 audio_map3/skills/audio-boundary-review/scripts/progress_checkpoint.py inspect --series lengyanjing
+   # 覆核階段則改用：
+   python3 audio_map3/skills/audio-boundary-review/scripts/review_checkpoint.py inspect --series lengyanjing
+   ```
+   核對目前 SoT SHA、工作表 SHA、連續段序、pid/text、confirmed 保護與實際第一個缺段；不能只信 `status` 或聊天摘要。初裁下一筆用 `progress_checkpoint.py commit --resume`，覆核下一筆用 `review_checkpoint.py commit --resume`。
+5. `/tmp` 的 ASR、停頓與切片只是可重建證據，不是進度本體。遺失時依原音重建；工作表存在就不得重做已保存段，工作表也遺失則如實記資料缺口，從該講第一個無耐久裁決段重建。
 
 ## 2. 必備證據
 

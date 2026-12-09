@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 16,
+  "round": 5,
+  "created_at": "2026-12-09T16:19:06.379630+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof; each residual was adjudicated from clip/main chars and strict/soft physical pauses. Low-confidence rows remain in earcheck.",
+  "verbatim_verifiable": 10,
+  "pinned": 0,
+  "lead_in": 10,
+  "bleed": 0,
+  "rows": [
+    {
+      "i": 36,
+      "adjudication": "完整那裡還有個石頭自414.340起，pin後字415.47屬時基／段內命中，start在實停內，bleed=0。",
+      "action": "keep"
+    },
+    {
+      "i": 40,
+      "adjudication": "完整法名叫法海從463.470起且前段經文已結束，start 462.150在實停，pin d=2.45為主dump後字。",
+      "action": "keep"
+    },
+    {
+      "i": 45,
+      "adjudication": "完整而且他至591.030起，contact=所以END590.670，pin後字592.72不是開頭。",
+      "action": "keep"
+    },
+    {
+      "i": 49,
+      "adjudication": "完整所以這句話從704.150起，start 703.300在strict/soft長停，pin後字701.99是前段內容，非bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 58,
+      "adjudication": "完整這個你能悟到從824.490起，start 824.370在實停，pin後字825.66屬段內。",
+      "action": "keep"
+    },
+    {
+      "i": 73,
+      "adjudication": "完整現在我一直教大家從1066.890起，start 1066.532在實停，主dump時基差造成d=1.55。",
+      "action": "keep"
+    },
+    {
+      "i": 86,
+      "adjudication": "前段說END1262.290後COMM你和我有緣從1262.410起，pin d=1.16是主dump後字，contact成立。",
+      "action": "keep"
+    },
+    {
+      "i": 92,
+      "adjudication": "COMM和尚智慧廣大從1315.140起，start 1314.735在soft實停，主dump時基差造成d=2.51。",
+      "action": "keep"
+    },
+    {
+      "i": 113,
+      "adjudication": "COMM現在很多眾生從第一個現1696.650起，start 1696.592在strict/soft實停，pin後字屬段內。",
+      "action": "keep"
+    },
+    {
+      "i": 127,
+      "adjudication": "完整這一期從2018.530起，start 2017.675在strict/soft實停，pin d=2.12是段內字，末段end=duration。",
+      "action": "keep"
+    }
+  ]
+}

@@ -14115,244 +14115,217 @@
           "pid": "p-s3dc13d1e",
           "text": "《坛经》第十六期，惠能所主张的佛学义理和佛学思想，到第六期“忏悔品”基本上都讲完了。从第七品开始是有人来提问，他应机回答的一些问题，后面的“护法品”“付嘱品”是对他的弟子们的一些嘱托。我们开始看他怎么有智慧地回答这些来提问的人，咱们看原文一百零三页，“机缘品第七”。第一个小故事没有什么义理部分的内容。",
           "start": 0.87,
-          "end": 49.369,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "end": 49.388,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1f2d18fa",
           "text": "师自黄梅得法，回至韶州曹侯村，人无知者。",
-          "start": 49.369,
-          "end": 55.469,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 49.388,
+          "end": 55.47,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6735f680",
           "text": "惠能在五祖弘忍那里得法之后，到了韶州曹侯村，应该是在广东省境内。“人无知者”，没有人知道他的来历。",
-          "start": 55.469,
-          "end": 71.83,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 55.47,
+          "end": 71.762,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc00ac2b4",
           "text": "有儒士刘志略，礼遇甚厚。志略有姑为尼，名无尽藏，常诵大涅槃经。",
-          "start": 71.83,
-          "end": 75.022,
+          "start": 71.762,
+          "end": 75.023,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbc214ccd",
           "text": "有一个儒生——读过书的人，可能身上有点功名，叫刘志略。他有一个姑姑出家为比丘尼，法名叫无尽藏。“无尽藏”肯定是法名，一个女性不可能起这样的俗家名字。她经常读《大涅槃经》。",
-          "start": 75.022,
-          "end": 109.028,
+          "start": 75.023,
+          "end": 109.169,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc86a5f93",
           "text": "《大涅槃经》属于大乘经典，主要讲涅槃境界，即涅槃的四种德相——常、乐、我、净，众生都有佛性，以及关于业报的内容。如果讲完十三经还有机会继续讲的话，我不敢说肯定的话，未来可能会讲。",
-          "start": 109.028,
-          "end": 138.475,
+          "start": 109.169,
+          "end": 138.466,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sce4def73",
           "text": "师暂听，即知妙义，遂为解说。尼乃执卷问字。",
-          "start": 138.475,
-          "end": 144.609,
+          "start": 138.466,
+          "end": 144.598,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scef17792",
           "text": "惠能在旁边听了一会，就知道《大涅槃经》主要讲的义理是什么，所以他给比丘尼解释了一下。这位比丘尼就拿着书来问他字。",
-          "start": 144.609,
-          "end": 164.594,
+          "start": 144.598,
+          "end": 164.595,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s67e6928a",
           "text": "师曰：“字即不识，义即请问。”尼曰：“字尚不识，焉能会义？”",
-          "start": 164.594,
-          "end": 168.026,
+          "start": 164.595,
+          "end": 168.029,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2a8aa77e",
           "text": "惠能回答说，我不识字，但是义理你可以问问。这位比丘尼反问，你连字都不知道，怎么能懂义理呢？",
-          "start": 168.026,
-          "end": 183.445,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 168.029,
+          "end": 183.448,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s988ff455",
           "text": "师曰：“诸佛妙理，非关文字。”尼惊异之。遍告里中耆德云：“此是有道之士，宜请供养。”",
-          "start": 183.445,
-          "end": 186.861,
+          "start": 183.448,
+          "end": 186.869,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s153c12bb",
           "text": "佛说的妙理是这个世界的真相，这和文字没有什么关系。这位比丘尼很吃惊。“耆德”是村里德高望重的老年人们。她到处告诉他们，这位惠能是有道之士，就是有修为的人。“宜请供养”，应该供养。",
-          "start": 186.861,
-          "end": 224.863,
+          "start": 186.869,
+          "end": 224.864,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3bcb7ca3",
           "text": "有魏武侯玄孙曹叔良及居民，竞来瞻礼。",
-          "start": 224.863,
-          "end": 231.359,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 224.864,
+          "end": 231.358,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s595592be",
           "text": "还有叫曹叔良的人，和他周围的居民们，都来瞻礼惠能。在这一节提到“魏武侯”，网上没有明确说某位是曹魏武侯，也没说是三国时代曹操、曹丕那一代人；可能不是，那就可能是唐初得到封侯的人。这些都不重要。当地的村民们争相来瞻礼惠能。",
-          "start": 231.359,
-          "end": 270.117,
+          "start": 231.358,
+          "end": 269.81,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s13db23d9",
           "text": "时，宝林古寺自隋末兵火，已废。遂于故基重建梵宇，延师居之，俄成宝坊。",
-          "start": 270.117,
-          "end": 286.092,
-          "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "start": 269.81,
+          "end": 286.101,
+          "conf": 0.65,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s05f9b8d7",
           "text": "当地有个叫宝林古寺的寺院，在隋末兵火当中已经废弃了，但是这些居民们出钱出力，把庙宇重新建起来。“梵宇”是庙宇的意思。“延师居之”，请惠能住在这个寺院里。“宝坊”也是寺院的美称。",
-          "start": 286.092,
-          "end": 311.314,
+          "start": 286.101,
+          "end": 311.319,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s854ebb04",
           "text": "师住九月余日，又为恶党寻逐，师乃遁于前山，被其纵火焚草木，师隐身挨入石中得免。",
-          "start": 311.314,
-          "end": 319.003,
+          "start": 311.319,
+          "end": 319.005,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s68ee5363",
           "text": "惠能在这里住了九个多月，恶党又找到了他。这些恶党锲而不舍地要找他，夺回衣钵。",
-          "start": 319.003,
-          "end": 333.217,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 319.005,
+          "end": 333.222,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s88500f3b",
           "text": "任何东西一旦拿出来成为一个凭证——象征你的身份和地位，这个时候就可能有危险了。人家就愿意想办法来夺，哪怕这不是神秀的本意，但他管不住下边的一些人，他们就跑出来夺。所以弘忍叫惠能以后不要再传衣钵给后面的人——生命都有危险，而且很容易会被没有什么修为的人夺过去，用来骗取众生的布施、恭敬、供养之类的。",
-          "start": 333.217,
-          "end": 378.781,
+          "start": 333.222,
+          "end": 378.817,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s90d0ccc1",
           "text": "“师乃遁于前山”，惠能躲到前山。“被其纵火焚草木，师隐身挨入石中得免”，这些恶党还放火烧林，试图把惠能给逼出来；惠能就躲到石头缝中，没有被烧死。",
-          "start": 378.781,
-          "end": 405.668,
+          "start": 378.817,
+          "end": 405.578,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8cc4ca62",
           "text": "石今有师趺坐膝痕，及衣布之纹，因名“避难石”。",
-          "start": 405.668,
+          "start": 405.578,
           "end": 413.596,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se9a7ccde",
           "text": "那里还有个石头，是惠能躲避的时候曾经在上面坐过的。石头上面还有膝盖的痕迹，以及衣服的纹路和痕迹，所以叫“避难石”。",
           "start": 413.596,
-          "end": 430.485,
+          "end": 430.481,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf5d6aa13",
           "text": "师忆五祖怀会止藏之嘱，遂行隐于二邑焉。",
-          "start": 430.485,
-          "end": 437.924,
+          "start": 430.481,
+          "end": 437.976,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1edde1f6",
           "text": "惠能想起五祖曾经告诉他“逢怀则止，遇会则藏”的嘱托，所以到怀集和四会两个县的境内隐藏了起来。",
-          "start": 437.924,
-          "end": 457.153,
+          "start": 437.976,
+          "end": 457.157,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb496713f",
           "text": "僧法海，韶州曲江人也。初参祖师。问曰：“即心即佛，愿垂指谕。”",
-          "start": 457.153,
-          "end": 463.205,
+          "start": 457.157,
+          "end": 462.15,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9b81c69d",
           "text": "法名叫法海的僧人，他是韶州曲江人，第一次来参拜惠能。问惠能，“即心即佛”是什么意思？希望他解释一下。",
-          "start": 463.205,
-          "end": 481.303,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 462.15,
+          "end": 481.24,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa700a528",
           "text": "师曰：“前念不生即心，后念不灭即佛；成一切相即心，离一切相即佛。吾若具说，穷劫不尽。听吾偈。”曰：",
-          "start": 481.303,
+          "start": 481.24,
           "end": 486.379,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1ad0b367",
@@ -14360,170 +14333,151 @@
           "start": 486.379,
           "end": 519.665,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s879c571d",
           "text": "但是我认为这不是惠能的意思，因为书上前面已经解释了，“念”在惠能这个时代，指执着，是执着的统称，从情绪、注意力到文字妄想合起来的。它不是你脑子里生起的单纯的妄想，这是针对我们所说的文字妄想。所以这句话应该是拼在一起的。",
           "start": 519.665,
-          "end": 552.516,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "end": 552.523,
+          "conf": 0.5,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9ac0f154",
           "text": "惠能的本意是拼在一起，但是他故意前后拆开来说。那么拼在一起是什么？前念、后念都不生不灭就是心，就是佛。在这里问“即心即佛”，这是心等于佛的意思，它没有明确区分，心是佛没有妄想、分别的境界里，生出来的妄想、分别、执着之后称为心。",
-          "start": 552.516,
-          "end": 590.796,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 552.523,
+          "end": 590.67,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3cf0eb1d",
           "text": "而且他所主张的义理也是重点说我们的心本来就是佛，所以回到他的立场，只是告诉你，你的心本来就是佛。再展开来说，你生起了妄想、分别、执着才是现在这个样子，如果你把这些都灭了，就可以回去做佛了。但是他没必要展开来说。",
-          "start": 590.796,
-          "end": 634.175,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 590.67,
+          "end": 634.177,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s10c8152b",
           "text": "别的地方有个禅师，有人问他“即心即佛”什么意思？他说这就是哄小孩子哭用的方便法，在这里“哄小孩子哭”也是一种比喻，境界低的凡夫或者接受佛法的程度不高的时候，就给他这样讲。",
-          "start": 634.175,
+          "start": 634.177,
           "end": 661.76,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36aa1a3c",
           "text": "那么问的人又反问禅师，过了这个阶段是什么意思？他说，“非心非佛”，不是心也不是佛，就是让你放下执着的意思。告诉你这个是什么的时候，你就开始执着于什么；告诉你这个不是什么的时候，你可能又开始执着于不是什么。",
           "start": 661.76,
-          "end": 682.813,
+          "end": 682.814,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s681f2ce2",
           "text": "我们当下执着于我们这个世界，所以让你放下的时候就告诉你这个世界是“空”，但是你听了“空”之后又开始执着于“空”；然后佛就说这个世界非有非空，不要执着于“有”，也不要执着于“空”。",
-          "start": 682.813,
-          "end": 703.297,
+          "start": 682.814,
+          "end": 703.3,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s03c5bd88",
           "text": "所以这句话我还是认为前念、后念，即妄念都达到不生不灭的境界的时候，就是心和佛。",
-          "start": 703.297,
+          "start": 703.3,
           "end": 715.734,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s22723d24",
           "text": "“成一切相即心，离一切相即佛”，在这里还是心和佛一样。惠能对人讲法的时候，“相”并不是大乘经典里通常所说的分别心里产生的“相”，而是眼睛和耳朵听到的，用我们六根境界感受到的外在的相，统称为“相”。",
           "start": 715.734,
-          "end": 741.919,
+          "end": 741.921,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf747abfd",
           "text": "所以“成一切相即心”，你看到什么，只要对它进一步思考，产生认知，它对你来说就“成相”；你看到什么都不去管它，就静静地待在那里，这样就算“离一切相”。在这种境界里，就是心和佛。这句话同样也是拆开来说的，“成相”和“离相”都是心和佛。",
-          "start": 741.919,
-          "end": 778.784,
+          "start": 741.921,
+          "end": 778.782,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3a029f5e",
           "text": "“吾若具说，穷劫不尽”，如果我具体说的话，可以说很长时间。“劫”是很长的时间。“听吾偈”，听我给你讲个偈。",
-          "start": 778.784,
-          "end": 790.751,
+          "start": 778.782,
+          "end": 790.752,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s50660889",
           "text": "即心名慧，即佛乃定；",
-          "start": 790.751,
-          "end": 798.76,
+          "start": 790.752,
+          "end": 798.46,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9ee348a4",
           "text": "心的名字就是慧；佛就是定。前面讲了“慧”和“定”是等值的、一样的，那么在这里“心”和“佛”也是一样的。",
-          "start": 798.76,
-          "end": 813.055,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 798.46,
+          "end": 813.058,
+          "conf": 0.65,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0f75decf",
           "text": "定慧等持，意中清净。",
-          "start": 813.055,
+          "start": 813.058,
           "end": 815.085,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s27dd573d",
           "text": "定和慧一样。在我们意识当中要达到清净的境界，不起妄念。",
           "start": 815.085,
           "end": 820.925,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s20dd8eaf",
           "text": "悟此法门，由汝习性。",
           "start": 820.925,
-          "end": 824.369,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "end": 824.37,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s212a0372",
           "text": "你能悟到这个法门是根据你的习性。在这里“习性”不是习气的意思；“习”和“性”应该拆开来看，“习”是学习，你的修行，“性”是你的自性。人的自性本来就是永恒不灭的，它一直存在，一切的修行最后都会回到自性中去。所以根据你的修习和自性来悟到这个法门。",
-          "start": 824.369,
-          "end": 859.645,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "start": 824.37,
+          "end": 859.712,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s86521214",
           "text": "用本无生，双修是正。",
-          "start": 859.645,
-          "end": 862.649,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 859.712,
+          "end": 862.65,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd784aaea",
           "text": "“用”是“体”和“用”的那个“用”，所以一切“用”都是无生的，也就是妄想、分别、执着本来都无生。没有本体的时候，我们称它为无生。那么“体”肯定是自性，自性为体，在这之上产生的妄想、分别、执着全部都可以称之为“用”。“用本无生”，就是妄想、分别、执着都没有本体。所以从佛的角度来看，就算他有妄想、分别、执着，也可以说他无生，因为没有本体。“双修是正”，定慧双修，这是正确的修行。",
-          "start": 862.649,
+          "start": 862.65,
           "end": 900.486,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa9e8b0d1",
@@ -14531,8 +14485,7 @@
           "start": 900.486,
           "end": 903.39,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s39d8f345",
@@ -14540,593 +14493,527 @@
           "start": 903.39,
           "end": 905.575,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s784ed472",
           "text": "即心元是佛，不悟而自屈；",
           "start": 905.575,
-          "end": 908.069,
+          "end": 907.66,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3be27685",
           "text": "原来心就是佛。不悟的时候，迷的时候，自己曲解佛的义理或者对这个世界的理解。",
-          "start": 908.069,
-          "end": 922.692,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 907.66,
+          "end": 922.688,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-seb401462",
           "text": "我知定慧因，双修离诸物。",
-          "start": 922.692,
-          "end": 925.925,
+          "start": 922.688,
+          "end": 925.705,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se02dcfc7",
           "text": "我知道了定慧的因，定慧双修就离开对物的一切执着。这一段可能和大家在网上看到的那些解释有点不一样，我是这么理解的。虽然惠能是针对于普通人在讲法，但也没有低到那个程度，那个时代的众生还没有低到我们这个程度，所以还是有一定深度的。",
-          "start": 925.925,
-          "end": 967.053,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 925.705,
+          "end": 967.062,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s47679a5b",
           "text": "僧法达，洪州人，七岁出家，常诵法华经。来礼祖师，头不至地。",
-          "start": 967.053,
-          "end": 974.767,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "start": 967.062,
+          "end": 974.766,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7793dc09",
           "text": "有一个法名叫法达的僧人，他是洪州人，七岁就出家了，经常念《法华经》，来见惠能。但是顶礼的时候头不至地，我们顶礼应该是额头触到地的。",
-          "start": 974.767,
-          "end": 998.522,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 974.766,
+          "end": 998.519,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3c732b14",
           "text": "师诃曰：“礼不投地，何如不礼？汝心中必有一物，蕴习何事耶？”",
-          "start": 998.522,
-          "end": 1000.087,
+          "start": 998.519,
+          "end": 1000.09,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd06e9a39",
           "text": "“诃”是诃责、诃问的意思。如果你顶礼的时候头不着地，还不如不礼。你心中肯定有一个让你傲慢的资本，认为自己挺了不起。你学的是什么呢？",
-          "start": 1000.087,
-          "end": 1034.892,
+          "start": 1000.09,
+          "end": 1034.916,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd8d0a6b8",
           "text": "曰：“念法华经已及三千部。”",
-          "start": 1034.892,
-          "end": 1041.356,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1034.916,
+          "end": 1041.358,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf9451c05",
           "text": "这个法达回答说，已经念了三千部《法华经》。“三千部”这词我挺熟的，让我想起了某人，她口口声声说自己念了三千部《地藏经》。这个人念了三千部《法华经》，所以觉得自己在修行方面有所努力，有点业绩了。",
-          "start": 1041.356,
-          "end": 1066.102,
+          "start": 1041.358,
+          "end": 1066.532,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sce9ae552",
           "text": "现在我一直教大家磕头、打坐、念佛，也有人说自己磕了多少多少万个头。这是好事，但你自己知道就可以了，没必要到处说。",
-          "start": 1066.102,
-          "end": 1080.305,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1066.532,
+          "end": 1080.307,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3daa7487",
           "text": "师曰：“汝若念至万部，得其经意，不以为胜，则与吾偕行。汝今负此事业，都不知过。听吾偈。”曰：",
-          "start": 1080.305,
-          "end": 1087.798,
+          "start": 1080.307,
+          "end": 1087.35,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3c0d202c",
           "text": "如果你念到了一万部，知道了这个经所主张的核心义理，还不把它作为胜解，或者不因此而傲慢，那和我可以同行。你现在把它当作一个傲慢的资本来背负着，不知道自己的过错。然后说了一个偈。",
-          "start": 1087.798,
-          "end": 1124.647,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1087.35,
+          "end": 1124.65,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf48bc3e4",
           "text": "礼本折慢幢，头奚不至地；有我罪即生，亡功福无比。",
-          "start": 1124.647,
-          "end": 1131.743,
+          "start": 1124.65,
+          "end": 1131.744,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0614bf85",
           "text": "“礼本折慢幢”，我们行礼是为了折服我们的我慢心，所以叫“折慢幢”。“幢”是比喻，在古代是一种像旗帜一样的东西，挂在修行的地方，寺院前面也有挂。",
-          "start": 1131.743,
-          "end": 1167.1,
+          "start": 1131.744,
+          "end": 1167.34,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa4b388a3",
           "text": "“头奚不至地”，如果你头都不碰地的话。“有我罪即生”，这个罪的名字叫“有我罪”，就生起来了，就是我相越来越严重，并且在这之上执着心也产生了，就成了我慢心。“亡功福无比”，“功福”是功德和福德，它会灭你的很多功德和福德。",
-          "start": 1167.1,
-          "end": 1199.77,
+          "start": 1167.34,
+          "end": 1199.789,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4229eebf",
           "text": "师又问：“汝名什么？”曰：“法达。”师曰：“汝名法达，何曾达法？”复说偈曰：",
-          "start": 1199.77,
-          "end": 1201.87,
+          "start": 1199.789,
+          "end": 1202.13,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s166b1f44",
           "text": "惠能问他，你叫什么名字？这个人回答说，他的法名叫法达。惠能说，你的名字虽然叫法达，但是你什么时候对法通达了呢？然后又说偈：",
-          "start": 1201.87,
-          "end": 1221.754,
+          "start": 1202.13,
+          "end": 1221.756,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa95c55c5",
           "text": "汝今名法达，勤诵未休歇；",
-          "start": 1221.754,
-          "end": 1225.094,
+          "start": 1221.756,
+          "end": 1225.103,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf4c395a5",
           "text": "你叫法达，精勤地诵经，从来没有休息过。",
-          "start": 1225.094,
-          "end": 1230.708,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1225.103,
+          "end": 1230.736,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbe8e22b9",
           "text": "空诵但循声，明心号菩萨。",
-          "start": 1230.708,
-          "end": 1234.02,
+          "start": 1230.736,
+          "end": 1233.575,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc62674db",
           "text": "这应该是修行方法。“空诵”，你诵经的时候把脑袋放空，不要想。“但循声”，你就尽管把注意力放到声音上。“循”是追寻的意思。“明心号菩萨”，明心就可以称之为菩萨。“明心”就是把你的妄想、分别、执着尽量灭除。这样的话，心够明了，就可以称之为菩萨了。",
-          "start": 1234.02,
-          "end": 1260.127,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1233.575,
+          "end": 1260.135,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbcb1bb42",
           "text": "汝今有缘故，吾今为汝说；",
-          "start": 1260.127,
+          "start": 1260.135,
           "end": 1262.29,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s52e74909",
           "text": "你和我有缘，所以我跟你说。",
           "start": 1262.29,
-          "end": 1264.502,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1264.165,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s28d27901",
           "text": "但信佛无言，莲华从口发。",
-          "start": 1264.502,
+          "start": 1264.165,
           "end": 1267.202,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbee2a139",
           "text": "你要相信佛没有说话，但是智慧从口中发出。“莲花”应该指智慧。发出来的不是真实的智慧，而是智慧之言。",
           "start": 1267.202,
-          "end": 1288.846,
+          "end": 1288.852,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9d5a2924",
           "text": "达闻偈，悔谢曰：“而今而后，当谦恭一切。弟子诵法华经，未解经义，心常有疑。和尚智慧广大，愿略说经中义理。”",
-          "start": 1288.846,
-          "end": 1299.22,
+          "start": 1288.852,
+          "end": 1299.222,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s50015653",
           "text": "法达听到偈语之后，悔恨并感谢惠能。“而今而后，当谦恭一切”，从今以后我要谦卑，恭敬一切。",
-          "start": 1299.22,
-          "end": 1304.589,
+          "start": 1299.222,
+          "end": 1304.6,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s63b686c6",
           "text": "“弟子诵法华经，未解经义，心常有疑”，自己念《法华经》，对义理还不是很了解，心里还有疑问。",
-          "start": 1304.589,
-          "end": 1314.998,
+          "start": 1304.6,
+          "end": 1314.735,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s05ccd7c4",
           "text": "“和尚智慧广大，愿略说经中义理”，“和尚”指惠能；您智慧广大，希望您给我说说义理。",
-          "start": 1314.998,
-          "end": 1327.272,
+          "start": 1314.735,
+          "end": 1326.964,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saff9f820",
           "text": "师曰：“法达！法即甚达，汝心不达。经本无疑，汝心自疑。汝念此经，以何为宗？”",
-          "start": 1327.272,
-          "end": 1332.456,
+          "start": 1326.964,
+          "end": 1332.457,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se70d0000",
           "text": "佛法本身是通达的，但是你的心不够通达。经本来没有什么好疑问的，但是你自己生起疑问。你念《法华经》以什么为核心理论？",
-          "start": 1332.456,
-          "end": 1354.273,
+          "start": 1332.457,
+          "end": 1354.271,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9e5cec43",
           "text": "达曰：“学人根性暗钝，从来但依文诵念，岂知宗趣！”师曰：“吾不识文字，汝试取经诵一遍，吾当为汝解说。”",
-          "start": 1354.273,
-          "end": 1361.492,
+          "start": 1354.271,
+          "end": 1360.982,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf2f052ef",
           "text": "我脑子笨，所以只是按照文字来念诵而已，怎么可能知道它的义理呢？这有点挑衅的意思。惠能还是挺耐心的。如果法达直接把自己不解的部分拿出来问，他不可能从头到尾全部都不解，只是有一些疑问点，有些地方大概能懂，但是他不说这些疑问点，或者也可以概括地说，而是直接说自己笨，只是按照文字来念而已，怎么可能知道义理。这话本身就有点挑衅的意思。但是惠能还是很耐心地说我不识字，你可以试着把经拿出来念一遍，我可以为你解说。",
-          "start": 1361.492,
-          "end": 1434.607,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1360.982,
+          "end": 1434.23,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7da3b01c",
           "text": "法达即高声念经，至譬喻品。师曰：“止！此经元来以因缘出世为宗。纵说多种譬喻，亦无越于此。",
-          "start": 1434.607,
+          "start": 1434.23,
           "end": 1437.07,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2879ba93",
           "text": "法达就高声念经，从头开始一直念到“譬喻品”。惠能说可以停止了。这本经原来是以“因缘出世”为宗，即以“佛为什么出世”为核心义理。“纵说多种譬喻”，说了很多譬喻，但是“亦无越于此”，都是围绕着这个话题在展开，并没有说别的。",
           "start": 1437.07,
-          "end": 1469.87,
+          "end": 1470.105,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdea90ca1",
           "text": "何者因缘？经云：‘诸佛世尊，唯以一大事因缘，出现于世。’一大事者，佛之知见也。",
-          "start": 1469.87,
+          "start": 1470.105,
           "end": 1472.37,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scb991907",
           "text": "什么是因缘呢？所有佛、世尊都是以一个大因缘出现于世，出现于世的原因只有一个。这个原因就是为了佛之知见。后面说是“开”“示”“悟”“入”。",
           "start": 1472.37,
-          "end": 1497.146,
+          "end": 1497.149,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s008517b8",
           "text": "世人外迷著相，内迷著空。若能于相离相，于空离空，即是内外不迷。若悟此法，一念心开，是为开佛知见。",
-          "start": 1497.146,
-          "end": 1500.801,
+          "start": 1497.149,
+          "end": 1500.832,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s96652868",
           "text": "“世人外迷著相，内迷著空”，世间的凡夫俗子们对“外迷著相”，然后执着于外在的相；“内迷著空”，学了一点佛就向内迷了，然后就开始执着于空。",
-          "start": 1500.801,
+          "start": 1500.832,
           "end": 1515.526,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6e909d89",
           "text": "“若能于相离相，于空离空，即是内外不迷”，如果能做到看到一切相就不执着于它，不对外相产生更进一步的妄想，把内心放空之后又不执着于空，这样可以称之为内外不迷。",
           "start": 1515.526,
-          "end": 1541.198,
+          "end": 1541.154,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3ee0ef16",
           "text": "“若悟此法，一念心开，是为开佛知见”，如果你悟到了这一点，你的心一下就开悟了，这就叫开佛知见。",
-          "start": 1541.198,
-          "end": 1556.277,
+          "start": 1541.154,
+          "end": 1556.275,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3f04f8c9",
           "text": "佛，犹觉也。分为四门：开觉知见，示觉知见，悟觉知见，入觉知见。若闻开示，便能悟入，即觉知见，本来真性而得出现。",
-          "start": 1556.277,
-          "end": 1557.982,
+          "start": 1556.275,
+          "end": 1557.983,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd33f6b53",
           "text": "佛就是觉，佛叫觉。“开”“示”“悟”“入”把“佛”都换成了“觉”，《法华经》是“开佛知见，示佛知见，悟佛知见，入佛知见”。",
-          "start": 1557.982,
-          "end": 1580.258,
+          "start": 1557.983,
+          "end": 1580.36,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s43dc4908",
           "text": "“若闻开示，便能悟入”，你听了佛的开示之后，便能悟入到佛的知见当中。“悟佛知见”是理悟，“入佛知见”是体悟，“悟”和“入”是有区别的。“即觉知见”，就可以知道佛的知见了。你都体悟了，那肯定知道了佛的知见。“本来真性而得出现”，这样的话，你本来的真性就回到了没有妄想、分别、执着的自性的状态中去。",
-          "start": 1580.258,
-          "end": 1623.466,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1580.36,
+          "end": 1623.467,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5fb63de6",
           "text": "汝慎勿错解经意：见他道开示悟入，自是佛之知见，我辈无分。若作此解，乃是谤经毁佛也。",
-          "start": 1623.466,
-          "end": 1630.599,
+          "start": 1623.467,
+          "end": 1630.699,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa718e7a1",
           "text": "你千万不要错解佛说的意思。佛说开示悟入，你以为那是佛之知见，和我没什么关系，就是对佛法没有信心。“若作此解，乃是谤经毁佛也”，如果你这么理解的话，那是毁谤经、毁佛。",
-          "start": 1630.599,
-          "end": 1655.46,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1630.699,
+          "end": 1656.41,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se6399901",
           "text": "彼既是佛，已具知见，何用更开？汝今当信佛知见者，只汝自心，更无别佛。",
-          "start": 1655.46,
-          "end": 1660.889,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1656.41,
+          "end": 1660.892,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s96a6e68f",
           "text": "他已经是佛了，已经具备了知见，还需要开吗？你应该相信佛的知见，他的知见就是你的自心，你的自心就是佛，在那里没有其他的佛。",
-          "start": 1660.889,
+          "start": 1660.892,
           "end": 1688.052,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s14d35164",
           "text": "盖为一切众生，自蔽光明，贪爱尘境，外缘内扰，甘受驱驰，便劳他世尊，从三昧起，种种苦口，劝令寝息，莫向外求，与佛无二，故云开佛知见。",
           "start": 1688.052,
-          "end": 1696.593,
+          "end": 1696.592,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s145cf864",
           "text": "现在很多众生自己遮住了光明，执着于我们的尘世的境界。“贪爱”是执着。“外缘内扰”，外部的因缘——环境又进入到你的心里，扰乱你的心。“甘受驱驰”，被这些外缘所驱使。",
-          "start": 1696.593,
-          "end": 1722.93,
+          "start": 1696.592,
+          "end": 1722.928,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1370a070",
           "text": "“便劳他世尊，从三昧起”，所以就劳烦佛从三昧——没有妄想、分别、执着的状态里，生起妄想、分别、执着，进入到众生的心中。“种种苦口，劝令寝息”，开始用各种方便法劝令寝息。",
-          "start": 1722.93,
+          "start": 1722.928,
           "end": 1753.005,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7f204669",
           "text": "“莫向外求”，教大家把妄想、分别、执着熄灭，不要向外求。“与佛无二，故云开佛知见”，你的心本来和佛一样，都有不生不灭的自性，所以叫“与佛无二”。这就是开佛知见。",
           "start": 1753.005,
-          "end": 1775.66,
+          "end": 1775.664,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5a671d8d",
           "text": "佛出世的因缘就是众生有了妄想、分别、执着之后，在生死轮回中无法自拔，所以佛从三昧中起来，进入到众生的意识中，现出种种相，说种种法，就是希望这些众生知道世界的真相，然后回到佛的状态当中。",
-          "start": 1775.66,
-          "end": 1801.387,
+          "start": 1775.664,
+          "end": 1801.391,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s96c80d50",
           "text": "吾亦劝一切人，于自心中，常开佛之知见。世人心邪，愚迷造罪，口善心恶，贪嗔嫉妒，谄佞我慢，侵人害物，自开众生知见。",
-          "start": 1801.387,
-          "end": 1808.546,
+          "start": 1801.391,
+          "end": 1808.549,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc7216653",
           "text": "“吾亦劝一切人”，我也劝所有人。“于自心中，常开佛之知见”，在自己心中常开佛之知见。“佛之知见”前面已经解释了，解释为“于相离相，于空离空，即是内外不迷”。这是惠能说的“佛之知见”，他也希望所有众生都能开佛之知见。",
-          "start": 1808.546,
-          "end": 1850.656,
+          "start": 1808.549,
+          "end": 1850.658,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s260a61b4",
           "text": "“佛之知见”和“众生知见”是相对应的，那么什么是众生知见呢？",
-          "start": 1850.656,
-          "end": 1855.935,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1850.658,
+          "end": 1855.938,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s635afe5b",
           "text": "“世人心邪”，这些世间的人，心是邪恶的。“愚迷造罪”，愚痴、迷闷，所以造很多罪。“口善心恶”，嘴上说着善语，但是心里有恶念。“贪嗔嫉妒”，贪婪、嗔恨，还有嫉妒。“谄佞我慢”，“谄”是谄曲的意思，就是不说直话，绕着说话；“佞”是阿谀奉承的意思，所以古代说那些阿谀奉承的官员叫“佞臣”；“我慢”是贡高我慢心。“侵人害物”，伤害别人，同时又破坏物体。这叫“自开众生知见”，自己开了众生知见。这和佛之知见是相对应的。",
-          "start": 1855.935,
-          "end": 1910.812,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1855.938,
+          "end": 1910.645,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se31e9782",
           "text": "若能正心，常生智慧，观照自心，止恶行善，是自开佛之知见。",
-          "start": 1910.812,
-          "end": 1916.654,
+          "start": 1910.645,
+          "end": 1916.66,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb716feb6",
           "text": "“若能正心”，如果回到自己原来空明的心态里。“常生智慧”，这样的话就会常生智慧。“观照自心”，返观自己的意识。“止恶行善”，止十恶行十善。“是自开佛之知见”，这是开佛之知见的路。",
-          "start": 1916.654,
-          "end": 1938.365,
+          "start": 1916.66,
+          "end": 1938.362,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf5789914",
           "text": "汝须念念开佛知见，勿开众生知见，开佛知见，即是出世。开众生知见，即是世间。",
-          "start": 1938.365,
-          "end": 1946.667,
+          "start": 1938.362,
+          "end": 1946.535,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa0ed43b4",
           "text": "你要念念当中都回到自心中修行，开佛知见。“勿开众生知见”，不要像前面说的“愚迷造罪”“口善心恶”“贪嗔嫉妒”等等，这些众生的行为就不要做了，或者这些众生的想法就不要，不要打这些妄想。如果你开佛之知见的话，就是断生死出轮回的修行，这叫“出世”。如果开众生知见，就堕入到轮回中去。",
-          "start": 1946.667,
-          "end": 1988.382,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1946.535,
+          "end": 1988.393,
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa7f02199",
           "text": "汝若但劳劳执念，以为功课者，何异犛牛爱尾？",
-          "start": 1988.382,
-          "end": 1993.68,
+          "start": 1988.393,
+          "end": 1993.389,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd6c2175d",
           "text": "如果你牢牢执着念经，还把这个当作修行功课，那么与牛爱尾有什么区别？“犛牛爱尾”是《法华经·方便品》里的一个比喻，指人们舍弃不了欲望。",
-          "start": 1993.68,
-          "end": 2018.153,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1993.389,
+          "end": 2017.675,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8bd5d230",
           "text": "这一期就讲到这里。法达的这一段比较长。咱们下一期继续讲。",
-          "start": 2018.153,
+          "start": 2017.675,
           "end": 2028.303,
-          "conf": 0.95,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         }
       ]
     },

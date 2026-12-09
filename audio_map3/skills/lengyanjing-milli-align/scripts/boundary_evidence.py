@@ -36,6 +36,7 @@ def main():
     ap.add_argument("--lecture", type=int, default=3)
     ap.add_argument("--old-table", default=str(ROOT / "tool/jiangjing_para_map/reports/lengyanjing_L3_adjudication_r2.json"))
     ap.add_argument("--window", type=float, default=12.0)
+    ap.add_argument("--center", type=float, help="override evidence center (e.g. adjudicated start for root review)")
     ap.add_argument("--compact", action="store_true")
     args = ap.parse_args()
     i = args.i
@@ -49,8 +50,9 @@ def main():
     pauses_path = Path(f"/tmp/lengyanjing_L{args.lecture}_pauses.json")
     stream = Stream(load_dump(dump_path))
     pauses = json.loads(pauses_path.read_text())
-    lo = max(0.0, para["start"] - args.window)
-    hi = min(float(lecture["duration"]), para["start"] + 4.0)
+    center = para["start"] if args.center is None else args.center
+    lo = max(0.0, center - args.window)
+    hi = min(float(lecture["duration"]), center + 4.0)
     chars = []
     for q in range(len(stream.norm)):
         onset = stream.t_of(q)

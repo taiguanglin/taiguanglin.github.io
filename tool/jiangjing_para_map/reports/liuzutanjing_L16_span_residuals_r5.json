@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 16,
+  "round": 5,
+  "created_at": "2026-12-09T16:19:06.379630+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof; each residual was adjudicated from clip/main chars and strict/soft physical pauses. Low-confidence rows remain in earcheck.",
+  "before_verdicts": {
+    "skip_ok": 15,
+    "unknown": 22,
+    "span_bad": 10,
+    "span_ok": 81
+  },
+  "after_verdicts": {
+    "skip_ok": 15,
+    "unknown": 24,
+    "span_bad": 8,
+    "span_ok": 81
+  },
+  "rows": [
+    {
+      "pid": "p-s3dc13d1e",
+      "i": 15,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 0.87,
+      "end": 49.388,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.829,
+        "t_head": 1.13,
+        "d_blk": 0.19
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump開場缺字且時基不同；clip 0–8／0–12恢復南(壇)經第十六期，0.870保留完整講首，conf 0.75耳核。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s1f2d18fa",
+      "i": 16,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 49.388,
+      "end": 55.47,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.235,
+        "t_head": 24.39,
+        "d_blk": 0.235,
+        "probe": 0.276
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "span t_head=24.39是無效窗命中；切片首次師50.090、自黃梅得法與實停49.388成立，列耳核。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s6735f680",
+      "i": 17,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 55.47,
+      "end": 71.762,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.104,
+        "t_head": 62.79,
+        "d_blk": 0.305,
+        "probe": 0.381
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=62.79在本段身體，fuzzy極低；切片啊這個55.510、惠能得法之後是完整開頭，實停55.470成立。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc00ac2b4",
+      "i": 18,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 71.762,
+      "end": 75.023,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.242,
+        "t_head": 70.05,
+        "d_blk": 0.223
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=70.05是前段「沒有人知道他的來歷」，不是本段有儒士72.080；bad→unknown是移除假命中，保留實停71.762。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sce4def73",
+      "i": 21,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 138.466,
+      "end": 144.598,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.388,
+        "t_head": 138.68,
+        "d_blk": 0.388
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump同音與覆蓋不足；切片師139.630、暫聽即知妙義，strict長停支持138.466，不將unknown當正確。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s67e6928a",
+      "i": 23,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 164.595,
+      "end": 168.029,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.35,
+        "t_head": 163.71,
+        "d_blk": 0.35
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=163.71是前段「問字」，本段師曰字即不識從164.890起，strict/soft支持164.595。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s988ff455",
+      "i": 25,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 183.448,
+      "end": 186.869,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.35,
+        "t_head": 183.96,
+        "d_blk": 0.294
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump覆蓋不足；切片師曰183.960、諸佛妙理非關文字，soft長停支持183.448。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s854ebb04",
+      "i": 31,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 311.319,
+      "end": 319.005,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.513,
+        "t_head": 307.42,
+        "d_blk": 0.362,
+        "probe": 0.365
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=307.42是前段寶坊解說；切片師住九月餘日從311.760起，soft長停支持311.319。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sf5d6aa13",
+      "i": 37,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 430.481,
+      "end": 437.976,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.547,
+        "t_head": 432.78,
+        "d_blk": 0.547
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=432.78是後面的懷會內容，不是師憶五祖首次師430.770；strict/soft支持430.481。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sb496713f",
+      "i": 39,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 457.157,
+      "end": 462.15,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.365,
+        "t_head": 459.12,
+        "d_blk": 0.365
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=459.12落韶州內容，完整段頭是僧法海457.730；strict/soft支持457.157。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sa700a528",
+      "i": 41,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 481.24,
+      "end": 486.379,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.35,
+        "t_head": 480.04,
+        "d_blk": 0.111
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=480.04是前段希望解釋，SUTRA師曰前念不生從481.490起，strict/soft支持481.240。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s86521214",
+      "i": 59,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 859.712,
+      "end": 862.65,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.5,
+        "t_head": 860.42,
+        "d_blk": 0.5
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump同音覆蓋不足；切片用本無生從859.750起，strict/soft碎停支持859.712。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s3c732b14",
+      "i": 69,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 998.519,
+      "end": 1000.09,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.235,
+        "t_head": 992.38,
+        "d_blk": 0.235,
+        "probe": 0.561
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=992.38是前段頂禮白話，本段師訶曰從999.190起，strict/soft支持998.519。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sd06e9a39",
+      "i": 70,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1000.09,
+      "end": 1034.916,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.571,
+        "t_head": 1003.16,
+        "d_blk": 0.677,
+        "probe": 0.561
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=1003.16是訶責訶問段內，不是開頭呃1000.210；strict/soft支持1000.090，d_blk覆蓋本段身體屬正常。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sf9451c05",
+      "i": 72,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1041.358,
+      "end": 1066.532,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.392,
+        "t_head": 1043.98,
+        "d_blk": 0.525
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1043.98是「這三千部」段內，完整評述從所以1041.490起，strict/soft支持1041.358。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s3daa7487",
+      "i": 74,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1080.307,
+      "end": 1087.35,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.633,
+        "t_head": 1083.11,
+        "d_blk": 0.34
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump時基漂移；切片師曰汝若念至萬部從1081.230起，strict支持1080.307。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s4229eebf",
+      "i": 79,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1199.789,
+      "end": 1202.13,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.396,
+        "t_head": 1195.8,
+        "d_blk": 0.396,
+        "probe": 0.563
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=1195.8是前段功德福報解說，本段師又問從1200.370起，strict/soft支持1199.789。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sf4c395a5",
+      "i": 82,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1225.103,
+      "end": 1230.736,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.406,
+        "t_head": 1226.97,
+        "d_blk": 0.406
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump覆蓋不足；切片你叫法達從1225.520起，strict/soft支持1225.103。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sbe8e22b9",
+      "i": 83,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1230.736,
+      "end": 1233.575,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.1,
+        "t_head": 1229.15,
+        "d_blk": 0.1
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1229.15是前段休息過，SUTRA空誦但循聲從1230.970起，strict/soft支持1230.736。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc62674db",
+      "i": 84,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 1233.575,
+      "end": 1260.135,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.146,
+        "t_head": 1225.15,
+        "d_blk": 0.023,
+        "probe": 0.222
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=1225.15是前段你叫法達，本段啊這個應該是修行方法；root以實體停頓改1233.575，conf 0.75耳核。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s9d5a2924",
+      "i": 89,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 1288.852,
+      "end": 1299.222,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.304,
+        "t_head": 1289.78,
+        "d_blk": 0.088
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump缺字與NG雜訊；切片這個話大家聽到1289.530起並接悔謝，soft支持1288.852。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s50015653",
+      "i": 90,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1299.222,
+      "end": 1304.6,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.208,
+        "t_head": 1298.16,
+        "d_blk": 0.361
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1298.16是前段而今而後，本段COMM從今以後1299.540起，strict/soft支持1299.222。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-saff9f820",
+      "i": 93,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1326.964,
+      "end": 1332.457,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.179,
+        "t_head": 1329.95,
+        "d_blk": 0.111
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1329.95是法即甚達段內，完整師曰從1327.550起，strict/soft支持1326.964。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s9e5cec43",
+      "i": 95,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1354.271,
+      "end": 1360.982,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.475,
+        "t_head": 1356.72,
+        "d_blk": 0.177
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1356.72是學人根性段內，完整達曰從1354.930起，strict/soft支持1354.271。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s7da3b01c",
+      "i": 97,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 1434.23,
+      "end": 1437.07,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.15,
+        "t_head": 1436.3,
+        "d_blk": 0.0
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump法達1436.30與切片1434.59有時基差；contact=前段啊END1434.230，conf 0.75耳核。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sdea90ca1",
+      "i": 99,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 1470.105,
+      "end": 1472.37,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.508,
+        "t_head": 1471.64,
+        "d_blk": 0.41
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1471.64是經云後字，完整何者因緣從1470.490起，contact=啊END1470.105。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s008517b8",
+      "i": 101,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1497.149,
+      "end": 1500.832,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.354,
+        "t_head": 1492.05,
+        "d_blk": 0.2,
+        "probe": 0.467
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=1492.05是前段佛之知見，本段世人外迷著相從1497.450起，soft長停支持1497.149。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s5fb63de6",
+      "i": 108,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1623.467,
+      "end": 1630.699,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.671,
+        "t_head": 1624.69,
+        "d_blk": 0.366
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1624.69是錯解經意段內，完整汝慎勿錯從1623.610起，strict/soft支持1623.467。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se6399901",
+      "i": 110,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1656.41,
+      "end": 1660.892,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.229,
+        "t_head": 1658.86,
+        "d_blk": 0.154
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=1658.86是已具知見段內，完整彼既是佛從1657.190起；bad→unknown是移除假命中，soft長停支持1656.410。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s14d35164",
+      "i": 112,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1688.052,
+      "end": 1696.592,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.667,
+        "t_head": 1690.43,
+        "d_blk": 0.16
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump代為一切眾生1690.43有時基差；切片蓋為一切眾生1688.970起，strict支持1688.052。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s96c80d50",
+      "i": 117,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1801.391,
+      "end": 1808.549,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.658,
+        "t_head": 1802.95,
+        "d_blk": 0.2
+      },
+      "before_verdict": "unknown",
+      "adjudication": "主dump吾意勸1802.95有時基差；切片吾亦勸一切人1801.510起，strict/soft長停支持1801.391。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s8bd5d230",
+      "i": 127,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 2017.675,
+      "end": 2028.303,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.454,
+        "t_head": 2019.8,
+        "d_blk": 0.424
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=2019.80是這一期段內，完整這一期從2018.530起，strict/soft支持2017.675，末段end=duration。",
+      "action": "keep"
+    }
+  ]
+}

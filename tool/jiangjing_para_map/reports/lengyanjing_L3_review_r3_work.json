@@ -1,0 +1,58 @@
+[
+  {
+    "i": 51,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重讀1005.37–1010.69字流與strict/soft：前段人@1009.070–1009.230、本段咱@1009.350，人工鏈值1009.330夾在兩者間；1008.008–1008.340仍在前段特定語句中。confirmed[50].end保護成立，維持1009.330，zero=false。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "原音strict/soft 1017.711–1019.701為完整長停，之後僅短收尾「大乘經的哈」，本段那@1020.610起「那麼看下一句」。1019.263位於長停.78，未切詞且符合L3人工短收尾lead-in，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重讀原字流與雙切片：句@1021.430–1021.570後即(繼)@1021.830、時(是)@1022.050、如@1022.930；strict 1022.436–1022.972切在「即時｜如來」內。切片文字同序但時基互斥未採，contact=句END 1021.570正確，維持conf0.75。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1026.724–1027.606左為經文主句、右僅短收尾深(學)@1027.550、奧(生)@1027.750，白話後@1028.330才開始。1027.218在實停.56，舊1028.920確已吞「後來呢」，故維持新值與conf0.75。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1031.640–1033.302後為短收尾「開始講法了」1033.260–1034.065，下@1034.470才進短導言。1032.936在長停.78，舊1034.680確切進下字；維持新值，short READ不改成zero。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段句END與本段法onset同為1035.110，法筵(院)@1035.270、清(聽)@1035.450；strict 1035.958–1036.352在「清眾｜得」內。無可用轉場實停，contact正確，舊1035.460會吞法筵清，維持1035.110。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1039.335–1039.993之後僅經文短收尾十方界，白話有@1041.090、些@1041.290、下@1041.570；1039.703在實停.56，舊1041.450已吞有些。未切迦陵仙音主句，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1062.295–1063.196後為短收尾世界去，經文可辨菩@1063.980起，恒沙缺字但菩薩來聚道場字流完整。1062.800在實停.56，舊1064.120切薩字；維持新值與conf0.75，不改zero。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

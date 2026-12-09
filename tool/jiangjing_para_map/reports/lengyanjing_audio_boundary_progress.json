@@ -2,11 +2,11 @@
   "schema_version": 2,
   "series": "lengyanjing",
   "workflow": "audio-boundary-review",
-  "status": "lecture_initial_adjudication_in_progress",
+  "status": "lecture_3_root_review_in_progress",
   "current_lecture": 3,
   "current_audio": "2025年12月13日Tai师父讲经·楞严经(3).opus",
   "current_paragraph_count": 101,
-  "next_i": 63,
+  "next_i": null,
   "completed_indices": [
     51,
     52,
@@ -19,7 +19,45 @@
     59,
     60,
     61,
-    62
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
   ],
   "completed_lectures": [
     1,
@@ -119,14 +157,14 @@
   "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L3_adjudication_r3.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "adjudicate_paragraph_63",
+  "next_action": "root_review_i_62",
   "ordered_lectures": [
     3
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "updated_at": "2026-12-09T15:09:58.320237+08:00",
-  "last_checkpoint_at": "2026-12-09T15:09:58.320237+08:00",
-  "last_completed_i": 62,
+  "updated_at": "2026-12-09T18:20:30.796612+08:00",
+  "last_checkpoint_at": "2026-12-09T18:20:30.796612+08:00",
+  "last_completed_i": 100,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
   "merge_reset": {
@@ -10266,17 +10304,20 @@
       ]
     }
   ],
-  "resumed_at": "2026-12-09T13:54:55.678901+08:00",
+  "resumed_at": "2026-12-09T17:50:57.308768+08:00",
   "resume_check": {
     "SoT_sha256": "410128bd4796d926902f89bc1215e15a5c787bfbd78f4a1c2e38d3b7bded3478",
-    "work_table_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "verified_entries": 0,
-    "actual_resume_i": 51,
+    "baseline_sha256_matches": true,
+    "work_table_sha256_before": "b1bc009d6f839cfbef708a5cb12c8504dfcc8a9466968f6684aa4c3e916a6d21",
+    "review_work_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "verified_review_entries": 0,
+    "actual_review_resume_i": 51,
     "actual_resume_pid": "p-s08ef505e",
     "sequential": true,
     "pid_match": true,
     "readback_valid": true,
-    "work_table_sha256_after": "dae865b83589c7d7b315369bf7ebc5a9d4cb5a70c64afb4a036b7db8ba81745c"
+    "work_table_sha256_after": "b1bc009d6f839cfbef708a5cb12c8504dfcc8a9466968f6684aa4c3e916a6d21",
+    "review_work_sha256_after": "7ce7cd7a3aec6404f5002a9bdb3cec9975938557d0a9adce73b4a385ec6b6d88"
   },
   "ebook_verification": {
     "sync_para_pids": "all series OK",
@@ -10350,7 +10391,7 @@
   "next_lecture": null,
   "reviewed": false,
   "confirmed_count": 0,
-  "work_table_sha256": "807e9ecb4c3c4730f210866d1572c16fafe47aeb460fd88c4da02bfcd6f3262a",
+  "work_table_sha256": "b1bc009d6f839cfbef708a5cb12c8504dfcc8a9466968f6684aa4c3e916a6d21",
   "batch_history": [
     {
       "lo": 51,
@@ -10376,6 +10417,77 @@
         58,
         60,
         62
+      ]
+    },
+    {
+      "lo": 63,
+      "hi": 68,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        63,
+        65,
+        67
+      ]
+    },
+    {
+      "lo": 69,
+      "hi": 74,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        71
+      ]
+    },
+    {
+      "lo": 75,
+      "hi": 80,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        75,
+        77,
+        80
+      ]
+    },
+    {
+      "lo": 81,
+      "hi": 86,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 87,
+      "hi": 92,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ]
+    },
+    {
+      "lo": 93,
+      "hi": 98,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        93,
+        97
+      ]
+    },
+    {
+      "lo": 99,
+      "hi": 100,
+      "count": 2,
+      "readback_valid": true,
+      "high_risk": [
+        99,
+        100
       ]
     }
   ],
@@ -10411,5 +10523,113 @@
     "first": 51,
     "last": 100,
     "reason": "L3 0-50 are user-confirmed golden; 51 left boundary is also frozen because confirmed 50.end must not change."
-  }
+  },
+  "review_criteria": [
+    "abs(new-old)>1.5s",
+    "conf<=0.75",
+    "ASR hole or clip evidence",
+    "SUTRA first vocalization or short guide",
+    "repetition or disfluency",
+    "contact and protected-boundary examples",
+    "unchanged-value recheck"
+  ],
+  "review_union_indices": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    62,
+    63,
+    65,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    75,
+    80,
+    83,
+    84,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    96,
+    97,
+    99,
+    100
+  ],
+  "review_completed_indices": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+  ],
+  "review_pending_indices": [
+    62,
+    63,
+    65,
+    67,
+    69,
+    70,
+    71,
+    72,
+    74,
+    75,
+    80,
+    83,
+    84,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    96,
+    97,
+    99,
+    100
+  ],
+  "review_next_i": 62,
+  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L3_review_r3_work.json",
+  "review_work_sha256": "996fd3b99f37fe0b0f09ff7f32b966c80ef8db2cf8b08bc43b86aac481c8faa4",
+  "review_complete": false,
+  "last_reviewed_i": 58,
+  "review_batch_history": [
+    {
+      "indices": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        57,
+        58
+      ],
+      "count": 2,
+      "accept": 2,
+      "readback_valid": true
+    }
+  ]
 }

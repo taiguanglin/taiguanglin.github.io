@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "at": "2026-12-09T15:32:51.593875+08:00",
+  "reason": "external human update during L16 root review; preserve new L27 golden and continue only after proving L16 and all other lectures unchanged",
+  "previous_SoT_sha256": "cf55ad204984c966c4fe537c9720ba5b81fff23bd845b1e57594a0fcbf5138ed",
+  "current_SoT_sha256": "d223ca5e8011fdd88d76e65df78ffbdec420df218cf0e7e39d24ddcd4680fdcc",
+  "changed_lectures": [
+    27
+  ],
+  "target_L16_identical": true,
+  "all_non27_lectures_identical": true,
+  "L27": {
+    "before_reviewed": false,
+    "after_reviewed": true,
+    "before_confirmed": 13,
+    "after_confirmed": 130,
+    "paragraphs": 130,
+    "protection": "latest human golden; do not modify or apply old agent tables"
+  }
+}

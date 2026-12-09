@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 16,
+  "round": 5,
+  "created_at": "2026-12-09T16:19:06.379630+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof; each residual was adjudicated from clip/main chars and strict/soft physical pauses. Low-confidence rows remain in earcheck.",
+  "metric_coverage": 25,
+  "metric_outliers": 23,
+  "rows": [
+    {
+      "i": 30,
+      "start": 286.101,
+      "t_first": 289.35,
+      "d": -3.25,
+      "cov": 0.935,
+      "lead": 3.25,
+      "adjudication": "切片完整引子嗯286.240、當286.580、時這個寶林古寺；t_first=289.35是主dump較晚且時基漂移的段內命中，strict/soft實停支持286.101。",
+      "action": "keep"
+    },
+    {
+      "i": 33,
+      "start": 333.222,
+      "t_first": 335.19,
+      "d": -1.97,
+      "cov": 0.795,
+      "lead": 1.97,
+      "adjudication": "切片完整引子所333.390、以333.570、說你任何東西；t_first=335.19只命中後面的「任何」，不是完整段頭，實停支持333.222。",
+      "action": "keep"
+    },
+    {
+      "i": 36,
+      "start": 413.596,
+      "t_first": 415.47,
+      "d": -1.87,
+      "cov": 0.75,
+      "lead": 1.87,
+      "adjudication": "切片那414.340、里還有個石頭是完整白話頭；t_first=415.47為主dump較晚字，start在strict/soft實停413.420–413.804內，bleed=0。",
+      "action": "keep"
+    },
+    {
+      "i": 47,
+      "start": 661.76,
+      "t_first": 663.8,
+      "d": -2.04,
+      "cov": 0.82,
+      "lead": 2.04,
+      "adjudication": "切片那662.260、麼這個問的人又反問是完整開頭；t_first=663.80命中後面的問句內容，contact=前段END661.760，無實停。",
+      "action": "keep"
+    },
+    {
+      "i": 48,
+      "start": 682.814,
+      "t_first": 684.3,
+      "d": -1.49,
+      "cov": 0.86,
+      "lead": 1.49,
+      "adjudication": "切片我682.870、們當下執著世界；t_first=684.30為後續字，strict/soft 682.670–682.984支持段前停頓，不是吞前段。",
+      "action": "keep"
+    },
+    {
+      "i": 50,
+      "start": 715.734,
+      "t_first": 718.35,
+      "d": -2.62,
+      "cov": 0.765,
+      "lead": 2.62,
+      "adjudication": "COMM以成一切相引文開始，成717.010、一切相即心；t_first=718.35是引文後段，strict/soft長停支持715.734。",
+      "action": "keep"
+    },
+    {
+      "i": 54,
+      "start": 798.46,
+      "t_first": 800.18,
+      "d": -1.72,
+      "cov": 0.795,
+      "lead": 1.72,
+      "adjudication": "切片啊798.820、心的名字就是慧；t_first=800.18只命中後面的「就是慧」，contact=798.460，conf 0.65保留最高優先耳核。",
+      "action": "keep"
+    },
+    {
+      "i": 56,
+      "start": 815.085,
+      "t_first": 816.73,
+      "d": -1.64,
+      "cov": 0.915,
+      "lead": 1.64,
+      "adjudication": "切片定815.470、和慧一樣；t_first=816.73為主dump較晚字，strict/soft無實停，contact=净END815.085。",
+      "action": "keep"
+    },
+    {
+      "i": 58,
+      "start": 824.37,
+      "t_first": 825.66,
+      "d": -1.29,
+      "cov": 0.755,
+      "lead": 1.29,
+      "adjudication": "切片這824.490、個你能悟到這個法門；t_first=825.66為後續段內字，strict/soft實停支持824.370。",
+      "action": "keep"
+    },
+    {
+      "i": 60,
+      "start": 862.65,
+      "t_first": 865.19,
+      "d": -2.54,
+      "cov": 0.915,
+      "lead": 2.54,
+      "adjudication": "切片用862.810、是體和用的那個用；t_first=865.19只命中後面的體用解說，strict/soft長停支持862.650。",
+      "action": "keep"
+    },
+    {
+      "i": 67,
+      "start": 967.062,
+      "t_first": 965.2,
+      "d": 1.86,
+      "cov": 0.86,
+      "lead": -1.86,
+      "adjudication": "t_first=965.20是前段「深度／下一段」過場，不是僧法達；切片首次僧967.310、法達洪州人，start 967.062在soft長停內，正d不代表晚切。",
+      "action": "keep"
+    },
+    {
+      "i": 68,
+      "start": 974.766,
+      "t_first": 976.3,
+      "d": -1.53,
+      "cov": 0.865,
+      "lead": 1.53,
+      "adjudication": "切片有975.010、一個法達法名叫法達；t_first=976.30為後面的僧法達，strict/soft短停支持974.766。",
+      "action": "keep"
+    },
+    {
+      "i": 73,
+      "start": 1066.532,
+      "t_first": 1068.08,
+      "d": -1.55,
+      "cov": 0.84,
+      "lead": 1.55,
+      "adjudication": "切片現1066.890、在我一直教大家；主dump現1068.08有時基差，start 1066.532由三段strict/soft實停定值，lead約0.36s。",
+      "action": "keep"
+    },
+    {
+      "i": 74,
+      "start": 1080.307,
+      "t_first": 1083.11,
+      "d": -2.8,
+      "cov": 0.82,
+      "lead": 2.8,
+      "adjudication": "切片是(師)1081.230、曰汝若念至萬部；主dump t_first=1083.11有時基差且落在後字，strict 1079.854–1080.671支持1080.307。",
+      "action": "keep"
+    },
+    {
+      "i": 77,
+      "start": 1131.744,
+      "t_first": 1135.38,
+      "d": -3.64,
+      "cov": 0.855,
+      "lead": 3.64,
+      "adjudication": "COMM先從禮的詞義李(禮)1131.930、的開始；t_first=1135.38是後方重引「禮本折慢幢」，不是完整白話開頭。",
+      "action": "keep"
+    },
+    {
+      "i": 78,
+      "start": 1167.34,
+      "t_first": 1168.77,
+      "d": -1.43,
+      "cov": 0.86,
+      "lead": 1.43,
+      "adjudication": "切片投(頭)1167.350、奚不至地；主dump t_first=1168.77為時基偏移後的「如果頭」區，contact=啊END1167.340。",
+      "action": "keep"
+    },
+    {
+      "i": 92,
+      "start": 1314.735,
+      "t_first": 1317.24,
+      "d": -2.51,
+      "cov": 0.845,
+      "lead": 2.51,
+      "adjudication": "切片和1315.140、尚智慧廣大是COMM重引；主dump和1317.24有約2.1s時基差，soft 1314.638875–1314.849021支持1314.735。",
+      "action": "keep"
+    },
+    {
+      "i": 94,
+      "start": 1332.457,
+      "t_first": 1335.11,
+      "d": -2.65,
+      "cov": 0.81,
+      "lead": 2.65,
+      "adjudication": "切片這1332.950、個佛法本身是通達的；t_first=1335.11為後面的佛法本身段內字，strict/soft長停支持1332.457。",
+      "action": "keep"
+    },
+    {
+      "i": 96,
+      "start": 1360.982,
+      "t_first": 1363.88,
+      "d": -2.9,
+      "cov": 0.75,
+      "lead": 2.9,
+      "adjudication": "切片我1361.530、呢根性暗鈍腦子笨；t_first=1363.88只命中後面的腦子笨，soft實停支持1360.982。",
+      "action": "keep"
+    },
+    {
+      "i": 105,
+      "start": 1556.275,
+      "t_first": 1562.35,
+      "d": -6.07,
+      "cov": 0.815,
+      "lead": 6.07,
+      "adjudication": "切片SUTRA首次佛1556.520、猶覺也；t_first=1562.35是後面的「分為四門／佛教學」，不是段首，strict/soft長停支持1556.275。",
+      "action": "keep"
+    },
+    {
+      "i": 119,
+      "start": 1850.658,
+      "t_first": 1852.24,
+      "d": -1.58,
+      "cov": 0.89,
+      "lead": 1.58,
+      "adjudication": "切片佛1850.810、之知見和眾生知見相對應；t_first=1852.24是後面的佛之知見，strict/soft實停支持1850.658。",
+      "action": "keep"
+    },
+    {
+      "i": 120,
+      "start": 1855.938,
+      "t_first": 1858.04,
+      "d": -2.1,
+      "cov": 0.755,
+      "lead": 2.1,
+      "adjudication": "切片世1856.130、人心邪；t_first=1858.04是後面的「這就是人」，strict/soft實停支持1855.938。",
+      "action": "keep"
+    },
+    {
+      "i": 123,
+      "start": 1938.362,
+      "t_first": 1940.54,
+      "d": -2.18,
+      "cov": 0.82,
+      "lead": 2.18,
+      "adjudication": "切片汝1938.750、須念念開佛知見；主dump t_first=1940.54有時基差且落後字，strict/soft實停支持1938.362。",
+      "action": "keep"
+    }
+  ],
+  "batch_rows": [
+    {
+      "i": 16,
+      "cls": "SUTRA",
+      "pid": "p-s1f2d18fa",
+      "start": 49.388,
+      "end": 55.47,
+      "conf": 0.75,
+      "zero": false,
+      "text": "师自黄梅得法，回至韶州曹侯村，人无知者。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.8,
+      "adjudication": "主dump無有效段頭；46–60／48–64切片恢復师50.090/50.130、自黃梅得法，strict/soft實停支持49.388，no-evidence不是未判定。",
+      "action": "keep"
+    },
+    {
+      "i": 17,
+      "cls": "COMM",
+      "pid": "p-s6735f680",
+      "start": 55.47,
+      "end": 71.762,
+      "conf": 0.75,
+      "zero": false,
+      "text": "惠能在五祖弘忍那里得法之后，到了韶州曹侯村，应该是在广东省境内。“人无知者”，没",
+      "d": [
+        "fuzzy-early? -9.49s"
+      ],
+      "fix": null,
+      "rate": 2.58,
+      "fuzzy": {
+        "score": 0.107,
+        "t": 64.96
+      },
+      "adjudication": "fuzzy score僅0.107且t=64.96落在本段身體；切片完整引子啊這個55.510、惠能得法之後，55.470有strict/soft碎停支持。",
+      "action": "keep"
+    },
+    {
+      "i": 69,
+      "cls": "SUTRA",
+      "pid": "p-s3c732b14",
+      "start": 998.519,
+      "end": 1000.09,
+      "conf": 0.75,
+      "zero": false,
+      "text": "师诃曰：“礼不投地，何如不礼？汝心中必有一物，蕴习何事耶？”",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 14.64,
+      "adjudication": "主dump無有效段頭；切片恢復是(師)999.190、訶曰，strict/soft實停支持998.519，短SUTRA屬實念而非zero。",
+      "action": "keep"
+    },
+    {
+      "i": 77,
+      "cls": "COMM",
+      "pid": "p-s0614bf85",
+      "start": 1131.744,
+      "end": 1167.34,
+      "conf": 0.85,
+      "zero": false,
+      "text": "“礼本折慢幢”，我们行礼是为了折服我们的我慢心，所以叫“折慢幢”。“幢”是比喻，",
+      "d": [
+        "fuzzy-early? -4.62s"
+      ],
+      "fix": null,
+      "rate": 1.63,
+      "fuzzy": {
+        "score": 0.979,
+        "t": 1136.36
+      },
+      "adjudication": "fuzzy t=1136.36是第二次重引禮本折慢幢；COMM實際從禮的詞義1131.930開始，故保留完整段頭。",
+      "action": "keep"
+    },
+    {
+      "i": 83,
+      "cls": "SUTRA",
+      "pid": "p-sbe8e22b9",
+      "start": 1230.736,
+      "end": 1233.575,
+      "conf": 0.8,
+      "zero": false,
+      "text": "空诵但循声，明心号菩萨。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 3.52,
+      "adjudication": "主dump無有效段頭；1220–1243多切片恢復空1230.970–1231.010、誦但循聲，strict/soft支持1230.736。",
+      "action": "keep"
+    },
+    {
+      "i": 84,
+      "cls": "COMM",
+      "pid": "p-sc62674db",
+      "start": 1233.575,
+      "end": 1260.135,
+      "conf": 0.75,
+      "zero": false,
+      "text": "这应该是修行方法。“空诵”，你诵经的时候把脑袋放空，不要想。“但循声”，你就尽管",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 3.61,
+      "adjudication": "主dump無有效段頭且切片啊字落實體靜音；root覆核以strict/soft實體停頓改取1233.575，保留啊這個應該是修行方法，conf 0.75耳核。",
+      "action": "keep"
+    },
+    {
+      "i": 105,
+      "cls": "SUTRA",
+      "pid": "p-s3f04f8c9",
+      "start": 1556.275,
+      "end": 1557.983,
+      "conf": 0.85,
+      "zero": false,
+      "text": "佛，犹觉也。分为四门：开觉知见，示觉知见，悟觉知见，入觉知见。若闻开示，便能悟入",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 25.76,
+      "adjudication": "主dump無有效段頭；切片恢復佛1556.520、猶覺也，strict/soft長停支持1556.275，短SUTRA為首次獨立宣讀。",
+      "action": "keep"
+    }
+  ]
+}
