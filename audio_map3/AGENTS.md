@@ -4,6 +4,9 @@
 > [`skills/milli-align/SKILL.md`](skills/milli-align/SKILL.md)。
 > **通用「全邊界重裁 → 高風險獨立覆核 → 隔離驗收 → 保護式套用」流程** →
 > [`skills/audio-boundary-review/SKILL.md`](skills/audio-boundary-review/SKILL.md)。
+> **《楞嚴經》專用規則（L1/L2 全講＋L3 前半人工 golden 校准）** →
+> [`skills/lengyanjing-milli-align/SKILL.md`](skills/lengyanjing-milli-align/SKILL.md)；差異實證見
+> [`GOLDEN_ANALYSIS.md`](skills/lengyanjing-milli-align/GOLDEN_ANALYSIS.md)。
 > **《六祖壇經》專用規則（L2–L11 人工 golden 校准）** →
 > [`skills/liuzutanjing-milli-align/SKILL.md`](skills/liuzutanjing-milli-align/SKILL.md)；
 > L2/L3 差異見 [`GOLDEN_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_ANALYSIS.md)，

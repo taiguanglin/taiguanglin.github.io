@@ -24,7 +24,8 @@ description: >-
 ## 適用與優先序
 
 1. 先讀 repo、目錄與系列的 `AGENTS.md`／專用 skill；專用規則優先於本通用流程。
-2. 《六祖壇經》另讀 [`../liuzutanjing-milli-align/SKILL.md`](../liuzutanjing-milli-align/SKILL.md)；
+2. 《楞嚴經》另讀 [`../lengyanjing-milli-align/SKILL.md`](../lengyanjing-milli-align/SKILL.md)；
+   《六祖壇經》另讀 [`../liuzutanjing-milli-align/SKILL.md`](../liuzutanjing-milli-align/SKILL.md)；
    通用工具與歷史規則見 [`../milli-align/SKILL.md`](../milli-align/SKILL.md)。
 3. 工具、JSON schema、報告模板與指令見 [`REFERENCE.md`](REFERENCE.md)；必要反例見
    [`EXAMPLES.md`](EXAMPLES.md)。

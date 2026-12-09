@@ -672,7 +672,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-09T12:22:46.374756+08:00",
+  "updated_at": "2026-12-09T13:54:46.711575+08:00",
   "lecture_history": [
     {
       "lecture": 12,
@@ -836,24 +836,6 @@
   "golden_analysis": "audio_map3/skills/liuzutanjing-milli-align/GOLDEN_L10_L11_ANALYSIS.md",
   "previous_progress_archive": "tool/jiangjing_para_map/reports/liuzutanjing_audio_boundary_progress_L15_r5_archive.json",
   "review_pending_indices": [
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
     73,
     74,
     75,
@@ -950,9 +932,27 @@
     51,
     52,
     53,
-    54
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72
   ],
-  "review_next_i": 55,
+  "review_next_i": 73,
   "readback_valid": true,
   "limitations": [
     "r4 is agent-generated candidate calibration, not human confirmation",
@@ -992,12 +992,12 @@
       "reason": "newer human confirmations in L12-L14; preserve them and rebase sandbox only after proving L15 and all other lectures unchanged"
     }
   ],
-  "next_action": "root_review_i_55",
-  "last_checkpoint_at": "2026-12-09T12:22:46.374756+08:00",
+  "next_action": "root_review_i_73",
+  "last_checkpoint_at": "2026-12-09T13:54:46.711575+08:00",
   "last_completed_i": 127,
   "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L16_review_r4_work.json",
   "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L16_review_r4.json",
-  "review_work_sha256": "a3b0f63b2fb54f3f74e40ef5d0af5a25e2aa8caf36d4f47cdd8f845967f719e6",
+  "review_work_sha256": "43e17cba010f250a0af69298b7f31afe7c28dc711e53d9a01567174bfec17254",
   "review_union_indices": [
     15,
     16,
@@ -1119,7 +1119,7 @@
   "review_complete": false,
   "review_criteria": "full_113_of_113_recheck_from_original_char_and_pause_evidence; second_half i79-127 mandatory; all active contacts rescan; no independent reviewer claim; no sub-agent",
   "baseline_metric": "/tmp/l16_r4_metric_before.json",
-  "last_reviewed_i": 54,
+  "last_reviewed_i": 72,
   "review_batch_history": [
     {
       "indices": [
@@ -1204,7 +1204,46 @@
         51,
         52,
         53,
-        54
+        54,
+        55,
+        56
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        69,
+        70,
+        71,
+        72
       ],
       "count": 4,
       "accept": 4,

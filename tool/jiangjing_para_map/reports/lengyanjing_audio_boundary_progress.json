@@ -2,139 +2,17 @@
   "schema_version": 2,
   "series": "lengyanjing",
   "workflow": "audio-boundary-review",
-  "status": "series_audio_boundary_review_completed",
-  "current_lecture": 21,
-  "current_audio": "2026年3月7日Tai师父讲经·楞严经(21).opus",
-  "current_paragraph_count": 122,
-  "next_i": null,
+  "status": "lecture_initial_adjudication_in_progress",
+  "current_lecture": 3,
+  "current_audio": "2025年12月13日Tai师父讲经·楞严经(3).opus",
+  "current_paragraph_count": 101,
+  "next_i": 52,
   "completed_indices": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121
+    51
   ],
   "completed_lectures": [
     1,
     2,
-    3,
     4,
     5,
     6,
@@ -154,84 +32,90 @@
     20,
     21
   ],
-  "pending_lectures": [],
+  "pending_lectures": [
+    3
+  ],
   "baseline": {
-    "SoT": "/tmp/lengyanjing_before_L21_merged_r2.json",
-    "sha256": "5880bf025fc6cb68f6b30747fe461c0c5f7947b7de8f6241a53ad5df595862c4",
-    "current_SoT_sha256": "9d9b65355b480bdc2f35eeef9bfc588a676326bfb32ac4cc19fd559b222badff",
-    "reconciliations": [
-      {
-        "at": "2026-12-08T21:35:31.292812+08:00",
-        "reason": "Concurrent HEAD commit da47d597 changed method/confirmed metadata while root review was pending; reconciled before any review commit.",
-        "old_current_SoT_sha256": "5880bf025fc6cb68f6b30747fe461c0c5f7947b7de8f6241a53ad5df595862c4",
-        "new_current_SoT_sha256": "61ef463e7f7c8194465c943ad8de08acd81800fc4735613307b588ddf28957ec",
-        "commit": "da47d597b04fe6ddbdcbe6fb883e69263ea0de23",
-        "snapshot": "/tmp/lengyanjing_before_L21_review_reconciled_da47.json",
-        "snapshot_sha256": "61ef463e7f7c8194465c943ad8de08acd81800fc4735613307b588ddf28957ec",
-        "lecture_21_pid_text_start_end_zero_conf_unchanged": true,
-        "lecture_21_work_old_start_matches_current": true,
-        "other_lecture_confirmed_true_preserved": true,
-        "action": "accept newer SoT as review baseline; do not revert or overwrite concurrent changes"
-      }
+    "SoT": "/tmp/lengyanjing_golden_L1_L2_L3_0_50.json",
+    "sha256": "410128bd4796d926902f89bc1215e15a5c787bfbd78f4a1c2e38d3b7bded3478",
+    "current_SoT_sha256": "410128bd4796d926902f89bc1215e15a5c787bfbd78f4a1c2e38d3b7bded3478",
+    "confirmed_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
     ],
-    "current_snapshot": "/tmp/lengyanjing_before_L21_review_reconciled_da47.json",
-    "apply_history": [
-      {
-        "at": "2026-12-09T03:25:51.081052+08:00",
-        "lecture": 21,
-        "old_current_SoT_sha256": "61ef463e7f7c8194465c943ad8de08acd81800fc4735613307b588ddf28957ec",
-        "new_current_SoT_sha256": "9d9b65355b480bdc2f35eeef9bfc588a676326bfb32ac4cc19fd559b222badff",
-        "apply_changes": [
-          122,
-          0,
-          0
-        ],
-        "byte_identical_to_v2_sandbox": true
-      }
-    ]
+    "reviewed": false,
+    "duration": 1925.489
   },
   "evidence": {
-    "asr": "/tmp/funasr_cache/lengyanjing/21.json",
-    "asr_sha256": "3ba0a4350ce72c8c94b5c84cf3b2923a57e79e3e38a4c80b61d01766d7d2b697",
-    "pauses": "/tmp/lengyanjing_L21_pauses.json",
-    "pauses_sha256": "8898520312c7b83a09332c4dd475575333831d58360a3451cd582012ec9d0731",
-    "asr_gaps": "/tmp/lengyanjing_L21_asr_gaps.json",
-    "asr_gaps_sha256": "2ae1d54d8c90faa1f248b971c186004f08fc2eb9b9c3c13789df9123038ebe01"
+    "asr": "/tmp/funasr_cache/lengyanjing/3.json",
+    "asr_sha256": "c8633ab086bdab40bce872ad5ddcf5e2acc636413d38597a10e77308d0120e45",
+    "pauses": "/tmp/lengyanjing_L3_pauses.json",
+    "pauses_sha256": "77e4e9f1cd0cbc2f3e9ea81d549fa5c2a75755b26f94774c233b0def20eaf37a",
+    "strict_threshold": "-28dB:d=0.30",
+    "soft_threshold": "-22dB:d=0.20",
+    "pause_merge_gap_seconds": 0.1
   },
-  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_adjudication_r2_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_adjudication_r2.json",
+  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L3_adjudication_r3_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L3_adjudication_r3.json",
   "previous_reports_preserved": [],
   "durable_work_table": true,
-  "next_action": "human_ui_earcheck_then_user_may_mark_reviewed",
+  "next_action": "adjudicate_paragraph_52",
   "ordered_lectures": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21
+    3
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_review_r2_work.json",
-  "review_work_sha256": "a80abfbf6e25c8466e6e6ad2abfbe8f926ede54b9d4b1c34f6c5d6998ba80e62",
-  "updated_at": "2026-12-09T03:53:49.444545+08:00",
-  "last_checkpoint_at": "2026-12-09T03:53:49.444545+08:00",
-  "last_completed_i": 121,
+  "updated_at": "2026-12-09T13:54:55.678901+08:00",
+  "last_checkpoint_at": "2026-12-09T13:54:55.678901+08:00",
+  "last_completed_i": 51,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
   "merge_reset": {
@@ -10371,21 +10255,17 @@
       ]
     }
   ],
-  "last_reviewed_i": 121,
-  "resumed_at": "2026-12-08T21:36:36.308540+08:00",
+  "resumed_at": "2026-12-09T13:54:55.678901+08:00",
   "resume_check": {
-    "SoT_sha256": "61ef463e7f7c8194465c943ad8de08acd81800fc4735613307b588ddf28957ec",
-    "baseline_sha256_matches": true,
-    "work_table_sha256_before": "fba437a8bce5fe45b864d84eaedd3f75cd848eaab0988624e1f99d1e8b3c0619",
-    "review_work_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "verified_review_entries": 0,
-    "actual_review_resume_i": 0,
-    "actual_resume_pid": "p-sdbbd46e1",
+    "SoT_sha256": "410128bd4796d926902f89bc1215e15a5c787bfbd78f4a1c2e38d3b7bded3478",
+    "work_table_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "verified_entries": 0,
+    "actual_resume_i": 51,
+    "actual_resume_pid": "p-s08ef505e",
     "sequential": true,
     "pid_match": true,
     "readback_valid": true,
-    "work_table_sha256_after": "fba437a8bce5fe45b864d84eaedd3f75cd848eaab0988624e1f99d1e8b3c0619",
-    "review_work_sha256_after": "687a25944aa175a5b5b6cb2858a91db3f8002776ad090fd1a9f49d6278b75d09"
+    "work_table_sha256_after": "dae865b83589c7d7b315369bf7ebc5a9d4cb5a70c64afb4a036b7db8ba81745c"
   },
   "ebook_verification": {
     "sync_para_pids": "all series OK",
@@ -10456,1287 +10336,23 @@
       "note_timestamp_issues": 0
     }
   ],
-  "final_table_sha256": "8c1ffbccfcc2bec380ce94393375f6e958e2eb2d96b6d52c0d19e3d6a5de0b15",
   "next_lecture": null,
   "reviewed": false,
   "confirmed_count": 0,
-  "work_table_sha256": "8c1ffbccfcc2bec380ce94393375f6e958e2eb2d96b6d52c0d19e3d6a5de0b15",
+  "work_table_sha256": "dae865b83589c7d7b315369bf7ebc5a9d4cb5a70c64afb4a036b7db8ba81745c",
   "batch_history": [
     {
-      "lo": 0,
-      "hi": 5,
-      "count": 6,
+      "lo": 51,
+      "hi": 51,
+      "count": 1,
       "readback_valid": true,
       "high_risk": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5
-      ]
-    },
-    {
-      "lo": 6,
-      "hi": 11,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ]
-    },
-    {
-      "lo": 12,
-      "hi": 17,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
-      ]
-    },
-    {
-      "lo": 18,
-      "hi": 23,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        18,
-        19,
-        20,
-        21,
-        22,
-        23
-      ]
-    },
-    {
-      "lo": 24,
-      "hi": 29,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        24,
-        25,
-        26,
-        27,
-        28,
-        29
-      ]
-    },
-    {
-      "lo": 30,
-      "hi": 35,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        30,
-        31,
-        32,
-        33,
-        34,
-        35
-      ]
-    },
-    {
-      "lo": 36,
-      "hi": 41,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
-      ]
-    },
-    {
-      "lo": 42,
-      "hi": 47,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        42,
-        43,
-        44,
-        45,
-        46,
-        47
-      ]
-    },
-    {
-      "lo": 48,
-      "hi": 53,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        48,
-        49,
-        50,
-        51,
-        52,
-        53
-      ]
-    },
-    {
-      "lo": 54,
-      "hi": 59,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        54,
-        55,
-        56,
-        57,
-        58,
-        59
-      ]
-    },
-    {
-      "lo": 60,
-      "hi": 65,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        60,
-        61,
-        62,
-        63,
-        64,
-        65
-      ]
-    },
-    {
-      "lo": 66,
-      "hi": 71,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        66,
-        67,
-        68,
-        69,
-        70,
-        71
-      ]
-    },
-    {
-      "lo": 72,
-      "hi": 77,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        72,
-        73,
-        74,
-        75,
-        76,
-        77
-      ]
-    },
-    {
-      "lo": 78,
-      "hi": 83,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        78,
-        79,
-        80,
-        81,
-        82,
-        83
-      ]
-    },
-    {
-      "lo": 84,
-      "hi": 89,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        84,
-        85,
-        86,
-        87,
-        88,
-        89
-      ]
-    },
-    {
-      "lo": 90,
-      "hi": 95,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        90,
-        91,
-        92,
-        93,
-        94,
-        95
-      ]
-    },
-    {
-      "lo": 96,
-      "hi": 101,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        96,
-        97,
-        98,
-        99,
-        100,
-        101
-      ]
-    },
-    {
-      "lo": 102,
-      "hi": 107,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        102,
-        103,
-        104,
-        105,
-        106,
-        107
-      ]
-    },
-    {
-      "lo": 108,
-      "hi": 113,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        108,
-        109,
-        110,
-        111,
-        112,
-        113
-      ]
-    },
-    {
-      "lo": 114,
-      "hi": 119,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119
-      ]
-    },
-    {
-      "lo": 120,
-      "hi": 121,
-      "count": 2,
-      "readback_valid": true,
-      "high_risk": [
-        120,
-        121
+        51
       ]
     }
   ],
   "review_mode": "root_only_recheck_not_independent_reviewer",
-  "review_union_indices": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121
-  ],
-  "review_completed_indices": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110,
-    111,
-    112,
-    113,
-    114,
-    115,
-    116,
-    117,
-    118,
-    119,
-    120,
-    121
-  ],
-  "review_pending_indices": [],
-  "review_next_i": null,
-  "review_complete": true,
-  "final_review": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_review_r2.json",
-  "review_criteria": {
-    "scope": "all_122_paragraphs_not_flag_only",
-    "reasons": [
-      "all_abs_delta_gt_2",
-      "all_conf_le_0_65",
-      "all_zero_transitions",
-      "all_sutra_comm_interleaving",
-      "all_ASR_gap_or_requote_cases",
-      "all_start_inversions_and_short_fast_spans",
-      "strong_and_unchanged_paragraphs_included"
-    ],
-    "start_inversions": [
-      29,
-      58,
-      62
-    ],
-    "subagent_used": false
-  },
-  "review_batch_history": [
-    {
-      "indices": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        18,
-        19,
-        20,
-        21,
-        22,
-        23
-      ],
-      "count": 6,
-      "replace": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        24,
-        25,
-        26,
-        27,
-        28,
-        29
-      ],
-      "count": 6,
-      "replace": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        30,
-        31,
-        32,
-        33,
-        34,
-        35
-      ],
-      "count": 6,
-      "replace": 4,
-      "readback_valid": true,
-      "note_fix": 1,
-      "accept": 1
-    },
-    {
-      "indices": [
-        36,
-        37,
-        38,
-        39,
-        40,
-        41
-      ],
-      "count": 6,
-      "replace": 5,
-      "readback_valid": true,
-      "accept": 1
-    },
-    {
-      "indices": [
-        42,
-        43,
-        44,
-        45,
-        46,
-        47
-      ],
-      "count": 6,
-      "replace": 2,
-      "readback_valid": true,
-      "accept": 4
-    },
-    {
-      "indices": [
-        48,
-        49,
-        50,
-        51,
-        52,
-        53
-      ],
-      "count": 6,
-      "replace": 3,
-      "readback_valid": true,
-      "accept": 3
-    },
-    {
-      "indices": [
-        54,
-        55,
-        56,
-        57,
-        58,
-        59
-      ],
-      "count": 6,
-      "accept": 3,
-      "readback_valid": true,
-      "replace": 3
-    },
-    {
-      "indices": [
-        60,
-        61,
-        62,
-        63,
-        64,
-        65
-      ],
-      "count": 6,
-      "replace": 4,
-      "readback_valid": true,
-      "accept": 2
-    },
-    {
-      "indices": [
-        66,
-        67,
-        68,
-        69,
-        70,
-        71
-      ],
-      "count": 6,
-      "replace": 1,
-      "readback_valid": true,
-      "accept": 5
-    },
-    {
-      "indices": [
-        72,
-        73,
-        74,
-        75,
-        76,
-        77
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        78,
-        79,
-        80,
-        81,
-        82,
-        83
-      ],
-      "count": 6,
-      "replace": 3,
-      "readback_valid": true,
-      "accept": 3
-    },
-    {
-      "indices": [
-        84,
-        85,
-        86,
-        87,
-        88,
-        89
-      ],
-      "count": 6,
-      "accept": 4,
-      "readback_valid": true,
-      "replace": 2
-    },
-    {
-      "indices": [
-        90,
-        91,
-        92,
-        93,
-        94,
-        95
-      ],
-      "count": 6,
-      "replace": 4,
-      "readback_valid": true,
-      "accept": 2
-    },
-    {
-      "indices": [
-        96,
-        97,
-        98,
-        99,
-        100,
-        101
-      ],
-      "count": 6,
-      "accept": 2,
-      "readback_valid": true,
-      "replace": 4
-    },
-    {
-      "indices": [
-        102,
-        103,
-        104,
-        105,
-        106,
-        107
-      ],
-      "count": 6,
-      "accept": 5,
-      "readback_valid": true,
-      "replace": 1
-    },
-    {
-      "indices": [
-        108,
-        109,
-        110,
-        111,
-        112,
-        113
-      ],
-      "count": 6,
-      "accept": 3,
-      "readback_valid": true,
-      "replace": 3
-    },
-    {
-      "indices": [
-        114,
-        115,
-        116,
-        117,
-        118,
-        119
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        120,
-        121
-      ],
-      "count": 2,
-      "accept": 2,
-      "readback_valid": true
-    }
-  ],
-  "amendments": [
-    {
-      "at": "2026-12-08T22:17:06.188852+08:00",
-      "i": 18,
-      "previous_start": 538.45,
-      "new_start": 261.435,
-      "source": "root_review",
-      "work_table_sha256": "4829e363d68b1bb6ea204d18bc32b3aca988eab6ee291727f85dcdc8ad9d142d"
-    },
-    {
-      "at": "2026-12-08T22:17:06.233846+08:00",
-      "i": 19,
-      "previous_start": 559.159,
-      "new_start": 279.99,
-      "source": "root_review",
-      "work_table_sha256": "9074e2669f590953a6fe332577058cd4eef2b012b2ddac6f927be95e53e37a51"
-    },
-    {
-      "at": "2026-12-08T22:17:06.275642+08:00",
-      "i": 20,
-      "previous_start": 562.204,
-      "new_start": 283.847,
-      "source": "root_review",
-      "work_table_sha256": "d5d15b4a05ab6d38fab4c0c7c3f2c74316d9c8621dfe0a10c3791d2ae8957640"
-    },
-    {
-      "at": "2026-12-08T22:17:06.317383+08:00",
-      "i": 21,
-      "previous_start": 806.46,
-      "new_start": 306.04,
-      "source": "root_review",
-      "work_table_sha256": "e51634f3dcab030f296991d36aca4bfd56653eaea5406638cdb0675f02170903"
-    },
-    {
-      "at": "2026-12-08T22:17:06.358948+08:00",
-      "i": 22,
-      "previous_start": 829.736,
-      "new_start": 312.241,
-      "source": "root_review",
-      "work_table_sha256": "aeff344727435d402a8ebaf2c20c546ae0c7b38f5f4a1321cc793dd5fcae5ade"
-    },
-    {
-      "at": "2026-12-08T22:17:06.400550+08:00",
-      "i": 23,
-      "previous_start": 1009.769,
-      "new_start": 366.259,
-      "source": "root_review",
-      "work_table_sha256": "ca14cae4d264880c34bbb804bc5d6a4ccb801eb41da94639daf831f04f2f4519"
-    },
-    {
-      "at": "2026-12-08T22:31:05.019754+08:00",
-      "i": 24,
-      "previous_start": 1034.472,
-      "new_start": 384.598,
-      "source": "root_review",
-      "work_table_sha256": "e884368d849f8cf5b8b0284aa71ff294026a363d37256a15c62c59541e79abbb"
-    },
-    {
-      "at": "2026-12-08T22:31:05.064028+08:00",
-      "i": 25,
-      "previous_start": 1085.435,
-      "new_start": 409.693,
-      "source": "root_review",
-      "work_table_sha256": "9060538387c8f47eb73909d13e6bb5f7f45d066b3537b833a07bac2c45df4e56"
-    },
-    {
-      "at": "2026-12-08T22:31:05.105879+08:00",
-      "i": 26,
-      "previous_start": 1091.387,
-      "new_start": 412.29,
-      "source": "root_review",
-      "work_table_sha256": "292e5c1f0e4d35798e1081c2d5c43bc005843fd1140e67a700d4b68ba5a7ad62"
-    },
-    {
-      "at": "2026-12-08T22:31:05.147483+08:00",
-      "i": 27,
-      "previous_start": 1437.1,
-      "new_start": 455.19,
-      "source": "root_review",
-      "work_table_sha256": "bc82349847b56fc01591426cb975752ad2e950739bb8714231f5e47471d5a08d"
-    },
-    {
-      "at": "2026-12-08T22:31:05.189432+08:00",
-      "i": 28,
-      "previous_start": 1439.48,
-      "new_start": 460.554,
-      "source": "root_review",
-      "work_table_sha256": "35a63d74eae22e0d00a789c1617ae4dd53444924196be9258c39bf436c154c6b"
-    },
-    {
-      "at": "2026-12-08T22:31:05.231160+08:00",
-      "i": 29,
-      "previous_start": 1450.367,
-      "new_start": 489.754,
-      "source": "root_review",
-      "work_table_sha256": "7d916009d3ccb18e5642f32db31899d0f82502fe6ced9841afe08dbeb0457b75"
-    },
-    {
-      "at": "2026-12-08T22:48:46.519221+08:00",
-      "i": 30,
-      "previous_start": 503.76,
-      "new_start": 504.491,
-      "source": "root_review",
-      "work_table_sha256": "fbe8f24bfbee132138ef69a4960d245131d51ddd7653a5c7db11c093454c6b28"
-    },
-    {
-      "at": "2026-12-08T22:48:46.606638+08:00",
-      "i": 32,
-      "previous_start": 537.879,
-      "new_start": 538.45,
-      "source": "root_review",
-      "work_table_sha256": "7a43c5e53e5a092add7f29b003fca1572ec537bc2c409090d47b002557cd8097"
-    },
-    {
-      "at": "2026-12-08T22:48:46.648125+08:00",
-      "i": 33,
-      "previous_start": 544.16,
-      "new_start": 544.657,
-      "source": "root_review",
-      "work_table_sha256": "95b73b362426d0519786fe13c71f96565c7e82cf7cf65448c6261af10637b268"
-    },
-    {
-      "at": "2026-12-08T22:48:46.731465+08:00",
-      "i": 35,
-      "previous_start": 584.675,
-      "new_start": 575.37,
-      "source": "root_review",
-      "work_table_sha256": "a97bf1c04ed91d5808eb0ffa8936c2e0177b88aae806ac68ce023a7300aa7794"
-    },
-    {
-      "at": "2026-12-08T22:58:36.179131+08:00",
-      "i": 36,
-      "previous_start": 599.85,
-      "new_start": 604.28,
-      "source": "root_review",
-      "work_table_sha256": "aff884affe94b914d3086582298e523b0b1dae0fc823ba4166479a3916b809b5"
-    },
-    {
-      "at": "2026-12-08T22:58:36.224056+08:00",
-      "i": 37,
-      "previous_start": 602.38,
-      "new_start": 608.14,
-      "source": "root_review",
-      "work_table_sha256": "1649fe4fbfca8c5864b57fd8fa1ec717b00a0281c4bf8b9340c02af885832a89"
-    },
-    {
-      "at": "2026-12-08T22:58:36.307051+08:00",
-      "i": 39,
-      "previous_start": 629.279,
-      "new_start": 629.08,
-      "source": "root_review",
-      "work_table_sha256": "43c83b5451bcb82e8181d59fcb1a05927f3b792fe71bf894911df66b57093444"
-    },
-    {
-      "at": "2026-12-08T22:58:36.349309+08:00",
-      "i": 40,
-      "previous_start": 639.215,
-      "new_start": 653.31,
-      "source": "root_review",
-      "work_table_sha256": "1084a51df7b852d9ff87cc79c36ea7f8fea6c7a10a77e846a4ad3024827f3410"
-    },
-    {
-      "at": "2026-12-08T22:58:36.391712+08:00",
-      "i": 41,
-      "previous_start": 657.181,
-      "new_start": 658.25,
-      "source": "root_review",
-      "work_table_sha256": "33f162b35a51cf4746ed7a9f91bb4a934073544e630c8c693ef530b908273bad"
-    },
-    {
-      "at": "2026-12-08T23:18:34.199465+08:00",
-      "i": 42,
-      "previous_start": 670.626,
-      "new_start": 669.83,
-      "source": "root_review",
-      "work_table_sha256": "c3fe3279521efd196aa416943279443ab4ffd8745ccbd3b1459fc05e39e1365b"
-    },
-    {
-      "at": "2026-12-08T23:18:34.367151+08:00",
-      "i": 46,
-      "previous_start": 715.179,
-      "new_start": 713.321,
-      "source": "root_review",
-      "work_table_sha256": "a59ad47a37ff1473839c27ff9a6ce4ca4b363fcec2ffda5b9af84fcb6b8f5c00"
-    },
-    {
-      "at": "2026-12-08T23:42:50.864280+08:00",
-      "i": 48,
-      "previous_start": 751.129,
-      "new_start": 751.94,
-      "source": "root_review",
-      "work_table_sha256": "95be613fc2f79203d0379308ca6fcc80c591d8b2d07d86193e32e0a0cdf02256"
-    },
-    {
-      "at": "2026-12-08T23:42:50.909293+08:00",
-      "i": 49,
-      "previous_start": 757.365,
-      "new_start": 755.8,
-      "source": "root_review",
-      "work_table_sha256": "4022f0323a338cadf0a0edb0f9f2c55a34cfd2812c876c9966989f4f7fde1e3d"
-    },
-    {
-      "at": "2026-12-08T23:42:50.951131+08:00",
-      "i": 50,
-      "previous_start": 798.798,
-      "new_start": 796.644,
-      "source": "root_review",
-      "work_table_sha256": "80e5f684f87e079c0386b104eb0e72fc80aee6be3dfdaa0359d08b668aa1c062"
-    },
-    {
-      "at": "2026-12-08T23:50:42.288268+08:00",
-      "i": 57,
-      "previous_start": 885.365,
-      "new_start": 887.87,
-      "source": "root_review",
-      "work_table_sha256": "a43a97303d32b31c2541d628129194f5ff2b0d7f4a9ea87a1db430eb9fb7e022"
-    },
-    {
-      "at": "2026-12-08T23:50:42.330851+08:00",
-      "i": 58,
-      "previous_start": 904.426,
-      "new_start": 899.22,
-      "source": "root_review",
-      "work_table_sha256": "7195d2ed5fac55c0f32e23d1eb37537bd51e837cf84f13693569747eafcdc705"
-    },
-    {
-      "at": "2026-12-08T23:50:42.373149+08:00",
-      "i": 59,
-      "previous_start": 903.98,
-      "new_start": 904.426,
-      "source": "root_review",
-      "work_table_sha256": "adf42c72e4864a607bf3948e9110720d516f00318d5848637260a7b0616b017f"
-    },
-    {
-      "at": "2026-12-09T00:14:28.162592+08:00",
-      "i": 60,
-      "previous_start": 936.384,
-      "new_start": 936.42,
-      "source": "root_review",
-      "work_table_sha256": "2695a36baf5c00bb7475a639f8804817e664d2589a7cbc7d307be06c4bb43c3d"
-    },
-    {
-      "at": "2026-12-09T00:14:28.249462+08:00",
-      "i": 62,
-      "previous_start": 953.523,
-      "new_start": 950.25,
-      "source": "root_review",
-      "work_table_sha256": "b8116519d77893799273aa0916212d11c46e432a0cc80fafe2e7d6546edca4b7"
-    },
-    {
-      "at": "2026-12-09T00:14:28.291912+08:00",
-      "i": 63,
-      "previous_start": 953.34,
-      "new_start": 953.523,
-      "source": "root_review",
-      "work_table_sha256": "353ee265d6f9e651003cb0e3abe02395f853990cdc969c6f8063b9012294170a"
-    },
-    {
-      "at": "2026-12-09T00:14:28.334537+08:00",
-      "i": 64,
-      "previous_start": 994.691,
-      "new_start": 997.832,
-      "source": "root_review",
-      "work_table_sha256": "9cb476df3d670c7ed5ec943589fb4b66aa36305e2aee613cd3c2baae80db3aad"
-    },
-    {
-      "at": "2026-12-09T00:17:41.163979+08:00",
-      "i": 66,
-      "previous_start": 1035.695,
-      "new_start": 1034.472,
-      "source": "root_review",
-      "work_table_sha256": "45d9cc169817df8673894dd8ccb97fea006b44031b9a3efa3ac93f53343ec506"
-    },
-    {
-      "at": "2026-12-09T00:52:41.545419+08:00",
-      "i": 78,
-      "previous_start": 1194.01,
-      "new_start": 1194.26,
-      "source": "root_review",
-      "work_table_sha256": "49c2e3b3eb39089f1fa3eedf2e04f9015632878fc9d078e512787c08ec858f88"
-    },
-    {
-      "at": "2026-12-09T00:52:41.632220+08:00",
-      "i": 80,
-      "previous_start": 1221.15,
-      "new_start": 1221.491,
-      "source": "root_review",
-      "work_table_sha256": "49fe491f5968089727386a77ef953aa3498398e2ca032d1360c639eda606fb53"
-    },
-    {
-      "at": "2026-12-09T00:52:41.674070+08:00",
-      "i": 81,
-      "previous_start": 1264.25,
-      "new_start": 1265.154,
-      "source": "root_review",
-      "work_table_sha256": "59a791b94e50207bcf31122a40d5e9929f05362f4d8e72377350aa189cd1bf26"
-    },
-    {
-      "at": "2026-12-09T00:56:07.696000+08:00",
-      "i": 87,
-      "previous_start": 1366.34,
-      "new_start": 1366.599,
-      "source": "root_review",
-      "work_table_sha256": "f213eebb1b111d686b7cdb2e82021b2fe7271e67172886b33f3dea959c56a120"
-    },
-    {
-      "at": "2026-12-09T00:56:07.738177+08:00",
-      "i": 88,
-      "previous_start": 1399.04,
-      "new_start": 1399.463,
-      "source": "root_review",
-      "work_table_sha256": "af6f5c68278ee5eb7eee312c1980a5c088d9fa973bf2776857fba05ffe4e21b4"
-    },
-    {
-      "at": "2026-12-09T00:59:09.181853+08:00",
-      "i": 90,
-      "previous_start": 1424.4,
-      "new_start": 1424.802,
-      "source": "root_review",
-      "work_table_sha256": "e297dcb0958cb034ea99b9a7b91460013c3b5d79b6e24d03009fc76821728339"
-    },
-    {
-      "at": "2026-12-09T00:59:09.269039+08:00",
-      "i": 92,
-      "previous_start": 1452.55,
-      "new_start": 1453.119,
-      "source": "root_review",
-      "work_table_sha256": "9e6acb299b42fb6d3ee930ae31bcc352c20f09cd4f89becd06903416bbc8dfcc"
-    },
-    {
-      "at": "2026-12-09T00:59:09.353785+08:00",
-      "i": 94,
-      "previous_start": 1484.73,
-      "new_start": 1485.003,
-      "source": "root_review",
-      "work_table_sha256": "8368c686f0349458b2e9cb4f7c45c7fe438afcd9bf515e6ba8ae464cf06cb40b"
-    },
-    {
-      "at": "2026-12-09T00:59:09.396330+08:00",
-      "i": 95,
-      "previous_start": 1511.37,
-      "new_start": 1511.971,
-      "source": "root_review",
-      "work_table_sha256": "ce49c7b14060d898154415c3a2c2fa0755e6e78f0e2dc160bd6ca19406a9deda"
-    },
-    {
-      "at": "2026-12-09T01:03:24.285417+08:00",
-      "i": 97,
-      "previous_start": 1527.6,
-      "new_start": 1527.846,
-      "source": "root_review",
-      "work_table_sha256": "f01da46dc8b2e8eac74bf1faff5cf5d9ca5c68bb47c309f5dbeb7910bb72dc37"
-    },
-    {
-      "at": "2026-12-09T01:03:24.327087+08:00",
-      "i": 98,
-      "previous_start": 1576.86,
-      "new_start": 1577.185,
-      "source": "root_review",
-      "work_table_sha256": "dec693e6a015898762933de329df5842d2493f37575f83cbc8fd2aec9aac2cd6"
-    },
-    {
-      "at": "2026-12-09T01:03:24.368781+08:00",
-      "i": 99,
-      "previous_start": 1590.7,
-      "new_start": 1590.982,
-      "source": "root_review",
-      "work_table_sha256": "a8346ca07b8c77dc823086a187049748d852c1111d4b502f4eaa65a40e007987"
-    },
-    {
-      "at": "2026-12-09T01:03:24.410656+08:00",
-      "i": 100,
-      "previous_start": 1615.15,
-      "new_start": 1615.542,
-      "source": "root_review",
-      "work_table_sha256": "6ba08dc35d06b055abbfb57efd638274ea69be076fdf895cc6ea920fbfeacf1d"
-    },
-    {
-      "at": "2026-12-09T01:06:27.959263+08:00",
-      "i": 106,
-      "previous_start": 1750.84,
-      "new_start": 1751.08,
-      "source": "root_review",
-      "work_table_sha256": "6b085892dedbeb83b318a2024d50508c4370b310f40ab7f6a0bab2d2f6e305da"
-    },
-    {
-      "at": "2026-12-09T01:11:17.172683+08:00",
-      "i": 109,
-      "previous_start": 1834.44,
-      "new_start": 1834.718,
-      "source": "root_review",
-      "work_table_sha256": "ece054b63bd36b955885bcf6d7f581899c5758a46853d23f6155f4051f814c8a"
-    },
-    {
-      "at": "2026-12-09T01:11:17.262276+08:00",
-      "i": 111,
-      "previous_start": 1876.28,
-      "new_start": 1876.512,
-      "source": "root_review",
-      "work_table_sha256": "cf04062882b4f126d856630f39bc5af38328355a06c4d3a0fb6f37afdf9c46f2"
-    },
-    {
-      "at": "2026-12-09T01:11:17.306350+08:00",
-      "i": 112,
-      "previous_start": 1881.27,
-      "new_start": 1882.061,
-      "source": "root_review",
-      "work_table_sha256": "a07070244cc372b9a56428a1bf8b81f84f9362c13bc02af4fb2a57968cb45d08"
-    }
-  ],
-  "review_summary": {
-    "mode": "root_only_recheck_not_independent_reviewer",
-    "reviewed_count": 122,
-    "accept_count": 66,
-    "replace_count": 55,
-    "note_fix_count": 1,
-    "full_table_scope": true,
-    "start_inversions": 0,
-    "post_validation_amendment_count": 5,
-    "subagent_used": false
-  },
-  "final_review_sha256": "a80abfbf6e25c8466e6e6ad2abfbe8f926ede54b9d4b1c34f6c5d6998ba80e62",
   "sandbox_stale_after_post_validation_amendments_70_71": true,
-  "structural": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_structural_r2.json",
-  "structural_sha256": "398febf5129a7e401da4eb2e9cd17b8c588c6db91603e1e4ee966c29c7368d8c",
-  "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_sandbox_r2.json",
-  "sandbox_sha256": "903af98fb415cb59d5f3800d6ec60a86dd52a5b2b9fa2f6db724b7310eda07f5",
-  "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_earcheck_r2.md",
   "earcheck_sha256": "7b56962d0e7bf3e7795d923b5d4433850ca7a21d90ee157c06ad98d049f50ffb",
   "downstream_validation": {
     "pid_sync": "OK all five series",
@@ -11747,5 +10363,25 @@
     "sitemap_check": "與產生器一致",
     "completed_at": "2026-12-09T03:53:49.444545+08:00",
     "agent_marked_confirmed_or_reviewed": false
+  },
+  "golden_recalibration": {
+    "at": "2026-12-09T13:48:03.186543+08:00",
+    "source_commit": "237c244",
+    "source_SoT_sha256": "410128bd4796d926902f89bc1215e15a5c787bfbd78f4a1c2e38d3b7bded3478",
+    "golden_scope": "L1 all; L2 all; L3 0-50",
+    "previous_status": "series_audio_boundary_review_completed",
+    "previous_current_lecture": 21,
+    "previous_work_table": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_adjudication_r2_work.json",
+    "previous_final_table": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_adjudication_r2.json",
+    "series_lecture_history_preserved": true,
+    "skill": "audio_map3/skills/lengyanjing-milli-align/SKILL.md"
+  },
+  "lecture_order": [
+    3
+  ],
+  "adjustable_range": {
+    "first": 51,
+    "last": 100,
+    "reason": "L3 0-50 are user-confirmed golden; 51 left boundary is also frozen because confirmed 50.end must not change."
   }
 }
