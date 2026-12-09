@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "at": "2026-12-09T18:46:01.541243+08:00",
+  "reason": "external human update during L17 adjudication; latest L16 human golden supersedes agent r5 candidate and must never be overwritten",
+  "previous_SoT_sha256": "280e3f2730f77c503f0900bbaf01531d946767f30dc2f9ce9a311deffc2f4892",
+  "current_SoT_sha256": "32d1831fed57f31db32996fc50389284c5a4a6fc03d74c0997e56099f15df57f",
+  "changed_lectures": [
+    16
+  ],
+  "target_L17_identical": true,
+  "all_non16_lectures_identical": true,
+  "L16": {
+    "before_reviewed": false,
+    "after_reviewed": true,
+    "before_confirmed": 15,
+    "after_confirmed": 128,
+    "paragraphs": 128,
+    "timing_rows_changed": 94,
+    "protection": "latest human golden; old agent r5 tables are historical evidence only"
+  }
+}

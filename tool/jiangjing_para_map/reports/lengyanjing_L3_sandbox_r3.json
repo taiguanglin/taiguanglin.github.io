@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 3,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "410128bd4796d926902f89bc1215e15a5c787bfbd78f4a1c2e38d3b7bded3478",
+  "sandbox_sha256": "e1c11f80c1ebba26651d788c82a2b76976c5fefbffa1e8a0ac498a9b2cc0c2e7",
+  "actual_SoT_sha256": "e1c11f80c1ebba26651d788c82a2b76976c5fefbffa1e8a0ac498a9b2cc0c2e7",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    50,
+    0,
+    0
+  ],
+  "structural_sha256": "7ba68bae11ac481ac6b664117295c39d2ce3cab89381b9f6f8dfdd9ba549349e",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "total": 32,
+    "verdicts": {
+      "accept": 29,
+      "replace": 3
+    },
+    "replace_indices": [
+      75,
+      91,
+      92
+    ]
+  },
+  "change_summary": {
+    "rows": 50,
+    "start_changed": 48,
+    "forward": 47,
+    "later": 1,
+    "unchanged": 2,
+    "median_delta_seconds": -1.105,
+    "min_delta_seconds": -3.185,
+    "max_delta_seconds": 0.029
+  },
+  "metric": {
+    "covered_read_rows": 55,
+    "late_over_0_7": [
+      {
+        "i": 12,
+        "start": 250.586,
+        "t_first": 249.75,
+        "d": 0.84,
+        "cov": 0.99
+      },
+      {
+        "i": 17,
+        "start": 332.492,
+        "t_first": 331.73,
+        "d": 0.76,
+        "cov": 0.775
+      },
+      {
+        "i": 60,
+        "start": 1089.972,
+        "t_first": 1088.97,
+        "d": 1.0,
+        "cov": 0.795
+      }
+    ],
+    "early_over_0_7_count": 33,
+    "interpretation": "early多為刻意實體停頓lead-in，不作回歸；三筆late逐項裁定"
+  },
+  "metric_late_adjudications": [
+    {
+      "i": 12,
+      "d": 0.84,
+      "disposition": "confirmed人工段，start/end不可改；t_first=249.75是前段同字誤命中，未動golden"
+    },
+    {
+      "i": 17,
+      "d": 0.76,
+      "disposition": "confirmed人工段，start/end不可改；t_first=331.73是前段同字誤命中，未動golden"
+    },
+    {
+      "i": 60,
+      "d": 1.0,
+      "disposition": "t_first=1088.97是前段『迦葉和…』重複人名，本段完整段頭迦@1091.130、葉@1091.310；維持1089.972實停落點"
+    }
+  ],
+  "span": {
+    "span_ok": 96,
+    "skip_ok": 3,
+    "span_bad": 1,
+    "unknown": 1,
+    "residuals": [
+      {
+        "i": 89,
+        "verdict": "span_bad",
+        "reason": "主dump長洞；t_head=1710.290屬前段內容誤命中，雙切片證明本段想找師父自1685.01/1685.09起，保留±0.3s估計1685.050並列人工必聽"
+      },
+      {
+        "i": 100,
+        "verdict": "unknown",
+        "reason": "短收場文字不足強匹配；t_head=1921.410，start=1920.730為前段了END，lead 0.680s，末end=duration正確"
+      }
+    ]
+  },
+  "pin": {
+    "lecture_only": true,
+    "verbatim_verifiable": 29,
+    "pinned": 2,
+    "lead_in": 27,
+    "bleed": 0,
+    "no_verbatim_hit": 72,
+    "interpretation": "停頓lead-in增加是設計，不以pinned比例當人工正確率"
+  },
+  "batch_and_milli": {
+    "suspects": 5,
+    "short_guide_indices": [
+      14,
+      34,
+      45,
+      70
+    ],
+    "short_guide_reason": "下一句等短文本不足6字，工具no-evidence不是錯位證明",
+    "long_hole_index": 89,
+    "long_hole_reason": "fuzzy-early為長洞假命中，不採auto-fix"
+  },
+  "limitations": [
+    "agent逐段原音／ASR／實停對齊不是使用者人耳確認",
+    "confirmed/reviewed未代勾，L3 reviewed=false",
+    "[89]仍為±0.3s長洞估計，conf0.65"
+  ]
+}

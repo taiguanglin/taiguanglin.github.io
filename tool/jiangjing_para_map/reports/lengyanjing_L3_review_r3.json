@@ -1,0 +1,235 @@
+[
+  {
+    "i": 51,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重讀1005.37–1010.69字流與strict/soft：前段人@1009.070–1009.230、本段咱@1009.350，人工鏈值1009.330夾在兩者間；1008.008–1008.340仍在前段特定語句中。confirmed[50].end保護成立，維持1009.330，zero=false。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "原音strict/soft 1017.711–1019.701為完整長停，之後僅短收尾「大乘經的哈」，本段那@1020.610起「那麼看下一句」。1019.263位於長停.78，未切詞且符合L3人工短收尾lead-in，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重讀原字流與雙切片：句@1021.430–1021.570後即(繼)@1021.830、時(是)@1022.050、如@1022.930；strict 1022.436–1022.972切在「即時｜如來」內。切片文字同序但時基互斥未採，contact=句END 1021.570正確，維持conf0.75。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1026.724–1027.606左為經文主句、右僅短收尾深(學)@1027.550、奧(生)@1027.750，白話後@1028.330才開始。1027.218在實停.56，舊1028.920確已吞「後來呢」，故維持新值與conf0.75。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1031.640–1033.302後為短收尾「開始講法了」1033.260–1034.065，下@1034.470才進短導言。1032.936在長停.78，舊1034.680確切進下字；維持新值，short READ不改成zero。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段句END與本段法onset同為1035.110，法筵(院)@1035.270、清(聽)@1035.450；strict 1035.958–1036.352在「清眾｜得」內。無可用轉場實停，contact正確，舊1035.460會吞法筵清，維持1035.110。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1039.335–1039.993之後僅經文短收尾十方界，白話有@1041.090、些@1041.290、下@1041.570；1039.703在實停.56，舊1041.450已吞有些。未切迦陵仙音主句，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1062.295–1063.196後為短收尾世界去，經文可辨菩@1063.980起，恒沙缺字但菩薩來聚道場字流完整。1062.800在實停.56，舊1064.120切薩字；維持新值與conf0.75，不改zero。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重讀兩切片與主字流：前段侍者收尾後，下一句第一組自1153.370起。soft 1152.919–1153.416是最靠近段頭的實停，1153.307在其.78；與前一strict相隔0.333s未違規合併，舊1154.970已到第二組打結尾，維持新值與conf0.75。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "主字流兩組下一句，第二組句(局)END=1154.980，時(直)@1155.160、波(播)@1155.520、斯(生)@1155.740；soft 1154.002–1154.270在兩次打結之間不可切。contact=1154.980保住完整經文頭，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "月光哈END 1198.885，strict 1198.920–1199.258後才是他@1199.400、呢@1199.580、是@1199.640；1199.109在實停.56。1194.601–1197.838長洞不跨此界，未用其時間插值，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1234.795–1235.243之後是那一天忌日短收尾，因@1235.970、為@1236.210才進本段；1235.046在實停.56，舊1236.200切為字。1236.998–1237.324在本段古代詞中，維持新值與conf0.75。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段的END=1277.634，然@1277.910、後@1278.070、兼(堅)@1278.230；兩者間無實停，1271.739停仍屬自迎如來長句，1281.263停已進本段宴請解釋。contact正確，舊1278.260切兼字，維持1277.634。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段答END=1300.295，strict 1300.379–1300.704後下@1300.720、一@1300.920、句(張)@1301.240；1300.561在實停.56，舊1301.160已吞下一。長洞1296.874–1299.312之後仍有前段收尾，不用作界，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段句(張)END=1301.380，城(從)@1301.700、中@1301.920、復(富)@1302.160；之間無實停。1300.379停屬[70]左界，共用會壓零短導言；1303.529停在長者居士內。contact=1301.380正確，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1310.236–1311.135左為阿羅漢主句、右為短收尾應諸齋主，白話在@1312.350、城@1312.490；1310.739在實停.56，舊1312.490切城字。未切經文主句，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段句(行)END=1342.400，唯@1342.440、有@1342.620、阿@1342.860；之間無實停。1341.256停屬[73]左界，1343.319停在阿難先受內。contact保住「唯有阿難」完整段頭，維持1342.400。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "replace",
+    "start": 1353.36,
+    "conf": 0.75,
+    "raw_context_rechecked": true,
+    "reason": "初裁1351.683在strict 1350.004–1352.157內，但字流為途@1349.790→長停→中@1352.790、不(獨)@1352.870、歸@1353.260–1353.360；兩個停頓候選都把「途中」詞組拆成「途｜中」，不能作邊界。本段那@1353.500、么@1353.640、唯@1353.840，改取前段歸END=1353.360，避免切詞且保住「那麼唯有阿難」。",
+    "adjudication_note": "前段尾=途@1349.790，其後中@1352.790、不(獨)@1352.870、歸@1353.260–1353.360（途中獨歸）；own_first=那@1353.500、么@1353.640、唯@1353.840、有@1353.980、阿@1354.180、難(蘭)@1354.320，對應本段重引「那麼唯有阿難…」；COMM白話=唯有阿難先受別請重引；strict=1350.003563–1352.156812與1352.352271–1352.721604都在「途｜中」詞組之間，root覆核判定切詞，全部淘汰；soft=1354.558708–1354.780146已在本段唯有阿難之間，不取；歸與那之間無可用實停，contact=前段歸END 1353.360；R所有權=前段經文途中獨歸，本段阿難遠地供齋解釋，READ；舊值差=1353.870→1353.360（−0.510）；限制=長洞與經文同音仍在，conf0.75列人工試聽。ROOT_REVIEW_REPLACE：撤回初裁1351.683，原因是兩個早停均切開『途中』，不得為迎合短收尾規則而切詞。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1456.624–1457.343在過去之後、罪(意)@1457.210之前，之後業與本段打結這個佛佛教完整保留；1457.091在實停.65，未切罪業詞組，舊1458.430已進打結，維持新值與conf0.80。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1539.994–1540.806之後是六十二歲短收尾，首次還@1541.620、有@1541.720，第二遍還有在其後；1540.449在實停.56，舊1541.780確吞首次還有，維持新值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1560.137–1560.479在但@1560.370之前，能完整帶入「但是很混亂」短收尾；所@1561.850才進本段。1560.329在實停.56，舊1561.910切以字，維持；較晚soft只涵蓋很混亂，不作首選。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1630.091–1630.563之後是「這個佛制的」短收尾，接著在@1631.470、佛@1632.230、制@1632.490、當@1633.330；1630.355在實停.56。後兩個停頓分別切「在｜佛制」與「佛制｜當中」，不可採，維持新值並保留>2s耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1661.513–1661.926在這@1661.880之前，後接完整「這個精舍，精舍里」短收尾與打結；然@1663.860才進本段。1661.744在實停.56；1662.916停是精舍打結內部，不能採，維持新值並列>2s耳核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "兩新切片均為跑掉啊→想@1685.010／1685.090→想找師父去，前段末啊1684.770／1684.830；1683–1688原音重測無可用邊界實停且mean=-12.1dB，長洞是有聲ASR失效。1679.098長停會吞前段不知道講什麼，淘汰；1685.050保留為±0.3s接觸估計，conf0.65，人工必聽。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1713.875–1714.202後是點很重要短收尾，如@1715.230、果@1715.330才進「如果你」；1714.058在實停.56，舊值同區且新字流證明未吞如果。長洞時基限制保留conf0.70，人工試聽。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "replace",
+    "start": 1746.62,
+    "conf": 0.85,
+    "raw_context_rechecked": true,
+    "reason": "初裁1744.456在strict 1744.217–1744.643內，但原字流是出@1744.020–1744.255→停→去@1744.620–1744.820，直接切開「出去」。本段然@1746.780、後@1746.960、再@1747.280；改取前段規則END=1746.620，避免切詞。",
+    "adjudication_note": "前段尾=這@1745.240、是@1745.380、當@1745.520、時@1745.700、的@1746.200、規@1746.300、則@1746.400–1746.620（這是當時的規則）；own_first=然@1746.780、後@1746.960、再@1747.280、往@1747.440，逐字「然後再往上走」；COMM白話=然後再往上走初禪結伴；strict=1744.216729–1744.643271在出@1744.020–1744.255與去@1744.620–1744.820之間，root覆核判定切開『出去』，淘汰；1747.095以後已在本段然後詞中，不取；則與然之間無其他可用實停，contact=前段則END 1746.620；R所有權=前段滅淫欲後見人規則，本段初禪與二禪出行，READ；舊值差=1746.970→1746.620（−0.350）；限制=無。ROOT_REVIEW_REPLACE：撤回初裁1744.456，原因為早停直接切開『出去』，不得以短收尾為由切詞。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "replace",
+    "start": 1762.35,
+    "conf": 0.85,
+    "raw_context_rechecked": true,
+    "reason": "初裁1760.632在「一個｜人出去了」之間，另一候選1761.693又直接切「出｜去」；兩者都破壞短收尾「一個人出去了」的完整性。前段了END=1762.350且本段同@1762.350，contact明確，撤回前移。",
+    "adjudication_note": "前段尾=一@1760.100、個@1760.220、人@1761.010、出@1761.170、去@1761.830、了@1762.150–1762.350（一個人出去了）；own_first=同@1762.350、時@1762.890、可@1763.210、以@1763.410，逐字「同時可以」；COMM白話=同時可以远游方位更廣；strict=1760.380208–1760.830583把『一個』與『人出去了』拆開，strict=1761.491437–1761.851875又切『出｜去』，root覆核判定兩者皆不可用；soft=1762.600271–1762.853083已在本段同時之間，不取；前段了與本段同接觸，contact=前段了END 1762.350；R所有權=前段二禪可獨行，本段远游範圍更廣，READ；舊值差=1763.030→1762.350（−0.680）；限制=無。ROOT_REVIEW_REPLACE：撤回初裁1760.632，兩個早停都破壞『一個人出去了』短收尾完整性。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段遊(用)END=1778.580且因@1778.580，strict 1778.810–1779.636切在「因｜為」之間，舊1779.219正在其中；較早停與本界間有長篇二禪远游內容。contact=1778.580正確，維持conf0.75。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1847.458–1848.907在「很」之後、「容易生病」之前，未切容易或生病詞語；所@1849.810、以@1849.990、佛@1850.110才進本段。1848.588在長停.78，舊1850.110切佛字，維持新值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1864.402–1865.037在「可能」之後、「會死掉」之前，後續「所以禁止远游」與本段「我只有到…」完整；1864.815在實停.65，未切單詞。此為含結果句的短收尾lead-in，仍列−3.185s人工必聽，維持conf0.80。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段哈END與本段那onset同為1902.560；strict 1902.804–1903.199切「那｜麼」、1903.480–1903.800切「麼｜在」，兩個都不能採。contact保住「那麼在這裡」，維持1902.560。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段了END=1920.730，今@1921.410、天@1921.730才進收場；之間無可用實停，1923.600–1925.483是收場後尾靜音。contact正確，末READ end維持真實duration 1925.489，維持1920.730。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]
