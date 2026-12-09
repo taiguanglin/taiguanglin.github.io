@@ -54,7 +54,8 @@ def main():
     for q in range(len(stream.norm)):
         onset = stream.t_of(q)
         if onset is not None and lo <= onset <= hi:
-            chars.append({"char": stream.norm[q], "onset": round(onset, 3), "end": round(stream.t_end_of(q), 3)})
+            chars.append(f"{stream.norm[q]}@{onset:.3f}–{stream.t_end_of(q):.3f}")
+    raw_lines = ["  ".join(chars[pos:pos + 8]) for pos in range(0, len(chars), 8)]
     event_groups = {}
     for kind in ("strict", "soft"):
         events = []
@@ -76,7 +77,7 @@ def main():
         "next": None if i + 1 >= len(paragraphs) else {"start": paragraphs[i+1]["start"], "text": paragraphs[i+1]["text"]},
         "left_boundary_frozen": bool(i > 0 and paragraphs[i-1].get("confirmed") is True),
         "old_adjudication": old,
-        "evidence": {"dump": str(dump_path), "pauses": str(pauses_path), "merge_gap_seconds": 0.10, "window": [lo, hi], "chars": chars, "physical_pauses": event_groups},
+        "evidence": {"dump": str(dump_path), "pauses": str(pauses_path), "merge_gap_seconds": 0.10, "window": [lo, hi], "raw_lines": raw_lines, "physical_pauses": event_groups},
     }
     print(json.dumps(result, ensure_ascii=False, indent=2, allow_nan=False))
 

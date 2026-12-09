@@ -1216,9 +1216,55 @@ def _merge_sutra_clauses(blocks, series="liuzutanjing"):
     return out
 
 
+# 少數偈頌師父是「兩首（各兩句）一氣念完、再一起講解」，音檔順序是
+# 偈1 → 偈2 → 解1 → 解2，與書面「偈1 解1 偈2 解2」相反。段落跟播以文件順序
+# 對音檔，這種排法會讓第 2 首偈的時間落在第 1 段講解裡（六祖壇經 L15 實例：
+# 75/77 兩句一起念 1303.7–1310.0，76/78 兩段講解 1310.6–1341.8）。故依音檔
+# 把它們接成「一段經文（兩首偈）＋一段講解（兩段併一）」。
+# 鍵＝講次；值＝(前一段開頭, 後一段開頭)；後段文字併入前段並前移。
+# 只列師父真的連著念的組，其餘偈句（念一句講一句）一律不動。
+_LZ_RECITED_TOGETHER = {
+    15: (
+        ("迷人修福不修道", "布施供养福无边"),
+        ("迷闷的人只知道修福", "布施和供养的功德"),
+    ),
+}
+
+
+def _merge_recited_together(blocks):
+    """把 `_LZ_RECITED_TOGETHER` 列出的前後兩段接成一段（後段前移併入前段）。
+
+    S1 E1 S2 E2 → (S1S2) E1 E2 → (S1S2) (E1E2)：後段（S2／E2）的文字接到
+    前段尾端並刪除原段，其餘段落順序不變。找不到（文字改版）就整組跳過，
+    不猜測、不動其他段落。
+    """
+    starts = [i for i, b in enumerate(blocks) if b["kind"] == "h2"] + [len(blocks)]
+    out = list(blocks[:starts[0]])
+    for s, e in zip(starts, starts[1:]):
+        body = list(blocks[s + 1:e])
+        for head, tail in _LZ_RECITED_TOGETHER.get(blocks[s].get("lecture"), ()):
+            ib = next((k for k, b in enumerate(body)
+                       if b["kind"] in ("para", "quote") and b["text"].startswith(tail)), None)
+            if ib is None:
+                continue
+            # 往前找**最近**的同類段（講次開頭另有一份全章經文也以同句開頭，
+            # 不能用首次命中，否則會併到那份全文經文上）。
+            ia = next((k for k in range(ib - 1, -1, -1)
+                       if body[k]["kind"] == body[ib]["kind"]
+                       and body[k]["text"].startswith(head)), None)
+            if ia is None or ia >= ib:
+                continue
+            body[ia] = dict(body[ia], text=_join(body[ia]["text"], body[ib]["text"]))
+            del body[ib]
+        out.append(blocks[s])
+        out += body
+    return out
+
+
 def parse_liuzutanjing(ctx):
     _parse_jiangjing(ctx)
     ctx.blocks = _merge_sutra_clauses(_fix_inline_sutra_layout(ctx.blocks))
+    ctx.blocks = _merge_recited_together(ctx.blocks)
     return True
 
 
