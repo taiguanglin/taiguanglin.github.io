@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 21,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "sha256": {
+    "baseline": "61ef463e7f7c8194465c943ad8de08acd81800fc4735613307b588ddf28957ec",
+    "sandbox_all_three_applies": "9d9b65355b480bdc2f35eeef9bfc588a676326bfb32ac4cc19fd559b222badff"
+  },
+  "apply": {
+    "first_changes": 122,
+    "second_changes": 0,
+    "third_changes": 0,
+    "SoT_byte_identical_to_sandbox": true,
+    "repo_SoT_untouched": true,
+    "post_apply_repo_matches_v2": true,
+    "actual_audits_match_v2": true
+  },
+  "audit_status": "complete_v2_before_after_all_tools_passed_with_adjudicated_residuals",
+  "structural_report": "tool/jiangjing_para_map/reports/lengyanjing_L21_merged_structural_r2.json",
+  "metric": {
+    "before": {
+      "n": 8,
+      "within_0_3": "4/8 (50%)",
+      "within_0_7": "6/8 (75%)",
+      "median": -0.345,
+      "mean": -0.448,
+      "min": -1.33,
+      "max": 0.01
+    },
+    "after_v2": {
+      "n": 63,
+      "within_0_3": "31/63 (49%)",
+      "within_0_7": "55/63 (87%)",
+      "median": -0.26,
+      "mean": -0.25,
+      "min": -1.08,
+      "max": 2.38
+    },
+    "coverage_interpretation": "8→63；覆蓋增加來自窗外錯位修正，但無覆蓋仍不視為正確。",
+    "residuals": [
+      {
+        "i": 18,
+        "d": -0.79,
+        "classification": "intentional_pause_lead_in",
+        "adjudication": "strict停頓；own_first=明@262.220。"
+      },
+      {
+        "i": 21,
+        "d": -1.08,
+        "classification": "contact_and_guide_lead_in",
+        "adjudication": "那／下一句過場；own_first=何@307.120。"
+      },
+      {
+        "i": 34,
+        "d": -1.02,
+        "classification": "pause_and_guide_lead_in",
+        "adjudication": "實停與下一句；own_first=如@571.170。"
+      },
+      {
+        "i": 47,
+        "d": -0.81,
+        "classification": "metric_later_phrase",
+        "adjudication": "start對應做@722.800前的strict，metric取較晚從@723.440。"
+      },
+      {
+        "i": 91,
+        "d": -0.78,
+        "classification": "contact_short_soft_below_threshold",
+        "adjudication": "soft<0.3s；own_first=如@1429.610。"
+      },
+      {
+        "i": 103,
+        "d": -0.73,
+        "classification": "pause_filler_requote_lead_in",
+        "adjudication": "strict＋然後呢＋集知居中重引。"
+      },
+      {
+        "i": 105,
+        "d": 2.38,
+        "classification": "metric_previous_paragraph_false_hit",
+        "adjudication": "t_first=前段i104見@1721.130；本段見聞怎麼來在1723.740。"
+      },
+      {
+        "i": 119,
+        "d": 1.1,
+        "classification": "metric_previous_paragraph_false_hit",
+        "adjudication": "t_first=前段i118的@1974.050；本段那@1975.640。"
+      }
+    ]
+  },
+  "batch_verify": {
+    "before_suspects": 58,
+    "after_suspects": 5,
+    "before_verbatim": 4,
+    "after_verbatim": 27,
+    "auto_fix": 0,
+    "residuals": [
+      {
+        "i": 8,
+        "adjudication": "fuzzy命中同段較晚注意力重述，score=0.271，非段首錯位。"
+      },
+      {
+        "i": 29,
+        "adjudication": "ASR洞no-evidence；三切片文字與strict實停支持，保留conf=0.7。"
+      },
+      {
+        "i": 30,
+        "adjudication": "主dump只命中本段後半頭中作聲；阿難開頭由切片與strict支持。"
+      },
+      {
+        "i": 61,
+        "adjudication": "fuzzy命中本段較晚舌頭不動重述，start=938.633仍對應不動之時開頭。"
+      },
+      {
+        "i": 67,
+        "adjudication": "fuzzy命中本段較晚知味性重述，contact=1036.460正確。"
+      },
+      {
+        "i": 70,
+        "adjudication": "已透過完整post-validation重裁1098.262，v2不再出現early或引文瘦旗標。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 98,
+    "after_defects": 7,
+    "chain_breaks": 0,
+    "interpretation": "六個章首全文zero為刻意保護；i29 ASR洞已補證，非未判定。"
+  },
+  "span_audit": {
+    "before": {
+      "span_ok": 9,
+      "skip_ok": 43,
+      "span_bad": 54,
+      "unknown": 16
+    },
+    "after": {
+      "span_ok": 81,
+      "skip_ok": 6,
+      "span_bad": 5,
+      "unknown": 30
+    },
+    "residuals": [
+      {
+        "i": 25,
+        "adjudication": "t_head=405.370命中前段i24白話，非本段如是見精。"
+      },
+      {
+        "i": 29,
+        "adjudication": "t_head=474.170命中前段i28白話，非本段非自然性。"
+      },
+      {
+        "i": 30,
+        "adjudication": "主dump ASR洞；切片恢復阿難與急塞其耳，非zero。"
+      },
+      {
+        "i": 61,
+        "adjudication": "t_head=943.090是本段較晚重述，start=938.633不變。"
+      },
+      {
+        "i": 67,
+        "adjudication": "t_head=1046.820是本段較晚重述，start=1036.460不變。"
+      }
+    ]
+  },
+  "pin_check": {
+    "before": {
+      "verbatim_verifiable": 104,
+      "pinned": 12,
+      "lead_in": 91,
+      "bleed": 1
+    },
+    "after": {
+      "verbatim_verifiable": 130,
+      "pinned": 9,
+      "lead_in": 120,
+      "bleed": 1
+    },
+    "new_bleed": 0,
+    "interpretation": "lead-in增加是停頓轉場制設計；既有bleed在L18，非本講新增。"
+  },
+  "limitations": [
+    "root_only_recheck_not_independent_reviewer",
+    "ASR洞與弱證據段已列earcheck，不能宣稱人耳完成",
+    "metric/span/pin無覆蓋不等於正確",
+    "reviewed=false時不得由agent代勾或注入"
+  ]
+}

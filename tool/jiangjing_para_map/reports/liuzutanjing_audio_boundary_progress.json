@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "series": "liuzutanjing",
-  "workflow": "L10_L11_golden_r4_r5_post_validation_evidence_recheck",
-  "status": "lecture_15_review_merge_complete",
+  "workflow": "L10_L11_golden_L16_r4",
+  "status": "lecture_16_root_review_in_progress",
   "lecture_order": [
     12,
     13,
@@ -21,16 +21,11 @@
     26,
     27
   ],
-  "current_lecture": 15,
-  "current_audio": "2025年9月3日Tai师父讲经·六祖坛经(15).opus",
-  "current_paragraph_count": 114,
+  "current_lecture": 16,
+  "current_audio": "2025年9月4日Tai师父讲经·六祖坛经(16).opus",
+  "current_paragraph_count": 128,
   "next_i": null,
   "completed_indices": [
-    10,
-    11,
-    12,
-    13,
-    14,
     15,
     16,
     17,
@@ -129,15 +124,29 @@
     110,
     111,
     112,
-    113
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
   ],
   "completed_lectures": [
     12,
     13,
-    14
+    14,
+    15
   ],
   "pending_lectures": [
-    15,
     16,
     17,
     18,
@@ -153,260 +162,278 @@
   ],
   "batch_history": [
     {
-      "lo": 10,
-      "hi": 15,
+      "lo": 15,
+      "hi": 20,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        11,
-        12,
-        13,
-        14,
-        15
-      ]
-    },
-    {
-      "lo": 16,
-      "hi": 21,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        15,
         16,
         17,
         18,
         19,
-        20,
-        21
+        20
       ]
     },
     {
-      "lo": 22,
-      "hi": 27,
+      "lo": 21,
+      "hi": 26,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        21,
         22,
         23,
         24,
         25,
-        26,
-        27
+        26
       ]
     },
     {
-      "lo": 28,
-      "hi": 33,
+      "lo": 27,
+      "hi": 32,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        27,
         28,
         29,
         30,
         31,
-        32,
-        33
+        32
       ]
     },
     {
-      "lo": 34,
-      "hi": 39,
+      "lo": 33,
+      "hi": 38,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        33,
         34,
         35,
         36,
         37,
-        38,
-        39
+        38
       ]
     },
     {
-      "lo": 40,
-      "hi": 45,
+      "lo": 39,
+      "hi": 44,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        39,
         40,
         41,
         42,
         43,
-        44,
-        45
+        44
       ]
     },
     {
-      "lo": 46,
-      "hi": 51,
+      "lo": 45,
+      "hi": 50,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        45,
         46,
         47,
         48,
         49,
-        50,
-        51
+        50
       ]
     },
     {
-      "lo": 52,
-      "hi": 57,
+      "lo": 51,
+      "hi": 56,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        51,
         52,
         53,
         54,
         55,
-        56,
-        57
+        56
       ]
     },
     {
-      "lo": 58,
-      "hi": 63,
+      "lo": 57,
+      "hi": 62,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        57,
         58,
         59,
         60,
         61,
-        62,
-        63
+        62
       ]
     },
     {
-      "lo": 64,
-      "hi": 69,
+      "lo": 63,
+      "hi": 68,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        63,
         64,
         65,
         66,
         67,
-        68,
-        69
+        68
       ]
     },
     {
-      "lo": 70,
-      "hi": 75,
+      "lo": 69,
+      "hi": 74,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        69,
         70,
         71,
         72,
         73,
-        74,
-        75
+        74
       ]
     },
     {
-      "lo": 76,
-      "hi": 81,
+      "lo": 75,
+      "hi": 80,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        75,
         76,
         77,
         78,
         79,
-        80,
-        81
+        80
       ]
     },
     {
-      "lo": 82,
-      "hi": 87,
+      "lo": 81,
+      "hi": 86,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        81,
         82,
         83,
         84,
         85,
-        86,
-        87
+        86
       ]
     },
     {
-      "lo": 88,
-      "hi": 93,
+      "lo": 87,
+      "hi": 92,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        87,
         88,
         89,
         90,
         91,
-        92,
-        93
+        92
       ]
     },
     {
-      "lo": 94,
-      "hi": 99,
+      "lo": 93,
+      "hi": 98,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        93,
         94,
         95,
         96,
         97,
-        98,
-        99
+        98
       ]
     },
     {
-      "lo": 100,
-      "hi": 105,
+      "lo": 99,
+      "hi": 104,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        99,
         100,
         101,
         102,
         103,
-        104,
-        105
+        104
       ]
     },
     {
-      "lo": 106,
-      "hi": 111,
+      "lo": 105,
+      "hi": 110,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        105,
         106,
         107,
         108,
         109,
-        110,
-        111
+        110
       ]
     },
     {
-      "lo": 112,
-      "hi": 113,
-      "count": 2,
+      "lo": 111,
+      "hi": 116,
+      "count": 6,
       "readback_valid": true,
       "high_risk": [
+        111,
         112,
-        113
+        113,
+        114,
+        115,
+        116
+      ]
+    },
+    {
+      "lo": 117,
+      "hi": 122,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        117,
+        118,
+        119,
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "lo": 123,
+      "hi": 127,
+      "count": 5,
+      "readback_valid": true,
+      "high_risk": [
+        123,
+        124,
+        125,
+        126,
+        127
       ]
     }
   ],
-  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L15_adjudication_r5_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L15_adjudication_r5.json",
+  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L16_adjudication_r4_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L16_adjudication_r4.json",
   "baseline": {
-    "snapshot": "/tmp/liuzutanjing_before_L15_r5.json",
-    "sha256": "e1a793c50b051847868c6c744444e3503eb584eea8f8cadca0fe2695eb37c863",
-    "current_SoT_sha256": "e1a793c50b051847868c6c744444e3503eb584eea8f8cadca0fe2695eb37c863",
-    "protection": "L1-L14 and every confirmed/reviewed flag frozen; all non-target lectures canonical JSON byte-identical"
+    "snapshot": "/tmp/liuzutanjing_before_L16_r4.json",
+    "sha256": "159e3c91e5bf7abc30c219c6f67ff76f08cdcbaca74e0535a43418845ef93699",
+    "current_SoT_sha256": "159e3c91e5bf7abc30c219c6f67ff76f08cdcbaca74e0535a43418845ef93699",
+    "protection": "L1-L14 human golden and every confirmed/reviewed flag frozen; L15 r5 and all other non-target lectures canonical JSON byte-identical"
   },
   "evidence": {
     "10": {
@@ -467,7 +494,127 @@
     "16": {
       "dump": "/tmp/funasr_cache/liuzutanjing/16.json",
       "sha256": "ebc0d69b8f0b18278e602967ebc1febf5d7f01d19f4f872f7e76dd0303fc0e20",
-      "bytes": 401853
+      "bytes": 401853,
+      "r4_audio": {
+        "path": "/Users/paul/tai/audio/jiangjing/2025年9月4日Tai师父讲经·六祖坛经(16).opus",
+        "duration": 2028.303,
+        "sha256": "f0d4ae2e9eff8c7faac151e7780993ddf4ff403273c86d4206e3603742cfade7"
+      },
+      "r4_strict": {
+        "path": "/tmp/l16_r4_pauses/strict.log",
+        "sha256": "60ccbafd6d6dc0e05c3a847c82e56419ff6d9c12dc3aca9c82832d2325f9a4c1",
+        "bytes": 105050,
+        "threshold": "-28dB:d=0.20"
+      },
+      "r4_soft": {
+        "path": "/tmp/l16_r4_pauses/soft.log",
+        "sha256": "793448d55dc2edd09e6220bf9c445b21f2ee13f76743d8cb21b4c9cfeec18297",
+        "bytes": 120838,
+        "threshold": "-22dB:d=0.20"
+      },
+      "r4_volume": {
+        "path": "/tmp/l16_r4_pauses/volume.log",
+        "sha256": "cd8b3677e23c544606b90a9c10044e6d8d963181d1b3b3e76200d38949f46eaf",
+        "bytes": 1436,
+        "threshold": "volumedetect"
+      },
+      "r4_opening_clip": {
+        "path": "/tmp/l16_r4_opening_clip.txt",
+        "sha256": "b8cd3f59ac7796d40f2f7fbfd7809e0783f79b6ea86d8d1ab08bc923893db6fa",
+        "bytes": 669
+      },
+      "r4_i16_i17_clip": {
+        "path": "/tmp/l16_r4_i16_i17_clip.txt",
+        "sha256": "1ab41f9b8ce34876cd448efd2bdcc53099433da689da50adf5628531d4e4c483",
+        "bytes": 1035
+      },
+      "r4_volume_mean": "-10.7 dB",
+      "r4_opening_limit": "main dump opening/timehole; clip 0-8/0-12 and 46-60/48-64 cross-checked",
+      "r4_i27_i32_clip": {
+        "path": "/tmp/l16_r4_i27_i32_clip.txt",
+        "sha256": "7c53b5338371896a08ad2f7407e0237e8867de090a0f69dbf663a1bd89637ca9",
+        "bytes": 5566
+      },
+      "r4_i33_i38_clip": {
+        "path": "/tmp/l16_r4_i33_i38_clip.txt",
+        "sha256": "5dadf19db837a0bbb1da92b7b53b3c06387a4f06857e634b1b7c7fd9ddc979f8",
+        "bytes": 5652
+      },
+      "r4_i39_i44_clip": {
+        "path": "/tmp/l16_r4_i39_i44_clip.txt",
+        "sha256": "7e7c0ac4a2049ddeaedc567e27ee87079ad3646c7e3755eaf7fed3d4f18290ee",
+        "bytes": 5121
+      },
+      "r4_i43_extra_clip": {
+        "path": "/tmp/l16_r4_i43_extra_clip.txt",
+        "sha256": "59ba3e8d00c426e950a75eabcbbdf735dff6c30efcedf90ce49dd4acb313917d",
+        "bytes": 1433
+      },
+      "r4_i45_i50_clip": {
+        "path": "/tmp/l16_r4_i45_i50_clip.txt",
+        "sha256": "bfad18d577a105236f4ef0e273a69f0262c85dc672b45abe068a6e1bc173d7eb",
+        "bytes": 8756
+      },
+      "r4_i51_i56_clip": {
+        "path": "/tmp/l16_r4_i51_i56_clip.txt",
+        "sha256": "f8d1712e2cc72f4aea2f2bc67d73771d0ff2a3e0d0916784ff1ac3d8838f801f",
+        "bytes": 6460
+      },
+      "r4_i57_i62_clip": {
+        "path": "/tmp/l16_r4_i57_i62_clip.txt",
+        "sha256": "d5e569ab7540a4cf0b37163b6bcc7e904c1b153eab6c735ab00f131be53c6883",
+        "bytes": 5353
+      },
+      "r4_i63_i68_clip": {
+        "path": "/tmp/l16_r4_i63_i68_clip.txt",
+        "sha256": "cf891d8be8bf1944ebe2157745701fd5057d1b5b09a2868df7c309d701e3613b",
+        "bytes": 5269
+      },
+      "r4_i69_i74_clip": {
+        "path": "/tmp/l16_r4_i69_i74_clip.txt",
+        "sha256": "186d024d2099da51e35befaf9f44d9ebe19f5d680decd053071805a490eff713",
+        "bytes": 5352
+      },
+      "r4_i75_i80_clip": {
+        "path": "/tmp/l16_r4_i75_i80_clip.txt",
+        "sha256": "6a78aac43b40dc0ae15fa079b70e7dd12b8b3a356d56488fe5829e5d16e12e97",
+        "bytes": 5851
+      },
+      "r4_i81_i86_clip": {
+        "path": "/tmp/l16_r4_i81_i86_clip.txt",
+        "sha256": "37b07797255799f4dd64c813224a3281c2f391d457aadf052d1bec108e691102",
+        "bytes": 4279
+      },
+      "r4_i87_i92_clip": {
+        "path": "/tmp/l16_r4_i87_i92_clip.txt",
+        "sha256": "83f20cff42fabd38134588fbb32e97e406a20d0ff095da7fbeb3ec6c69fd3fe7",
+        "bytes": 4257
+      },
+      "r4_i93_i98_clip": {
+        "path": "/tmp/l16_r4_i93_i98_clip.txt",
+        "sha256": "eb37691c8588fc4cfc416f8224f75ea2ccf1f1b837b776faa516fd567a6bcd48",
+        "bytes": 4112
+      },
+      "r4_i99_i104_clip": {
+        "path": "/tmp/l16_r4_i99_i104_clip.txt",
+        "sha256": "92eb8b80ff0a2e6741a7e4691f1555ac78b2ddafa9b771a61e431fe3427e7b22",
+        "bytes": 5976
+      },
+      "r4_i105_i110_clip": {
+        "path": "/tmp/l16_r4_i105_i110_clip.txt",
+        "sha256": "f7c840c5f6b27d261f0270a595d7892bc58adbf7074913dd28bee99fc839180c",
+        "bytes": 5238
+      },
+      "r4_i111_i116_clip": {
+        "path": "/tmp/l16_r4_i111_i116_clip.txt",
+        "sha256": "98a3ded437ec242d9322fb762e37b2ca62c984d8acdb7d01e3c2aa55128fee64",
+        "bytes": 6404
+      },
+      "r4_i117_i122_clip": {
+        "path": "/tmp/l16_r4_i117_i122_clip.txt",
+        "sha256": "64240c3dabec6d056204885c397df44ffd700636c2aa168eb70feae87e1019bd",
+        "bytes": 4167
+      }
     },
     "17": {
       "dump": "/tmp/funasr_cache/liuzutanjing/17.json",
@@ -525,7 +672,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-08T21:19:35.174464+08:00",
+  "updated_at": "2026-12-09T12:22:46.374756+08:00",
   "lecture_history": [
     {
       "lecture": 12,
@@ -637,60 +784,58 @@
         "span": "skip_ok 6 / span_ok 68 / span_bad 3 / unknown 7",
         "pin": "no new L14 bleed; pre-existing golden L10/L11 bleed unchanged"
       }
+    },
+    {
+      "lecture": 15,
+      "status": "completed",
+      "completed_at": "2026-12-08T22:09:07.866900+08:00",
+      "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L15_adjudication_r5.json",
+      "final_table_sha256": "9d1f91d2ee3d9b20af91e1887a4731ef783fdda080fe0ddfea3b61ac3c4b71dd",
+      "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L15_review_r5.json",
+      "final_review_sha256": "0b3e429cefd7f96bb709f56894d76efc24921ff75c1331261d9692cc37e9be48",
+      "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L15_review_r5_work.json",
+      "review_work_sha256": "0b3e429cefd7f96bb709f56894d76efc24921ff75c1331261d9692cc37e9be48",
+      "structural": "tool/jiangjing_para_map/reports/liuzutanjing_L15_structural_r5.json",
+      "structural_sha256": "8bf5059a7fcea6ae0d754ac93b830f3c380a033d16b6723a9c417db3b4fa02e8",
+      "sandbox": "tool/jiangjing_para_map/reports/liuzutanjing_L15_sandbox_r5.json",
+      "sandbox_sha256": "e5be5225e5f52f6c8a34f2d0632034f2f3803a76d8d9fde00b77dc7b9e3d4d4b",
+      "earcheck": "tool/jiangjing_para_map/reports/liuzutanjing_L15_earcheck_r5.md",
+      "earcheck_sha256": "170ac182c2687f133d10e383561ebad4a44f82fde12b017cd69b0a1359a7fd46",
+      "metric_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L15_metric_residuals_r5.json",
+      "metric_residuals_sha256": "bcac69cf143ca8c3dbbaf39912614ae07c91e2ef84727dfab6e6ce2041892be7",
+      "span_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L15_span_residuals_r5.json",
+      "span_residuals_sha256": "2ebe133bd010ac874aeb090abd9da86dc6ccedd08c93c92e939158c764f821e8",
+      "applied_sha256": "159e3c91e5bf7abc30c219c6f67ff76f08cdcbaca74e0535a43418845ef93699",
+      "applied_at": "2026-12-08T22:09:07.866900+08:00",
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "review_summary": {
+        "total": 104,
+        "accept": 86,
+        "note_fix": 8,
+        "replace": 10,
+        "mode": "root_only_recheck_not_independent_reviewer",
+        "independent_reviewer": false
+      },
+      "verification": {
+        "idempotent": "apply2=0, apply3=0; SoT SHA == sandbox SHA",
+        "structural_applied": "VERDICT: PASS; protection_errors=0 new_defects=0",
+        "pid": "all five series OK",
+        "span": "L15 skip_ok 10 / span_ok 90 / span_bad 3 / unknown 11; all 14 residuals adjudicated",
+        "pin": "L15 new bleed=0; three pre-existing protected L10 bleed unchanged",
+        "books2ebook_pytest": "114 passed",
+        "word2ebook_pytest": "687 passed, 5 warnings",
+        "check_site": "SITE CHECK OK",
+        "sitemap": "與產生器一致",
+        "ebook": "rebuild completed; L15 reviewed=false so no new public injection, as designed"
+      }
     }
   ],
   "review_mode": "root_only_recheck_not_independent_reviewer",
   "skill": "audio_map3/skills/liuzutanjing-milli-align/SKILL.md",
   "skill_sha256": "0d9e4f1bdfa20d75434fa6e987a31d2fa210acc2c8fa6c344b1257205d9dba37",
   "golden_analysis": "audio_map3/skills/liuzutanjing-milli-align/GOLDEN_L10_L11_ANALYSIS.md",
-  "previous_progress_archive": "tool/jiangjing_para_map/reports/liuzutanjing_audio_boundary_progress_r3_archive.json",
-  "review_pending_indices": [],
-  "review_completed_indices": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
+  "previous_progress_archive": "tool/jiangjing_para_map/reports/liuzutanjing_audio_boundary_progress_L15_r5_archive.json",
+  "review_pending_indices": [
     55,
     56,
     57,
@@ -749,388 +894,87 @@
     110,
     111,
     112,
-    113
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
   ],
-  "review_next_i": null,
+  "review_completed_indices": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "review_next_i": 55,
   "readback_valid": true,
-  "next_action": "run_l15_r5_sandbox",
   "limitations": [
     "r4 is agent-generated candidate calibration, not human confirmation",
     "Do not set confirmed or reviewed",
     "r3 tables are evidence only; current pid/text and indices are authoritative",
     "ASR dumps are reproducible /tmp evidence, not durable adjudication storage"
   ],
-  "last_completed_i": 106,
-  "last_checkpoint_at": "2026-12-08T21:19:35.174464+08:00",
-  "work_table_sha256": "9d1f91d2ee3d9b20af91e1887a4731ef783fdda080fe0ddfea3b61ac3c4b71dd",
-  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L15_review_r5_work.json",
-  "review_initialized_at": "2026-12-06T22:53:04.300028+08:00",
-  "review_completed": 0,
-  "review_total": 104,
-  "baseline_metric": "/tmp/l15_r4_metric_before.json",
-  "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L15_review_r5.json",
-  "review_union_indices": [
-    10,
-    11,
-    12,
-    13,
-    14,
-    15,
-    16,
-    17,
-    18,
-    19,
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
-    33,
-    34,
-    35,
-    36,
-    37,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
-    63,
-    64,
-    65,
-    66,
-    67,
-    68,
-    69,
-    70,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    82,
-    83,
-    84,
-    85,
-    86,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
-    93,
-    94,
-    95,
-    96,
-    97,
-    98,
-    99,
-    100,
-    101,
-    102,
-    103,
-    104,
-    105,
-    106,
-    107,
-    108,
-    109,
-    110,
-    111,
-    112,
-    113
-  ],
-  "review_complete": true,
-  "review_work_sha256": "0b3e429cefd7f96bb709f56894d76efc24921ff75c1331261d9692cc37e9be48",
-  "resumed_at": "2026-12-08T19:39:46.187195+08:00",
+  "work_table_sha256": "0b35f4640015b2ae73195575cd9a7c94fb7d8eeba921d9dc8fe95e56449e41ca",
+  "resumed_at": "2026-12-09T09:50:46.069205+08:00",
   "resume_check": {
-    "SoT_sha256": "e1a793c50b051847868c6c744444e3503eb584eea8f8cadca0fe2695eb37c863",
-    "work_table_sha256_before": "d30c5c5e0774dbc260540c845ba5417990f67a02245c496d1df7a1e5caa19665",
-    "work_table_sha256_after": "d30c5c5e0774dbc260540c845ba5417990f67a02245c496d1df7a1e5caa19665",
-    "verified_entries": 104,
-    "actual_resume_i": 10,
-    "actual_resume_pid": "p-scce9fb0c",
+    "SoT_sha256": "159e3c91e5bf7abc30c219c6f67ff76f08cdcbaca74e0535a43418845ef93699",
+    "baseline_sha256_matches": true,
+    "work_table_sha256_before": "0b35f4640015b2ae73195575cd9a7c94fb7d8eeba921d9dc8fe95e56449e41ca",
+    "review_work_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "verified_review_entries": 0,
+    "actual_review_resume_i": 15,
+    "actual_resume_pid": "p-s81e9399f",
     "sequential": true,
     "pid_match": true,
     "readback_valid": true,
-    "reconciliation": "L15 identical to r4 baseline; only L12-L14 newer human changes"
-  },
-  "review_criteria": "full 104/104 r4 root recheck plus r5 18-row original-evidence amendment pass; all 25 active contact boundaries rescanned against r5 strict/soft; second half mandatory; no independent reviewer; no sub-agent",
-  "last_reviewed_i": 113,
-  "review_batch_history": [
-    {
-      "indices": [
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        22,
-        23,
-        24,
-        25,
-        26,
-        27
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        28,
-        29,
-        30,
-        31,
-        32,
-        33
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        34,
-        35,
-        36,
-        37,
-        38,
-        39
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        40,
-        41,
-        42,
-        43,
-        44,
-        45
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        46,
-        47,
-        48,
-        49,
-        50,
-        51
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        52,
-        53,
-        54,
-        55,
-        56,
-        57
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        58,
-        59,
-        60,
-        61,
-        62,
-        63
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        64,
-        65,
-        66,
-        67,
-        68,
-        69
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        70,
-        71,
-        72,
-        73,
-        74,
-        75
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        76,
-        77,
-        78,
-        79,
-        80,
-        81
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        82,
-        83,
-        84,
-        85,
-        86,
-        87
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        88,
-        89,
-        90,
-        91,
-        92,
-        93
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        94,
-        95,
-        96,
-        97,
-        98,
-        99
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        100,
-        101,
-        102,
-        103,
-        104,
-        105
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        106,
-        107,
-        108,
-        109,
-        110,
-        111
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        112,
-        113
-      ],
-      "count": 2,
-      "accept": 2,
-      "readback_valid": true
-    }
-  ],
-  "review_summary": {
-    "total": 104,
-    "accept": 86,
-    "note_fix": 8,
-    "replace": 10,
-    "mode": "root_only_recheck_not_independent_reviewer",
-    "independent_reviewer": false
+    "work_table_sha256_after": "0b35f4640015b2ae73195575cd9a7c94fb7d8eeba921d9dc8fe95e56449e41ca",
+    "review_work_sha256_after": "f1bf8170539bf4af0183fe0c4bc4ba8cb6d9979afc4ab98ffa8dfd9ef6d14a1b"
   },
   "baseline_reconciliations": [
     {
@@ -1148,225 +992,223 @@
       "reason": "newer human confirmations in L12-L14; preserve them and rebase sandbox only after proving L15 and all other lectures unchanged"
     }
   ],
-  "post_validation_recheck": {
-    "status": "complete",
-    "mode": "root_only_recheck_not_independent_reviewer",
-    "pending_indices": [],
-    "completed_indices": [
-      10,
-      28,
-      29,
-      34,
-      76,
-      87,
-      95,
-      105,
-      107,
-      108,
-      109,
-      111,
-      112,
-      113,
-      71,
-      72,
-      92,
-      106
-    ],
-    "next_i": null,
-    "source_adjudication": "tool/jiangjing_para_map/reports/liuzutanjing_L15_adjudication_r4.json",
-    "source_review": "tool/jiangjing_para_map/reports/liuzutanjing_L15_review_r4.json",
-    "reason": "latest skill mandatory evidence-field audit found 14 rows needing original-evidence recheck; 9 are in second half",
-    "amendments": [
-      {
-        "i": 10,
-        "verdict": "note_fix",
-        "old_start": 0.95,
-        "new_start": 0.95,
-        "at": "2026-12-08T20:02:06.587871+08:00",
-        "work_table_sha256": "60c5b7d90f81d103ac1eeb1fac0293c1ef23e76718500ad2e1f65b90d794d8d5",
-        "review_work_sha256": "2b9ef6012fce93c933fa3070bf54b1487855111c9dbe54528831e9aa4a673416"
-      },
-      {
-        "i": 28,
-        "verdict": "note_fix",
-        "old_start": 327.37,
-        "new_start": 327.37,
-        "at": "2026-12-08T20:04:04.557750+08:00",
-        "work_table_sha256": "f841066821f6aa1fa4af0ccaeaa1ca57d5fd969b42e36ca6adecf6823445c876",
-        "review_work_sha256": "b640a1e8c9da36f63da598e8547f790b8b3dc0c84884a5856a38e3f354df5b85"
-      },
-      {
-        "i": 29,
-        "verdict": "note_fix",
-        "old_start": 360.955,
-        "new_start": 360.955,
-        "at": "2026-12-08T20:25:30.965205+08:00",
-        "work_table_sha256": "69a54457f5216d5a39d010cc19848f7862aeef27ff693d40aa34f8842fcce489",
-        "review_work_sha256": "98477a11f82a74aceb6ddf7d5f9d79b6f4f221442bf186360d46c6a4130090a5"
-      },
-      {
-        "i": 34,
-        "verdict": "note_fix",
-        "old_start": 465.336,
-        "new_start": 465.336,
-        "at": "2026-12-08T20:28:07.404708+08:00",
-        "work_table_sha256": "d990f5bff1a662bfbd6e53d9bf5aa636dc3e1e75e9a783db3faac3d9d5f9549f",
-        "review_work_sha256": "1bf1e9bf9f08ab1c21f062690943ce401bad78463286c4b9fe2469b1881ff642"
-      },
-      {
-        "i": 76,
-        "verdict": "note_fix",
-        "old_start": 1325.35,
-        "new_start": 1325.35,
-        "at": "2026-12-08T20:30:28.493990+08:00",
-        "work_table_sha256": "19dbd816c761e1dfe2c799cfcc91af7c6a064bff1d1eaa25d851ba1dab09e865",
-        "review_work_sha256": "43c5d1a9d147aba4865c5df2310da5200019f5bb4a834f1514491c5988783751"
-      },
-      {
-        "i": 87,
-        "verdict": "replace",
-        "old_start": 1412.325,
-        "new_start": 1412.335,
-        "at": "2026-12-08T20:34:29.302587+08:00",
-        "work_table_sha256": "200ded94da71b4e9166621bac16d6ab00e5616b1b8bbc0201d23db36230c3afa",
-        "review_work_sha256": "e87053f659a8215d032c5bf2ffcdd5d5f69f9dca6a24d0520f826bc1b4f2ea51"
-      },
-      {
-        "i": 95,
-        "verdict": "replace",
-        "old_start": 1516.645,
-        "new_start": 1516.665,
-        "at": "2026-12-08T20:38:11.367062+08:00",
-        "work_table_sha256": "37dfdb3bf149ef69f8cb0628edcf334c7174976a11f534f13937eef33cf8f02b",
-        "review_work_sha256": "23a99d90e14ff3b5a629a0ed13765c5e85b504de91223dc8a5f5c20016399508"
-      },
-      {
-        "i": 105,
-        "verdict": "note_fix",
-        "old_start": 1725.1,
-        "new_start": 1725.1,
-        "at": "2026-12-08T20:47:41.437885+08:00",
-        "work_table_sha256": "d40393d34f269d30e6eb42127c0a87bf8e681333ddefd2501633990054d3654c",
-        "review_work_sha256": "b5988bd44314143a07a7b28a64722a0df160f1a0c7c1cc48bc60dbd6b7ee50b8"
-      },
-      {
-        "i": 107,
-        "verdict": "replace",
-        "old_start": 1801.255,
-        "new_start": 1802.591,
-        "at": "2026-12-08T20:50:35.850766+08:00",
-        "work_table_sha256": "94e87de05b95467f01004321b6f56e5ea8f658d32091a2183e91691527bb7bcc",
-        "review_work_sha256": "3d5037537d0a8359e90997b72ebeda5846fb6362b5ab5da36487b76fca79cf57"
-      },
-      {
-        "i": 108,
-        "verdict": "note_fix",
-        "old_start": 1841.78,
-        "new_start": 1841.78,
-        "at": "2026-12-08T20:53:37.373983+08:00",
-        "work_table_sha256": "2718e17da045476c49aab31741b9dabf505501b3ea1e16da2839a57d66742482",
-        "review_work_sha256": "e09214393cc6a136b505fb271dee0f77ca27f68f2eef38a502dcdaba3d87ae58"
-      },
-      {
-        "i": 109,
-        "verdict": "replace",
-        "old_start": 1883.64,
-        "new_start": 1884.371,
-        "at": "2026-12-08T20:56:22.122176+08:00",
-        "work_table_sha256": "8bbbba3485033cd2d70816f88fa559e1fe0b0e235bdaff2a0884e3e10404d7fe",
-        "review_work_sha256": "b68865f6cf2ebcba554305a173236f4b21dccba5deff0f7ce19c500fbc150728"
-      },
-      {
-        "i": 111,
-        "verdict": "replace",
-        "old_start": 1929.025,
-        "new_start": 1929.181,
-        "at": "2026-12-08T20:57:41.853544+08:00",
-        "work_table_sha256": "0c1965910ef318d36fcd9ab8ca1a674467a093856442df406f43708f8848f69c",
-        "review_work_sha256": "6a7ad97bbe2d662c5ebde5e466781c902c0de2440738c2ff320ad94176ae4be0"
-      },
-      {
-        "i": 112,
-        "verdict": "note_fix",
-        "old_start": 1959.415,
-        "new_start": 1959.415,
-        "at": "2026-12-08T20:59:39.668108+08:00",
-        "work_table_sha256": "c3d78e53bb2e3973f296b1423757f7f3d4d43df9ade42111d75e74887f1a5fd6",
-        "review_work_sha256": "9f15619f3b8d3c74c3e20332eb2ea469b6cfb986fac7da53a4e83f3b7f13f111"
-      },
-      {
-        "i": 113,
-        "verdict": "replace",
-        "old_start": 1972.525,
-        "new_start": 1973.743,
-        "at": "2026-12-08T21:01:37.220518+08:00",
-        "work_table_sha256": "2ff69c59d64d3b5d1f188d046e38957571d230776564ffbb5ea290b839cba0db",
-        "review_work_sha256": "7fbc414727dc497ba3e5d09e25c1e7e607bc1498eaab757820d18ad0c8a6c629"
-      },
-      {
-        "i": 71,
-        "verdict": "replace",
-        "old_start": 1223.025,
-        "new_start": 1223.823,
-        "at": "2026-12-08T21:09:10.834830+08:00",
-        "work_table_sha256": "b45a1c916adc92ff65528feecd85bb89f3c6a34d0c381401dbe42cffe106d2b3",
-        "review_work_sha256": "dabbcb21b0b6e85f26eddf3818663fef175d06d8e1aebe6a391ca64f6e0bc2f0"
-      },
-      {
-        "i": 72,
-        "verdict": "replace",
-        "old_start": 1238.735,
-        "new_start": 1239.675,
-        "at": "2026-12-08T21:12:06.420353+08:00",
-        "work_table_sha256": "f71ba8518150d52e437c3be0df69f8b3c410733127cf770bfc68ab994b6d668b",
-        "review_work_sha256": "cb9a67912a094eba157e676fa0782b56f79734850fe0b907568bf7da9eae4cca"
-      },
-      {
-        "i": 92,
-        "verdict": "replace",
-        "old_start": 1476.2,
-        "new_start": 1477.157,
-        "at": "2026-12-08T21:13:39.712794+08:00",
-        "work_table_sha256": "ff2b97a8878f6163480804b23312441bb8693f93abb2eac05a6511be51320113",
-        "review_work_sha256": "48d5ca62285e796f0d72180c8df4dabcfb192cf229537b40bf24b232eb3deb80"
-      },
-      {
-        "i": 106,
-        "verdict": "replace",
-        "old_start": 1752.15,
-        "new_start": 1752.559,
-        "at": "2026-12-08T21:15:30.744698+08:00",
-        "work_table_sha256": "9d1f91d2ee3d9b20af91e1887a4731ef783fdda080fe0ddfea3b61ac3c4b71dd",
-        "review_work_sha256": "0b3e429cefd7f96bb709f56894d76efc24921ff75c1331261d9692cc37e9be48"
-      }
-    ],
-    "second_pass_reason": "full-lecture contact-vs-r5-physical-pause rescan found four additional false-contact rows in the latter half"
-  },
-  "full_contact_rescan": {
-    "contact_total": 25,
-    "additional_pending_indices": [
-      71,
-      72,
-      92,
-      106
-    ],
-    "false_positive_after_r5_replacements": [
-      107,
-      109,
-      111,
-      113
-    ],
-    "readback_valid": true,
-    "status": "complete",
-    "additional_completed_indices": [
-      71,
-      72,
-      92,
-      106
-    ],
-    "active_contact_pause_flags": [],
-    "mandatory_note_missing": []
-  },
-  "final_table_sha256": "9d1f91d2ee3d9b20af91e1887a4731ef783fdda080fe0ddfea3b61ac3c4b71dd",
-  "final_review_sha256": "0b3e429cefd7f96bb709f56894d76efc24921ff75c1331261d9692cc37e9be48"
+  "next_action": "root_review_i_55",
+  "last_checkpoint_at": "2026-12-09T12:22:46.374756+08:00",
+  "last_completed_i": 127,
+  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L16_review_r4_work.json",
+  "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L16_review_r4.json",
+  "review_work_sha256": "a3b0f63b2fb54f3f74e40ef5d0af5a25e2aa8caf36d4f47cdd8f845967f719e6",
+  "review_union_indices": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "review_initialized_at": "2026-12-09T09:47:01.549685+08:00",
+  "review_completed": 0,
+  "review_total": 113,
+  "review_complete": false,
+  "review_criteria": "full_113_of_113_recheck_from_original_char_and_pause_evidence; second_half i79-127 mandatory; all active contacts rescan; no independent reviewer claim; no sub-agent",
+  "baseline_metric": "/tmp/l16_r4_metric_before.json",
+  "last_reviewed_i": 54,
+  "review_batch_history": [
+    {
+      "indices": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "count": 4,
+      "accept": 4,
+      "readback_valid": true
+    }
+  ]
 }
