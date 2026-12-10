@@ -1,0 +1,224 @@
+{
+  "lecture": 20,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L20_adjudication_r4.json",
+  "baseline": "/tmp/liuzutanjing_before_L20_r3.json",
+  "entries": 108,
+  "changed": 6,
+  "over_2s": [],
+  "zero_flips": [],
+  "apply_sha256": [
+    "950b182bbffa480a70ee70935a4272218f85a018843505a06259c1546615c3e4",
+    "950b182bbffa480a70ee70935a4272218f85a018843505a06259c1546615c3e4",
+    "950b182bbffa480a70ee70935a4272218f85a018843505a06259c1546615c3e4"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 46,
+    "median": 0.375,
+    "mean": 0.253,
+    "within_03": 10,
+    "within_05": 29,
+    "within_07": 37,
+    "late_07": 8,
+    "early_07": 1,
+    "outliers": [
+      {
+        "i": 56,
+        "start": 798.301,
+        "t_first": 796.26,
+        "d": 2.04,
+        "cov": 0.8
+      },
+      {
+        "i": 86,
+        "start": 1414.828,
+        "t_first": 1413.39,
+        "d": 1.44,
+        "cov": 0.925
+      },
+      {
+        "i": 87,
+        "start": 1439.41,
+        "t_first": 1438.17,
+        "d": 1.24,
+        "cov": 0.755
+      },
+      {
+        "i": 89,
+        "start": 1511.366,
+        "t_first": 1510.55,
+        "d": 0.82,
+        "cov": 0.815
+      },
+      {
+        "i": 102,
+        "start": 1728.731,
+        "t_first": 1729.47,
+        "d": -0.74,
+        "cov": 0.87
+      },
+      {
+        "i": 110,
+        "start": 1814.91,
+        "t_first": 1814.18,
+        "d": 0.73,
+        "cov": 0.855
+      },
+      {
+        "i": 111,
+        "start": 1830.573,
+        "t_first": 1829.77,
+        "d": 0.8,
+        "cov": 0.85
+      },
+      {
+        "i": 114,
+        "start": 1896.823,
+        "t_first": 1895.83,
+        "d": 0.99,
+        "cov": 0.755
+      },
+      {
+        "i": 115,
+        "start": 1928.2,
+        "t_first": 1926.76,
+        "d": 1.44,
+        "cov": 0.795
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 46,
+    "median": 0.0,
+    "mean": 0.101,
+    "within_03": 13,
+    "within_05": 35,
+    "within_07": 43,
+    "late_07": 2,
+    "early_07": 1,
+    "outliers": [
+      {
+        "i": 56,
+        "start": 798.301,
+        "t_first": 796.26,
+        "d": 2.04,
+        "cov": 0.8
+      },
+      {
+        "i": 89,
+        "start": 1511.366,
+        "t_first": 1510.55,
+        "d": 0.82,
+        "cov": 0.815
+      },
+      {
+        "i": 102,
+        "start": 1728.731,
+        "t_first": 1729.47,
+        "d": -0.74,
+        "cov": 0.87
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 14,
+      "cls": "COMM",
+      "pid": "p-s45fbd0fc",
+      "start": 81.226,
+      "end": 113.164,
+      "conf": 0.9,
+      "zero": false,
+      "text": "他回答说，自己在入定。他说你说入定，那么，你这是有心入呢？还是无心入呢？就是有没",
+      "d": [
+        "fuzzy-early? -14.82s"
+      ],
+      "fix": null,
+      "rate": 1.69,
+      "fuzzy": {
+        "score": 0.343,
+        "t": 96.05
+      }
+    },
+    {
+      "i": 34,
+      "cls": "SUTRA",
+      "pid": "p-sab40fff6",
+      "start": 489.23,
+      "end": 491.723,
+      "conf": 0.9,
+      "zero": false,
+      "text": "隍闻是说，径来谒师。师问云：“仁者何来？”隍具述前缘。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 8.02
+    },
+    {
+      "i": 35,
+      "cls": "COMM",
+      "pid": "p-s7d8e25d6",
+      "start": 491.723,
+      "end": 510.217,
+      "conf": 0.85,
+      "zero": false,
+      "text": "隍听到玄策这么说了，他就跑来见这位惠能法师。你是怎么来的呢？隍就把自己前面这个打",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.97
+    },
+    {
+      "i": 51,
+      "cls": "COMM",
+      "pid": "p-s54701ee4",
+      "start": 703.65,
+      "end": 745.328,
+      "conf": 0.75,
+      "zero": false,
+      "text": "有一个会佛法的人得到了。再问——是你得到的吗？是你曾经得到的吗？他只是简单的说我",
+      "d": [
+        "fuzzy-early? -23.4s"
+      ],
+      "fix": null,
+      "rate": 3.53,
+      "fuzzy": {
+        "score": 0.3,
+        "t": 727.05
+      }
+    },
+    {
+      "i": 95,
+      "cls": "COMM",
+      "pid": "p-s9832675c",
+      "start": 1649.27,
+      "end": 1675.72,
+      "conf": 0.9,
+      "zero": false,
+      "text": "但是这个人呢，从他的角度再往下看，和你有缘的人当中，还有其他人有缘，但是这个人虽",
+      "d": [
+        "early? -5.16s（echo／錨錯，列人工）"
+      ],
+      "fix": null,
+      "rate": 4.65,
+      "verb": {
+        "m": 6,
+        "t": 1654.43,
+        "off": -5.16,
+        "n_occ": 1
+      }
+    }
+  ],
+  "ok": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "recitation_order": "30 adjustable SUTRA checked; consecutive=0 inversions=0 no_merge_required",
+  "pin_L20": {
+    "verbatim": 14,
+    "pinned": 2,
+    "lead_in": 12,
+    "bleed": 0
+  },
+  "post_metric_amendments": "r4 6 rows: i86 i87 i110 i111 i114 i115"
+}

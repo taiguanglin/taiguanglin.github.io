@@ -1,0 +1,357 @@
+{
+  "lecture": 19,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L19_adjudication_r4.json",
+  "baseline": "/tmp/liuzutanjing_before_L19_r4.json",
+  "entries": 97,
+  "changed": 0,
+  "over_2s": [],
+  "zero_flips": [],
+  "apply_sha256": [
+    "57b448a408000ab5b005cd7d8e035713f5b8d42bb950331ed00dc638dfd294df",
+    "57b448a408000ab5b005cd7d8e035713f5b8d42bb950331ed00dc638dfd294df",
+    "57b448a408000ab5b005cd7d8e035713f5b8d42bb950331ed00dc638dfd294df"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 42,
+    "median": -0.27,
+    "mean": 0.083,
+    "within_03": 3,
+    "within_05": 18,
+    "within_07": 26,
+    "late_07": 8,
+    "early_07": 8,
+    "outliers": [
+      {
+        "i": 14,
+        "start": 44.826,
+        "t_first": 46.02,
+        "d": -1.19,
+        "cov": 0.935
+      },
+      {
+        "i": 19,
+        "start": 205.798,
+        "t_first": 207.2,
+        "d": -1.4,
+        "cov": 0.855
+      },
+      {
+        "i": 30,
+        "start": 366.91,
+        "t_first": 367.65,
+        "d": -0.74,
+        "cov": 0.86
+      },
+      {
+        "i": 31,
+        "start": 378.11,
+        "t_first": 379.09,
+        "d": -0.98,
+        "cov": 0.775
+      },
+      {
+        "i": 35,
+        "start": 413.54,
+        "t_first": 410.58,
+        "d": 2.96,
+        "cov": 0.815
+      },
+      {
+        "i": 38,
+        "start": 458.15,
+        "t_first": 457.34,
+        "d": 0.81,
+        "cov": 0.87
+      },
+      {
+        "i": 43,
+        "start": 538.69,
+        "t_first": 537.75,
+        "d": 0.94,
+        "cov": 0.77
+      },
+      {
+        "i": 52,
+        "start": 744.37,
+        "t_first": 743.07,
+        "d": 1.3,
+        "cov": 0.865
+      },
+      {
+        "i": 55,
+        "start": 804.9,
+        "t_first": 802.73,
+        "d": 2.17,
+        "cov": 0.75
+      },
+      {
+        "i": 59,
+        "start": 906.36,
+        "t_first": 904.1,
+        "d": 2.26,
+        "cov": 0.915
+      },
+      {
+        "i": 65,
+        "start": 1080.692,
+        "t_first": 1082.23,
+        "d": -1.54,
+        "cov": 0.895
+      },
+      {
+        "i": 68,
+        "start": 1132.878,
+        "t_first": 1134.32,
+        "d": -1.44,
+        "cov": 0.765
+      },
+      {
+        "i": 80,
+        "start": 1339.35,
+        "t_first": 1337.55,
+        "d": 1.8,
+        "cov": 0.75
+      },
+      {
+        "i": 91,
+        "start": 1486.493,
+        "t_first": 1487.82,
+        "d": -1.33,
+        "cov": 0.75
+      },
+      {
+        "i": 93,
+        "start": 1508.14,
+        "t_first": 1508.92,
+        "d": -0.78,
+        "cov": 0.83
+      },
+      {
+        "i": 105,
+        "start": 1643.6,
+        "t_first": 1642.25,
+        "d": 1.35,
+        "cov": 0.78
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 42,
+    "median": -0.27,
+    "mean": 0.083,
+    "within_03": 3,
+    "within_05": 18,
+    "within_07": 26,
+    "late_07": 8,
+    "early_07": 8,
+    "outliers": [
+      {
+        "i": 14,
+        "start": 44.826,
+        "t_first": 46.02,
+        "d": -1.19,
+        "cov": 0.935
+      },
+      {
+        "i": 19,
+        "start": 205.798,
+        "t_first": 207.2,
+        "d": -1.4,
+        "cov": 0.855
+      },
+      {
+        "i": 30,
+        "start": 366.91,
+        "t_first": 367.65,
+        "d": -0.74,
+        "cov": 0.86
+      },
+      {
+        "i": 31,
+        "start": 378.11,
+        "t_first": 379.09,
+        "d": -0.98,
+        "cov": 0.775
+      },
+      {
+        "i": 35,
+        "start": 413.54,
+        "t_first": 410.58,
+        "d": 2.96,
+        "cov": 0.815
+      },
+      {
+        "i": 38,
+        "start": 458.15,
+        "t_first": 457.34,
+        "d": 0.81,
+        "cov": 0.87
+      },
+      {
+        "i": 43,
+        "start": 538.69,
+        "t_first": 537.75,
+        "d": 0.94,
+        "cov": 0.77
+      },
+      {
+        "i": 52,
+        "start": 744.37,
+        "t_first": 743.07,
+        "d": 1.3,
+        "cov": 0.865
+      },
+      {
+        "i": 55,
+        "start": 804.9,
+        "t_first": 802.73,
+        "d": 2.17,
+        "cov": 0.75
+      },
+      {
+        "i": 59,
+        "start": 906.36,
+        "t_first": 904.1,
+        "d": 2.26,
+        "cov": 0.915
+      },
+      {
+        "i": 65,
+        "start": 1080.692,
+        "t_first": 1082.23,
+        "d": -1.54,
+        "cov": 0.895
+      },
+      {
+        "i": 68,
+        "start": 1132.878,
+        "t_first": 1134.32,
+        "d": -1.44,
+        "cov": 0.765
+      },
+      {
+        "i": 80,
+        "start": 1339.35,
+        "t_first": 1337.55,
+        "d": 1.8,
+        "cov": 0.75
+      },
+      {
+        "i": 91,
+        "start": 1486.493,
+        "t_first": 1487.82,
+        "d": -1.33,
+        "cov": 0.75
+      },
+      {
+        "i": 93,
+        "start": 1508.14,
+        "t_first": 1508.92,
+        "d": -0.78,
+        "cov": 0.83
+      },
+      {
+        "i": 105,
+        "start": 1643.6,
+        "t_first": 1642.25,
+        "d": 1.35,
+        "cov": 0.78
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 11,
+      "cls": "SUTRA",
+      "pid": "p-sb6ac45d5",
+      "start": 17.131,
+      "end": 21.499,
+      "conf": 0.65,
+      "zero": false,
+      "text": "行思禅师，生吉州安城刘氏，闻曹溪法席盛化，径来参礼。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 5.04
+    },
+    {
+      "i": 12,
+      "cls": "COMM",
+      "pid": "p-sa423e684",
+      "start": 21.499,
+      "end": 40.34,
+      "conf": 0.65,
+      "zero": false,
+      "text": "这是他的籍贯和姓氏。他听说曹溪这里佛法很兴盛，所以过来参礼，参礼的肯定是惠能法师",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 1.96
+    },
+    {
+      "i": 13,
+      "cls": "SUTRA",
+      "pid": "p-sfcaf4245",
+      "start": 40.34,
+      "end": 44.826,
+      "conf": 0.65,
+      "zero": false,
+      "text": "遂问曰：“当何所务，即不落阶级？”",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.67
+    },
+    {
+      "i": 29,
+      "cls": "COMM",
+      "pid": "p-s828fe402",
+      "start": 340.688,
+      "end": 366.91,
+      "conf": 0.75,
+      "zero": false,
+      "text": "那么这些个出家的僧人如果一生成就很大的话，朝廷也会授这样的谥号的。你看网上查一下",
+      "d": [
+        "fuzzy-early? -19.33s"
+      ],
+      "fix": null,
+      "rate": 3.55,
+      "fuzzy": {
+        "score": 0.121,
+        "t": 360.02
+      }
+    },
+    {
+      "i": 61,
+      "cls": "COMM",
+      "pid": "p-s5cb5cb69",
+      "start": 965.66,
+      "end": 988.78,
+      "conf": 0.85,
+      "zero": false,
+      "text": "怀让这个时候才反问他，磨砖既然无法成为镜子，你在这里天天打坐怎么可能成佛呢？青年",
+      "d": [
+        "fuzzy-early? -12.3s"
+      ],
+      "fix": null,
+      "rate": 3.55,
+      "fuzzy": {
+        "score": 0.243,
+        "t": 977.96
+      }
+    }
+  ],
+  "ok": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "recitation_order": "32 adjustable SUTRA checked; consecutive=0 inversions=0 no_merge_required",
+  "pin_L19": {
+    "verbatim": 14,
+    "pinned": 0,
+    "lead_in": 14,
+    "bleed": 0
+  }
+}

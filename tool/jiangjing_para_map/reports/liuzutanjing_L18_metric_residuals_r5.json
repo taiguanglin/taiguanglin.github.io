@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 18,
+  "round": 5,
+  "created_at": "2026-12-10T04:03:01.088600+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "metric_coverage": 37,
+  "metric_outliers": 19,
+  "rows": [
+    {
+      "i": 19,
+      "start": 85.754,
+      "t_first": 84.33,
+      "d": 1.42,
+      "cov": 0.84,
+      "lead": -1.42,
+      "adjudication": "t_first=84.33是前段師曰主視去看，不是本段白話他說這個大多和尚；start=85.754在他86.160前0.406s且實停覆蓋，正d為假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 31,
+      "start": 295.004,
+      "t_first": 296.68,
+      "d": -1.68,
+      "cov": 0.79,
+      "lead": 1.68,
+      "adjudication": "t_first=296.68是他前面也說的後字；本段從不295.440知立法他296.500前面也說開始，start=295.004保留完整引子，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 45,
+      "start": 593.17,
+      "t_first": 596.81,
+      "d": -3.64,
+      "cov": 0.785,
+      "lead": 3.64,
+      "adjudication": "t_first=596.81是在沉澱當中的後句；本段從個感覺的592.990就像我前593.170開始，start=593.170保留完整感覺引子，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 47,
+      "start": 629.403,
+      "t_first": 630.23,
+      "d": -0.83,
+      "cov": 0.87,
+      "lead": 0.83,
+      "adjudication": "t_first=630.23正是四禪上段；start=629.403在四前0.827s且實停覆蓋，屬合理段前留白。",
+      "action": "keep"
+    },
+    {
+      "i": 56,
+      "start": 861.502,
+      "t_first": 866.08,
+      "d": -4.58,
+      "cov": 0.795,
+      "lead": 4.58,
+      "adjudication": "t_first=866.08是再往上每一個境界；本段先說完全不同的感覺這個可以理解862.300起，start=861.502保留完整評述引子，-4.58s是內容提前而非錯切。",
+      "action": "keep"
+    },
+    {
+      "i": 59,
+      "start": 931.065,
+      "t_first": 931.79,
+      "d": -0.72,
+      "cov": 0.86,
+      "lead": 0.72,
+      "adjudication": "t_first=931.79正是這是另一個故事；start=931.065在這前0.725s且前段願為教授已收尾，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 76,
+      "start": 1281.293,
+      "t_first": 1279.26,
+      "d": 2.03,
+      "cov": 0.78,
+      "lead": -2.03,
+      "adjudication": "t_first=1279.26是前段攝影先說，不是本段色身無常1281.560；start=1281.293在色前0.267s，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 77,
+      "start": 1300.614,
+      "t_first": 1301.68,
+      "d": -1.07,
+      "cov": 0.84,
+      "lead": 1.07,
+      "adjudication": "r5已用soft 1300.239229–1300.916208取1300.614；clip對1301.370我1301.650們已經學過，metric取我1301.680，保留完整對我們已經學過的引子，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 105,
+      "start": 1912.109,
+      "t_first": 1913.48,
+      "d": -1.37,
+      "cov": 0.79,
+      "lead": 1.37,
+      "adjudication": "t_first=1913.48正是這是一種破有和無；start=1912.109在這前1.371s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 106,
+      "start": 1930.495,
+      "t_first": 1931.47,
+      "d": -0.98,
+      "cov": 0.915,
+      "lead": 0.98,
+      "adjudication": "t_first=1931.47正是豈有一體五用之名；start=1930.495在豈前0.975s且未切前段執著，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 122,
+      "start": 2108.442,
+      "t_first": 2110.21,
+      "d": -1.77,
+      "cov": 0.755,
+      "lead": 1.77,
+      "adjudication": "t_first=2110.21正是下面一段；start=2108.442在下前1.768s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 126,
+      "start": 2180.32,
+      "t_first": 2178.46,
+      "d": 1.86,
+      "cov": 0.825,
+      "lead": -1.86,
+      "adjudication": "t_first=2178.46是前段偈語常應諸根用；本段白話從啊2180.320、猪根都拿來用開始，r5=2180.320保留完整白話頭，正d為偈語假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 137,
+      "start": 2393.874,
+      "t_first": 2394.75,
+      "d": -0.88,
+      "cov": 0.77,
+      "lead": 0.88,
+      "adjudication": "t_first=2394.75正是所以對這樣的問題；start=2393.874在所前0.876s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 139,
+      "start": 2437.353,
+      "t_first": 2438.42,
+      "d": -1.07,
+      "cov": 0.81,
+      "lead": 1.07,
+      "adjudication": "t_first=2438.42正是在凡夫的境界裡；start=2437.353在在前1.067s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 142,
+      "start": 2520.767,
+      "t_first": 2519.13,
+      "d": 1.64,
+      "cov": 0.815,
+      "lead": -1.64,
+      "adjudication": "t_first=2519.13是前段ram／願和妄想相比的內容；本段還我們的記憶2520.980起，start=2520.767在還前0.213s，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 143,
+      "start": 2535.462,
+      "t_first": 2537.52,
+      "d": -2.06,
+      "cov": 0.79,
+      "lead": 2.06,
+      "adjudication": "t_first=2537.52正是在佛的境界裡；start=2535.462在實前0.418s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 144,
+      "start": 2563.69,
+      "t_first": 2565.61,
+      "d": -1.92,
+      "cov": 0.83,
+      "lead": 1.92,
+      "adjudication": "r5已取好2563.690在諸佛同體；metric取總體的境界里2565.610的後字，start保留好在諸佛同體完整開頭，lead合理。",
+      "action": "keep"
+    },
+    {
+      "i": 145,
+      "start": 2593.48,
+      "t_first": 2595.08,
+      "d": -1.6,
+      "cov": 0.75,
+      "lead": 1.6,
+      "adjudication": "t_first=2595.08正是所以除了佛之外；start=2593.480在所前1.600s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 147,
+      "start": 2660.417,
+      "t_first": 2662.28,
+      "d": -1.86,
+      "cov": 0.755,
+      "lead": 1.86,
+      "adjudication": "t_first=2662.28正是而我們凡夫；start=2660.417在而前1.863s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    }
+  ],
+  "batch_rows": [
+    {
+      "i": 43,
+      "cls": "COMM",
+      "pid": "p-sbeae282b",
+      "start": 522.731,
+      "end": 568.559,
+      "conf": 0.8,
+      "zero": false,
+      "text": "我在《坐禅》这本书上讲过四禅下段和上段的区别，下段是对有黑暗的执着。在阳神状态下",
+      "d": [
+        "fuzzy-early? -10.78s"
+      ],
+      "fix": null,
+      "rate": 3.97,
+      "fuzzy": {
+        "score": 0.25,
+        "t": 533.51
+      },
+      "adjudication": "fuzzy score僅0.25且t=533.51是後面四禪解說；本段以前也講四禪522.830起，start=522.731與實停成立，-10.78s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 56,
+      "cls": "COMM",
+      "pid": "p-sa4582e86",
+      "start": 861.502,
+      "end": 876.219,
+      "conf": 0.85,
+      "zero": false,
+      "text": "再往上每一个境界，光靠嘴说，理论上悟了，但是实际操作的时候会有一些难度，越往上走",
+      "d": [
+        "early? -4.58s（echo／錨錯，列人工）"
+      ],
+      "fix": null,
+      "rate": 2.72,
+      "verb": {
+        "m": 8,
+        "t": 866.08,
+        "off": -4.58,
+        "n_occ": 1
+      },
+      "adjudication": "early -4.58s是本段先說完全不同的感覺這個可以理解862.300起，metric再往上866.08是後句，start=861.502保留完整評述，非錯切。",
+      "action": "keep"
+    },
+    {
+      "i": 67,
+      "cls": "SUTRA",
+      "pid": "p-sd23ab678",
+      "start": 1119.082,
+      "end": 1127.825,
+      "conf": 0.8,
+      "zero": false,
+      "text": "常礼谢执侍，终师之世。",
+      "d": [
+        "引文瘦? 1.0293949445270576 字/s"
+      ],
+      "fix": null,
+      "rate": 1.03,
+      "fuzzy": {
+        "score": 0.367,
+        "t": 1120.62
+      },
+      "adjudication": "引文瘦1.03字/s是常禮謝執侍終師之世的短偈與段前留白，start=1119.082在進前且實停覆蓋，無需改動。",
+      "action": "keep"
+    },
+    {
+      "i": 74,
+      "cls": "COMM",
+      "pid": "p-secf0f61b",
+      "start": 1204.58,
+      "end": 1229.918,
+      "conf": 0.75,
+      "zero": false,
+      "text": "你是怎么生疑的？有什么不明白的地方？这一段对答是所有对答中逻辑上最为复杂的一段。",
+      "d": [
+        "fuzzy-early? -7.99s"
+      ],
+      "fix": null,
+      "rate": 3.51,
+      "fuzzy": {
+        "score": 0.264,
+        "t": 1212.57
+      },
+      "adjudication": "r4已用clip色身法身也END與這個人白話頭取1204.580；fuzzy t=1212.57是後面邏輯複雜解說，-7.99s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 80,
+      "cls": "COMM",
+      "pid": "p-sd101950e",
+      "start": 1361.26,
+      "end": 1369.03,
+      "conf": 0.75,
+      "zero": false,
+      "text": "因为志道先设定了我们众生有色身、法身两个身，所以他不知道哪个身寂灭，哪个身受乐。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 4.63,
+      "adjudication": "no-evidence但1360–1382連續切片恢復他1361.260因為先設定了我們眾生有色身法身，start=1361.260，rate=4.63正常。",
+      "action": "keep"
+    },
+    {
+      "i": 81,
+      "cls": "SUTRA",
+      "pid": "p-sc18c8242",
+      "start": 1369.03,
+      "end": 1381.63,
+      "conf": 0.75,
+      "zero": false,
+      "text": "若色身者，色身灭时，四大分散，全然是苦，苦不可言乐。若法身寂灭，即同草木瓦石，谁",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.86,
+      "adjudication": "no-evidence但連續切片恢復摄1369.330身者色身滅時四大分散全然是苦，start=1369.030，rate=2.86正常。",
+      "action": "keep"
+    },
+    {
+      "i": 82,
+      "cls": "COMM",
+      "pid": "p-se77201d8",
+      "start": 1381.63,
+      "end": 1410.463,
+      "conf": 0.75,
+      "zero": false,
+      "text": "如果是色身寂灭和受乐，色身寂灭——身死的时候四大分散，地、水、火、风四大分解，死",
+      "d": [
+        "fuzzy-early? -14.62s"
+      ],
+      "fix": null,
+      "rate": 2.6,
+      "fuzzy": {
+        "score": 0.336,
+        "t": 1396.25
+      },
+      "adjudication": "fuzzy score僅0.336且t=1396.25是後面法身解說；本段這個摄身寂滅的時候1381.630起，-14.62s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 98,
+      "cls": "COMM",
+      "pid": "p-s0d590018",
+      "start": 1744.63,
+      "end": 1758.423,
+      "conf": 0.75,
+      "zero": false,
+      "text": "“汝今当知佛为一切迷人”，佛是为了所有在轮回中受苦的这些迷人。这些迷人都是什么状",
+      "d": [
+        "fuzzy-early? -4.88s"
+      ],
+      "fix": null,
+      "rate": 3.63,
+      "fuzzy": {
+        "score": 0.271,
+        "t": 1749.51
+      },
+      "adjudication": "fuzzy score僅0.271且t=1749.51是後面迷人狀態；本段這所有在輪迴中受苦的迷人1744.630起，-4.88s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 129,
+      "cls": "SUTRA",
+      "pid": "p-s189bd3a5",
+      "start": 2242.692,
+      "end": 2261.555,
+      "conf": 0.8,
+      "zero": false,
+      "text": "吾今强言说，令汝舍邪见，汝勿随言解，许汝知少分。",
+      "d": [
+        "引文瘦? 1.060276732227121 字/s"
+      ],
+      "fix": null,
+      "rate": 1.06,
+      "fuzzy": {
+        "score": 0.693,
+        "t": 2243.78
+      },
+      "adjudication": "引文瘦1.06字/s是吾今強言說短偈的慢速與段前留白，start=2242.692在五前且實停覆蓋，無需改動。",
+      "action": "keep"
+    },
+    {
+      "i": 149,
+      "cls": "COMM",
+      "pid": "p-s6247cd45",
+      "start": 2707.08,
+      "end": 2726.114,
+      "conf": 0.8,
+      "zero": false,
+      "text": "《坛经》已经讲到三分之二了，这部经是针对当时的众生所说的，当时的众生比我们根器高",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 3.31,
+      "adjudication": "no-evidence但末段雙切片恢復因為這個所有這個壇經已經講到三分之二了，start=2707.080在因前0.330s，末end=duration。",
+      "action": "keep"
+    }
+  ]
+}

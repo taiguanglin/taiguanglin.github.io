@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 19,
+  "round": 4,
+  "created_at": "2026-12-10T06:40:14.849507+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r4_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "verbatim_verifiable": 14,
+  "pinned": 0,
+  "lead_in": 14,
+  "bleed": 0,
+  "rows": [
+    {
+      "i": 14,
+      "adjudication": "start 44.826在做46.020前1.194s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 18,
+      "adjudication": "start 175.790在當176.170前0.380s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 19,
+      "adjudication": "start 205.798在這206.520前0.722s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 30,
+      "adjudication": "start 366.910在有367.650前0.740s且與前段話END相接，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 31,
+      "adjudication": "start 378.110在那379.090前0.980s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 59,
+      "adjudication": "start 906.360在有906.360前無額外lead且接觸前段啊END，pin t=904.10是前段不同解釋，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 65,
+      "adjudication": "start 1080.692在我1082.230前1.538s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 75,
+      "adjudication": "start 1240.420在這1240.660前0.240s且與前段啊END相接，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 76,
+      "adjudication": "start 1265.900在啊1266.080前0.180s且soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 78,
+      "adjudication": "start 1315.845在肯1316.070前0.225s且與前段啊END相接，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 82,
+      "adjudication": "start 1369.910在你1369.910同點且與前段行END相接，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 93,
+      "adjudication": "start 1508.140在那1508.260前0.120s且與前段啊END相接，lead合理且無bleed。",
+      "action": "keep"
+    }
+  ]
+}

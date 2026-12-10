@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 4,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "e1c11f80c1ebba26651d788c82a2b76976c5fefbffa1e8a0ac498a9b2cc0c2e7",
+  "sandbox_sha256": "28d580eb8ae96e7b75e57355b58e9267a93d99323191633d1c39322299315fe9",
+  "actual_SoT_sha256": "28d580eb8ae96e7b75e57355b58e9267a93d99323191633d1c39322299315fe9",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    102,
+    0,
+    0
+  ],
+  "structural_sha256": "83aa1b3dcdccb5c750891d05ae4f9c87b28cf5c55e3445ffb45299c79eb85e92",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "total": 34,
+    "verdicts": {
+      "accept": 34
+    },
+    "replace_indices": []
+  },
+  "change_summary": {
+    "rows": 102,
+    "start_changed": 81,
+    "forward": 71,
+    "later": 10,
+    "unchanged": 21,
+    "median_delta_seconds": -0.45,
+    "mean_delta_seconds": -0.426,
+    "min_delta_seconds": -2.683,
+    "max_delta_seconds": 2.862,
+    "pause_supported_rows": 50
+  },
+  "metric": {
+    "covered_read_rows": 52,
+    "late_over_0_7": [
+      {
+        "i": 13,
+        "start": 240.31,
+        "t_first": 238.51,
+        "d": 1.8,
+        "cov": 0.895
+      },
+      {
+        "i": 99,
+        "start": 1803.192,
+        "t_first": 1801.45,
+        "d": 1.74,
+        "cov": 0.855
+      }
+    ],
+    "interpretation": "late逐項判為前段同字誤命中；early包含停頓lead-in與尾部ASR時基假象"
+  },
+  "metric_late_adjudications": [
+    {
+      "i": 13,
+      "d": 1.8,
+      "disposition": "t_first=238.51是前段向上交稅相關文字，非本段還有最第四個首陀羅；contact 240.310不變"
+    },
+    {
+      "i": 99,
+      "d": 1.74,
+      "disposition": "t_first=1801.45是前段所以，實際段頭不@1802.470；實停1803.192不變"
+    }
+  ],
+  "other_metric_residuals": [
+    {
+      "i": 16,
+      "type": "milli_early",
+      "disposition": "verb 324.91是後段舉例，contact 314.510有效"
+    },
+    {
+      "i": 102,
+      "type": "early_-6.25",
+      "disposition": "主dump尾部錯置；新切片他@1889.270支持1888.930"
+    },
+    {
+      "i": 103,
+      "type": "early_-6.18",
+      "disposition": "主dump尾部錯置；新切片所約1900支持1899.880"
+    }
+  ],
+  "span": {
+    "span_ok": 96,
+    "skip_ok": 3,
+    "tiny": 1,
+    "span_bad": 1,
+    "unknown": 4,
+    "residuals": [
+      {
+        "i": 45,
+        "verdict": "unknown",
+        "reason": "t_head=828.62是前段肅恭齋法，不是本段他要開始執行，短重引 lead-in"
+      },
+      {
+        "i": 50,
+        "verdict": "unknown",
+        "reason": "t_head=898.54是前段幻術，本段摩登伽女@899.730，同音經文證據不足"
+      },
+      {
+        "i": 53,
+        "verdict": "unknown",
+        "reason": "t_head=994.4與本段然後相符，contact 994.200為前段起END，非錯位"
+      },
+      {
+        "i": 102,
+        "verdict": "span_bad",
+        "reason": "主dump尾部錯置；新切片他@1889.270與舊r2一致"
+      },
+      {
+        "i": 104,
+        "verdict": "unknown",
+        "reason": "短收場；新切片我@1919.280，實停中點1918.724正確"
+      }
+    ]
+  },
+  "pin": {
+    "lecture_only": true,
+    "verbatim_verifiable": 24,
+    "pinned": 9,
+    "lead_in": 15,
+    "bleed": 0,
+    "no_verbatim_hit": 81
+  },
+  "batch_and_milli": {
+    "short_guide_index": 76,
+    "short_guide_reason": "下一句短文本不足6字，no-evidence不是錯位證明",
+    "tail_timebase_false_anchors": [
+      102,
+      103
+    ],
+    "auto_fix_applied": 0
+  },
+  "limitations": [
+    "agent逐段原音／ASR／實停對齊不是使用者人耳確認",
+    "confirmed/reviewed未代勾，L4 reviewed=false",
+    "尾部多時基已用雙切片裁定，仍建議人工試聽102–104"
+  ]
+}

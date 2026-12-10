@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 21,
+  "round": 4,
+  "created_at": "2026-12-10T11:22:37.364615+08:00",
+  "stage": "initial_adjudication_complete_r4",
+  "ebook_SoT_pid_text_match": true,
+  "paragraphs": 122,
+  "sutra_segments_checked": 42,
+  "consecutive_unprotected_sutra_pairs": [],
+  "start_inversions": [],
+  "recited_together_candidates": [],
+  "decision": "no_merge_required",
+  "reason": "All 42 adjustable SUTRA starts after r4 are followed by COMM chronologically; no S1S2E1E2 reversal. Do not change parser/text/pids.",
+  "sutra_order": [
+    {
+      "i": 14,
+      "start": 13.333,
+      "next_kind": "COMM",
+      "next_start": 16.992
+    },
+    {
+      "i": 16,
+      "start": 64.359,
+      "next_kind": "COMM",
+      "next_start": 66.18
+    },
+    {
+      "i": 18,
+      "start": 90.297,
+      "next_kind": "COMM",
+      "next_start": 93.33
+    },
+    {
+      "i": 22,
+      "start": 161.797,
+      "next_kind": "COMM",
+      "next_start": 164.53
+    },
+    {
+      "i": 24,
+      "start": 179.559,
+      "next_kind": "COMM",
+      "next_start": 183.844
+    },
+    {
+      "i": 26,
+      "start": 206.269,
+      "next_kind": "COMM",
+      "next_start": 211.747
+    },
+    {
+      "i": 28,
+      "start": 227.8,
+      "next_kind": "COMM",
+      "next_start": 228.76
+    },
+    {
+      "i": 35,
+      "start": 388.323,
+      "next_kind": "COMM",
+      "next_start": 391.967
+    },
+    {
+      "i": 37,
+      "start": 421.893,
+      "next_kind": "COMM",
+      "next_start": 423.81
+    },
+    {
+      "i": 39,
+      "start": 453.781,
+      "next_kind": "COMM",
+      "next_start": 456.02
+    },
+    {
+      "i": 42,
+      "start": 538.74,
+      "next_kind": "COMM",
+      "next_start": 545.413
+    },
+    {
+      "i": 44,
+      "start": 559.384,
+      "next_kind": "COMM",
+      "next_start": 563.553
+    },
+    {
+      "i": 46,
+      "start": 573.982,
+      "next_kind": "COMM",
+      "next_start": 576.65
+    },
+    {
+      "i": 48,
+      "start": 585.817,
+      "next_kind": "COMM",
+      "next_start": 588.54
+    },
+    {
+      "i": 50,
+      "start": 596.442,
+      "next_kind": "COMM",
+      "next_start": 599.58
+    },
+    {
+      "i": 52,
+      "start": 621.71,
+      "next_kind": "COMM",
+      "next_start": 626.015
+    },
+    {
+      "i": 54,
+      "start": 663.929,
+      "next_kind": "COMM",
+      "next_start": 667.83
+    },
+    {
+      "i": 56,
+      "start": 687.75,
+      "next_kind": "COMM",
+      "next_start": 688.15
+    },
+    {
+      "i": 58,
+      "start": 690.95,
+      "next_kind": "COMM",
+      "next_start": 697.33
+    },
+    {
+      "i": 60,
+      "start": 715.2,
+      "next_kind": "COMM",
+      "next_start": 720.37
+    },
+    {
+      "i": 62,
+      "start": 733.381,
+      "next_kind": "COMM",
+      "next_start": 736.6
+    },
+    {
+      "i": 64,
+      "start": 762.54,
+      "next_kind": "COMM",
+      "next_start": 774.35
+    },
+    {
+      "i": 66,
+      "start": 792.481,
+      "next_kind": "COMM",
+      "next_start": 800.8
+    },
+    {
+      "i": 68,
+      "start": 831.32,
+      "next_kind": "COMM",
+      "next_start": 834.68
+    },
+    {
+      "i": 70,
+      "start": 845.73,
+      "next_kind": "COMM",
+      "next_start": 848.28
+    },
+    {
+      "i": 72,
+      "start": 881.941,
+      "next_kind": "COMM",
+      "next_start": 888.27
+    },
+    {
+      "i": 74,
+      "start": 914.97,
+      "next_kind": "COMM",
+      "next_start": 919.8
+    },
+    {
+      "i": 76,
+      "start": 962.451,
+      "next_kind": "COMM",
+      "next_start": 965.05
+    },
+    {
+      "i": 78,
+      "start": 977.223,
+      "next_kind": "COMM",
+      "next_start": 986.76
+    },
+    {
+      "i": 81,
+      "start": 1035.88,
+      "next_kind": "COMM",
+      "next_start": 1036.3
+    },
+    {
+      "i": 83,
+      "start": 1038.28,
+      "next_kind": "COMM",
+      "next_start": 1041.24
+    },
+    {
+      "i": 87,
+      "start": 1148.063,
+      "next_kind": "COMM",
+      "next_start": 1154.87
+    },
+    {
+      "i": 89,
+      "start": 1188.42,
+      "next_kind": "COMM",
+      "next_start": 1193.58
+    },
+    {
+      "i": 92,
+      "start": 1229.882,
+      "next_kind": "COMM",
+      "next_start": 1230.65
+    },
+    {
+      "i": 94,
+      "start": 1255.35,
+      "next_kind": "COMM",
+      "next_start": 1262.421
+    },
+    {
+      "i": 97,
+      "start": 1299.71,
+      "next_kind": "COMM",
+      "next_start": 1301.41
+    },
+    {
+      "i": 99,
+      "start": 1318.49,
+      "next_kind": "COMM",
+      "next_start": 1323.48
+    },
+    {
+      "i": 101,
+      "start": 1342.86,
+      "next_kind": "COMM",
+      "next_start": 1345.26
+    },
+    {
+      "i": 104,
+      "start": 1391.78,
+      "next_kind": "COMM",
+      "next_start": 1395.04
+    },
+    {
+      "i": 107,
+      "start": 1451.51,
+      "next_kind": "COMM",
+      "next_start": 1454.59
+    },
+    {
+      "i": 109,
+      "start": 1489.21,
+      "next_kind": "COMM",
+      "next_start": 1492.53
+    },
+    {
+      "i": 111,
+      "start": 1508.61,
+      "next_kind": "COMM",
+      "next_start": 1511.57
+    }
+  ],
+  "final_review_completed_at": "2026-12-10T12:16:47.511929+08:00"
+}

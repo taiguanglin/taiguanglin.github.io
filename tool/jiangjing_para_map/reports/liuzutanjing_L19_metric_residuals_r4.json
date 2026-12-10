@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 19,
+  "round": 4,
+  "created_at": "2026-12-10T06:40:14.849507+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r4_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "metric_coverage": 42,
+  "metric_outliers": 16,
+  "rows": [
+    {
+      "i": 14,
+      "start": 44.826,
+      "t_first": 46.02,
+      "d": -1.19,
+      "cov": 0.935,
+      "lead": 1.19,
+      "adjudication": "t_first=46.02正是做什麼才能；start=44.826在做前1.194s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 19,
+      "start": 205.798,
+      "t_first": 207.2,
+      "d": -1.4,
+      "cov": 0.855,
+      "lead": 1.4,
+      "adjudication": "t_first=207.20是這裡在問的後字；本段這206.520不是這裡在問的是，start=205.798在這前0.722s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 30,
+      "start": 366.91,
+      "t_first": 367.65,
+      "d": -0.74,
+      "cov": 0.86,
+      "lead": 0.74,
+      "adjudication": "t_first=367.65正是有不少這個有名的禪師；start=366.910在有前0.740s且與前段話END相接，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 31,
+      "start": 378.11,
+      "t_first": 379.09,
+      "d": -0.98,
+      "cov": 0.775,
+      "lead": 0.98,
+      "adjudication": "t_first=379.09正是那我們繼續往下看；start=378.110在那前0.980s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 35,
+      "start": 413.54,
+      "t_first": 410.58,
+      "d": 2.96,
+      "cov": 0.815,
+      "lead": -2.96,
+      "adjudication": "t_first=410.58是前段為滲出來去問他，不是本段師問你從哪裡來；start=413.540在前段嗯END與師問onset相接，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 38,
+      "start": 458.15,
+      "t_first": 457.34,
+      "d": 0.81,
+      "cov": 0.87,
+      "lead": -0.81,
+      "adjudication": "t_first=457.34是前段是曰知此的語尾；本段師曰只此不污染自458.150起，contact=前段嗯END458.150，屬合法短lead而非錯切。",
+      "action": "keep"
+    },
+    {
+      "i": 43,
+      "start": 538.69,
+      "t_first": 537.75,
+      "d": 0.94,
+      "cov": 0.77,
+      "lead": -0.94,
+      "adjudication": "t_first=537.75是前段處說的語尾；本段這就和你的心自538.690起，contact=前段啊END538.690，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 52,
+      "start": 744.37,
+      "t_first": 743.07,
+      "d": 1.3,
+      "cov": 0.865,
+      "lead": -1.3,
+      "adjudication": "t_first=743.07是第一次宿命通的宿；本段第二次宿命通自744.370起，contact=第一次通END744.370，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 55,
+      "start": 804.9,
+      "t_first": 802.73,
+      "d": 2.17,
+      "cov": 0.75,
+      "lead": -2.17,
+      "adjudication": "t_first=802.73是前段我是這麼理解的內容；本段這種禪宗公案自804.900起，contact=前段啊END804.900，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 59,
+      "start": 906.36,
+      "t_first": 904.1,
+      "d": 2.26,
+      "cov": 0.915,
+      "lead": -2.26,
+      "adjudication": "t_first=904.10是前段不同公案不同解釋；本段有些人聽了自906.360起，contact=前段啊END906.360，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 65,
+      "start": 1080.692,
+      "t_first": 1082.23,
+      "d": -1.54,
+      "cov": 0.895,
+      "lead": 1.54,
+      "adjudication": "t_first=1082.23正是我們就接著往下看；start=1080.692在我前1.538s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 68,
+      "start": 1132.878,
+      "t_first": 1134.32,
+      "d": -1.44,
+      "cov": 0.765,
+      "lead": 1.44,
+      "adjudication": "t_first=1134.32正是經天指觀法門；start=1132.878在引文前1.442s且soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 80,
+      "start": 1339.35,
+      "t_first": 1337.55,
+      "d": 1.8,
+      "cov": 0.75,
+      "lead": -1.8,
+      "adjudication": "t_first=1337.55是前段忍者為我證據；本段各(這)位永嘉自1339.350起，contact=前段啊END1339.350，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 91,
+      "start": 1486.493,
+      "t_first": 1487.82,
+      "d": -1.33,
+      "cov": 0.75,
+      "lead": 1.33,
+      "adjudication": "t_first=1487.82正是玄覺不正面回答的後字；start=1486.493在衔前1.327s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 93,
+      "start": 1508.14,
+      "t_first": 1508.92,
+      "d": -0.78,
+      "cov": 0.83,
+      "lead": 0.78,
+      "adjudication": "t_first=1508.92正是你為什麼不體悟無生；start=1508.140在那前0.780s且與前段啊END相接，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 105,
+      "start": 1643.6,
+      "t_first": 1642.25,
+      "d": 1.35,
+      "cov": 0.78,
+      "lead": -1.35,
+      "adjudication": "t_first=1642.25是前段吳松豈有義的內容；本段吳(無)聲那還有什麼含義自1643.600起，contact=前段嗯END1643.600，正d為前段假命中。",
+      "action": "keep"
+    }
+  ],
+  "batch_rows": [
+    {
+      "i": 11,
+      "cls": "SUTRA",
+      "pid": "p-sb6ac45d5",
+      "start": 17.131,
+      "end": 21.499,
+      "conf": 0.65,
+      "zero": false,
+      "text": "行思禅师，生吉州安城刘氏，闻曹溪法席盛化，径来参礼。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 5.04,
+      "adjudication": "no-evidence但0–40／14–54切片恢復行17.310思17.550禪17.850師18.070，strict 16.983521–17.304771支持17.131，首次經文成立。",
+      "action": "keep"
+    },
+    {
+      "i": 12,
+      "cls": "COMM",
+      "pid": "p-sa423e684",
+      "start": 21.499,
+      "end": 40.34,
+      "conf": 0.65,
+      "zero": false,
+      "text": "这是他的籍贯和姓氏。他听说曹溪这里佛法很兴盛，所以过来参礼，参礼的肯定是惠能法师",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 1.96,
+      "adjudication": "no-evidence但切片恢復這22.030是他的籍貫和姓氏，strict 21.166687–21.767042支持21.499，接受。",
+      "action": "keep"
+    },
+    {
+      "i": 13,
+      "cls": "SUTRA",
+      "pid": "p-sfcaf4245",
+      "start": 40.34,
+      "end": 44.826,
+      "conf": 0.65,
+      "zero": false,
+      "text": "遂问曰：“当何所务，即不落阶级？”",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.67,
+      "adjudication": "no-evidence但切片恢復遂40.970問41.210當何所務，strict 40.233604–40.465854支持40.340，接受。",
+      "action": "keep"
+    },
+    {
+      "i": 29,
+      "cls": "COMM",
+      "pid": "p-s828fe402",
+      "start": 340.688,
+      "end": 366.91,
+      "conf": 0.75,
+      "zero": false,
+      "text": "那么这些个出家的僧人如果一生成就很大的话，朝廷也会授这样的谥号的。你看网上查一下",
+      "d": [
+        "fuzzy-early? -19.33s"
+      ],
+      "fix": null,
+      "rate": 3.55,
+      "fuzzy": {
+        "score": 0.121,
+        "t": 360.02
+      },
+      "adjudication": "fuzzy score僅0.121且t=360.02是後面大遍覺例證；本段那麼這些出家僧人由clip恢復，strict 340.522646–340.883271支持340.688，-19.33s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 61,
+      "cls": "COMM",
+      "pid": "p-s5cb5cb69",
+      "start": 965.66,
+      "end": 988.78,
+      "conf": 0.85,
+      "zero": false,
+      "text": "怀让这个时候才反问他，磨砖既然无法成为镜子，你在这里天天打坐怎么可能成佛呢？青年",
+      "d": [
+        "fuzzy-early? -12.3s"
+      ],
+      "fix": null,
+      "rate": 3.55,
+      "fuzzy": {
+        "score": 0.243,
+        "t": 977.96
+      },
+      "adjudication": "fuzzy score僅0.243且t=977.96是後段青年大驚；本段懷讓這個時候才反問自965.660起，contact=前段啊END965.660，-12.30s不採。",
+      "action": "keep"
+    }
+  ]
+}

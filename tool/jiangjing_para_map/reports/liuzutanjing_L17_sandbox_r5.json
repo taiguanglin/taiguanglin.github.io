@@ -1,0 +1,344 @@
+{
+  "lecture": 17,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L17_adjudication_r5.json",
+  "baseline": "/tmp/liuzutanjing_before_L17_r4_reconciled.json",
+  "entries": 118,
+  "changed": 28,
+  "over_2s": [
+    {
+      "i": 21,
+      "old": 152.89,
+      "new": 150.545
+    },
+    {
+      "i": 32,
+      "old": 324.11,
+      "new": 322.108
+    }
+  ],
+  "zero_flips": [],
+  "apply_sha256": [
+    "47f8f6d2e77be497bb29a482d3933bf2edeee2440f2cbd0d4e80fb3a3858ac0f",
+    "47f8f6d2e77be497bb29a482d3933bf2edeee2440f2cbd0d4e80fb3a3858ac0f",
+    "47f8f6d2e77be497bb29a482d3933bf2edeee2440f2cbd0d4e80fb3a3858ac0f"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 36,
+    "median": 0.0,
+    "mean": 0.182,
+    "within_03": 24,
+    "within_05": 26,
+    "within_07": 29,
+    "late_07": 5,
+    "early_07": 2,
+    "outliers": [
+      {
+        "i": 23,
+        "start": 166.38,
+        "t_first": 167.65,
+        "d": -1.27,
+        "cov": 0.765
+      },
+      {
+        "i": 28,
+        "start": 232.147,
+        "t_first": 231.25,
+        "d": 0.9,
+        "cov": 0.835
+      },
+      {
+        "i": 78,
+        "start": 1265.21,
+        "t_first": 1263.29,
+        "d": 1.92,
+        "cov": 0.79
+      },
+      {
+        "i": 85,
+        "start": 1501.16,
+        "t_first": 1499.6,
+        "d": 1.56,
+        "cov": 0.825
+      },
+      {
+        "i": 109,
+        "start": 1900.99,
+        "t_first": 1900.11,
+        "d": 0.88,
+        "cov": 0.865
+      },
+      {
+        "i": 113,
+        "start": 2037.77,
+        "t_first": 2034.7,
+        "d": 3.07,
+        "cov": 0.775
+      },
+      {
+        "i": 123,
+        "start": 2317.56,
+        "t_first": 2320.04,
+        "d": -2.48,
+        "cov": 0.755
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 36,
+    "median": 0.0,
+    "mean": 0.016,
+    "within_03": 26,
+    "within_05": 28,
+    "within_07": 29,
+    "late_07": 4,
+    "early_07": 3,
+    "outliers": [
+      {
+        "i": 23,
+        "start": 165.474,
+        "t_first": 167.65,
+        "d": -2.18,
+        "cov": 0.765
+      },
+      {
+        "i": 36,
+        "start": 419.031,
+        "t_first": 420.29,
+        "d": -1.26,
+        "cov": 0.89
+      },
+      {
+        "i": 78,
+        "start": 1265.21,
+        "t_first": 1263.29,
+        "d": 1.92,
+        "cov": 0.79
+      },
+      {
+        "i": 85,
+        "start": 1501.16,
+        "t_first": 1499.6,
+        "d": 1.56,
+        "cov": 0.825
+      },
+      {
+        "i": 109,
+        "start": 1900.99,
+        "t_first": 1900.11,
+        "d": 0.88,
+        "cov": 0.865
+      },
+      {
+        "i": 113,
+        "start": 2037.77,
+        "t_first": 2034.7,
+        "d": 3.07,
+        "cov": 0.775
+      },
+      {
+        "i": 123,
+        "start": 2317.56,
+        "t_first": 2320.04,
+        "d": -2.48,
+        "cov": 0.755
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 11,
+      "cls": "COMM",
+      "pid": "p-s3b67f0a0",
+      "start": 0.97,
+      "end": 35.626,
+      "conf": 0.95,
+      "zero": false,
+      "text": "《坛经》第十七期，这本书的一百一十二页，僧法达问《法华经》的事，但是没有讲完。上",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.31
+    },
+    {
+      "i": 12,
+      "cls": "SUTRA",
+      "pid": "p-s283a792c",
+      "start": 35.626,
+      "end": 41.026,
+      "conf": 0.9,
+      "zero": false,
+      "text": "达曰：“若然者，但得解义，不劳诵经耶？”",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.59
+    },
+    {
+      "i": 13,
+      "cls": "COMM",
+      "pid": "p-s5dc9ab64",
+      "start": 41.026,
+      "end": 54.614,
+      "conf": 0.75,
+      "zero": false,
+      "text": "如果按照你说的那样，只要了解了佛经的义理，就不需要诵经吗？",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 1.91
+    },
+    {
+      "i": 14,
+      "cls": "SUTRA",
+      "pid": "p-s5df827e2",
+      "start": 54.614,
+      "end": 58.54,
+      "conf": 0.75,
+      "zero": false,
+      "text": "师曰：“经有何过，岂障汝念！只为迷悟在人，损益由己。口诵心行，即是转经；口诵心不",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 10.7
+    },
+    {
+      "i": 34,
+      "cls": "SUTRA",
+      "pid": "p-s9fdc958b",
+      "start": 372.825,
+      "end": 375.13,
+      "conf": 0.65,
+      "zero": false,
+      "text": "佛本为凡夫说，不为佛说。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 4.34
+    },
+    {
+      "i": 35,
+      "cls": "COMM",
+      "pid": "p-s6f6e0333",
+      "start": 375.13,
+      "end": 419.031,
+      "conf": 0.65,
+      "zero": false,
+      "text": "佛说的所有佛经，只要是拿出来给人看的，那肯定是方便法。它也有高低之分，因为根据不",
+      "d": [
+        "fuzzy-early? -35.89s"
+      ],
+      "fix": null,
+      "rate": 2.96,
+      "fuzzy": {
+        "score": 0.25,
+        "t": 411.02
+      }
+    },
+    {
+      "i": 38,
+      "cls": "SUTRA",
+      "pid": "p-s47db62de",
+      "start": 469.265,
+      "end": 471.989,
+      "conf": 0.8,
+      "zero": false,
+      "text": "此理若不肯信者，从他退席。殊不知坐却白牛车，更于门外觅三车。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 9.54
+    },
+    {
+      "i": 39,
+      "cls": "COMM",
+      "pid": "p-sb917135b",
+      "start": 471.989,
+      "end": 522.402,
+      "conf": 0.85,
+      "zero": false,
+      "text": "对这个《法华经》的义理都不能接受、不信的人，就从法会里离开。《法华经》里说，佛讲",
+      "d": [
+        "fuzzy-early? -10.5s"
+      ],
+      "fix": null,
+      "rate": 2.42,
+      "fuzzy": {
+        "score": 0.271,
+        "t": 482.49
+      }
+    },
+    {
+      "i": 73,
+      "cls": "SUTRA",
+      "pid": "p-sd9483ce1",
+      "start": 1205.52,
+      "end": 1206.354,
+      "conf": 0.8,
+      "zero": false,
+      "text": "僧智通，寿州安丰人，初看楞伽经，约千余遍，而不会三身四智。礼师求解其义。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 35.97
+    },
+    {
+      "i": 88,
+      "cls": "SUTRA",
+      "pid": "p-s1133d3d8",
+      "start": 1584.32,
+      "end": 1590.37,
+      "conf": 0.6,
+      "zero": false,
+      "text": "听吾偈曰：自性具三身，发明成四智。",
+      "d": [
+        "fuzzy-early? -5.5s"
+      ],
+      "fix": null,
+      "rate": 2.31,
+      "fuzzy": {
+        "score": -0.15,
+        "t": 1589.82
+      }
+    }
+  ],
+  "ok": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "post_pin_amendment": "i111 2000.330→1999.920 clears bleed 1→0",
+  "recitation_order": "33 adjustable SUTRA checked; consecutive=0 inversions=0 no_merge_required",
+  "span_before_after": {
+    "before": {
+      "span_ok": 95,
+      "span_bad": 10,
+      "unknown": 13,
+      "skip_ok": 11
+    },
+    "after": {
+      "span_ok": 95,
+      "span_bad": 9,
+      "unknown": 14,
+      "skip_ok": 11
+    }
+  },
+  "pin_L17_before_after": {
+    "before": {
+      "verbatim": 10,
+      "pinned": 6,
+      "lead_in": 2,
+      "bleed": 2
+    },
+    "after": {
+      "verbatim": 13,
+      "pinned": 6,
+      "lead_in": 7,
+      "bleed": 0
+    }
+  }
+}

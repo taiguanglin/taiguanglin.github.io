@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 17,
+  "round": 5,
+  "created_at": "2026-12-09T22:12:54.325307+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "metric_coverage": 36,
+  "metric_outliers": 7,
+  "rows": [
+    {
+      "i": 23,
+      "start": 165.474,
+      "t_first": 167.65,
+      "d": -2.18,
+      "cov": 0.765,
+      "lead": 2.18,
+      "adjudication": "t_first=167.65是「這本書」第二層說明；完整段頭是在165.63這裡說我是無念，後段soft 165.177396–165.712063支持165.474，非過早。",
+      "action": "keep"
+    },
+    {
+      "i": 36,
+      "start": 419.031,
+      "t_first": 420.29,
+      "d": -1.26,
+      "cov": 0.89,
+      "lead": 1.26,
+      "adjudication": "t_first=420.29是「相比」後字；切片大419.57部419.77分419.89是完整白話頭，strict/soft 418.581–419.393支持419.031，lead合理。",
+      "action": "keep"
+    },
+    {
+      "i": 78,
+      "start": 1265.21,
+      "t_first": 1263.29,
+      "d": 1.92,
+      "cov": 0.79,
+      "lead": -1.92,
+      "adjudication": "t_first=1263.29是前段不帶／有無區別的內容；本段業是其他眾生指向我的執著自1265.210起，contact=區別END1265.210，正d為假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 85,
+      "start": 1501.16,
+      "t_first": 1499.6,
+      "d": 1.56,
+      "cov": 0.825,
+      "lead": -1.56,
+      "adjudication": "t_first=1499.60是前段一再強調；本段千百億化身汝之行也自千1501.14起，contact=下END1501.160，非晚切。",
+      "action": "keep"
+    },
+    {
+      "i": 109,
+      "start": 1900.99,
+      "t_first": 1900.11,
+      "d": 0.88,
+      "cov": 0.865,
+      "lead": -0.88,
+      "adjudication": "t_first=1900.11是前段這個／鏡的過場；本段你要從兩個不同角度來看自1900.990起，contact=嗯END1900.990，正d為假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 113,
+      "start": 2037.77,
+      "t_first": 2034.7,
+      "d": 3.07,
+      "cov": 0.775,
+      "lead": -3.07,
+      "adjudication": "t_first=2034.70是前段五八六七果因轉；本段COMM這個解釋自2037.64/2037.78起，contact=轉END2037.770，非晚切。",
+      "action": "keep"
+    },
+    {
+      "i": 123,
+      "start": 2317.56,
+      "t_first": 2320.04,
+      "d": -2.48,
+      "cov": 0.755,
+      "lead": 2.48,
+      "adjudication": "t_first=2320.04是第二次重引身智融無礙；本段自己的引文身2317.34/2317.66、至智榮無外已先開始，contact=哈END2317.560，非過早。",
+      "action": "keep"
+    }
+  ],
+  "batch_rows": [
+    {
+      "i": 11,
+      "cls": "COMM",
+      "pid": "p-s3b67f0a0",
+      "start": 0.97,
+      "end": 35.626,
+      "conf": 0.95,
+      "zero": false,
+      "text": "《坛经》第十七期，这本书的一百一十二页，僧法达问《法华经》的事，但是没有讲完。上",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.31,
+      "adjudication": "主dump開場缺字；clip 0–8／2–10恢復繁1.010、第1.570、十1.910、七2.230、期2.490/2.510，主dump onset 0.970保留完整講首。",
+      "action": "keep"
+    },
+    {
+      "i": 12,
+      "cls": "SUTRA",
+      "pid": "p-s283a792c",
+      "start": 35.626,
+      "end": 41.026,
+      "conf": 0.9,
+      "zero": false,
+      "text": "达曰：“若然者，但得解义，不劳诵经耶？”",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.59,
+      "adjudication": "主dump稀疏且切片時基提前；主時基達曰若然者完整，strict/soft同場停覆蓋35.626，no-evidence不等於未判定。",
+      "action": "keep"
+    },
+    {
+      "i": 13,
+      "cls": "COMM",
+      "pid": "p-s5dc9ab64",
+      "start": 41.026,
+      "end": 54.614,
+      "conf": 0.75,
+      "zero": false,
+      "text": "如果按照你说的那样，只要了解了佛经的义理，就不需要诵经吗？",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 1.91,
+      "adjudication": "no-evidence但clip有前段耶與COMM嗯/那麼完整引子；strict 40.888458–41.189229支持41.026，conf 0.75耳核。",
+      "action": "keep"
+    },
+    {
+      "i": 14,
+      "cls": "SUTRA",
+      "pid": "p-s5df827e2",
+      "start": 54.614,
+      "end": 58.54,
+      "conf": 0.75,
+      "zero": false,
+      "text": "师曰：“经有何过，岂障汝念！只为迷悟在人，损益由己。口诵心行，即是转经；口诵心不",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 10.7,
+      "adjudication": "no-evidence但切片有這個惠能回答說與首次經有何過，strict/soft 54.249875–54.904542覆蓋54.614，首次R不由後段白話取代。",
+      "action": "keep"
+    },
+    {
+      "i": 34,
+      "cls": "SUTRA",
+      "pid": "p-s9fdc958b",
+      "start": 372.825,
+      "end": 375.13,
+      "conf": 0.65,
+      "zero": false,
+      "text": "佛本为凡夫说，不为佛说。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 4.34,
+      "adjudication": "主dump無有效段頭；新切片369–383／372–386恢復佛373.030/373.140本為凡夫說，strict/soft覆蓋372.825，conf 0.65耳核。",
+      "action": "keep"
+    },
+    {
+      "i": 35,
+      "cls": "COMM",
+      "pid": "p-s6f6e0333",
+      "start": 375.13,
+      "end": 419.031,
+      "conf": 0.65,
+      "zero": false,
+      "text": "佛说的所有佛经，只要是拿出来给人看的，那肯定是方便法。它也有高低之分，因为根据不",
+      "d": [
+        "fuzzy-early? -35.89s"
+      ],
+      "fix": null,
+      "rate": 2.96,
+      "fuzzy": {
+        "score": 0.25,
+        "t": 411.02
+      },
+      "adjudication": "fuzzy score僅0.25且t=411.02是後面佛經內容；切片佛375.64說的所有佛經與contact=前段說END375.130成立，-35.89s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 38,
+      "cls": "SUTRA",
+      "pid": "p-s47db62de",
+      "start": 469.265,
+      "end": 471.989,
+      "conf": 0.8,
+      "zero": false,
+      "text": "此理若不肯信者，从他退席。殊不知坐却白牛车，更于门外觅三车。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 9.54,
+      "adjudication": "no-evidence但切片C(此)469.470、理若不肯信者，strict/soft 469.096–469.464支持469.265，首次R成立。",
+      "action": "keep"
+    },
+    {
+      "i": 39,
+      "cls": "COMM",
+      "pid": "p-sb917135b",
+      "start": 471.989,
+      "end": 522.402,
+      "conf": 0.85,
+      "zero": false,
+      "text": "对这个《法华经》的义理都不能接受、不信的人，就从法会里离开。《法华经》里说，佛讲",
+      "d": [
+        "fuzzy-early? -10.5s"
+      ],
+      "fix": null,
+      "rate": 2.42,
+      "fuzzy": {
+        "score": 0.271,
+        "t": 482.49
+      },
+      "adjudication": "fuzzy score僅0.271且t=482.49是後面法華經內容；COMM嗯這個道理自472.070起，strict/soft 471.858–472.143支持471.989。",
+      "action": "keep"
+    },
+    {
+      "i": 73,
+      "cls": "SUTRA",
+      "pid": "p-sd9483ce1",
+      "start": 1205.52,
+      "end": 1206.354,
+      "conf": 0.8,
+      "zero": false,
+      "text": "僧智通，寿州安丰人，初看楞伽经，约千余遍，而不会三身四智。礼师求解其义。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 35.97,
+      "adjudication": "no-evidence但主字流曾(僧)1205.540、志(智)1205.700、忠(通)1205.860，短首次R與後段法名叫智通白話分列，contact=1205.520。",
+      "action": "keep"
+    },
+    {
+      "i": 88,
+      "cls": "SUTRA",
+      "pid": "p-s1133d3d8",
+      "start": 1584.32,
+      "end": 1590.37,
+      "conf": 0.6,
+      "zero": false,
+      "text": "听吾偈曰：自性具三身，发明成四智。",
+      "d": [
+        "fuzzy-early? -5.5s"
+      ],
+      "fix": null,
+      "rate": 2.31,
+      "fuzzy": {
+        "score": -0.15,
+        "t": 1589.82
+      },
+      "adjudication": "fuzzy score -0.15且t=1589.82是後段字；既有雙切片恢復聽吾偈曰1584.320、自性具三身發明成四智，contact=前段啊END1584.320，conf 0.60耳核。",
+      "action": "keep"
+    }
+  ]
+}

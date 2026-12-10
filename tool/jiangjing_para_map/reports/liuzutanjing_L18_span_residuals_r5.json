@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 18,
+  "round": 5,
+  "created_at": "2026-12-10T04:03:01.088600+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "before_verdicts": {
+    "skip_ok": 13,
+    "span_ok": 99,
+    "unknown": 31,
+    "span_bad": 7
+  },
+  "after_verdicts": {
+    "skip_ok": 13,
+    "span_ok": 101,
+    "unknown": 28,
+    "span_bad": 8
+  },
+  "rows": [
+    {
+      "pid": "p-s783c6daa",
+      "i": 14,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 10.603,
+      "end": 14.304,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.104,
+        "t_head": 11.44,
+        "d_blk": 0.013
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=11.44是前段原文過場；SUTRA三僧11.960志12.260成12.480，start=10.603在實停內且完整，unknown不當正確。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s93e0c307",
+      "i": 16,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 46.055,
+      "end": 54.517,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.642,
+        "t_head": 46.5,
+        "d_blk": 0.313
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=46.50是前段呢；SUTRA學47.040人47.340進47.600往47.820，start=46.055保留完整經首。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s07674a1c",
+      "i": 18,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 80.007,
+      "end": 85.754,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.167,
+        "t_head": 78.54,
+        "d_blk": -0.086
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=78.54是前段慈悲開示；r4取早段soft 79.507042–80.410208=80.007，SUTRA你81.730有何言句，短段速率已修正。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sdedef2dd",
+      "i": 20,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 149.006,
+      "end": 152.335,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.38,
+        "t_head": 149.51,
+        "d_blk": 0.38
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=149.51正是彼曰汝見虛空；start=149.006在彼前0.504s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc544b5b7",
+      "i": 22,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 168.487,
+      "end": 175.219,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.667,
+        "t_head": 169.12,
+        "d_blk": 0.195
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=169.12正是彼曰汝之本性；start=168.487在彼前0.633s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s50c843fc",
+      "i": 26,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 230.813,
+      "end": 233.884,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.459,
+        "t_head": 224.64,
+        "d_blk": 0.459,
+        "probe": 0.432
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=224.64是前段懇求開示；SUTRA是(師)231.110彼師所說，start=230.813在是前0.297s且實停覆蓋。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s9ca29305",
+      "i": 30,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 292.629,
+      "end": 295.004,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.479,
+        "t_head": 292.19,
+        "d_blk": 0.479
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=292.19是前段一樣；SUTRA不292.690知一法守空知，r3取292.629在soft實停內，前段哈END292.550保留。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se2129ac9",
+      "i": 37,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 391.367,
+      "end": 401.238,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.541,
+        "t_head": 392.64,
+        "d_blk": 0.541
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=392.64是前段繼承信用卡；COMM作391.820為繼承回答，start=391.367在作前0.453s且實停覆蓋。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s42f523d8",
+      "i": 38,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 401.238,
+      "end": 404.46,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.275,
+        "t_head": 401.57,
+        "d_blk": 0.275
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=401.57正是無端起知見；start=401.238在soft 401.056771–401.453021內，前段答END與首次偈語分界正確。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sa939700f",
+      "i": 40,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 443.679,
+      "end": 447.89,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.325,
+        "t_head": 444.1,
+        "d_blk": 0.325
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=444.10正是自性覺源體；start=443.679在自前0.421s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s8dfb5133",
+      "i": 41,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 447.89,
+      "end": 483.803,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.546,
+        "t_head": 452.42,
+        "d_blk": 0.53,
+        "probe": 0.646
+      },
+      "before_verdict": "span_ok",
+      "adjudication": "t_head=452.42是後面覺源體解說；r4已取前段啊END447.890，COMM自448.170們的自性，span_bad為工具假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sef09de3b",
+      "i": 53,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 783.22,
+      "end": 799.434,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.533,
+        "t_head": 784.22,
+        "d_blk": 0.451
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=784.22正是從這裡開始有死亡現象；start=783.220在從前0.220s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-see8143d6",
+      "i": 58,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 928.56,
+      "end": 931.065,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.242,
+        "t_head": 922.9,
+        "d_blk": 0.232,
+        "probe": 0.528
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=922.90是前段放下執著；SUTRA至常928.860一日問，r3取前段看END928.560，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s0cafab95",
+      "i": 61,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 955.895,
+      "end": 958.447,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.046,
+        "t_head": 954.41,
+        "d_blk": -0.125
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=954.41是前段分層；SUTRA應956.250該問的這個意思是主觀字本心，start=955.895在應前0.355s且實停覆蓋。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sd23ab678",
+      "i": 67,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1119.082,
+      "end": 1127.825,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.433,
+        "t_head": 1120.62,
+        "d_blk": 0.433
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1120.62正是進程核算了；start=1119.082在進前0.418s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s582c5c31",
+      "i": 68,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1127.825,
+      "end": 1140.195,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.338,
+        "t_head": 1126.41,
+        "d_blk": 0.458
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1126.41是前段忠師之序；COMM地址是否1128.050你會能法師，start=1127.825保留完整白話頭。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s2f91bf98",
+      "i": 71,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1165.917,
+      "end": 1167.271,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.217,
+        "t_head": 1162.75,
+        "d_blk": 0.254,
+        "probe": 0.311
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=1162.75是前段慧能法師；SUTRA是1165.510主何助為民你有什麼沒有明白的地方，start=1165.917在是前0.434s。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s707ab92b",
+      "i": 72,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1167.271,
+      "end": 1193.721,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.375,
+        "t_head": 1167.79,
+        "d_blk": 0.238
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1167.79正是你什麼地方不明白；start=1167.271在你前0.519s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se31d4982",
+      "i": 73,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1193.721,
+      "end": 1204.58,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.492,
+        "t_head": 1194.94,
+        "d_blk": 0.263
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=1194.94正是法哈你作麼生疑；r4已把[74]後移到1204.580，[73]從1193.721到1204.580，長經文不再被切成1.181s。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s986fc4d3",
+      "i": 79,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1341.442,
+      "end": 1361.26,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.754,
+        "t_head": 1340.52,
+        "d_blk": 0.328
+      },
+      "before_verdict": "span_ok",
+      "adjudication": "t_head=1340.52是前段妄想生命；COMM已1341.660經吸附了妄想的生滅消失，start=1341.442在已前0.218s。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sd101950e",
+      "i": 80,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 1361.26,
+      "end": 1369.03,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.162,
+        "t_head": 1346.32,
+        "d_blk": 0.114,
+        "probe": 0.286
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1346.32是前段這樣的狀態；r4已用連續切片取他1361.260因為先設定眾生色身法身，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc18c8242",
+      "i": 81,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 1369.03,
+      "end": 1381.63,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.317,
+        "t_head": 1348.94,
+        "d_blk": 0.175,
+        "probe": 0.417
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1348.94是前段以此為樂者；r4已用連續切片取摄1369.330身者色身滅時，start=1369.030，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sb1c53664",
+      "i": 84,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1428.687,
+      "end": 1432.91,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.412,
+        "t_head": 1429.01,
+        "d_blk": 0.189
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1429.01正是用法性是生滅之體；start=1428.687在用前0.324s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-scb676a72",
+      "i": 86,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1501.65,
+      "end": 1505.112,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.454,
+        "t_head": 1501.06,
+        "d_blk": 0.324
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1501.06是前段回到自性；SUTRA我1502.160今更生既有情之類，start=1501.650在我前0.510s且實停覆蓋。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sccb4c10d",
+      "i": 95,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1662.502,
+      "end": 1671.191,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.371,
+        "t_head": 1664.85,
+        "d_blk": 0.012
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1664.85是前段怎麼說的呢；SUTRA視1667.110频魯迅世子外道斷常邪見，start=1662.502保留導讀與完整經首。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s00f50b3d",
+      "i": 97,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1739.627,
+      "end": 1744.63,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.383,
+        "t_head": 1740.55,
+        "d_blk": 0.0
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1740.55是前段白富；r4取soft 1739.266187–1739.917000=1739.627，SUTRA如1741.270今當知，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s4de452ca",
+      "i": 101,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1832.915,
+      "end": 1835.04,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.346,
+        "t_head": 1828.85,
+        "d_blk": 0.265,
+        "probe": 0.512
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1828.85是前段世間福報；SUTRA国1832.640民此故涅槃真樂，start=1832.915在国民前短預留且實停覆蓋。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se36ea3c8",
+      "i": 103,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1875.794,
+      "end": 1880.66,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.467,
+        "t_head": 1874.31,
+        "d_blk": 0.267
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1874.31是前段界面現成；SUTRA当1877.180現前時亦無現前之量，r5已把[104]後移到1880.660，保留前段乃謂常樂。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s295e9d04",
+      "i": 107,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1944.613,
+      "end": 1950.74,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.458,
+        "t_head": 1945.91,
+        "d_blk": 0.458
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=1945.91正是何況更言涅槃；start=1944.613在何前1.297s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sd53d53ec",
+      "i": 113,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 2031.419,
+      "end": 2036.334,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.506,
+        "t_head": 2031.8,
+        "d_blk": 0.506
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=2031.80正是為其凡乎們以為這是死；start=2031.419在這前0.041s且與前段偈語相接，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se386f368",
+      "i": 116,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 2053.23,
+      "end": 2054.31,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.31,
+        "t_head": 2053.41,
+        "d_blk": 0.31
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=2053.41正是盡屬情所計；r4取前段態END2053.230，保留盡屬情所計完整偈首，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc534d26c",
+      "i": 123,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 2114.563,
+      "end": 2121.3,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.308,
+        "t_head": 2116.58,
+        "d_blk": 0.103
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=2116.58正是以及無運法其以運中王；start=2114.563在認前1.417s且實停覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s9521cf33",
+      "i": 125,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 2176.912,
+      "end": 2180.32,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.41,
+        "t_head": 2177.88,
+        "d_blk": 0.41
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=2177.88是前段他就說；SUTRA常2178.460應諸根用，r5已把[126]定為2180.320，前段偈語完整。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s19359111",
+      "i": 127,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 2208.57,
+      "end": 2210.42,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.4,
+        "t_head": 2209.44,
+        "d_blk": 0.4
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=2209.44是前段分別性能；SUTRA結2210.140火燒海底，start=2208.570在結前1.570s且實停覆蓋。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se1ab51ef",
+      "i": 130,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 2261.555,
+      "end": 2267.402,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.179,
+        "t_head": 2260.21,
+        "d_blk": 0.305
+      },
+      "before_verdict": "unknown",
+      "adjudication": "t_head=2260.21是前段語言字面；COMM言2261.820來理解其辱至少般，start=2261.555在言前0.265s且未切前段少分。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s6247cd45",
+      "i": 149,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 2707.08,
+      "end": 2726.114,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.071,
+        "t_head": 2695.75,
+        "d_blk": -0.122,
+        "probe": 0.252
+      },
+      "before_verdict": "span_bad",
+      "adjudication": "t_head=2695.75是前段希望大家學習；末段雙切片證明因為這個所有這個壇經已經講到三分之二了，start=2707.080在因前0.330s，span_bad為前段假命中。",
+      "action": "keep"
+    }
+  ]
+}

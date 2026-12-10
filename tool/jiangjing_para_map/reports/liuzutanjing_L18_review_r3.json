@@ -1,0 +1,961 @@
+[
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "root重讀開場主dump與clip：完整講首談經第十八期，start=0.850在首字前且strict/soft止於首字前，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "root重讀僧智常首次敘事與前置原文過場：10.603保留實停與段前空間，[15]白話不溯歸，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "root重讀前段人END約14.100與這個人法名叫智常：soft 14.098646–14.546938支持14.304，舊22.127落在幼年解說後，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "root重讀學人近往洪州白峰山首次經文：46.055保留完整段頭，不能把白峰山同字當後段白話，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "root重讀前段大眾和尚的人END與啊往事白話引子：soft 54.392083–54.665937支持54.517，原47.038令經文不足1秒，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "root重讀前段希望惠能給他慈悲開示與師曰彼有何言句：後段實停支持81.162，原77.223吞前段收尾，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "root重讀他說這個大多和尚有什麼說法與實停：85.754在完整白話頭前，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "root重讀彼曰汝見虛空有相貌否：149.006在彼前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "root重讀這個大通和尚又問他：152.335在完整白話頭前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "root重讀前段那有什麼相貌呢END與彼曰汝之本性：soft 167.812938–169.029458支持168.487，原166.085吞前段尾，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "root重讀你的本性你的自性就像虛空白話解說：175.219保留完整白話頭，首次經文在左，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "root重讀學人雖聞此說猶未決了乞和尚開示：216.922在完整經首前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "root重讀我聽完之後還是沒有完全明白：222.541保留完整白話頭與實停，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "root重讀師曰彼師所說猶存見知：230.813在首次經首前且未切前段開示，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "root重讀故令汝未了與那位大通和尚義理解說：233.884保留完整白話引子，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "root重讀不見一法存無見大似浮雲遮日面：261.378在首次偈語前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "root重讀前面大通和尚說就像虛空：266.568在完整白話頭前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "root重讀前段陽一樣哈END292.550與不知一法守空知：soft 292.502062–292.779271支持292.629，原289.815吞前段收尾，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "root重讀不知道立法與前面也說無一物可知：295.004保留完整白話頭，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "root重讀此之知見瞥然興：322.491在此前且未切前段手工這樣，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "root重讀突然興起情緒快速看一下與錯認何曾解方便：328.780在完整白話頭前，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "root重讀汝當一念自知非自己靈光常顯現：355.922在首次偈語前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "root重讀應當要知道在一念間知道自己錯：360.911在完整白話頭前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "root重讀常聞偈已心意豁然乃述偈曰：385.553在常前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "root重讀智常聽完作為繼承回答：391.367在完整白話頭前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "root重讀雙切片：前段答END與首次無端起知見，soft 401.056771–401.453021支持401.238，原396.257吞前段收尾，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "root重讀首次偈語啊END404.460與白話重引無端起知見404.580：contact=404.460，不能與首次偈語共用400.650，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "root重讀自性覺源體隨照枉遷流：443.679在自前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "root重讀覺源體在這裡指我們的自性：445.070保留完整白話頭，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "root重讀趣兩頭是趣二邊的意思：483.803保留引子與前段茫然收尾，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "root重讀我在坐禪這本書上講過四禪：522.731在以前前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "root重讀所以需要有一個比他境界高的人：568.559在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "root重讀這個感覺就像在禪定中每升一個境界：593.170保留完整白話頭，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "root重讀四禪上段肯定沒有黑暗：612.875在四前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "root重讀四禪上段和後邊空無邊處定：629.403在四前且未切前段虛空，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "root重讀再往上走意識沒有邊界：676.170在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "root重讀反正理論上你聽著這樣的理論：690.854在完整白話頭前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "root重讀到了空無邊處天意識覆蓋整個虛空：711.756在到前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "root重讀沒有了虛空就到了識無邊處定：727.830保留完整白話頭與前段方式，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "root重讀把這個無的執著滅掉：748.920在把前且未切前段執著，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "root重讀從這裡開始有死亡的境界與再往上阿羅漢：783.220在從前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "root重讀所以每個境界不是單靠語言：799.434在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "root重讀後面呢基本從三禪四禪開始：831.787保留完整白話頭與實停，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "root重讀完全不同的感覺這個可以理解與再往上每一個境界：861.502保留完整白話頭，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "root重讀所以我們看這一段在對答過程中：876.219在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "root重讀前段我們繼續往下看END928.560與至常一日問：contact=928.560，原921.032吞評述收尾，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "root重讀這是另一個故事雖然是同一人：931.065在這前且前段願為教授已收尾，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "root重讀這個下一個新的對答與佛說三乘法：938.026保留完整白話頭與實停，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "root重讀師曰汝觀自本心莫著外法相：955.895在應前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "root重讀汝觀自本心莫著外法相的白話重引：958.447在主前且與前段相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "root重讀見聞轉誦是小乘：989.851在把見聞前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "root重讀前段大乘與萬法盡通萬法俱備：soft 1021.173979–1021.978729支持1021.622，原1023.225切在引文中，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "root重讀乘是行義行指行為：1054.320在行前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "root重讀一切時中是任何時候自性自如：1074.390在一前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "root重讀常禮謝執侍終師之世：1119.082在進前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "root重讀這位智常和尚改投惠能座下：1127.825保留完整白話頭與前段終師之世，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "root重讀僧志道廣州南海人也：1140.195保留一百二十五頁導讀與完整敘事，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "root重讀志道說自己出家後一直讀涅槃經：1151.987在自前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "root重讀師曰汝何處未明與諸行無常偈語：1165.917在是前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "root重讀你什麼地方不明白呢與志道讀偈語：1167.271在你前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "root重讀師曰汝作麼生疑與一切眾生二身：1193.721在法前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "root重讀你是怎麼生疑的與邏輯最複雜對答：1194.902保留完整白話頭，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "root重讀這個人先說所有眾生都有二身：1229.918在這前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "root重讀色身無常有生有滅法身有常：1281.293在色前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "root重讀我們已經學過在佛的境界可以知道一切：1302.876保留完整白話頭，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "root重讀經云生滅滅已寂滅為樂者：1328.520在青經前且未切前段展現，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "root重讀佛經裡說妄想的生滅消失了：1341.442在已前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "root重讀因為志道先設定色身法身：1385.780保留完整白話頭與前段受樂，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "root重讀若色身者色身滅時四大分散：1385.920與前段問句銜接且無實停，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "root重讀如果是色身寂滅和受樂：1388.367在么前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "root重讀因為志道前面已經設定法身無知無覺：1410.463在因前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "root重讀又法性是生滅之體五蘊是生滅之用：1428.687在用前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "root重讀這一段話是對的與法性自性：1432.910在這前且未切前段歸體，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "root重讀若聽更生即有情之類：1501.650在我前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "root重讀如果又再次生起就是有意識的眾生：1505.112在如前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "root重讀志道在這裡先設定寂滅無知無覺：1551.119在他前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "root重讀如是則一切諸法被涅槃禁伏：1562.122在去前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "root重讀前段何樂之有END1567.360與如果是這樣的話：contact=1567.360，原1564.524吞偈語尾，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "root重讀這樣的問題就好比有人問全世界都出家：1582.241在呢前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "root重讀首先面對這樣的問題你得先破設定：1595.706在首前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "root重讀其次怎麼可能會出現所有眾生都出家：1627.172在規前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "root重讀所以首先破對方預先設定：1652.004在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "root重讀師曰汝是釋子何習外道斷常邪見：1662.502在那前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "root重讀你是釋迦牟尼佛的弟子為什麼學外道：1671.191在你前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "root重讀汝今當知佛為一切迷人：1739.811在首次經首前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "root重讀前段了END與這所有在輪迴中受苦的迷人：contact=1744.630，原1742.577切在首次經文轉場，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "root重讀認五蘊和合為自體相：1758.423在把前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "root重讀前段苦END1797.360與以常樂涅槃翻為苦相：contact=1797.360，原1788.752吞不知夢幻虛假收尾，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "root重讀佛愍此故乃示涅槃真樂：1832.915在国民前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "root重讀前段漏END1835.040與佛憐憫這些眾生：contact=1835.040，原1847.680漏掉完整白話開頭，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "root重讀當現前時亦無現前之量：1875.794在當前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "root重讀當這種寂滅現前的時候：1878.700在當前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "root重讀這是一種破有和無的執著的說法：1912.109在這前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "root重讀豈有一體五用之名：1930.495在豈前且未切前段執著，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "root重讀何況更言涅槃禁伏諸法令永不生：1944.613在何前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "root重讀前段生END1950.740與還說什麼涅槃禁伏：contact=1950.740，原1952.252漏還說什麼，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "root重讀無上大涅槃圓明常寂照：1972.503在無前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "root重讀無上大涅槃指佛的境界圓明常寂照：1977.873在常前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "accept",
+    "reason": "root重讀因為前面志道說法身有常無知無覺：2005.020在從前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "root重讀凡愚謂之死外道執為斷：2028.064在在前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "root重讀愚痴凡夫們以為這是死外道認為斷滅：2031.419在這前且與前段偈語相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "root重讀諸求二乘人目以為無作：2036.334在初前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "root重讀這些求二乘聲聞緣覺的人把成佛看作無作：2041.290保留完整白話頭，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "root重讀前段態END2053.230與盡屬情所計：contact=2053.230，原2049.825吞前段靜靜狀態，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "root重讀前段近END2054.310與這些都是有情眾生錯誤計度：contact=2054.310，原2052.231與偈語混配，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "root重讀妄立虛假名何為真實義：2068.453在万前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "root重讀前段意END2072.540與你現在和那些外道一樣：contact=2072.540，原2073.140漏你現，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "reason": "root重讀惟有過量人通達無取舍：2090.272在实前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "root重讀只有已經修行到開悟或者有境界的人：2095.842在只前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "root重讀下面一段講過量人已經證悟的人：2108.442在下前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "root重讀以知五蘊法及以蘊中我：2114.563在認前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "reason": "root重讀五蘊指色受想行識在這五蘊中的我：2121.300在五前且未切前段涅槃解，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "root重讀常應諸根用而不起用想：2176.912在常前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "root重讀前段相END2181.130與諸根都拿來用：contact=2181.130，原2179.080切在偈語中，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "accept",
+    "reason": "root重讀劫火燒海底風鼓山相擊：2208.570在結前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 128,
+    "verdict": "accept",
+    "reason": "root重讀面對劫火燒海底場景也不起分別想：2210.420在結前且與前段偈語相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 129,
+    "verdict": "accept",
+    "reason": "root重讀吾今強言說令汝舍邪見：2242.692在五前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 130,
+    "verdict": "accept",
+    "reason": "root重讀我今天用語言來強行解釋：2261.555在言前且未切前段少分，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 131,
+    "verdict": "accept",
+    "reason": "root重讀志道聞偈大悟踴躍作禮而退：2267.402在心前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 132,
+    "verdict": "accept",
+    "reason": "root重讀志道聽完之後就悟了然後離開與辯論技巧導入：2273.149在際前且未切前段作禮，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 133,
+    "verdict": "accept",
+    "reason": "root重讀我在網上看到喇嘛僧們辯經：2293.855在我前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 134,
+    "verdict": "accept",
+    "reason": "root重讀下面提問的人先拿佛經一段來問：2309.870在有前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 135,
+    "verdict": "accept",
+    "reason": "root重讀下面的人又開始問佛有沒有菩提心：2335.004在欲前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 136,
+    "verdict": "accept",
+    "reason": "root重讀如果反過來回答佛沒有菩提心：2369.784在如前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 137,
+    "verdict": "accept",
+    "reason": "root重讀所以對這樣的問題我們要知道：2393.874在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 138,
+    "verdict": "accept",
+    "reason": "root重讀那麼上面坐著的人講菩提心兩種狀態：2417.886在那前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 139,
+    "verdict": "accept",
+    "reason": "root重讀在凡夫的境界裡是可以這麼說的：2437.353在在前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 140,
+    "verdict": "accept",
+    "reason": "root重讀其次才是欲和願的區別這才是核心義理：2448.648在其前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 141,
+    "verdict": "accept",
+    "reason": "root重讀前段的END2494.910與所以我們會墮落到輪迴世界：contact=2494.910，原2490.990切在願和妄想相比之前，接受修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 142,
+    "verdict": "accept",
+    "reason": "root重讀這個願和我們的記憶沒有實體：2520.767在還前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 143,
+    "verdict": "accept",
+    "reason": "root重讀在佛的境界裡他有普度眾生的願：2535.462在實前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 144,
+    "verdict": "accept",
+    "reason": "root重讀在諸佛同體的境界裡佛一直維持願：2566.362在總前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 145,
+    "verdict": "accept",
+    "reason": "root重讀所以除了佛之外很多菩薩都有這個願：2593.480在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 146,
+    "verdict": "accept",
+    "reason": "root重讀回到前面的佛有菩提心這個問題：2636.723在還前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 147,
+    "verdict": "accept",
+    "reason": "root重讀而我們凡夫可以同時有願和欲：2660.417在而前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 148,
+    "verdict": "accept",
+    "reason": "root重讀所以看這些辯經如果你站在第三者的立場：2676.327在所前且實停覆蓋，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 149,
+    "verdict": "accept",
+    "reason": "root重讀末段雙切片：因為這個所有這個壇經已經講到三分之二了，2707.080在因前0.330s，後續針對當時眾生所說完整，末end=duration，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

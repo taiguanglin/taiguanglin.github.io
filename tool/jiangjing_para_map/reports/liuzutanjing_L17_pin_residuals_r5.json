@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 17,
+  "round": 5,
+  "created_at": "2026-12-09T22:12:54.325307+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "verbatim_verifiable": 13,
+  "pinned": 6,
+  "lead_in": 7,
+  "bleed": 0,
+  "rows": [
+    {
+      "i": 36,
+      "adjudication": "start 419.031在strict/soft實停內，切片大419.57是完整段頭，pin t=420.29為後字；lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 43,
+      "adjudication": "start 564.643在實停內，COMM你564.830為什麼到現在，lead 0.187s是正常段前空間，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 47,
+      "adjudication": "start 658.281在實停內，COMM你658.520要知道，lead 0.239s是正常段前空間，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 62,
+      "adjudication": "start 881.920在實停前緣，COMM網882.050上還看到，lead 0.130s是正常段前空間，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 89,
+      "adjudication": "start 1590.370接前段句END，COMM我1590.540們的智慧，lead 0.170s合理且不受洞段影響。",
+      "action": "keep"
+    },
+    {
+      "i": 111,
+      "adjudication": "r5已用主dump以END1999.920／從onset2000.080修正；lead 0.160s合理，原2000.330的0.250s bleed已消除。",
+      "action": "keep"
+    },
+    {
+      "i": 125,
+      "adjudication": "start 2340.790接前段濟END，COMM我2340.950們通常說，lead 0.160s合理，原我／們切詞已修正。",
+      "action": "keep"
+    }
+  ]
+}

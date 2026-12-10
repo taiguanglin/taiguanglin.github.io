@@ -1,0 +1,58 @@
+[
+  {
+    "i": 7,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "重讀97.52–99.83：strict長停後為當@99.120、然@99.320、出@99.830，接經文重引與摩頂解釋；98.209在實停內且不吞當然。舊107.422的錯位不得回套，維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段講END=228.380、告@228.780，無實體停頓且dump gap為假隙；contact取228.380正確，不取gap中點。舊228.310僅鏈值差，本輪微調已核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 279.010–279.657夾在具足萬行解釋與段首十方如來重引之間，279.333在中點；COMM以引文開頭，own_first取該重引而非後方白話。維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 311.220–314.005是連續實體靜音，還@313.950才進後面注釋；312.612在中點且不切前段哈或本段還。長停不是假隙，維持conf0.80。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段講END=368.800、佛@369.380；soft僅0.234s不足門檻，contact=368.800正確，不取dump gap中點。維持+0.030微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "多個停頓中最後合格soft 470.191–470.498，佛(播)@470.660起「佛在問你看到了」；470.344在中點，前段情執情感已完整結束。維持conf0.80，舊448.770深入前段重引不得回套。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段樣END=511.570，人(軟)@511.610、長(角)@511.750，接觸明確；509.400停在像個琉璃之前，工具候選511.210是前段一字。contact=511.570正確，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段句END=536.600、長@536.720，soft僅0.204s不足0.3s，contact正確。舊536.580為近似鏈值，本輪依精確字級END微調+0.020。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

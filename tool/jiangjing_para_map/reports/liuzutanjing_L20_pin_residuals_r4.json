@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 20,
+  "round": 4,
+  "created_at": "2026-12-10T10:52:01.977885+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r4_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "verbatim_verifiable": 14,
+  "pinned": 2,
+  "lead_in": 12,
+  "bleed": 0,
+  "rows": [
+    {
+      "i": 10,
+      "adjudication": "start 16.899在他17.570前0.671s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 29,
+      "adjudication": "start 380.479在不380.860前0.381s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 30,
+      "adjudication": "start 391.859在392.320前0.461s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 33,
+      "adjudication": "start 455.510在心456.120前0.610s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 38,
+      "adjudication": "start 542.552在無542.800前0.248s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 52,
+      "adjudication": "start 745.328在那745.560前0.232s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 59,
+      "adjudication": "start 844.522在這845.140前0.618s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 68,
+      "adjudication": "start 1061.032在不1061.200前0.168s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 86,
+      "adjudication": "r4 start 1413.850接前段啊END，保留這個是在佛經裡說完整開頭，lead 0.140s合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 88,
+      "adjudication": "start 1474.152在所1474.480前0.328s且strict/soft覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 95,
+      "adjudication": "start 1649.270在但1648.840後0.430s，仍在本段第一次但是這個人呢開頭；pin t=1654.43是第二次重複，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 115,
+      "adjudication": "r4 start 1926.423在所1925.930後0.493s、下1927.270前0.847s，保留所以下面完整開頭，lead合理且無bleed。",
+      "action": "keep"
+    }
+  ]
+}

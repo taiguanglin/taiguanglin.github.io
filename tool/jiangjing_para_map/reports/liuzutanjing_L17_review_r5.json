@@ -1,0 +1,832 @@
+[
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "root重讀0–8／2–10切片與主dump：講首繁0.970（clip 1.010）、第1.570、十1.910、七2.230、期2.490/2.510，strict/soft止於首字附近，0.970保留完整講首，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "root重讀34–50兩切片及實停：主時基達曰若然者完整，切片破落實停故只取文字順序；strict/soft同場停覆蓋35.626，維持。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "root重讀經問尾與嗯/那麼引子：原41.350落嗯onset，strict 40.888458–41.189229、soft 40.882792–41.189250在前段耶與完整引子之間，取41.026，接受-0.324s修正並維持conf 0.75耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "root重讀53–67／56–70切片：這個惠能回答說與首次經有何過分列，strict/soft 54.249875–54.904542覆蓋54.614，沒有把後段白話當SUTRA，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "root重讀首次經尾念58.090/58.130與COMM經58.970/58.990、有什麼過錯；舊59.670已切進經有什，soft 58.382375–58.727146與strict同場支持58.540，接受-1.130s修正並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "root重讀主raw人68.630–68.860與咱69.720、們69.840、已經知道；舊70.210切掉咱們，soft 68.840187–69.126250、strict同場支持68.971，接受-1.239s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "root重讀主raw言97.65與口98.750、誦心行；strict/soft 98.059–98.765覆蓋98.450，完整引文與前段個人收尾不相混，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "root重讀128–145兩切片：前段偈記131.130 END=131.370，首次心132.170/132.230、迷、传(法)，舊133.060切掉經首；無實體停頓，contact=131.370，接受-1.690s修正並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "root重讀前段華END135.995與如果137.190/137.260心迷；soft 136.016271–137.315354為合法轉場，取137.061，接受-0.889s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "root重讀前段畫END147.740與宋(誦)148.090/148.110經久不明；soft 147.693458–147.920958覆蓋147.798，接受-1.052s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "root重讀144–161兩切片：前段江(家)150.220 END=150.545，COMM啊151.290、宋(誦)151.630經，舊152.890切掉白話頭；無實體停頓，contact=150.545，接受-2.345s大改並列最高優先耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "root重讀前段思／啊與無162.110/162.170、念念即正；soft 161.573250–161.914938在完整經首前，後一停已貼無onset不取，接受-1.170s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "root重讀162–176切片：邪164.07後在165.63這裡說我是無念，原166.380切在段身體；選直接承接在字的後段soft 165.177396–165.712063，取165.474，早期停留下過長無內容預留，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "root重讀180–194切片：前段正常後有182.600/182.610無俱不計，原183.370切在有無俱不之後；strict/soft 180.888–182.642長停支持182.299，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "root重讀184–198兩切片：重複有無俱不計之後才進計度解釋，印字先解釋故不拿重複經句當COMM開頭；strict/soft 188.411–188.756覆蓋188.571，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "root重讀200–214切片：前段意思後，達205.650聞偈不覺悲泣，205.230在達前0.420s且未吞前段印字；較早過場停不機械前移，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "root重讀218–232切片：前段船(轉)221.430後，COMM說221.990/222.070自己從過去以來，soft 221.611458–221.824979為合法轉場，取221.709，接受-1.501s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "root重讀228–242切片：前段被法華轉了後，再231.180/231.250啟曰經云，soft 230.483000–231.268417為首次完整經首前轉場，取230.918，接受-1.229s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段佛智後，這240.670個佛經裡說，原241.040已切在這個佛經後；soft 240.244021–240.448083在完整段頭前，取240.337，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段誹謗後，如(又)301.630經說三車，原302.570已切完又經說三車；strict/soft 300.816–301.678支持301.294，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段開示哈後，COMM又310.410說了這個三車，soft 309.949104–310.486938在完整白話頭前，取310.247，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段哈後，是(師)322.770經意分明，原324.110切掉師曰經意分明；soft 321.937833–322.308625支持322.108，接受-2.002s大改並列最高優先耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "root重讀前段背END326.630與COMM嗯327.130經的意思解說；soft 326.650417–327.215875連續涵蓋轉場，strict碎停互證，326.964不變，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "root重讀369–383／372–386新切片：前段越來越遠後，佛373.030/373.140、本為凡夫說不為佛說，strict/soft 372.361–373.189覆蓋372.825，首次獨立R不由後方重引取代，接受並維持conf 0.65。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "root重讀372–386切片：前段最後說END375.130後，COMM啊375.270、佛說的所有佛經，正確界無實停，contact=375.130，接受並維持conf 0.65。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "root重讀414–428切片：前段那個佛經吧後，大419.500/419.570部分相比而言，strict/soft 418.581–419.393在完整段頭前，取419.031，接受-1.379s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "root重讀450–464切片：相對簡單的456.150已完成，COMM啊457.710、咱們在這裡說，458.520是本段引子而非前段收尾，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "root重讀458–472切片：前段啊468.730後，C(此)469.470、理若不肯信者，strict/soft 469.096–469.464在完整經首前，取469.265，接受-1.135s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "root重讀466–480切片：前段退席後，COMM嗯472.070這個道理，strict/soft 471.858–472.143在完整白話頭前，取471.989，接受-1.107s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "root重讀518–532切片與主dump：前段小車後，放(況)522.860經文明向汝道，strict/soft 522.205–522.634在完整經首前，取522.402，接受-1.158s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段經尾後，嗯而且經文裡明確說只有一個佛乘，strict/soft 532.046–532.859覆蓋532.590，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段一佛乘後，我(汝)563.300、和(何)不省，原564.010切掉短首次R；strict/soft 562.108–563.321長停支持563.084，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段音後，COMM你564.830為什麼到現在不能醒悟，soft 564.532312–564.774563在完整白話頭前，取564.643，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "root重讀578–592切片：前段真實的582.870後，容易583.390、所有我出來的傳法引子，strict/soft 583.085–583.482支持583.267，接受-1.283s修正並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "root重讀614–628切片與主dump：前段最終讓大家都成佛，主dump佛620.430 END=620.670，舊619.730切在成佛之前；contact=620.670，接受+0.940s後移並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "root重讀650–662切片：前段執著了654.050後，你(應)654.910/654.920知所有珍財，strict/soft 654.203–655.045在完整經首前，取654.670，接受-1.070s修正。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段受用END約658.100後，你658.520要知道所有財寶，原659.020切在你要知道後；strict/soft 658.163–658.421在完整白話頭前，取658.281，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段流浪688.250後，說這樣的比喻688.510，688.350在說前0.160s且未吞流浪，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段持法華經END約716.450後，重(從)716.470劫至劫手不釋卷，716.440與前段END相接且完整，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段也END721.830後，從722.440過去起來到現在從過去到遙遠未來，contact=721.830，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段坚持念经後，達740.490蒙啟發，740.335在達前0.155s且不切前段，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段以偈贊曰略END743.890後，那(法)744.250終於明白，contact=743.890且保留0.360s預留，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段心END747.790與誦經三千部曹溪一句亡，strict/soft無實停，contact=747.790，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段亡END749.790、啊END749.950後，COMM念了三千部法華經到曹溪，contact=749.950，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段哈END761.590與未明出世旨寧歇累生狂，contact=761.590且與未onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段狂後啊END765.640，COMM不明白諸佛出世，contact=765.640，763.209–764.642切在偈語中不取，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段紛飛妄想哈END794.200後，羊鹿牛權設，contact=794.200並保留短預留，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段善揚啊END797.390後，COMM重引羊鹿牛這些都是比喻，contact=797.390且與羊onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段通過哈END816.270與誰知火宅內元是法中王，contact=816.270且與誰onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段把法中王與嗯END820.330後，COMM誰能知道火宅內所有眾生，contact=820.330，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段其他眾生都成不了佛後，啊862.770是不是這個和邏輯，沒有切掉評述引子，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段啊END881.920後，哎網上還看到一個法師，contact=881.920且在網前短預留，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段對不對END910.860後，然後這個人說僧伽吒經是偽經，contact=910.860且與然onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段邏輯推理END948.630後，那麼這個來說，contact=948.630且在那前短預留，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段僧伽吒真假END977.890與如果按照這個理論，contact=977.890且與如onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段化身啊END1004.740後，COMM大家覺得這樣符合邏輯嗎，contact=1004.740且與大onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段遊戲是不是啊END1015.380後，COMM我在網上看到老高與小莫，contact=1015.380且與我onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段斷滅論啊END1056.240後，COMM我們回到大聖靈裡成為一部分，contact=1056.240且與我onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段或者成佛嗎嗯END1093.930後，COMM居然這樣的邪術錯誤觀念，contact=1093.930且貼就onset，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段沒辦法這個END1115.330後，COMM你要是一直抓住，contact=1115.330且與你onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段佛經不是佛親口所說END1147.200後，COMM比如法華經不是佛親口所說，contact=1147.200且與比onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段這種結果哈END1194.580後，COMM好我們閒話少說繼續講，contact=1194.580且與好onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段問題END1205.520後，SUTRA曾(僧)1205.540、志(智)1205.700、忠(通)1205.860，contact=1205.520且短首次R不因白話改zero，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段僧智通後，COMM啊這個法名叫智通的僧人，strict/soft 1206.159–1206.591覆蓋1206.354，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段解釋一下END1224.710與師曰三身者，contact=1224.710且與師onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段也END1231.880後，COMM這個三身我們都知道，contact=1231.880且與這onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段佛菩薩回應眾生所求END1255.440後，COMM那麼報身是帶著業投胎，contact=1255.440且與那onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段有啥區別END1265.210後，COMM業是其他眾生指向我的執著，contact=1265.210且與業onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段輪迴當中啊END1309.450後，COMM但是有一部分很多眾生，contact=1309.450且與但onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段拖出輪迴END1338.880後，COMM那麼不是呢他是故意到了一定境界，contact=1338.880且與那onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段消業形態啊END1373.450後，COMM可以如果我曾經傷害其他眾生，contact=1373.450且與可onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段這就是報身啊END1406.060後，COMM那麼我們看／他這裡說都是汝之，contact=1406.060且與那onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段難以理解啊END1436.650後，COMM圓滿報身是指佛，contact=1436.650且與圓onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段圓滿報身END1459.800後，COMM但是我們這裡是普通的報身，contact=1459.800且與但onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段強調一下END1501.160後，COMM千百億化身汝之行也，contact=1501.160且與千onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "root重讀主字流與實停：前段啊END1539.640後，SUTRA若(物)1539.830/1539.840離本性別說三身，strict/soft覆蓋1539.801，不沿用無實停contact，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段有身無智據END1543.360後，COMM如果離開了本性，contact=1543.360且與如onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "root重讀洞段既有雙切片證據：前段啊END1584.320與聽吾偈曰自性具三身發明成四智，正確界無實停，contact=1584.320，接受並維持conf 0.60與最高優先耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "root重讀主dump同字句(智)1590.230–1590.370與COMM我們的智慧本來就具備三身，contact=句END1590.370，不取片時或舊1599.350的本段身體，接受並維持conf 0.65。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段可以這麼理解嗎END1626.650與不離見聞緣超然登佛地，contact=1626.650且與不onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段地END1630.110、嗯END1630.350後，COMM不必離開見和聞這些外緣，contact=1630.350且與不onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段也可以成佛啊END1638.410與吾今為汝說諦信永無迷，contact=1638.410且與吾onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段諦信永無迷END1642.000後，COMM我今天為你說你要相信，contact=1642.000且與我onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段不要再迷／我啊比較好END1647.380後，SUTRA莫學馳求者終日說菩提，contact=1647.380且在莫前短預留，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段終日說菩提END1650.170後，COMM不要學那些求法者，contact=1650.170且與不onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段不是正法嗯END1660.770後，SUTRA通再啟曰四智之義可得聞乎，contact=1660.770且與通onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段可得聞乎啊END1663.830後，COMM智通再問四智是什麼，contact=1663.830且與再onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段四智是什麼啊END1666.920後，SUTRA師曰既會三身便明四智，contact=1666.920且與師onset同點，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段何更問耶啊END1672.040後，COMM你只要知道三身了，contact=1672.040且與你onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段無智／我說的偈言嗯END1697.070後，SUTRA大圓鏡智性清淨，contact=1697.070且與大onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段成所作智同圓鏡END1704.825後，COMM這個四智在楞伽經裡講過，strict/soft 1704.815–1705.143覆蓋1704.966，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段不那麼普及END1730.680後，COMM在這裡出現佛的四種智慧，contact=1730.680且與在onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段其他不同境界啊END1745.270後，COMM菩薩的智慧叫大圓鏡智，contact=1745.270且與菩onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段本體本來就是清淨的啊END1768.000後，COMM平等性智心無病，contact=1768.000且與平onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段病也是執著哈END1796.720後，COMM妙觀察智見非功，contact=1796.720且在妙前短預留，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段見非功工END1828.220後，COMM啊我們說用功／修行時用功在哪裡，contact=1828.220且保留完整用功引子，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段功有抓取的對象END1841.960後，COMM所以什麼叫見非功，contact=1841.960且與所onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段所以這叫見非功END1892.920後，COMM成所作智同圓鏡這句話最難理解，contact=1892.920且與成onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段同圓鏡呢／啊這個嗯END1900.990後，COMM你要從兩個不同的角度來看，contact=1900.990且與你onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段成所作智嗯END1944.260後，COMM但是從我的境界往下看，contact=1944.260且與但onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "replace",
+    "reason": "r5 post-pin residual recheck：主dump明確顯示前段以@1999.780 END=1999.920，下一段從@2000.080–2000.320、這@2000.360。r4 start=2000.330晚於從onset 0.250s形成bleed；contact=以END1999.920可同時保留前段字尾與完整從這個角度說，故replace。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer",
+    "start": 1999.92,
+    "conf": 0.85,
+    "adjudication_note": "前段尾=[110]六識世界的東西／可能所以，主dump以@1999.780、精確END=1999.920；own_first=COMM從@2000.080–2000.320、這@2000.360、個角度說，續成所作智已經不是凡夫用宇宙因果規則追求想要的狀態；較早完整段頭=從這個角度說，現選段頭同此，取捨=原2000.330晚於從onset 0.250s形成pin bleed，不取1998.614–1998.865的前段切點，也不取2001.785後段停；strict/soft在以END至從onset無實體停頓，contact=前段末字以END1999.920，保留0.160s間隔且start<從onset；R存在且所有權=從這個角度說白話R歸[111]，READ/zero:false；舊值2000.330，Δ=-0.410；限制=r5由pin bleed残餘回查主dump精確END/onset修正，conf 0.85。",
+    "amended_from": "liuzutanjing_L17_review_r4.json"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段成所作智同圓鏡END2032.900後，COMM我們再往下看與五八六七果因轉，contact=2032.900且與我onset同點，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段五八六七果因轉END2037.770後，COMM這個五識和八識屬於果地的解釋，contact=2037.770且與這onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "root重讀主字流與實停：前段END2077.325與false start你2077.680，soft 2077.393042–2077.618437在兩者之間，取2077.496；strict較晚停已切false start，不取，接受並維持conf 0.70。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段有人解釋凡夫境界END2113.400後，COMM如果從佛的境界往下解釋，contact=2113.400且與如果onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段知道一切的智慧嘛END2151.930後，COMM所以佛講的時候肯定是分別層次，contact=2151.930且與所onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段邏輯END2187.870後，COMM嗯啊最後一句但用名言無實性，contact=2187.870並保留完整引子，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段名相而已哈END2210.610後，COMM注意轉住不留情，contact=2210.610且與注onset同點，不取後面的繁興永處，接受並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段不執著了END2254.840後，COMM那麼繁興永處那伽定，contact=2254.840且與那onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段這定想就可以END2284.240後，SUTRA通頓悟性智短首次宣讀，contact=2284.240且與通onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段通頓悟性智遂END2285.620後，COMM這個通就是僧智通，contact=2285.620且與這onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "root重讀主字流：啊=2302.760–2302.940，谁(遂)=2302.940–2303.180；啊屬前段語尾，[122]自己的遂呈偈曰自2302.940，contact=啊END／遂onset=2302.940，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段四智從心中生出來哈END2317.560後，COMM身智融無礙應物任隨行，contact=2317.560且與身onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段應物任隨行看END2330.580後，COMM起修皆妄動守住匪真精，contact=2330.580且與起onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "root重讀主dump：前段济(進)2340.690 END=2340.790，COMM我2340.950們通常說，原2341.265切在我與們之間；無合法實停且舊停在前段精進之前，contact=2340.790，接受-0.475s修正並維持conf 0.75。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段你得先理解這個義理啊END2359.650後，COMM以前講過觀呼吸，contact=2359.650且與以onset同點，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段哪一天很累就應該放下啊END2386.570後，COMM所以從佛的視角往下看，contact=2386.570且與所onset相接，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 128,
+    "verdict": "accept",
+    "reason": "root重讀主字流：前段一開始還得抓住某個東西來修哈END2408.940後，COMM妙旨因師曉終亡染污名，contact=2408.940且在妙旨前短預留；末READ end=duration 2437.263，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

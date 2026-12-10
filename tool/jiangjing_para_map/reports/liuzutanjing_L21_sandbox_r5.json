@@ -1,0 +1,160 @@
+{
+  "lecture": 21,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L21_adjudication_r5.json",
+  "baseline": "/tmp/liuzutanjing_before_L21_r4.json",
+  "entries": 109,
+  "changed": 5,
+  "over_2s": [],
+  "zero_flips": [],
+  "apply_sha256": [
+    "b1df7baf072a3cca6e8f951475698d3f54c119d9b884ea96c3fe3a3e7a5ec43e",
+    "b1df7baf072a3cca6e8f951475698d3f54c119d9b884ea96c3fe3a3e7a5ec43e",
+    "b1df7baf072a3cca6e8f951475698d3f54c119d9b884ea96c3fe3a3e7a5ec43e"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 35,
+    "median": 0.33,
+    "mean": 0.321,
+    "within_03": 12,
+    "within_05": 25,
+    "within_07": 31,
+    "late_07": 4,
+    "early_07": 0,
+    "outliers": [
+      {
+        "i": 21,
+        "start": 143.09,
+        "t_first": 140.96,
+        "d": 2.13,
+        "cov": 0.87
+      },
+      {
+        "i": 84,
+        "start": 1041.24,
+        "t_first": 1039.71,
+        "d": 1.53,
+        "cov": 0.865
+      },
+      {
+        "i": 98,
+        "start": 1301.41,
+        "t_first": 1299.03,
+        "d": 2.38,
+        "cov": 0.81
+      },
+      {
+        "i": 102,
+        "start": 1345.26,
+        "t_first": 1342.2,
+        "d": 3.06,
+        "cov": 0.91
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 35,
+    "median": 0.33,
+    "mean": 0.279,
+    "within_03": 12,
+    "within_05": 25,
+    "within_07": 31,
+    "late_07": 4,
+    "early_07": 0,
+    "outliers": [
+      {
+        "i": 21,
+        "start": 143.09,
+        "t_first": 140.96,
+        "d": 2.13,
+        "cov": 0.87
+      },
+      {
+        "i": 84,
+        "start": 1040.69,
+        "t_first": 1039.71,
+        "d": 0.98,
+        "cov": 0.865
+      },
+      {
+        "i": 98,
+        "start": 1300.91,
+        "t_first": 1299.03,
+        "d": 1.88,
+        "cov": 0.81
+      },
+      {
+        "i": 102,
+        "start": 1345.26,
+        "t_first": 1342.2,
+        "d": 3.06,
+        "cov": 0.91
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 63,
+      "cls": "COMM",
+      "pid": "p-sf6f993a3",
+      "start": 736.6,
+      "end": 762.54,
+      "conf": 0.9,
+      "zero": false,
+      "text": "今天听到和尚一说，就是惠能这么一说就知道了这个本心，这个本心是超越肉身的存在。弟",
+      "d": [
+        "fuzzy-early? -12.15s"
+      ],
+      "fix": null,
+      "rate": 3.24,
+      "fuzzy": {
+        "score": 0.214,
+        "t": 748.75
+      }
+    },
+    {
+      "i": 73,
+      "cls": "COMM",
+      "pid": "p-sd10f7b75",
+      "start": 888.27,
+      "end": 914.97,
+      "conf": 0.9,
+      "zero": false,
+      "text": "你师父说的戒定慧真是不可思议啊。这里先称赞一下、赞叹一下，先肯定，不是一上来说你",
+      "d": [
+        "fuzzy-early? -7.63s"
+      ],
+      "fix": null,
+      "rate": 4.34,
+      "fuzzy": {
+        "score": 0.686,
+        "t": 895.9
+      }
+    },
+    {
+      "i": 81,
+      "cls": "SUTRA",
+      "pid": "p-sa39ad596",
+      "start": 1035.88,
+      "end": 1036.3,
+      "conf": 0.9,
+      "zero": false,
+      "text": "听吾偈。”",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 6.0
+    }
+  ],
+  "ok": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "recitation_order": "42 adjustable SUTRA checked; consecutive=0 inversions=0 no_merge_required",
+  "pin_L21": {
+    "verbatim": 11,
+    "pinned": 2,
+    "lead_in": 9,
+    "bleed": 0
+  },
+  "post_metric_amendments": "r5 5 rows: i84 i92 i93 i98 i115"
+}

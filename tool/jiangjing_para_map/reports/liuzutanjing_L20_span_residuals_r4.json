@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 20,
+  "round": 4,
+  "created_at": "2026-12-10T10:52:01.977885+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r4_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "after_verdicts": {
+    "skip_ok": 8,
+    "span_ok": 92,
+    "unknown": 13,
+    "span_bad": 3
+  },
+  "rows": [
+    {
+      "pid": "p-s5236502d",
+      "i": 9,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 12.321,
+      "end": 16.899,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.5,
+        "t_head": 11.33,
+        "d_blk": 0.5
+      },
+      "adjudication": "t_head=11.33是前段從小至房；SUTRA乘(禅)12.710者志恒，start=12.321在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s7c954ce3",
+      "i": 11,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 56.434,
+      "end": 58.05,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.383,
+        "t_head": 53.93,
+        "d_blk": 0.383
+      },
+      "adjudication": "t_head=53.93是前段十年打坐修行；SUTRA是56.530弟子玄策，start=56.434在是前0.096s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s45239284",
+      "i": 13,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 79.015,
+      "end": 81.226,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.0,
+        "t_head": 77.54,
+        "d_blk": -0.079
+      },
+      "adjudication": "t_head=77.54是前段這裡做什麼呢；SUTRA黄(隍)79.370明路境，start=79.015在黄前0.355s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s11b35582",
+      "i": 24,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 287.58,
+      "end": 292.229,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.429,
+        "t_head": 287.66,
+        "d_blk": 0.368
+      },
+      "adjudication": "t_head=287.66正是防務隊兩種外援；SUTRA隍無對良久問曰師嗣誰耶，start=287.580在防前0.086s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sab40fff6",
+      "i": 34,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 489.23,
+      "end": 491.723,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.115,
+        "t_head": 475.64,
+        "d_blk": 0.115,
+        "probe": 0.305
+      },
+      "adjudication": "t_head=475.64是前段對虛空的認識；SUTRA隍聞是說徑來謁師自489.230起，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s7d8e25d6",
+      "i": 35,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 491.723,
+      "end": 510.217,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.138,
+        "t_head": 477.28,
+        "d_blk": 0.073,
+        "probe": 0.233
+      },
+      "adjudication": "t_head=477.28是前段認識認知；COMM隍聽到玄策這麼說了自491.723起，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s52f2d8a7",
+      "i": 48,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 685.782,
+      "end": 687.54,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.269,
+        "t_head": 685.96,
+        "d_blk": 0.269
+      },
+      "adjudication": "t_head=685.96正是一聲問世；SUTRA一僧問師云黃梅意旨，start=685.782在一前0.178s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s7a53fd4b",
+      "i": 50,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 701.68,
+      "end": 703.65,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.167,
+        "t_head": 700.44,
+        "d_blk": 0.167
+      },
+      "adjudication": "t_head=700.44是前段會能回答說；SUTRA士701.720兵貴佛法人得，start=701.680在士前0.040s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc3e4f8aa",
+      "i": 57,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 820.408,
+      "end": 822.21,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.418,
+        "t_head": 819.47,
+        "d_blk": 0.418
+      },
+      "adjudication": "t_head=819.47是前段自己就冒出來；SUTRA信820.670以為池乃跪膝浣衣石上，start=820.408在信前0.262s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sac368940",
+      "i": 60,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 874.64,
+      "end": 877.593,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.596,
+        "t_head": 871.25,
+        "d_blk": 0.057,
+        "probe": 0.719
+      },
+      "adjudication": "t_head=871.25是前段和尚也有姓名；SUTRA达874.850故有一生來禮拜云方辯是西蜀人，start=874.640在达前0.210s且strict/soft覆蓋，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s2afaf9a5",
+      "i": 77,
+      "method": "dtw-evid",
+      "conf": 0.65,
+      "start": 1261.6,
+      "end": 1263.53,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.155,
+        "t_head": 1260.69,
+        "d_blk": 0.155
+      },
+      "adjudication": "t_head=1260.69是前段因為算數；SUTRA算1261.600數這個方便說能自己擅層雕塑，start=1261.600在算前0.000s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sa33d1f10",
+      "i": 82,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1343.36,
+      "end": 1348.5,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.475,
+        "t_head": 1343.12,
+        "d_blk": 0.475
+      },
+      "adjudication": "t_head=1343.12是前段睡覺的人都；SUTRA如1343.990如直接塑性不覺不見，start=1343.360在如前0.630s且與前段末字相接，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sa4bd3849",
+      "i": 84,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1381.45,
+      "end": 1383.45,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.407,
+        "t_head": 1380.86,
+        "d_blk": 0.407
+      },
+      "adjudication": "t_head=1380.86正是出是出手摸方辯頂；start=1381.450在出前0.910s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sf439c8d8",
+      "i": 103,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1745.705,
+      "end": 1746.64,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.54,
+        "t_head": 1744.82,
+        "d_blk": 0.54
+      },
+      "adjudication": "t_head=1744.82正是影視一句；SUTRA因示一偈曰，start=1745.705在影前0.885s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sdad4d74a",
+      "i": 105,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1758.02,
+      "end": 1759.76,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.29,
+        "t_head": 1757.34,
+        "d_blk": 0.29
+      },
+      "adjudication": "t_head=1757.34正是技能沒技能；SUTRA惠能沒伎倆不斷百思想，start=1758.020在技前0.680s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s2c03efc9",
+      "i": 107,
+      "method": "dtw-evid",
+      "conf": 0.7,
+      "start": 1765.64,
+      "end": 1767.26,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.27,
+        "t_head": 1764.28,
+        "d_blk": 0.27
+      },
+      "adjudication": "t_head=1764.28是前段對於能斷；SUTRA最近新數據針對這個最近新部期，start=1765.640在最前0.740s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    }
+  ]
+}

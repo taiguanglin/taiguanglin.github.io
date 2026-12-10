@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 18,
+  "round": 5,
+  "created_at": "2026-12-10T04:03:01.088600+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "verbatim_verifiable": 12,
+  "pinned": 0,
+  "lead_in": 12,
+  "bleed": 0,
+  "rows": [
+    {
+      "i": 44,
+      "adjudication": "start 568.559在所569.060前0.501s且實停覆蓋，lead正常，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 54,
+      "adjudication": "start 799.434在所799.950前0.516s且實停覆蓋，lead正常，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 56,
+      "adjudication": "start 861.502先保留完全不同的感覺這個可以理解862.300，再往上866.08是後句，lead 4.58s是內容提前而非錯切。",
+      "action": "keep"
+    },
+    {
+      "i": 57,
+      "adjudication": "start 876.219在所876.530前0.311s且實停覆蓋，lead正常，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 77,
+      "adjudication": "r5 start 1300.614在對1301.370前0.756s，完整我們已經學過，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 90,
+      "adjudication": "start 1567.360接前段何END，COMM如1567.900果是這樣的話，lead 0.540s合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 91,
+      "adjudication": "start 1582.241在呢1582.690前0.449s且實停覆蓋，lead正常，無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 105,
+      "adjudication": "start 1912.109在這1913.480前1.371s且實停覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 133,
+      "adjudication": "start 2293.855在我2294.740前0.885s且實停覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 139,
+      "adjudication": "start 2437.353在在2438.420前1.067s且實停覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 141,
+      "adjudication": "start 2494.910接前段的END，COMM所2495.030以，lead 0.120s合理且無bleed。",
+      "action": "keep"
+    },
+    {
+      "i": 143,
+      "adjudication": "start 2535.462在實前0.418s且實停覆蓋，lead合理且無bleed。",
+      "action": "keep"
+    }
+  ]
+}
