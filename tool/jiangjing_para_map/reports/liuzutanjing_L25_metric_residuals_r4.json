@@ -1,0 +1,79 @@
+{
+  "lecture": 25,
+  "round": 4,
+  "coverage": 40,
+  "remaining_outliers": 6,
+  "rows": [
+    {
+      "i": 16,
+      "start": 109.424,
+      "t_first": 110.41,
+      "d": -0.99,
+      "cov": 0.99,
+      "disposition": "start在實停內；像@110.410是完整白話段頭，lead=+0.986s，非切字。",
+      "verdict": "explained_keep"
+    },
+    {
+      "i": 49,
+      "start": 507.24,
+      "t_first": 508.07,
+      "d": -0.83,
+      "cov": 0.8,
+      "disposition": "start在實停內；一@508.070是完整白話段頭，lead=+0.830s，非切字。",
+      "verdict": "explained_keep"
+    },
+    {
+      "i": 69,
+      "start": 771.425,
+      "t_first": 769.46,
+      "d": 1.96,
+      "cov": 0.78,
+      "disposition": "t_first=769.460屬[68]經文「如此」；[69]完整白話如@771.600，start在771.120–771.600實停，屬前段命中假象。",
+      "verdict": "explained_keep"
+    },
+    {
+      "i": 81,
+      "start": 890.427,
+      "t_first": 891.72,
+      "d": -1.29,
+      "cov": 0.87,
+      "disposition": "原始字流證明前段死END=889.280，本段這@891.720；start=890.427在長實停內，lead=+1.293s為合法預留。",
+      "verdict": "explained_keep"
+    },
+    {
+      "i": 84,
+      "start": 961.736,
+      "t_first": 960.79,
+      "d": 0.95,
+      "cov": 1.0,
+      "disposition": "t_first=960.790是前段語氣詞哈；本段但@962.160，start在961.240–962.160實停，屬前段命中假象。",
+      "verdict": "explained_keep"
+    },
+    {
+      "i": 125,
+      "start": 1735.748,
+      "t_first": 1736.55,
+      "d": -0.8,
+      "cov": 0.87,
+      "disposition": "本段完整「等等現實」自1736.190起，start在1734.910–1736.190長實停；metric early為刻意留白。",
+      "verdict": "explained_keep"
+    },
+    {
+      "i": 107,
+      "before_start": 1278.99,
+      "after_start": 1280.38,
+      "before_d": -1.73,
+      "resolution": "前段傳法救迷情至情END 1280.380才完整；contact後移+1.390s，修正後不再是metric離群。",
+      "verdict": "corrected"
+    },
+    {
+      "i": 109,
+      "before_start": 1292.719,
+      "after_start": 1291.53,
+      "before_d": 2.46,
+      "resolution": "COMM白話重引一花開五葉從1291.630開始；contact前移−1.189s，修正後不再是metric離群。",
+      "verdict": "corrected"
+    }
+  ],
+  "note": "metric未覆蓋段不視為正確；64/64後半段另由second_half_audit逐段覆核。"
+}

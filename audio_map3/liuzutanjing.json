@@ -22482,8 +22482,7 @@
           "start": 0.31,
           "end": 19.23,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa9dda30e",
@@ -22491,8 +22490,7 @@
           "start": 19.23,
           "end": 21.32,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb8a7a1a1",
@@ -22500,8 +22498,7 @@
           "start": 21.32,
           "end": 61.013,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3fa184f0",
@@ -22509,8 +22506,7 @@
           "start": 61.013,
           "end": 64.247,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s300f65d2",
@@ -22518,8 +22514,7 @@
           "start": 64.247,
           "end": 91.681,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saca8107f",
@@ -22527,8 +22522,7 @@
           "start": 91.681,
           "end": 94.978,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scc08ad4c",
@@ -22536,8 +22530,7 @@
           "start": 94.978,
           "end": 129.152,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s53c10ef2",
@@ -22545,8 +22538,7 @@
           "start": 129.152,
           "end": 131.345,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4828ca0d",
@@ -22554,8 +22546,7 @@
           "start": 131.345,
           "end": 146.636,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8ce32ee8",
@@ -22563,8 +22554,7 @@
           "start": 146.636,
           "end": 153.85,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa0348223",
@@ -22572,8 +22562,7 @@
           "start": 153.85,
           "end": 181.634,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd5bc71de",
@@ -22581,8 +22570,7 @@
           "start": 181.634,
           "end": 183.17,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb120981d",
@@ -22590,8 +22578,7 @@
           "start": 183.17,
           "end": 198.44,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5d24ebd3",
@@ -22599,8 +22586,7 @@
           "start": 198.44,
           "end": 200.642,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5e5e8b35",
@@ -22608,8 +22594,7 @@
           "start": 200.642,
           "end": 248.959,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc06c54fe",
@@ -22617,8 +22602,7 @@
           "start": 248.959,
           "end": 252.454,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbc95b6c3",
@@ -22626,8 +22610,7 @@
           "start": 252.454,
           "end": 275.004,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd464ebf4",
@@ -22635,8 +22618,7 @@
           "start": 275.004,
           "end": 278.58,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s86333323",
@@ -22644,8 +22626,7 @@
           "start": 278.58,
           "end": 305.047,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s08fe13b7",
@@ -22653,8 +22634,7 @@
           "start": 305.047,
           "end": 307.14,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1eec9936",
@@ -22662,8 +22642,7 @@
           "start": 307.14,
           "end": 323.476,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sed6da7ab",
@@ -22671,8 +22650,7 @@
           "start": 323.476,
           "end": 330.97,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5d8d9d05",
@@ -22680,8 +22658,7 @@
           "start": 330.97,
           "end": 342.93,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s592beb80",
@@ -22689,8 +22666,7 @@
           "start": 342.93,
           "end": 356.825,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5aa9ffe3",
@@ -22698,8 +22674,7 @@
           "start": 356.825,
           "end": 365.595,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s78851bee",
@@ -22707,8 +22682,7 @@
           "start": 365.595,
           "end": 370.828,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd18c23bd",
@@ -22716,8 +22690,7 @@
           "start": 370.828,
           "end": 396.685,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc7f22cc3",
@@ -22725,8 +22698,7 @@
           "start": 396.685,
           "end": 430.567,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4ecedd0f",
@@ -22734,8 +22706,7 @@
           "start": 430.567,
           "end": 453.229,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-see38e5c3",
@@ -22743,8 +22714,7 @@
           "start": 453.229,
           "end": 497.824,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s68828c94",
@@ -22752,8 +22722,7 @@
           "start": 497.824,
           "end": 500.12,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdc0f8ff8",
@@ -22761,8 +22730,7 @@
           "start": 500.12,
           "end": 514.809,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s04315dac",
@@ -22770,8 +22738,7 @@
           "start": 514.809,
           "end": 517.998,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scf6f4b82",
@@ -22779,8 +22746,7 @@
           "start": 517.998,
           "end": 537.72,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd4962c18",
@@ -22798,8 +22764,7 @@
           "start": 537.72,
           "end": 554.471,
           "conf": 0.65,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se7d4067c",
@@ -22807,8 +22772,7 @@
           "start": 554.471,
           "end": 555.751,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s98abbb4b",
@@ -22816,8 +22780,7 @@
           "start": 555.751,
           "end": 568.142,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6738b3f7",
@@ -22825,8 +22788,7 @@
           "start": 568.142,
           "end": 595.456,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8cc795dd",
@@ -22834,8 +22796,7 @@
           "start": 595.456,
           "end": 623.503,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf8be071d",
@@ -22843,8 +22804,7 @@
           "start": 623.503,
           "end": 663.45,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa59f96a2",
@@ -22852,8 +22812,7 @@
           "start": 663.45,
           "end": 682.161,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s375a1056",
@@ -22861,8 +22820,7 @@
           "start": 682.161,
           "end": 711.456,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s693bccaa",
@@ -22870,8 +22828,7 @@
           "start": 711.456,
           "end": 720.37,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8e9a5dae",
@@ -22879,8 +22836,7 @@
           "start": 720.37,
           "end": 722.446,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s100dcb59",
@@ -22888,8 +22844,7 @@
           "start": 722.446,
           "end": 777.123,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5a13e64d",
@@ -22897,8 +22852,7 @@
           "start": 777.123,
           "end": 790.666,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb94887ee",
@@ -22906,8 +22860,7 @@
           "start": 790.666,
           "end": 835.587,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s31c4ecd0",
@@ -22915,8 +22868,7 @@
           "start": 835.587,
           "end": 837.753,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s99bc0fa7",
@@ -22924,8 +22876,7 @@
           "start": 837.753,
           "end": 846.172,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc96e6f77",
@@ -22933,8 +22884,7 @@
           "start": 846.172,
           "end": 874.58,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2ec2972c",
@@ -22942,8 +22892,7 @@
           "start": 874.58,
           "end": 885.42,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8a433338",
@@ -22951,8 +22900,7 @@
           "start": 885.42,
           "end": 886.702,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s743cae13",
@@ -22960,8 +22908,7 @@
           "start": 886.702,
           "end": 928.643,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s20fa7298",
@@ -22969,8 +22916,7 @@
           "start": 928.643,
           "end": 929.845,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s72a5ad8c",
@@ -22978,8 +22924,7 @@
           "start": 929.845,
           "end": 968.486,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa16f455d",
@@ -22987,8 +22932,7 @@
           "start": 968.486,
           "end": 969.52,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s83bafa6c",
@@ -22996,8 +22940,7 @@
           "start": 969.52,
           "end": 989.103,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6547590a",
@@ -23005,8 +22948,7 @@
           "start": 989.103,
           "end": 990.906,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2dce1c1c",
@@ -23014,8 +22956,7 @@
           "start": 990.906,
           "end": 1009.002,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb91a8e4b",
@@ -23023,8 +22964,7 @@
           "start": 1009.002,
           "end": 1027.751,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbc7311ad",
@@ -23032,8 +22972,7 @@
           "start": 1027.751,
           "end": 1088.43,
           "conf": 0.72,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s994858ed",
@@ -23041,8 +22980,7 @@
           "start": 1088.43,
           "end": 1089.67,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc0f86111",
@@ -23050,8 +22988,7 @@
           "start": 1089.67,
           "end": 1091.43,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s41fe1804",
@@ -23059,8 +22996,7 @@
           "start": 1091.43,
           "end": 1092.37,
           "conf": 0.72,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s19d43868",
@@ -23068,8 +23004,7 @@
           "start": 1092.37,
           "end": 1122.344,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbe38db5f",
@@ -23077,8 +23012,7 @@
           "start": 1122.344,
           "end": 1123.26,
           "conf": 0.6,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s64cfcbe9",
@@ -23086,8 +23020,7 @@
           "start": 1123.26,
           "end": 1181.026,
           "conf": 0.5,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s30816ce8",
@@ -23095,8 +23028,7 @@
           "start": 1181.026,
           "end": 1215.231,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s44a8b47c",
@@ -23104,8 +23036,7 @@
           "start": 1215.231,
           "end": 1259.17,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1fa7dce7",
@@ -23113,8 +23044,7 @@
           "start": 1259.17,
           "end": 1286.692,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd15f89dd",
@@ -23122,8 +23052,7 @@
           "start": 1286.692,
           "end": 1300.042,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5b4bab15",
@@ -23131,8 +23060,7 @@
           "start": 1300.042,
           "end": 1313.254,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7d4ea557",
@@ -23140,8 +23068,7 @@
           "start": 1313.254,
           "end": 1335.076,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36f2a7ad",
@@ -23149,8 +23076,7 @@
           "start": 1335.076,
           "end": 1340.986,
           "conf": 0.78,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s457bf4e4",
@@ -23158,8 +23084,7 @@
           "start": 1340.986,
           "end": 1376.951,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1d79377e",
@@ -23167,8 +23092,7 @@
           "start": 1376.951,
           "end": 1379.876,
           "conf": 0.72,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf8849c24",
@@ -23176,8 +23100,7 @@
           "start": 1379.876,
           "end": 1397.56,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa8d18f0c",
@@ -23185,8 +23108,7 @@
           "start": 1397.56,
           "end": 1399.746,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se8fbb13d",
@@ -23194,8 +23116,7 @@
           "start": 1399.746,
           "end": 1440.58,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s862fb8a1",
@@ -23203,8 +23124,7 @@
           "start": 1440.58,
           "end": 1450.14,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s955264e1",
@@ -23212,8 +23132,7 @@
           "start": 1450.14,
           "end": 1464.374,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa35f6d12",
@@ -23221,8 +23140,7 @@
           "start": 1464.374,
           "end": 1486.356,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5be09f83",
@@ -23230,8 +23148,7 @@
           "start": 1486.356,
           "end": 1491.107,
           "conf": 0.72,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s82d9bd5a",
@@ -23239,8 +23156,7 @@
           "start": 1491.107,
           "end": 1506.963,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s55739445",
@@ -23248,8 +23164,7 @@
           "start": 1506.963,
           "end": 1517.933,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s02a490b9",
@@ -23257,8 +23172,7 @@
           "start": 1517.933,
           "end": 1548.243,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sedb1dcdc",
@@ -23266,8 +23180,7 @@
           "start": 1548.243,
           "end": 1572.558,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s00004e53",
@@ -23275,8 +23188,7 @@
           "start": 1572.558,
           "end": 1600.654,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s428673b3",
@@ -23284,8 +23196,7 @@
           "start": 1600.654,
           "end": 1631.199,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se97376bc",
@@ -23293,8 +23204,7 @@
           "start": 1631.199,
           "end": 1641.937,
           "conf": 0.72,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s63647684",
@@ -23302,8 +23212,7 @@
           "start": 1641.937,
           "end": 1665.72,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7ac60ad3",
@@ -23311,8 +23220,7 @@
           "start": 1665.72,
           "end": 1691.557,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc5175b8a",
@@ -23320,8 +23228,7 @@
           "start": 1691.557,
           "end": 1710.678,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s56e433c2",
@@ -23329,8 +23236,7 @@
           "start": 1710.678,
           "end": 1755.357,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb2e5c11a",
@@ -23338,8 +23244,7 @@
           "start": 1755.357,
           "end": 1760.522,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s63777d0c",
@@ -23347,8 +23252,7 @@
           "start": 1760.522,
           "end": 1789.955,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf1c0688b",
@@ -23356,8 +23260,7 @@
           "start": 1789.955,
           "end": 1793.173,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se5941ac6",
@@ -23365,8 +23268,7 @@
           "start": 1793.173,
           "end": 1806.15,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9a817c1d",
@@ -23374,8 +23276,7 @@
           "start": 1806.15,
           "end": 1809.15,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4a8d7cb2",
@@ -23383,8 +23284,7 @@
           "start": 1809.15,
           "end": 1819.31,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2d4ef50f",
@@ -23392,8 +23292,7 @@
           "start": 1819.31,
           "end": 1824.129,
           "conf": 0.78,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1d5ef43b",
@@ -23401,8 +23300,7 @@
           "start": 1824.129,
           "end": 1850.901,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s575581d8",
@@ -23410,8 +23308,7 @@
           "start": 1850.901,
           "end": 1871.61,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         }
       ]
     },
@@ -23507,8 +23404,7 @@
           "start": 0.81,
           "end": 25.253,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s45eb8ca4",
@@ -23516,8 +23412,7 @@
           "start": 25.253,
           "end": 30.547,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s40a4188d",
@@ -23525,8 +23420,7 @@
           "start": 30.547,
           "end": 47.205,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s32104a06",
@@ -23534,8 +23428,7 @@
           "start": 47.205,
           "end": 50.901,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sea8d44e1",
@@ -23543,8 +23436,7 @@
           "start": 50.901,
           "end": 71.987,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s06b4ceff",
@@ -23552,8 +23444,7 @@
           "start": 71.987,
           "end": 76.245,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sae538a8d",
@@ -23561,8 +23452,7 @@
           "start": 76.245,
           "end": 102.45,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0d2020b1",
@@ -23570,8 +23460,7 @@
           "start": 102.45,
           "end": 109.424,
           "conf": 0.65,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4265972d",
@@ -23579,8 +23468,7 @@
           "start": 109.424,
           "end": 123.96,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf4966ab5",
@@ -23588,8 +23476,7 @@
           "start": 123.96,
           "end": 124.82,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s956c2b5a",
@@ -23597,8 +23484,7 @@
           "start": 124.82,
           "end": 154.397,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36d5aaae",
@@ -23606,8 +23492,7 @@
           "start": 154.397,
           "end": 155.494,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb8be5e88",
@@ -23615,8 +23500,7 @@
           "start": 155.494,
           "end": 172.95,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s09289f8e",
@@ -23624,8 +23508,7 @@
           "start": 172.95,
           "end": 180.004,
           "conf": 0.88,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s19d44668",
@@ -23633,8 +23516,7 @@
           "start": 180.004,
           "end": 211.223,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s57f92b4c",
@@ -23642,8 +23524,7 @@
           "start": 211.223,
           "end": 215.82,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4141fc41",
@@ -23651,8 +23532,7 @@
           "start": 215.82,
           "end": 241.9,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa4420584",
@@ -23660,8 +23540,7 @@
           "start": 241.9,
           "end": 260.329,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9aa4257e",
@@ -23669,8 +23548,7 @@
           "start": 260.329,
           "end": 264.6,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s47e56817",
@@ -23678,8 +23556,7 @@
           "start": 264.6,
           "end": 282.776,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8d2d185d",
@@ -23687,8 +23564,7 @@
           "start": 282.776,
           "end": 284.58,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc25e6036",
@@ -23696,8 +23572,7 @@
           "start": 284.58,
           "end": 302.474,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1a56a9d8",
@@ -23705,8 +23580,7 @@
           "start": 302.474,
           "end": 304.891,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s23d7fd9f",
@@ -23714,8 +23588,7 @@
           "start": 304.891,
           "end": 328.541,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se02e7cd6",
@@ -23723,8 +23596,7 @@
           "start": 328.541,
           "end": 332.08,
           "conf": 0.72,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s84a7b069",
@@ -23732,8 +23604,7 @@
           "start": 332.08,
           "end": 370.222,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf09deea9",
@@ -23741,8 +23612,7 @@
           "start": 370.222,
           "end": 372.85,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd89f7651",
@@ -23750,8 +23620,7 @@
           "start": 372.85,
           "end": 388.016,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb49521af",
@@ -23759,8 +23628,7 @@
           "start": 388.016,
           "end": 390.577,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1a3fb685",
@@ -23768,8 +23636,7 @@
           "start": 390.577,
           "end": 402.895,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6fe655af",
@@ -23777,8 +23644,7 @@
           "start": 402.895,
           "end": 405.704,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1c137e39",
@@ -23786,8 +23652,7 @@
           "start": 405.704,
           "end": 412.623,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s793c4e6a",
@@ -23795,8 +23660,7 @@
           "start": 412.623,
           "end": 416.056,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1cef4e2d",
@@ -23804,8 +23668,7 @@
           "start": 416.056,
           "end": 421.483,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sef7dca55",
@@ -23813,8 +23676,7 @@
           "start": 421.483,
           "end": 427.277,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s90d48223",
@@ -23822,8 +23684,7 @@
           "start": 427.277,
           "end": 445.061,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scf645708",
@@ -23831,8 +23692,7 @@
           "start": 445.061,
           "end": 451.693,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s505fa974",
@@ -23840,8 +23700,7 @@
           "start": 451.693,
           "end": 492.202,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s27e60b4b",
@@ -23849,8 +23708,7 @@
           "start": 492.202,
           "end": 496.547,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s17e92260",
@@ -23858,8 +23716,7 @@
           "start": 496.547,
           "end": 504.665,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s970d9a30",
@@ -23867,8 +23724,7 @@
           "start": 504.665,
           "end": 507.24,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5dfa2c11",
@@ -23876,8 +23732,7 @@
           "start": 507.24,
           "end": 522.088,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s221406ed",
@@ -23885,8 +23740,7 @@
           "start": 522.088,
           "end": 524.947,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc5475050",
@@ -23894,8 +23748,7 @@
           "start": 524.947,
           "end": 555.628,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s40aaf0e8",
@@ -23903,8 +23756,7 @@
           "start": 555.628,
           "end": 559.935,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1ff791a5",
@@ -23912,8 +23764,7 @@
           "start": 559.935,
           "end": 562.86,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb9da0545",
@@ -23921,8 +23772,7 @@
           "start": 562.86,
           "end": 563.92,
           "conf": 0.65,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s496c818f",
@@ -23930,8 +23780,7 @@
           "start": 563.92,
           "end": 580.223,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s508ade86",
@@ -23939,8 +23788,7 @@
           "start": 580.223,
           "end": 582.54,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s16ab6d44",
@@ -23948,8 +23796,7 @@
           "start": 582.54,
           "end": 605.333,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s88fabf89",
@@ -23957,8 +23804,7 @@
           "start": 605.333,
           "end": 608.454,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdbd086d4",
@@ -23966,8 +23812,7 @@
           "start": 608.454,
           "end": 643.695,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sca54a08d",
@@ -23975,8 +23820,7 @@
           "start": 643.695,
           "end": 647.536,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se220034e",
@@ -23984,8 +23828,7 @@
           "start": 647.536,
           "end": 660.449,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa19d3954",
@@ -23993,8 +23836,7 @@
           "start": 660.449,
           "end": 663.16,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se33f23cc",
@@ -24002,8 +23844,7 @@
           "start": 663.16,
           "end": 705.969,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9396ca16",
@@ -24011,8 +23852,7 @@
           "start": 705.969,
           "end": 707.979,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sec5bb534",
@@ -24020,8 +23860,7 @@
           "start": 707.979,
           "end": 735.686,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd14d4c6a",
@@ -24029,8 +23868,7 @@
           "start": 735.686,
           "end": 738.08,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7ef1e0bd",
@@ -24038,8 +23876,7 @@
           "start": 738.08,
           "end": 768.974,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s85dd4de2",
@@ -24047,8 +23884,7 @@
           "start": 768.974,
           "end": 771.425,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s279a7886",
@@ -24056,8 +23892,7 @@
           "start": 771.425,
           "end": 785.05,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4abf01c0",
@@ -24065,8 +23900,7 @@
           "start": 785.05,
           "end": 788.127,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa96065e8",
@@ -24074,8 +23908,7 @@
           "start": 788.127,
           "end": 813.812,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf0ab10d9",
@@ -24083,8 +23916,7 @@
           "start": 813.812,
           "end": 818.25,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3e9541f8",
@@ -24092,8 +23924,7 @@
           "start": 818.25,
           "end": 833.122,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s75526884",
@@ -24101,8 +23932,7 @@
           "start": 833.122,
           "end": 835.984,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbc24382b",
@@ -24110,8 +23940,7 @@
           "start": 835.984,
           "end": 853.84,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7a0a9309",
@@ -24119,8 +23948,7 @@
           "start": 853.84,
           "end": 855.02,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf64e41c9",
@@ -24128,8 +23956,7 @@
           "start": 855.02,
           "end": 868.244,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sea174f08",
@@ -24137,8 +23964,7 @@
           "start": 868.244,
           "end": 871.107,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s27b6538c",
@@ -24146,8 +23972,7 @@
           "start": 871.107,
           "end": 886.397,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se16b105e",
@@ -24155,8 +23980,7 @@
           "start": 886.397,
           "end": 890.427,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfce00622",
@@ -24164,8 +23988,7 @@
           "start": 890.427,
           "end": 921.791,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s04a5cebe",
@@ -24173,8 +23996,7 @@
           "start": 921.791,
           "end": 940.501,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf4a8ded3",
@@ -24182,8 +24004,7 @@
           "start": 940.501,
           "end": 961.736,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0abccc15",
@@ -24191,8 +24012,7 @@
           "start": 961.736,
           "end": 977.231,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4efb8278",
@@ -24200,8 +24020,7 @@
           "start": 977.231,
           "end": 1006.688,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1a86118f",
@@ -24209,8 +24028,7 @@
           "start": 1006.688,
           "end": 1054.182,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa80eb086",
@@ -24218,8 +24036,7 @@
           "start": 1054.182,
           "end": 1057.671,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s61b781e4",
@@ -24227,8 +24044,7 @@
           "start": 1057.671,
           "end": 1060.24,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4b413063",
@@ -24236,8 +24052,7 @@
           "start": 1060.24,
           "end": 1064.711,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s654136ad",
@@ -24245,8 +24060,7 @@
           "start": 1064.711,
           "end": 1077.072,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc611f216",
@@ -24254,8 +24068,7 @@
           "start": 1077.072,
           "end": 1081.735,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s91268159",
@@ -24263,8 +24076,7 @@
           "start": 1081.735,
           "end": 1138.452,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s710b393a",
@@ -24272,8 +24084,7 @@
           "start": 1138.452,
           "end": 1141.6,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s16494ffe",
@@ -24281,8 +24092,7 @@
           "start": 1141.6,
           "end": 1156.898,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5c2cebfe",
@@ -24290,8 +24100,7 @@
           "start": 1156.898,
           "end": 1159.878,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1f8873da",
@@ -24299,8 +24108,7 @@
           "start": 1159.878,
           "end": 1176.998,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s21917871",
@@ -24308,8 +24116,7 @@
           "start": 1176.998,
           "end": 1192.789,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdbac63bd",
@@ -24317,8 +24124,7 @@
           "start": 1192.789,
           "end": 1215.956,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc68adb03",
@@ -24326,8 +24132,7 @@
           "start": 1215.956,
           "end": 1230.474,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s18d6d22d",
@@ -24335,8 +24140,7 @@
           "start": 1230.474,
           "end": 1232.15,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0f3cbb41",
@@ -24344,8 +24148,7 @@
           "start": 1232.15,
           "end": 1244.877,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5e760f62",
@@ -24353,8 +24156,7 @@
           "start": 1244.877,
           "end": 1248.35,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7e555cff",
@@ -24362,8 +24164,7 @@
           "start": 1248.35,
           "end": 1260.019,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4316f67a",
@@ -24371,8 +24172,7 @@
           "start": 1260.019,
           "end": 1264.4,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s47cb70b0",
@@ -24380,44 +24180,39 @@
           "start": 1264.4,
           "end": 1276.695,
           "conf": 0.87,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2766c3b0",
           "text": "偈曰：吾本来兹土，传法救迷情；",
           "start": 1276.695,
-          "end": 1278.99,
+          "end": 1280.38,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa24b9cd4",
           "text": "我来到中土世界，在这里是中原，“传法救迷情”，传法度这些个迷蒙的众生。",
-          "start": 1278.99,
+          "start": 1280.38,
           "end": 1288.9,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa440fed6",
           "text": "一华开五叶，结果自然成。",
           "start": 1288.9,
-          "end": 1292.719,
+          "end": 1291.53,
           "conf": 0.82,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1fffe496",
           "text": "一花开五叶，有两种解释的，有一种就是我们所认为的，在这本书里应该是采用的是，“一花开五叶”就是传了五代，他之外、达摩之外往下传了五代，这样的话这样五个人是慧可、僧灿、道信、弘忍到惠能这样五个人，算上达摩就是六个人。",
-          "start": 1292.719,
+          "start": 1291.53,
           "end": 1318.349,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s01330abb",
@@ -24425,8 +24220,7 @@
           "start": 1318.349,
           "end": 1353.637,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1febe58a",
@@ -24434,8 +24228,7 @@
           "start": 1353.637,
           "end": 1403.792,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfffb2046",
@@ -24443,8 +24236,7 @@
           "start": 1403.792,
           "end": 1442.689,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd0adf17a",
@@ -24452,8 +24244,7 @@
           "start": 1442.689,
           "end": 1467.54,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa791d286",
@@ -24461,8 +24252,7 @@
           "start": 1467.54,
           "end": 1485.919,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0512db45",
@@ -24470,8 +24260,7 @@
           "start": 1485.919,
           "end": 1505.616,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa1930eb0",
@@ -24479,8 +24268,7 @@
           "start": 1505.616,
           "end": 1523.62,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf7fa9ac5",
@@ -24488,8 +24276,7 @@
           "start": 1523.62,
           "end": 1559.067,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb7d4979f",
@@ -24497,8 +24284,7 @@
           "start": 1559.067,
           "end": 1586.106,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf07201c9",
@@ -24506,8 +24292,7 @@
           "start": 1586.106,
           "end": 1610.42,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2c61639c",
@@ -24515,8 +24300,7 @@
           "start": 1610.42,
           "end": 1635.213,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s55502c19",
@@ -24524,8 +24308,7 @@
           "start": 1635.213,
           "end": 1656.139,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4ae9076a",
@@ -24533,8 +24316,7 @@
           "start": 1656.139,
           "end": 1672.005,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2c46fc02",
@@ -24542,8 +24324,7 @@
           "start": 1672.005,
           "end": 1720.302,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saf70dc8d",
@@ -24551,8 +24332,7 @@
           "start": 1720.302,
           "end": 1735.748,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sca22084c",
@@ -24560,8 +24340,7 @@
           "start": 1735.748,
           "end": 1765.42,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd01e2621",
@@ -24569,8 +24348,7 @@
           "start": 1765.42,
           "end": 1801.247,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6668a145",
@@ -24578,8 +24356,7 @@
           "start": 1801.247,
           "end": 1806.137,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         }
       ]
     },

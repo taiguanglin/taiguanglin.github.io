@@ -1,0 +1,321 @@
+{
+  "lecture": 25,
+  "round": 4,
+  "verdicts": {
+    "skip_ok": 8,
+    "span_ok": 102,
+    "unknown": 16,
+    "span_bad": 2
+  },
+  "rows": [
+    {
+      "pid": "p-s36d5aaae",
+      "i": 19,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 154.397,
+      "end": 155.494,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.1,
+        "t_head": 152.91,
+        "d_blk": 0.1
+      },
+      "disposition": "短span只念以明顯暗，後續由[20]攜帶；t_head=152.910是前段光明沒有就變暗。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s19d44668",
+      "i": 22,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 180.004,
+      "end": 211.223,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.1,
+        "t_head": 178.76,
+        "d_blk": 0.025
+      },
+      "disposition": "主dump長洞由三窗恢復全部白話；t_head=178.760是前段勿失宗旨脈絡，非本段段首。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s57f92b4c",
+      "i": 23,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 211.223,
+      "end": 215.82,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.192,
+        "t_head": 175.34,
+        "d_blk": 0.17,
+        "probe": 0.181
+      },
+      "disposition": "師於太極元年由三窗與strict 211.100–211.369支持；t_head=175.340是前段白話，span_bad屬誤命中。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s4141fc41",
+      "i": 24,
+      "method": "dtw-evid",
+      "conf": 0.87,
+      "start": 215.82,
+      "end": 241.9,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.117,
+        "t_head": 173.94,
+        "d_blk": 0.064,
+        "probe": 0.158
+      },
+      "disposition": "前段月END=215.820至本段太@216.120無實停，contact正確；t_head=173.940屬前段，span_bad屬誤命中。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s9aa4257e",
+      "i": 26,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 260.329,
+      "end": 264.6,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.127,
+        "t_head": 258.97,
+        "d_blk": 0.127
+      },
+      "disposition": "七月一日與次年夏末落成由雙窗互證；t_head=258.970是前段國恩寺賜名。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s8d2d185d",
+      "i": 28,
+      "method": "dtw-evid",
+      "conf": 0.82,
+      "start": 282.776,
+      "end": 284.58,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.35,
+        "t_head": 281.81,
+        "d_blk": 0.35
+      },
+      "disposition": "汝等有疑早須相問的ASR為回得友誼早續相問；soft=282.683–282.886成立。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s1a56a9d8",
+      "i": 30,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 302.474,
+      "end": 304.891,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.205,
+        "t_head": 301.29,
+        "d_blk": 0.205
+      },
+      "disposition": "法海等聞悉皆涕泣由黃海等文細階機器對應；strict=302.363–302.606成立。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-se02e7cd6",
+      "i": 32,
+      "method": "dtw-evid",
+      "conf": 0.72,
+      "start": 328.541,
+      "end": 332.08,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.095,
+        "t_head": 327.15,
+        "d_blk": 0.095
+      },
+      "disposition": "師云神會小師ASR失真；[33]白話另起，t_head=327.150屬前段情緒變化。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-sf09deea9",
+      "i": 34,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 370.222,
+      "end": 372.85,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.525,
+        "t_head": 369.51,
+        "d_blk": 0.525
+      },
+      "disposition": "余者不得數年山中竟修何道由同音字串對應；strict=370.119–370.343成立。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s27e60b4b",
+      "i": 46,
+      "method": "dtw-evid",
+      "conf": 0.82,
+      "start": 492.202,
+      "end": 496.547,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.38,
+        "t_head": 493.02,
+        "d_blk": 0.38
+      },
+      "disposition": "眾僧作禮請師說偈由眾@493.040起；t_head=493.020同屬本段首次宣讀，unknown是ASR同音／短窗限制。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s17e92260",
+      "i": 47,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 496.547,
+      "end": 504.665,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.417,
+        "t_head": 495.4,
+        "d_blk": 0.417
+      },
+      "disposition": "COMM白話眾僧人們@497.230，不誤取[46]眾@493.040；strict=496.393–496.729成立。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s4abf01c0",
+      "i": 70,
+      "method": "dtw-evid",
+      "conf": 0.82,
+      "start": 785.05,
+      "end": 788.127,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.49,
+        "t_head": 783.71,
+        "d_blk": 0.49
+      },
+      "disposition": "報諸學道人ASR失真；start=785.050由784.232–785.709實停支持，t_head=783.710是前段修行。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s7a0a9309",
+      "i": 76,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 853.84,
+      "end": 855.02,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.1,
+        "t_head": 853.23,
+        "d_blk": 0.1
+      },
+      "disposition": "若實不相應從我(若)@854.020起，contact=853.840；t_head=853.230是[75]一點。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-sc611f216",
+      "i": 91,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1077.072,
+      "end": 1081.735,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.283,
+        "t_head": 1076.63,
+        "d_blk": 0.211
+      },
+      "disposition": "乃至大師不久住世從乃@1077.490起；t_head=1076.630是前段再爭論了。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s710b393a",
+      "i": 93,
+      "method": "dtw-evid",
+      "conf": 0.82,
+      "start": 1138.452,
+      "end": 1141.6,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.222,
+        "t_head": 1138.94,
+        "d_blk": 0.222
+      },
+      "disposition": "師曰由雙窗是(師)@1138.940、曰@1139.120確認；t_head同為本段首字，strict轉場成立。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s18d6d22d",
+      "i": 100,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1230.474,
+      "end": 1232.15,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.344,
+        "t_head": 1230.65,
+        "d_blk": 0.344
+      },
+      "disposition": "但依此說是名正法由但@1230.650起；t_head同屬本段首字，strict=1230.313–1230.664成立。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s2766c3b0",
+      "i": 106,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1276.695,
+      "end": 1280.38,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.325,
+        "t_head": 1276.04,
+        "d_blk": 0.325
+      },
+      "disposition": "偈曰吾本來茲土由區@1277.080起；t_head=1276.040是前段傳下去，修正後end=1280.380包含傳法救迷情。",
+      "adjudicated": true
+    },
+    {
+      "pid": "p-s6668a145",
+      "i": 127,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1801.247,
+      "end": 1806.137,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.518,
+        "t_head": 1800.51,
+        "d_blk": 0.518
+      },
+      "disposition": "可@1801.780是收尾可能，strict=1800.879–1801.542支持；t_head=1800.510是前段哈，末段end=duration。",
+      "adjudicated": true
+    }
+  ],
+  "all_residuals_adjudicated": true
+}

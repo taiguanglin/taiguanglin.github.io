@@ -1,0 +1,307 @@
+{
+  "lecture": 24,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L24_adjudication_r5.json",
+  "baseline": "/tmp/liuzutanjing_before_L24_r5.json",
+  "entries": 103,
+  "changed": 0,
+  "over_2s": [],
+  "zero_flips": [],
+  "apply_sha256": [
+    "13f1cbe88ec9e8a55e966cf607bde6e5174ab5e9db8382d7c191992e399fe59d",
+    "13f1cbe88ec9e8a55e966cf607bde6e5174ab5e9db8382d7c191992e399fe59d",
+    "13f1cbe88ec9e8a55e966cf607bde6e5174ab5e9db8382d7c191992e399fe59d"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 53,
+    "median": -0.37,
+    "mean": -0.162,
+    "within_03": 18,
+    "within_05": 37,
+    "within_07": 46,
+    "late_07": 4,
+    "early_07": 3,
+    "outliers": [
+      {
+        "i": 28,
+        "start": 278.58,
+        "t_first": 275.43,
+        "d": 3.15,
+        "cov": 0.805
+      },
+      {
+        "i": 31,
+        "start": 323.476,
+        "t_first": 322.75,
+        "d": 0.73,
+        "cov": 0.81
+      },
+      {
+        "i": 36,
+        "start": 370.828,
+        "t_first": 371.73,
+        "d": -0.9,
+        "cov": 0.98
+      },
+      {
+        "i": 41,
+        "start": 500.12,
+        "t_first": 501.17,
+        "d": -1.05,
+        "cov": 0.885
+      },
+      {
+        "i": 43,
+        "start": 517.998,
+        "t_first": 515.02,
+        "d": 2.98,
+        "cov": 0.805
+      },
+      {
+        "i": 61,
+        "start": 874.58,
+        "t_first": 872.5,
+        "d": 2.08,
+        "cov": 0.895
+      },
+      {
+        "i": 82,
+        "start": 1300.042,
+        "t_first": 1300.83,
+        "d": -0.79,
+        "cov": 0.915
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 53,
+    "median": -0.37,
+    "mean": -0.162,
+    "within_03": 18,
+    "within_05": 37,
+    "within_07": 46,
+    "late_07": 4,
+    "early_07": 3,
+    "outliers": [
+      {
+        "i": 28,
+        "start": 278.58,
+        "t_first": 275.43,
+        "d": 3.15,
+        "cov": 0.805
+      },
+      {
+        "i": 31,
+        "start": 323.476,
+        "t_first": 322.75,
+        "d": 0.73,
+        "cov": 0.81
+      },
+      {
+        "i": 36,
+        "start": 370.828,
+        "t_first": 371.73,
+        "d": -0.9,
+        "cov": 0.98
+      },
+      {
+        "i": 41,
+        "start": 500.12,
+        "t_first": 501.17,
+        "d": -1.05,
+        "cov": 0.885
+      },
+      {
+        "i": 43,
+        "start": 517.998,
+        "t_first": 515.02,
+        "d": 2.98,
+        "cov": 0.805
+      },
+      {
+        "i": 61,
+        "start": 874.58,
+        "t_first": 872.5,
+        "d": 2.08,
+        "cov": 0.895
+      },
+      {
+        "i": 82,
+        "start": 1300.042,
+        "t_first": 1300.83,
+        "d": -0.79,
+        "cov": 0.915
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 46,
+      "cls": "SUTRA",
+      "pid": "p-se7d4067c",
+      "start": 554.471,
+      "end": 555.751,
+      "conf": 0.9,
+      "zero": false,
+      "text": "天与地对，日与月对，明与暗对，阴与阳对，水与火对，此是五对也。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 19.53
+    },
+    {
+      "i": 64,
+      "cls": "SUTRA",
+      "pid": "p-s20fa7298",
+      "start": 928.643,
+      "end": 929.845,
+      "conf": 0.88,
+      "zero": false,
+      "text": "动与静对，清与浊对，凡与圣对，",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 9.98
+    },
+    {
+      "i": 66,
+      "cls": "SUTRA",
+      "pid": "p-sa16f455d",
+      "start": 968.486,
+      "end": 969.52,
+      "conf": 0.87,
+      "zero": false,
+      "text": "僧与俗对，老与少对，大与小对，此是十二对也。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 17.41
+    },
+    {
+      "i": 70,
+      "cls": "SUTRA",
+      "pid": "p-sb91a8e4b",
+      "start": 1009.002,
+      "end": 1027.751,
+      "conf": 0.82,
+      "zero": false,
+      "text": "愚与智对，乱与定对，慈与毒对，戒与非对，直与曲对，实与虚对，险与平对，",
+      "d": [
+        "引文瘦? 1.493412982025706 字/s"
+      ],
+      "fix": null,
+      "rate": 1.49,
+      "fuzzy": {
+        "score": 0.286,
+        "t": 1010.09
+      }
+    },
+    {
+      "i": 72,
+      "cls": "SUTRA",
+      "pid": "p-s994858ed",
+      "start": 1088.43,
+      "end": 1089.67,
+      "conf": 0.88,
+      "zero": false,
+      "text": "烦恼与菩提对，",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 4.84
+    },
+    {
+      "i": 73,
+      "cls": "COMM",
+      "pid": "p-sc0f86111",
+      "start": 1089.67,
+      "end": 1091.43,
+      "conf": 0.87,
+      "zero": false,
+      "text": "这个也知道。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.84
+    },
+    {
+      "i": 74,
+      "cls": "SUTRA",
+      "pid": "p-s41fe1804",
+      "start": 1091.43,
+      "end": 1092.37,
+      "conf": 0.72,
+      "zero": false,
+      "text": "常与无常对，悲与害对，喜与嗔对，舍与悭对，进与退对，",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 22.34
+    },
+    {
+      "i": 75,
+      "cls": "COMM",
+      "pid": "p-s19d43868",
+      "start": 1092.37,
+      "end": 1122.344,
+      "conf": 0.85,
+      "zero": false,
+      "text": "这个也是最出容易出现的词，最出现的频率最多的。悲和这个词语读悲与害，基本相差不多",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.74
+    },
+    {
+      "i": 76,
+      "cls": "SUTRA",
+      "pid": "p-sbe38db5f",
+      "start": 1122.344,
+      "end": 1123.26,
+      "conf": 0.6,
+      "zero": false,
+      "text": "生与灭对，法身与色身对，化身与报身对，此是十九对也。”师言：“此三十六对法，若解",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 50.22
+    },
+    {
+      "i": 77,
+      "cls": "COMM",
+      "pid": "p-s64cfcbe9",
+      "start": 1123.26,
+      "end": 1181.026,
+      "conf": 0.5,
+      "zero": false,
+      "text": "这也是知道的。这个是到了佛的境界里就没有妄想状态称之为法身，菩萨境界也是他自己能",
+      "d": [
+        "fuzzy-early? -26.98s"
+      ],
+      "fix": null,
+      "rate": 2.91,
+      "fuzzy": {
+        "score": 0.457,
+        "t": 1150.24
+      }
+    }
+  ],
+  "ok": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "recitation_order": "36 adjustable SUTRA checked; consecutive=0 inversions=0 no_merge_required; [0]-[9] and [44] confirmed+zero protected",
+  "pin_L24": {
+    "verbatim": 29,
+    "pinned": 3,
+    "lead_in": 26,
+    "bleed": 0
+  },
+  "post_metric_amendments": "none; i76/i77 two-window clips confirm distributed recitation, not missing text"
+}

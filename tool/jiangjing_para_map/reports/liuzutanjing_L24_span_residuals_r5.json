@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 24,
+  "round": 5,
+  "created_at": "2026-12-10T21:09:08.028868+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "after_verdicts": {
+    "skip_ok": 11,
+    "span_ok": 85,
+    "unknown": 10,
+    "span_bad": 8
+  },
+  "rows": [
+    {
+      "pid": "p-sa9dda30e",
+      "i": 11,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 19.23,
+      "end": 21.32,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.162,
+        "t_head": 18.38,
+        "d_blk": 0.091
+      },
+      "adjudication": "t_head=18.38是前段原盟；SUTRA不(師)19.440一日喚門人，start=19.230在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s3fa184f0",
+      "i": 13,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 61.013,
+      "end": 64.247,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.4,
+        "t_head": 61.54,
+        "d_blk": 0.4
+      },
+      "adjudication": "t_head=61.54是前段母親教主；SUTRA吾今教汝說法不失本宗，start=61.013在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-saca8107f",
+      "i": 15,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 91.681,
+      "end": 94.978,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.258,
+        "t_head": 93.33,
+        "d_blk": 0.258
+      },
+      "adjudication": "t_head=93.33是前段先去取三；SUTRA先須舉三科法門，start=91.681在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sd5bc71de",
+      "i": 21,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 181.634,
+      "end": 183.17,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.48,
+        "t_head": 180.72,
+        "d_blk": 0.48
+      },
+      "adjudication": "t_head=180.72是前段不相為應；SUTRA究竟二法盡除更無去處，start=181.634在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s5d24ebd3",
+      "i": 23,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 198.44,
+      "end": 200.642,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.355,
+        "t_head": 194.98,
+        "d_blk": 0.355,
+        "probe": 0.43
+      },
+      "adjudication": "t_head=194.98是前段算(說)法的進程；SUTRA三科法門者陰界入也，start=198.440在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc06c54fe",
+      "i": 25,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 248.959,
+      "end": 252.454,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.6,
+        "t_head": 248.05,
+        "d_blk": 0.403
+      },
+      "adjudication": "t_head=248.05是前段特色早中學院；SUTRA入是十二入外六塵，start=248.959在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s68828c94",
+      "i": 40,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 497.824,
+      "end": 500.12,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.5,
+        "t_head": 496.85,
+        "d_blk": 0.5
+      },
+      "adjudication": "t_head=496.85是前段這個念；SUTRA若惡用即眾生用善用即佛用，start=497.824在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s8e9a5dae",
+      "i": 54,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 720.37,
+      "end": 722.446,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.386,
+        "t_head": 714.27,
+        "d_blk": 0.386,
+        "probe": 0.4
+      },
+      "adjudication": "t_head=714.27是前段水是往上流淌；SUTRA法相語言十二對語與法對，start=720.370在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s20fa7298",
+      "i": 64,
+      "method": "dtw-evid",
+      "conf": 0.88,
+      "start": 928.643,
+      "end": 929.845,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.333,
+        "t_head": 928.77,
+        "d_blk": 0.333
+      },
+      "adjudication": "t_head=928.77正是動與靜對；start=928.643在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sa16f455d",
+      "i": 66,
+      "method": "dtw-evid",
+      "conf": 0.87,
+      "start": 968.486,
+      "end": 969.52,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.172,
+        "t_head": 968.66,
+        "d_blk": 0.172
+      },
+      "adjudication": "t_head=968.66正是僧與俗對；start=968.486在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s6547590a",
+      "i": 68,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 989.103,
+      "end": 990.906,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.295,
+        "t_head": 988.3,
+        "d_blk": 0.295
+      },
+      "adjudication": "t_head=988.30是前段現在是；SUTRA自性起用十九對，start=989.103在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sb91a8e4b",
+      "i": 70,
+      "method": "dtw-evid",
+      "conf": 0.82,
+      "start": 1009.002,
+      "end": 1027.751,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.204,
+        "t_head": 1007.53,
+        "d_blk": 0.207
+      },
+      "adjudication": "t_head=1007.53是前段主觀判斷；SUTRA愚與智對亂與定對，start=1009.002在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s994858ed",
+      "i": 72,
+      "method": "dtw-evid",
+      "conf": 0.88,
+      "start": 1088.43,
+      "end": 1089.67,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.15,
+        "t_head": 1141.58,
+        "d_blk": 0.15,
+        "probe": 0.383
+      },
+      "adjudication": "t_head=1141.58遠在後段色身解說，不是段首；SUTRA煩惱與菩提對由1088.590起，contact=1088.430，span_bad為工具假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc0f86111",
+      "i": 73,
+      "method": "dtw-evid",
+      "conf": 0.87,
+      "start": 1089.67,
+      "end": 1091.43,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.58,
+        "t_head": 1141.58,
+        "d_blk": 0.58,
+        "probe": 0.8
+      },
+      "adjudication": "t_head=1141.58遠在後段色身解說，不是段首；COMM這個也知道由1089.670起，contact=1089.670，span_bad為工具假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s41fe1804",
+      "i": 74,
+      "method": "dtw-evid",
+      "conf": 0.72,
+      "start": 1091.43,
+      "end": 1092.37,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.11,
+        "t_head": 1078.08,
+        "d_blk": 0.11,
+        "probe": 0.381
+      },
+      "adjudication": "t_head=1078.08是前段評論人生之前的內容；SUTRA常與無常對由1091.430起，contact=1091.430，span_bad為工具假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s19d43868",
+      "i": 75,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1092.37,
+      "end": 1122.344,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.154,
+        "t_head": 1076.23,
+        "d_blk": 0.084,
+        "probe": 0.2
+      },
+      "adjudication": "t_head=1076.23是前段或者假的哈請侶評論；COMM這個也是最出容易出現的詞由1092.370起，contact=1092.370，span_bad為工具假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sbe38db5f",
+      "i": 76,
+      "method": "dtw-evid",
+      "conf": 0.6,
+      "start": 1122.344,
+      "end": 1123.26,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.3,
+        "t_head": 1077.9,
+        "d_blk": 0.146,
+        "probe": 0.509
+      },
+      "adjudication": "t_head=1077.90是前段請侶評論人；雙窗確認生與滅對由1122.40起，start=1122.344依實停，span_bad為工具假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s64cfcbe9",
+      "i": 77,
+      "method": "dtw-evid",
+      "conf": 0.5,
+      "start": 1123.26,
+      "end": 1181.026,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.292,
+        "t_head": 1150.24,
+        "d_blk": 0.457,
+        "probe": 0.608
+      },
+      "adjudication": "t_head=1150.24是後段色身／化身解說，不是段首；雙窗確認這也是你們知道的由1123.260起，span_bad為工具假命中。",
+      "action": "keep"
+    }
+  ]
+}

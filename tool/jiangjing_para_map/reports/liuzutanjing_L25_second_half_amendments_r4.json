@@ -1,0 +1,28 @@
+[
+  {
+    "i": 107,
+    "pid": "p-sa24b9cd4",
+    "start": 1278.99,
+    "earlier_complete_head": "1279.320–1280.380五音節對應前段『傳法救迷情』，不是COMM白話頭",
+    "current_complete_head": "1280.720「我來到中土世界…」完整白話段頭",
+    "decision": "strict/soft在情END 1280.380至我onset 1280.720無實停，contact應取1280.380；舊1278.990吞前段經文，replace +1.390s",
+    "verdict": "replace",
+    "raw_context_rechecked": true,
+    "review_mode": "root_only_recheck_not_independent_reviewer",
+    "new_start": 1280.38,
+    "delta": 1.39
+  },
+  {
+    "i": 109,
+    "pid": "p-s1fffe496",
+    "start": 1292.719,
+    "earlier_complete_head": "1290.670–1291.530是[108]『結果自然成』；metric 1290.260屬前段",
+    "current_complete_head": "1291.630「一花開五葉」白話重引，之後1292.920才是『這個有兩種解釋』",
+    "decision": "COMM印字以重引開始，稱END至一onset無實停，contact應取1291.530；舊1292.719漏本段完整首詞，replace −1.189s",
+    "verdict": "replace",
+    "raw_context_rechecked": true,
+    "review_mode": "root_only_recheck_not_independent_reviewer",
+    "new_start": 1291.53,
+    "delta": -1.189
+  }
+]

@@ -1,0 +1,238 @@
+{
+  "lecture": 25,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L25_adjudication_r4.json",
+  "baseline": "/tmp/liuzutanjing_before_L25_r4.json",
+  "entries": 120,
+  "changed": 2,
+  "over_2s": [],
+  "zero_flips": [],
+  "apply_sha256": [
+    "8cf4fd3f03e172cbed44df82f2dc265ac9c0b221bf6185bab56ecd3281b0368e",
+    "8cf4fd3f03e172cbed44df82f2dc265ac9c0b221bf6185bab56ecd3281b0368e",
+    "8cf4fd3f03e172cbed44df82f2dc265ac9c0b221bf6185bab56ecd3281b0368e"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 40,
+    "median": -0.23,
+    "mean": -0.172,
+    "within_03": 15,
+    "within_05": 26,
+    "within_07": 32,
+    "late_07": 3,
+    "early_07": 5,
+    "outliers": [
+      {
+        "i": 16,
+        "start": 109.424,
+        "t_first": 110.41,
+        "d": -0.99,
+        "cov": 0.99
+      },
+      {
+        "i": 49,
+        "start": 507.24,
+        "t_first": 508.07,
+        "d": -0.83,
+        "cov": 0.8
+      },
+      {
+        "i": 69,
+        "start": 771.425,
+        "t_first": 769.46,
+        "d": 1.96,
+        "cov": 0.78
+      },
+      {
+        "i": 81,
+        "start": 890.427,
+        "t_first": 891.72,
+        "d": -1.29,
+        "cov": 0.87
+      },
+      {
+        "i": 84,
+        "start": 961.736,
+        "t_first": 960.79,
+        "d": 0.95,
+        "cov": 1.0
+      },
+      {
+        "i": 107,
+        "start": 1278.99,
+        "t_first": 1280.72,
+        "d": -1.73,
+        "cov": 0.77
+      },
+      {
+        "i": 109,
+        "start": 1292.719,
+        "t_first": 1290.26,
+        "d": 2.46,
+        "cov": 0.77
+      },
+      {
+        "i": 125,
+        "start": 1735.748,
+        "t_first": 1736.55,
+        "d": -0.8,
+        "cov": 0.87
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 40,
+    "median": -0.23,
+    "mean": -0.201,
+    "within_03": 16,
+    "within_05": 28,
+    "within_07": 34,
+    "late_07": 2,
+    "early_07": 4,
+    "outliers": [
+      {
+        "i": 16,
+        "start": 109.424,
+        "t_first": 110.41,
+        "d": -0.99,
+        "cov": 0.99
+      },
+      {
+        "i": 49,
+        "start": 507.24,
+        "t_first": 508.07,
+        "d": -0.83,
+        "cov": 0.8
+      },
+      {
+        "i": 69,
+        "start": 771.425,
+        "t_first": 769.46,
+        "d": 1.96,
+        "cov": 0.78
+      },
+      {
+        "i": 81,
+        "start": 890.427,
+        "t_first": 891.72,
+        "d": -1.29,
+        "cov": 0.87
+      },
+      {
+        "i": 84,
+        "start": 961.736,
+        "t_first": 960.79,
+        "d": 0.95,
+        "cov": 1.0
+      },
+      {
+        "i": 125,
+        "start": 1735.748,
+        "t_first": 1736.55,
+        "d": -0.8,
+        "cov": 0.87
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 12,
+      "cls": "COMM",
+      "pid": "p-sea8d44e1",
+      "start": 50.901,
+      "end": 71.987,
+      "conf": 0.9,
+      "zero": false,
+      "text": "如果问的是凡你就圣对，凡是凡夫圣是圣人。在我们这里是阿罗汉菩萨等这样的已经解脱的",
+      "d": [
+        "fuzzy-early? -9.9s"
+      ],
+      "fix": null,
+      "rate": 3.65,
+      "fuzzy": {
+        "score": 0.6,
+        "t": 60.8
+      }
+    },
+    {
+      "i": 17,
+      "cls": "SUTRA",
+      "pid": "p-sf4966ab5",
+      "start": 123.96,
+      "end": 124.82,
+      "conf": 0.82,
+      "zero": false,
+      "text": "设有人问：何名为暗？答云：明是因，暗是缘，明没即暗。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 23.26
+    },
+    {
+      "i": 19,
+      "cls": "SUTRA",
+      "pid": "p-s36d5aaae",
+      "start": 154.397,
+      "end": 155.494,
+      "conf": 0.8,
+      "zero": false,
+      "text": "以明显暗，以暗显明，来去相因，成中道义。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 14.59
+    },
+    {
+      "i": 22,
+      "cls": "COMM",
+      "pid": "p-s19d44668",
+      "start": 180.004,
+      "end": 211.223,
+      "conf": 0.85,
+      "zero": false,
+      "text": "剩下的其他问题都是以这样方式回答，你们以后传法就要按照这个方式指导。还有“转相教",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.98
+    },
+    {
+      "i": 23,
+      "cls": "SUTRA",
+      "pid": "p-s57f92b4c",
+      "start": 211.223,
+      "end": 215.82,
+      "conf": 0.85,
+      "zero": false,
+      "text": "师于太极元年壬子，延和七月，命门人往新州国恩寺建塔，仍令促工。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 5.87
+    },
+    {
+      "i": 37,
+      "cls": "COMM",
+      "pid": "p-s1a3fb685",
+      "start": 390.577,
+      "end": 402.895,
+      "conf": 0.87,
+      "zero": false,
+      "text": "如果忧我不知道我去哪里。我自己知道。如果我不知道我会去哪里，就不可能提前告诉你们",
+      "d": [
+        "fuzzy-early? -6.94s"
+      ],
+      "fix": null,
+      "rate": 3.17,
+      "fuzzy": {
+        "score": 0.729,
+        "t": 397.52
+      }
+    }
+  ],
+  "ok": true
+}

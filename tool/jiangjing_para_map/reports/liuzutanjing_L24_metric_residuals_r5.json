@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 24,
+  "round": 5,
+  "created_at": "2026-12-10T21:09:08.028868+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "metric_coverage": 53,
+  "metric_outliers": 7,
+  "rows": [
+    {
+      "i": 28,
+      "start": 278.58,
+      "t_first": 275.43,
+      "d": 3.15,
+      "cov": 0.805,
+      "lead": -3.15,
+      "adjudication": "t_first=275.43是前段SUTRA自性能含萬法；COMM自性是可以創造一切自279.580起，start=278.580在strict/soft實停內，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 31,
+      "start": 323.476,
+      "t_first": 322.75,
+      "d": 0.73,
+      "cov": 0.81,
+      "lead": -0.73,
+      "adjudication": "t_first=322.75是前段轉轉升；SUTRA生六識出六門見六塵自323.770起，start=323.476在strict/soft實停內，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 36,
+      "start": 370.828,
+      "t_first": 371.73,
+      "d": -0.9,
+      "cov": 0.98,
+      "lead": 0.9,
+      "adjudication": "t_first=371.73是本段這句意思；start=370.828在其前0.902s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 41,
+      "start": 500.12,
+      "t_first": 501.17,
+      "d": -1.05,
+      "cov": 0.885,
+      "lead": 1.05,
+      "adjudication": "t_first=501.17是本段十八界；start=500.120在其前1.050s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 43,
+      "start": 517.998,
+      "t_first": 515.02,
+      "d": 2.98,
+      "cov": 0.805,
+      "lead": -2.98,
+      "adjudication": "t_first=515.02是前段用由何等由自性有；COMM用從哪裡來呢自518.680起，start=517.998在strict/soft實停內，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 61,
+      "start": 874.58,
+      "t_first": 872.5,
+      "d": 2.08,
+      "cov": 0.895,
+      "lead": -2.08,
+      "adjudication": "t_first=872.50是前段在往裡就是無相；COMM在外於相在那裡離相自874.680起，start=874.580在strict/soft實停內，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 82,
+      "start": 1300.042,
+      "t_first": 1300.83,
+      "d": -0.79,
+      "cov": 0.915,
+      "lead": 0.79,
+      "adjudication": "t_first=1300.83是本段所有的法；start=1300.042在其前0.788s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    }
+  ],
+  "batch_rows": [
+    {
+      "i": 46,
+      "cls": "SUTRA",
+      "pid": "p-se7d4067c",
+      "start": 554.471,
+      "end": 555.751,
+      "conf": 0.9,
+      "zero": false,
+      "text": "天与地对，日与月对，明与暗对，阴与阳对，水与火对，此是五对也。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 19.53,
+      "adjudication": "19.53字／秒是整段長文字速率假象：實念先為天與地對@554.650，後續日月／明暗／陰陽／水火由[47][48]白話與重引攜帶；start=554.471在strict/soft實停內，無需改。",
+      "action": "keep"
+    },
+    {
+      "i": 64,
+      "cls": "SUTRA",
+      "pid": "p-s20fa7298",
+      "start": 928.643,
+      "end": 929.845,
+      "conf": 0.88,
+      "zero": false,
+      "text": "动与静对，清与浊对，凡与圣对，",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 9.98,
+      "adjudication": "9.98字／秒是整段長文字速率假象：實念先為動與靜對@928.770，後續清濁／凡聖由[65]白話與重引攜帶；start=928.643在strict/soft實停內，無需改。",
+      "action": "keep"
+    },
+    {
+      "i": 66,
+      "cls": "SUTRA",
+      "pid": "p-sa16f455d",
+      "start": 968.486,
+      "end": 969.52,
+      "conf": 0.87,
+      "zero": false,
+      "text": "僧与俗对，老与少对，大与小对，此是十二对也。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 17.41,
+      "adjudication": "17.41字／秒是整段長文字速率假象：實念先為僧與俗對@968.660，後續老少／大小由[67]白話與重引攜帶；start=968.486在strict/soft實停內，無需改。",
+      "action": "keep"
+    },
+    {
+      "i": 70,
+      "cls": "SUTRA",
+      "pid": "p-sb91a8e4b",
+      "start": 1009.002,
+      "end": 1027.751,
+      "conf": 0.82,
+      "zero": false,
+      "text": "愚与智对，乱与定对，慈与毒对，戒与非对，直与曲对，实与虚对，险与平对，",
+      "d": [
+        "引文瘦? 1.493412982025706 字/s"
+      ],
+      "fix": null,
+      "rate": 1.49,
+      "fuzzy": {
+        "score": 0.286,
+        "t": 1010.09
+      },
+      "adjudication": "引文瘦但主dump愚與智對、亂與定對等先後宣讀，start=1009.002在strict/soft實停內；後續戒非／直曲／實虛／險平由[71]白話解說攜帶，無需改。",
+      "action": "keep"
+    },
+    {
+      "i": 72,
+      "cls": "SUTRA",
+      "pid": "p-s994858ed",
+      "start": 1088.43,
+      "end": 1089.67,
+      "conf": 0.88,
+      "zero": false,
+      "text": "烦恼与菩提对，",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 4.84,
+      "adjudication": "no-evidence但原字流明確煩@1088.590、鬧@1088.770、與@1089.130、菩@1089.270、提@1089.390、對@1089.550，contact=1088.430，完整短念成立。",
+      "action": "keep"
+    },
+    {
+      "i": 73,
+      "cls": "COMM",
+      "pid": "p-sc0f86111",
+      "start": 1089.67,
+      "end": 1091.43,
+      "conf": 0.87,
+      "zero": false,
+      "text": "这个也知道。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.84,
+      "adjudication": "no-evidence但原字流這@1089.670、個@1090.170、知@1090.570、知@1090.690、道@1090.950，contact=1089.670，白話這個也知道成立。",
+      "action": "keep"
+    },
+    {
+      "i": 74,
+      "cls": "SUTRA",
+      "pid": "p-s41fe1804",
+      "start": 1091.43,
+      "end": 1092.37,
+      "conf": 0.72,
+      "zero": false,
+      "text": "常与无常对，悲与害对，喜与嗔对，舍与悭对，进与退对，",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 22.34,
+      "adjudication": "22.34字／秒是整段長文字速率假象：實念先為常與無常對@1091.430–1092.370，悲害／喜嗔／舍慳／進退由[75]白話與重引攜帶，contact正確。",
+      "action": "keep"
+    },
+    {
+      "i": 75,
+      "cls": "COMM",
+      "pid": "p-s19d43868",
+      "start": 1092.37,
+      "end": 1122.344,
+      "conf": 0.85,
+      "zero": false,
+      "text": "这个也是最出容易出现的词，最出现的频率最多的。悲和这个词语读悲与害，基本相差不多",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.74,
+      "adjudication": "no-evidence但原字流這@1092.370、個@1092.590、也@1092.690、是@1092.870、相(最)@1092.990、初(出)@1093.190，白話這個也是最出容易出現的詞成立，contact=1092.370。",
+      "action": "keep"
+    },
+    {
+      "i": 76,
+      "cls": "SUTRA",
+      "pid": "p-sbe38db5f",
+      "start": 1122.344,
+      "end": 1123.26,
+      "conf": 0.6,
+      "zero": false,
+      "text": "生与灭对，法身与色身对，化身与报身对，此是十九对也。”师言：“此三十六对法，若解",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 50.22,
+      "adjudication": "50.22字／秒是整段長文字速率假象：1105–1135與1108–1140雙窗均恢復生與滅對後接這也是你們知道的，再念法身與色身對；start=1122.344依實停，後續由[77]攜帶。",
+      "action": "keep"
+    },
+    {
+      "i": 77,
+      "cls": "COMM",
+      "pid": "p-s64cfcbe9",
+      "start": 1123.26,
+      "end": 1181.026,
+      "conf": 0.5,
+      "zero": false,
+      "text": "这也是知道的。这个是到了佛的境界里就没有妄想状态称之为法身，菩萨境界也是他自己能",
+      "d": [
+        "fuzzy-early? -26.98s"
+      ],
+      "fix": null,
+      "rate": 2.91,
+      "fuzzy": {
+        "score": 0.457,
+        "t": 1150.24
+      },
+      "adjudication": "fuzzy t=1150.24是後段色身／化身解說，不是段首；雙窗確認這@1123.26／1123.06、也@1123.38／1123.32、是@1123.50／1123.48、你們知道的，start=1123.260保留，-26.98s不採。",
+      "action": "keep"
+    }
+  ]
+}

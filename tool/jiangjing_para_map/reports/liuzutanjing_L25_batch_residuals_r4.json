@@ -1,0 +1,112 @@
+[
+  {
+    "i": 12,
+    "cls": "COMM",
+    "pid": "p-sea8d44e1",
+    "start": 50.901,
+    "end": 71.987,
+    "conf": 0.9,
+    "zero": false,
+    "text": "如果问的是凡你就圣对，凡是凡夫圣是圣人。在我们这里是阿罗汉菩萨等这样的已经解脱的",
+    "d": [
+      "fuzzy-early? -9.9s"
+    ],
+    "fix": null,
+    "rate": 3.65,
+    "fuzzy": {
+      "score": 0.6,
+      "t": 60.8
+    },
+    "disposition": "fuzzy-early命中前段問無白話；[12]完整「如果問的是凡」在50.220/51.060，start在50.475–51.217實停，未漏段頭。",
+    "verdict": "explained_keep"
+  },
+  {
+    "i": 17,
+    "cls": "SUTRA",
+    "pid": "p-sf4966ab5",
+    "start": 123.96,
+    "end": 124.82,
+    "conf": 0.82,
+    "zero": false,
+    "text": "设有人问：何名为暗？答云：明是因，暗是缘，明没即暗。",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 23.26,
+    "disposition": "短span只承載設有人問，後續何名為暗與答云由[18]插講攜帶；no-evidence是長印字對短R，非吞段。",
+    "verdict": "explained_keep"
+  },
+  {
+    "i": 19,
+    "cls": "SUTRA",
+    "pid": "p-s36d5aaae",
+    "start": 154.397,
+    "end": 155.494,
+    "conf": 0.8,
+    "zero": false,
+    "text": "以明显暗，以暗显明，来去相因，成中道义。",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 14.59,
+    "disposition": "短span只承載以明顯暗，後續以暗顯明由[20]白話攜帶；t_head屬前段變暗，非吞段。",
+    "verdict": "explained_keep"
+  },
+  {
+    "i": 22,
+    "cls": "COMM",
+    "pid": "p-s19d44668",
+    "start": 180.004,
+    "end": 211.223,
+    "conf": 0.85,
+    "zero": false,
+    "text": "剩下的其他问题都是以这样方式回答，你们以后传法就要按照这个方式指导。还有“转相教",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 2.98,
+    "disposition": "179.565–210.520主dump長洞有聲；三窗恢復全部白話，start由179.587–180.341實停定界，no-evidence是ASR洞假象。",
+    "verdict": "explained_keep"
+  },
+  {
+    "i": 23,
+    "cls": "SUTRA",
+    "pid": "p-s57f92b4c",
+    "start": 211.223,
+    "end": 215.82,
+    "conf": 0.85,
+    "zero": false,
+    "text": "师于太极元年壬子，延和七月，命门人往新州国恩寺建塔，仍令促工。",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 5.87,
+    "disposition": "長洞後師於太極元年由三窗文字與strict 211.100–211.369互證；no-evidence是文言ASR失真。",
+    "verdict": "explained_keep"
+  },
+  {
+    "i": 37,
+    "cls": "COMM",
+    "pid": "p-s1a3fb685",
+    "start": 390.577,
+    "end": 402.895,
+    "conf": 0.87,
+    "zero": false,
+    "text": "如果忧我不知道我去哪里。我自己知道。如果我不知道我会去哪里，就不可能提前告诉你们",
+    "d": [
+      "fuzzy-early? -6.94s"
+    ],
+    "fix": null,
+    "rate": 3.17,
+    "fuzzy": {
+      "score": 0.729,
+      "t": 397.52
+    },
+    "disposition": "fuzzy-early命中[36]若憂吾不知去處；[37]白話如@390.020，start在390.479–390.692實停，非本段漏頭。",
+    "verdict": "explained_keep"
+  }
+]
