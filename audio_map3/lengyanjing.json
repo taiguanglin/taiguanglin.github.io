@@ -1,7 +1,7 @@
 {
   "series": "lengyanjing",
   "book_number": 10,
-  "generated_at": "2026-12-09T04:42:15.066Z",
+  "generated_at": "2026-12-10T12:44:26.220Z",
   "lectures": {
     "1": {
       "audio": "2025年12月11日Tai师父讲经·楞严经(1).opus",
@@ -1635,7 +1635,7 @@
       "audio": "2025年12月13日Tai师父讲经·楞严经(3).opus",
       "title": "楞严经（3）",
       "duration": 1925.489,
-      "reviewed": false,
+      "reviewed": true,
       "paragraphs": [
         {
           "pid": "p-sb3d09b45",
@@ -2094,7 +2094,7 @@
           "pid": "p-s61a2b17f",
           "text": "所以一般看佛经里，出现来听法的人中出现大量的菩萨，有名的菩萨没名的菩萨的时候，就大概能看出来这个佛经就不是佛在世的时候出现的。因为佛在世出现的《杂阿含经》、《中阿含经》、《增一阿含经》、《长阿含经》这几个，四部《阿含经》，这里都没有明确就讲菩萨个果位是什么，都是指特定的人。",
           "start": 979.291,
-          "end": 1009.33,
+          "end": 1008.347,
           "conf": 0.9,
           "method": "ngram",
           "confirmed": true
@@ -2102,26 +2102,29 @@
         {
           "pid": "p-s08ef505e",
           "text": "咱们理解了这一个就看佛经就知道，这些个佛经，有菩萨果位出现的，有名字的菩萨出现，应该是大乘经典。",
-          "start": 1009.33,
-          "end": 1019.263,
+          "start": 1008.347,
+          "end": 1019.563,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s47e1acfe",
           "text": "那么看下一句，",
-          "start": 1019.263,
-          "end": 1021.57,
+          "start": 1019.563,
+          "end": 1020.886,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s0f952d18",
           "text": "即时如来 敷座宴安，为诸会中宣示深奥。",
-          "start": 1021.57,
+          "start": 1020.886,
           "end": 1027.218,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s852e3b1b",
@@ -2129,23 +2132,26 @@
           "start": 1027.218,
           "end": 1032.936,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s945b6b25",
           "text": "下一句，",
           "start": 1032.936,
-          "end": 1035.11,
+          "end": 1034.067,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s618819f4",
           "text": "法筵清众得未曾有，迦陵仙音遍十方界。",
-          "start": 1035.11,
+          "start": 1034.067,
           "end": 1039.703,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s42fe7d3f",
@@ -2153,351 +2159,395 @@
           "start": 1039.703,
           "end": 1062.8,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sc3d1bc41",
           "text": "恒沙菩萨 来聚道场，文殊师利而为上首。",
           "start": 1062.8,
-          "end": 1066.369,
+          "end": 1066.269,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sc3413326",
           "text": "然后就有很多很多菩萨，十方世界的菩萨，都来道场来听。“文殊师利而为上首”，其上首，这些菩萨的中的首位代表就是文殊师利菩萨。那么在佛的弟子当中，千二百五十五人都是投胎到人间的住世弟子，在这里是迦叶和阿难为上首。",
-          "start": 1066.369,
+          "start": 1066.269,
           "end": 1089.972,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd090712d",
           "text": "迦叶是大迦叶，这个人比释迦牟尼佛至少多二十岁，据说是释迦牟佛成道的时候，这个人就已经是五十六岁了。还有阿难这个人就比佛要年纪小，也可能是小个二十岁左右，十多岁或者二十多岁左右，因为这个是佛出来讲法的时候，小阿难还是个孩子的时候就去听过法，后来成年之后出家了。",
           "start": 1089.972,
-          "end": 1123.143,
+          "end": 1122.943,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sbb9e0237",
           "text": "所以这个选人他都是有讲究的。一个人是自己的爸爸辈儿，那个年代大二十岁就是爸爸辈儿。因为是十五六岁十七八岁就可以结婚生子，所以下边，下一代，阿难就是他的下一代辈，儿子辈儿的人。而讲到了这些个没有投胎的弟子，肯定是文殊和普贤左右侍者。",
-          "start": 1123.143,
-          "end": 1153.307,
+          "start": 1122.943,
+          "end": 1153.107,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s68fd971c",
           "text": "下一句，",
-          "start": 1153.307,
-          "end": 1154.98,
+          "start": 1153.107,
+          "end": 1153.924,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s860661e3",
           "text": "时波斯匿王为其父王讳日营斋，请佛宫掖，自迎如来。广设珍羞无上妙味，兼复亲延诸大菩萨。“",
-          "start": 1154.98,
-          "end": 1166.806,
+          "start": 1153.924,
+          "end": 1165.387,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sf48a5180",
           "text": "波斯匿王”，这个名字翻译过来是月光的意思。据说波斯匿王和佛是同一天出生的人，不只是同时代还是同一天出生的人。所以在佛出生的那天就有了很多瑞相，有了瑞相，他的父亲以为这是他儿子波斯匿王出生了，所以有了这样瑞相，所以就给他取了名字叫月光。",
-          "start": 1166.806,
-          "end": 1199.109,
+          "start": 1165.387,
+          "end": 1197.894,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sab0610da",
           "text": "他是中印度憍萨罗国的国王，住在舍卫城，是当时的佛教僧团的大外护，外护就是在外边护持佛法的人，这些俗家弟子。应该是俗家弟子当中排第一位的，因为他的身份最高。",
-          "start": 1199.109,
-          "end": 1217.736,
+          "start": 1197.894,
+          "end": 1217.536,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s49e8a8af",
           "text": "然后“讳日营斋”。在这里这本书上断句应该有点问题，“为其父王”，然后是一个逗号，“讳日营斋”。为他的父王，讳日，讳日就是避讳的日子，也就是去世的那一天，忌日。",
-          "start": 1217.736,
+          "start": 1217.536,
           "end": 1235.046,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s5ef1ec8f",
           "text": "因为在古代这个王他的名字都是不可以随便提的，名字上的字是不可以随便提，而且王去世的那一天是悲伤的日子，也不能随便提，所以叫讳日，在这里营斋在这一天营斋，就是设斋供养这些出家的僧众。",
           "start": 1235.046,
-          "end": 1256.121,
+          "end": 1256.021,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s3d37eae5",
           "text": "“请佛宫掖”，宫掖是偏殿或者后宫。正殿是用来办正事的，办理国事的地方，所以不能在正殿里吃饭，所以就把佛请到了偏殿当中。“自迎如来”，是自己亲自迎接如来。然后“广设珍羞无上妙味”。摆了很多好吃的。",
-          "start": 1256.121,
-          "end": 1277.634,
+          "start": 1256.021,
+          "end": 1276.834,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s7351c4f4",
           "text": "然后“兼复亲延诸大菩萨”，同时也是宴请所有大菩萨们。在这里大菩萨指佛的弟子们，是看得见的弟子。佛讲法的时候会有很多看不见的众生也来听，这些文殊菩萨、什么菩萨，这也都是以看不见的形象出来这里听的。",
-          "start": 1277.634,
-          "end": 1300.561,
+          "start": 1276.834,
+          "end": 1298.887,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s7f750a88",
           "text": "下一句，",
-          "start": 1300.561,
-          "end": 1301.38,
+          "start": 1298.887,
+          "end": 1300.28,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s950d74c3",
           "text": "城中复有长者居士同时饭僧，伫佛来应。佛敕文殊分领菩萨及阿罗汉应诸斋主。",
-          "start": 1301.38,
-          "end": 1310.739,
+          "start": 1300.28,
+          "end": 1310.939,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s60aff7c2",
           "text": "在城里除了国王在宴请供养僧团之外，还有很多这些长者居士们也想供养僧众，所以在家里都摆好了饭，请这些僧众们过来吃，佛就叫文殊，命令文殊，“分领菩萨及阿罗汉”，带着这些弟子们分批，分多波，分几个队，去“应诸斋主”，去接受供养。",
-          "start": 1310.739,
-          "end": 1341.5,
+          "start": 1310.939,
+          "end": 1340.389,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s3a413982",
           "text": "下一句，",
-          "start": 1341.5,
-          "end": 1342.4,
+          "start": 1340.389,
+          "end": 1341.2,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s39afee71",
           "text": "唯有阿难先受别请，远游未还，不遑僧次。既无上座及阿阇黎，途中独归。“",
-          "start": 1342.4,
-          "end": 1353.36,
+          "start": 1341.2,
+          "end": 1352.633,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sc7296630",
           "text": "唯有阿难先受别请”，阿难这个弟子，他之前已经被远地的斋主，远地的施主请他过去，去远地供斋了，所以“先受别请，远游未还”，到这个时候还没回来。",
-          "start": 1353.36,
-          "end": 1371.276,
+          "start": 1352.633,
+          "end": 1370.017,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sb2944484",
           "text": "“不遑僧次”，遑是赶上的意思。就是没有赶上这次波斯匿王的供养僧众的活动。“既无上座及阿阇黎”，没有这样的人陪。“上座”，上座，出家比丘当中受戒超过十年超过二十年，这样的人称之为上座。",
-          "start": 1371.276,
-          "end": 1395.373,
+          "start": 1370.017,
+          "end": 1395.573,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s6165169a",
           "text": "上座也有分几种，有的是有一种叫生年上座，就是年龄较大的；还有一种是戒严上座，受戒二十年以上的；还有一种叫福德上座，福德者圆满，福慧圆满的人；还有叫法性上座，就是佛法上义理比较通透，佛经学得很好，理论学得很好的，这样的人也叫上座。",
-          "start": 1395.373,
+          "start": 1395.573,
           "end": 1421.189,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s54c3786a",
           "text": "总的来说，上座就是修为要比阿难要高，阿难出门就没有这样的人来跟着。",
           "start": 1421.189,
-          "end": 1429.161,
+          "end": 1428.961,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s6dba08ef",
           "text": "还有下一个，“阿阇黎”，阿阇黎是规范师的意思。这里也有五种阿阇黎。一个是出家阿阇黎，是给人授沙弥戒的，并不是授具足戒的，是只授沙弥戒的，这样的人叫出家阿阇黎；还有受戒阿阇黎，教导你怎样求戒的；还有第三种是羯磨阿阇黎，为你忏悔过去罪业。",
-          "start": 1429.161,
+          "start": 1428.961,
           "end": 1457.091,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s86e30b1e",
           "text": "佛教里也有做了错事就找人告解，这个词其实应该是天主教那边来的，就是向自己的上师或者师兄或者尊长，诉说自己做犯了什么错，犯了什么错说出来，然后他带着你一起忏悔，有这样的行为，这叫羯磨阿阇黎。",
           "start": 1457.091,
-          "end": 1477.076,
+          "end": 1476.776,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s873c7c8c",
           "text": "还有叫依止阿阇黎，就是跟着他一起学佛法的；还有叫教督阿阇黎，是教经文，教咒语等这样，还有就有监督的意思，这样的阿阇黎。那么，一个人出家之后，他的师父可能很忙，只能教一些正规的正文的内容，还有一些生活上的细节也好，戒律也好，还有佛法的基础也好，这样的内容可能就由他的师兄来代教了，这样的人称之为阿阇黎。",
-          "start": 1477.076,
-          "end": 1510.541,
+          "start": 1476.776,
+          "end": 1510.241,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sb90682a3",
           "text": "那么在这里说阿难出去受应供的时候，居然一个人出去了，没有和其他人结团一起去，还有回来的路上也是独归。那么我们根据这个年龄来推算，在这本经里，波斯匿王自称他自己有六十二岁，而且我们知道，波斯匿王和佛是同岁的，那么佛这个时候也是六十二岁。",
-          "start": 1510.541,
-          "end": 1540.449,
+          "start": 1510.241,
+          "end": 1540.249,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s2f4c6fe2",
           "text": "还有我前面讲，阿难可能比这个佛至少小二十岁到三十多岁，那么我们看《中阿含经》的记载，佛陀那个时代的年龄它记录都不是很明确的，所以我们只能看佛经里根据这个推算，不能按照历法来算，只能因为历法虽然有，但是很混乱。",
-          "start": 1540.449,
+          "start": 1540.249,
           "end": 1560.329,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s78d36631",
           "text": "所以没有明确的说阿难是几年几月几日生这样的说法，那么只能就佛经里的一些记载，记录当中的故事来推算。那么佛陀在五十六岁的时候，阿难成为佛陀的侍者，《中阿含经》的内容，阿难约二十岁，那个时候阿难是约二十岁，这里的书上也只说是约二十岁，他并没有明确说多少岁。",
           "start": 1560.329,
-          "end": 1585.136,
+          "end": 1584.936,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s4814e5c2",
           "text": "那么佛陀八十岁涅槃的时候，阿难约四十五岁，用这个来推算的话，阿难应该比佛陀小三十五岁，三十五岁。那么从当时的六十二岁减去三十五岁的话，应该是二十七岁，这个时间，佛讲《楞严经》的这个时间里，阿难是二十七岁的。",
-          "start": 1585.136,
-          "end": 1611.129,
+          "start": 1584.936,
+          "end": 1610.929,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s096b845e",
           "text": "二十七岁到我们现在来说应该还算年轻，但是在他这个时代二十七岁已经过了结婚生子的年代是那个年纪了，还有阿难他独自去应供，这个事也是有违背了这个佛制的。",
-          "start": 1611.129,
-          "end": 1630.355,
+          "start": 1610.929,
+          "end": 1630.155,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd031802a",
           "text": "在佛制当中，出家之后能不能出去，能不能离开僧团出去远游，这个都是有规定的，所以和他的，除了他的年纪和出家的时间上有规定之外，还看，佛还是主要看修为的。最初出家那就是沙弥，沙弥是不能离开僧团的。所以有些佛经里讲的话，佛带着弟子们出去应供的时候，让沙弥留在那个地方，留在这个精舍吧，精舍里。",
-          "start": 1630.355,
-          "end": 1661.744,
+          "start": 1630.155,
+          "end": 1662.9,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sc21c0408",
           "text": "然后这个时间段又就有人来请法，请法或者供养之后想听法，然后发现什么人都没有，只有一个沙弥，这个人也就请这个沙弥来讲法，先供养之后，沙弥也吃了，然后就请这个沙弥上去讲法。那个沙弥就直接不知道讲什么，直接跑掉了。",
-          "start": 1661.744,
-          "end": 1685.05,
+          "start": 1662.9,
+          "end": 1684.55,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd851c32d",
           "text": "想找师父去，然后这个人先磕了头，磕了头再就再抬起来，发现人没了，看到这个之后这个人居然悟了，也有这样的故事。所以一般沙弥是不让他随便出去的。还有等修为到了至少到了初禅之后开始，可以和人结伴出行，因为初禅至少你是灭了淫欲的，没有了淫欲你出去就不会造这些个淫业，不会被女性勾引，这一点很重要。",
-          "start": 1685.05,
-          "end": 1714.058,
+          "start": 1684.55,
+          "end": 1713.858,
           "conf": 0.65,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s44875194",
           "text": "如果你有淫欲的话，看到女性哪怕你生起了一念，在佛的戒律里，在这里就是犯了意戒了，意就是意根的意，在脑子里想光是想法，这也算犯戒。在佛的佛制，佛在世的时候界定的规则上，比丘但凡你脑子里想一下女人，他也算犯意戒。所以至少你得灭了淫欲，然后才能可以出去见人，这是当时的规则。",
-          "start": 1714.058,
-          "end": 1746.62,
+          "start": 1713.858,
+          "end": 1745.82,
           "conf": 0.7,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-se5e40f5b",
           "text": "然后再往上走，这个时候初禅的时候你得跟着和几个人一起去，还得有规范师，有年纪大的人带着，大家排队一起走。然后比这个境界更高，至少二禅以上的人，他就可以一个人出去了。",
-          "start": 1746.62,
-          "end": 1762.35,
+          "start": 1745.82,
+          "end": 1760.318,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-se6f0f106",
           "text": "同时可以远游的方位也更广，因为那个时代一个国家比较小，可能最初初禅也只能到最近的那个城里去，那么从二禅开始可以离开他所住的僧团和最近的村，更远游。",
-          "start": 1762.35,
-          "end": 1778.58,
+          "start": 1760.318,
+          "end": 1777.88,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s41a41317",
           "text": "因为二禅是没有舌根境界的人，也就是说你破了这个食欲，这点非常重要，因为在佛的那个时代是食物没有保存的方法，也没有远距离运送的方法，所以大家住在一个地方，就吃当地的食物。",
-          "start": 1778.58,
-          "end": 1797.511,
+          "start": 1777.88,
+          "end": 1797.211,
           "conf": 0.75,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sc55c5bad",
           "text": "所以那个时代就有很多这种水土不服的现象。我们现在已经很少有水土不服了，有可能有水不服，到了一个地方可能喝了那个水不太好，和你身体不适合，但是你喝矿泉水就没事了，而且我们现在食物很多都是从外地里运过来的，所以到了外地继续去超市买东西吃，基本不会有事。",
-          "start": 1797.511,
-          "end": 1822.252,
+          "start": 1797.211,
+          "end": 1822.052,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-sd42e35c7",
           "text": "就算吃当地的蔬菜也是，很多都可以运到你的家乡来，所以都吃过的东西本身就没啥什么。按照现在什么生理学的说法，一个人或者一个族群在一个地方连续待三代以上，他的肠胃就会适应当地的食物，肠胃菌群会适应食物，然后你到外地再吃稀奇古怪的东西，以前没吃过的东西，就会很容易生病。",
-          "start": 1822.252,
-          "end": 1848.588,
+          "start": 1822.052,
+          "end": 1848.288,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s97750e9d",
           "text": "所以佛在世的时候就是那样的环境里，让弟子们就不让他们随便远游，因为你一个出家人跑到远地，外地，一旦水土不服，生病了，你又没有自己的依止的这些师兄师弟们，你可能会出问题了，有可能会死掉，所以禁止远游。",
-          "start": 1848.588,
-          "end": 1864.815,
+          "start": 1848.288,
+          "end": 1866.989,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s2825c61c",
           "text": "只有到了二禅开始，你舌根破了，舌根破的人吃什么都可以，这是逻辑上是修为上大家可以理解，舌根一旦破，你的身体就发生变化，吃什么东西你都可以消化，他不再有水土不服这种事情，所以到这里才开始可以远游到更远的地方。",
-          "start": 1864.815,
-          "end": 1886.879,
+          "start": 1866.989,
+          "end": 1886.679,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-se870058b",
           "text": "然后到三禅开始你就不受国界什么，怎么说，就是环境的影响，可以一个人独自远游，也可以出去传法。这个是佛当时的时候给大家给他的弟子们大概定的规则。",
-          "start": 1886.879,
-          "end": 1902.56,
+          "start": 1886.679,
+          "end": 1901.86,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s46eaa923",
           "text": "那么在这里，阿难因为没带，不和其他人一起，只独自一个人跑去，而这个时候还是二十七岁的，年轻人，算是比较年轻的人吧，而且甚至还淫欲都没有灭尽，所以出去之后就被人勾引住了。",
-          "start": 1902.56,
-          "end": 1920.73,
+          "start": 1901.86,
+          "end": 1919.574,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         },
         {
           "pid": "p-s6d7eb42d",
           "text": "今天这次讲的就到这里。",
-          "start": 1920.73,
+          "start": 1919.574,
           "end": 1925.489,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": true
         }
       ]
     },
@@ -2543,7 +2593,8 @@
           "start": 0.77,
           "end": 7.133,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s8079e6df",
@@ -2551,7 +2602,8 @@
           "start": 7.133,
           "end": 16.034,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sf995d654",
@@ -2559,7 +2611,8 @@
           "start": 16.034,
           "end": 47.622,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa15299f6",
@@ -2567,7 +2620,8 @@
           "start": 47.622,
           "end": 62.36,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s817843ab",
@@ -2575,7 +2629,8 @@
           "start": 62.36,
           "end": 88.547,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s79007a78",
@@ -2583,7 +2638,8 @@
           "start": 88.547,
           "end": 114.899,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s04ec8304",
@@ -2591,7 +2647,8 @@
           "start": 114.899,
           "end": 134.935,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s0b3a9fbe",
@@ -2599,7 +2656,8 @@
           "start": 134.935,
           "end": 153.786,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sd1195b2c",
@@ -2607,7 +2665,8 @@
           "start": 153.786,
           "end": 210.974,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s473a0541",
@@ -2615,7 +2674,8 @@
           "start": 210.974,
           "end": 240.31,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s47d266d8",
@@ -2623,7 +2683,8 @@
           "start": 240.31,
           "end": 274.36,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s00b0b885",
@@ -2631,7 +2692,8 @@
           "start": 274.36,
           "end": 294.72,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s574da6b9",
@@ -2639,7 +2701,8 @@
           "start": 294.72,
           "end": 314.51,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sfc4e4d68",
@@ -2647,7 +2710,8 @@
           "start": 314.51,
           "end": 336.414,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s58cbb216",
@@ -2655,7 +2719,8 @@
           "start": 336.414,
           "end": 337.8,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s715a938c",
@@ -2663,7 +2728,8 @@
           "start": 337.8,
           "end": 341.04,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s8bee340d",
@@ -2671,7 +2737,8 @@
           "start": 341.04,
           "end": 385.585,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sb2ba5760",
@@ -2679,7 +2746,8 @@
           "start": 385.585,
           "end": 389.36,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7179e76a",
@@ -2687,7 +2755,8 @@
           "start": 389.36,
           "end": 425.04,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa3074096",
@@ -2695,7 +2764,8 @@
           "start": 425.04,
           "end": 449.9,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s1534f1bd",
@@ -2703,7 +2773,8 @@
           "start": 449.9,
           "end": 468.29,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s2905e383",
@@ -2711,7 +2782,8 @@
           "start": 468.29,
           "end": 471.266,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-scee6c9fb",
@@ -2719,7 +2791,8 @@
           "start": 471.266,
           "end": 490.65,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s9e96a464",
@@ -2727,7 +2800,8 @@
           "start": 490.65,
           "end": 536.15,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s301c9893",
@@ -2735,7 +2809,8 @@
           "start": 536.15,
           "end": 586.85,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sd81e426b",
@@ -2743,7 +2818,8 @@
           "start": 586.85,
           "end": 607.03,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s0f67dc0c",
@@ -2751,7 +2827,8 @@
           "start": 607.03,
           "end": 653.904,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sf7177f79",
@@ -2759,7 +2836,8 @@
           "start": 653.904,
           "end": 702.531,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s90b4305c",
@@ -2767,7 +2845,8 @@
           "start": 702.531,
           "end": 716.291,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7875ee54",
@@ -2775,7 +2854,8 @@
           "start": 716.291,
           "end": 735.917,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sd0602f08",
@@ -2783,7 +2863,8 @@
           "start": 735.917,
           "end": 740.44,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s92e1b734",
@@ -2791,7 +2872,8 @@
           "start": 740.44,
           "end": 754.2,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s9b216bb6",
@@ -2799,7 +2881,8 @@
           "start": 754.2,
           "end": 755.84,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sdc36e228",
@@ -2807,7 +2890,8 @@
           "start": 755.84,
           "end": 780.454,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7337ce0d",
@@ -2815,7 +2899,8 @@
           "start": 780.454,
           "end": 781.49,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s097499ae",
@@ -2823,7 +2908,8 @@
           "start": 781.49,
           "end": 789.41,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s92620f64",
@@ -2831,7 +2917,8 @@
           "start": 789.41,
           "end": 791.99,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sbf1520b1",
@@ -2839,7 +2926,8 @@
           "start": 791.99,
           "end": 794.886,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sfe9bf045",
@@ -2847,7 +2935,8 @@
           "start": 794.886,
           "end": 795.91,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7248e145",
@@ -2855,7 +2944,8 @@
           "start": 795.91,
           "end": 826.465,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sdb598c03",
@@ -2863,7 +2953,8 @@
           "start": 826.465,
           "end": 828.62,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s5e94947c",
@@ -2871,7 +2962,8 @@
           "start": 828.62,
           "end": 829.922,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s2960c7a7",
@@ -2879,7 +2971,8 @@
           "start": 829.922,
           "end": 835.14,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa209bda4",
@@ -2887,7 +2980,8 @@
           "start": 835.14,
           "end": 840.38,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s2ff5c105",
@@ -2895,7 +2989,8 @@
           "start": 840.38,
           "end": 851.5,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s739ca159",
@@ -2903,7 +2998,8 @@
           "start": 851.5,
           "end": 892.221,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s604833d1",
@@ -2911,7 +3007,8 @@
           "start": 892.221,
           "end": 899.539,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s954f6bc6",
@@ -2919,7 +3016,8 @@
           "start": 899.539,
           "end": 906.276,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s668d9422",
@@ -2927,7 +3025,8 @@
           "start": 906.276,
           "end": 954.16,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s4f709da4",
@@ -2935,7 +3034,8 @@
           "start": 954.16,
           "end": 994.2,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s8cb0ccd3",
@@ -2943,7 +3043,8 @@
           "start": 994.2,
           "end": 1005.59,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s679d8e17",
@@ -2951,7 +3052,8 @@
           "start": 1005.59,
           "end": 1007.13,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s361a1efd",
@@ -2959,7 +3061,8 @@
           "start": 1007.13,
           "end": 1009.13,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s67d0359c",
@@ -2967,7 +3070,8 @@
           "start": 1009.13,
           "end": 1016.54,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-scc9301bd",
@@ -2975,7 +3079,8 @@
           "start": 1016.54,
           "end": 1058.303,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s2cfeda72",
@@ -2983,7 +3088,8 @@
           "start": 1058.303,
           "end": 1060.395,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s80341cae",
@@ -2991,7 +3097,8 @@
           "start": 1060.395,
           "end": 1064.91,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s541d13e5",
@@ -2999,7 +3106,8 @@
           "start": 1064.91,
           "end": 1075.63,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-se242f706",
@@ -3007,7 +3115,8 @@
           "start": 1075.63,
           "end": 1098.14,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-se06e7d47",
@@ -3015,7 +3124,8 @@
           "start": 1098.14,
           "end": 1101.04,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sfa8b5da2",
@@ -3023,7 +3133,8 @@
           "start": 1101.04,
           "end": 1108.04,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-se04c51a3",
@@ -3031,7 +3142,8 @@
           "start": 1108.04,
           "end": 1118.85,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s6e7ad96c",
@@ -3039,7 +3151,8 @@
           "start": 1118.85,
           "end": 1149.522,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sd855849e",
@@ -3047,7 +3160,8 @@
           "start": 1149.522,
           "end": 1171.55,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sbea2f98f",
@@ -3055,7 +3169,8 @@
           "start": 1171.55,
           "end": 1204.037,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s59063663",
@@ -3063,7 +3178,8 @@
           "start": 1204.037,
           "end": 1230.626,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sac86c431",
@@ -3071,7 +3187,8 @@
           "start": 1230.626,
           "end": 1252.48,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa8022b93",
@@ -3079,7 +3196,8 @@
           "start": 1252.48,
           "end": 1268.38,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s6727393e",
@@ -3087,7 +3205,8 @@
           "start": 1268.38,
           "end": 1293.19,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7ef92fcb",
@@ -3095,7 +3214,8 @@
           "start": 1293.19,
           "end": 1323.486,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sd54e64c3",
@@ -3103,7 +3223,8 @@
           "start": 1323.486,
           "end": 1326.315,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s341d97b4",
@@ -3111,7 +3232,8 @@
           "start": 1326.315,
           "end": 1334.83,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sc317412e",
@@ -3119,7 +3241,8 @@
           "start": 1334.83,
           "end": 1360.62,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sa3c48536",
@@ -3127,7 +3250,8 @@
           "start": 1360.62,
           "end": 1360.97,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sf34fe4cb",
@@ -3135,7 +3259,8 @@
           "start": 1360.97,
           "end": 1366.01,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s5d7fa817",
@@ -3143,7 +3268,8 @@
           "start": 1366.01,
           "end": 1393.62,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sdc257f44",
@@ -3151,7 +3277,8 @@
           "start": 1393.62,
           "end": 1400.705,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s2e604432",
@@ -3159,7 +3286,8 @@
           "start": 1400.705,
           "end": 1414.61,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s395854d8",
@@ -3167,7 +3295,8 @@
           "start": 1414.61,
           "end": 1443.52,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sd148281b",
@@ -3175,7 +3304,8 @@
           "start": 1443.52,
           "end": 1474.08,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s9099d74d",
@@ -3183,7 +3313,8 @@
           "start": 1474.08,
           "end": 1485.23,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sb40f7861",
@@ -3191,7 +3322,8 @@
           "start": 1485.23,
           "end": 1499.52,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sbcec8675",
@@ -3199,7 +3331,8 @@
           "start": 1499.52,
           "end": 1526.572,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s3c849494",
@@ -3207,7 +3340,8 @@
           "start": 1526.572,
           "end": 1555.4,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-scca5b1a0",
@@ -3215,7 +3349,8 @@
           "start": 1555.4,
           "end": 1577.14,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s2a24247f",
@@ -3223,7 +3358,8 @@
           "start": 1577.14,
           "end": 1579.14,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s3db043e4",
@@ -3231,7 +3367,8 @@
           "start": 1579.14,
           "end": 1587.22,
           "conf": 0.8,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sfd34a6ed",
@@ -3239,7 +3376,8 @@
           "start": 1587.22,
           "end": 1600.95,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s3b34ff55",
@@ -3247,7 +3385,8 @@
           "start": 1600.95,
           "end": 1635.679,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s1742c057",
@@ -3255,7 +3394,8 @@
           "start": 1635.679,
           "end": 1669.41,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sf52f7bcd",
@@ -3263,7 +3403,8 @@
           "start": 1669.41,
           "end": 1687.58,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7a397fd6",
@@ -3271,7 +3412,8 @@
           "start": 1687.58,
           "end": 1700.51,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s0f05f9b5",
@@ -3279,7 +3421,8 @@
           "start": 1700.51,
           "end": 1733.319,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s7297805f",
@@ -3287,7 +3430,8 @@
           "start": 1733.319,
           "end": 1768.41,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s248d1505",
@@ -3295,7 +3439,8 @@
           "start": 1768.41,
           "end": 1784.28,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s76977c97",
@@ -3303,7 +3448,8 @@
           "start": 1784.28,
           "end": 1803.192,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s50948257",
@@ -3311,7 +3457,8 @@
           "start": 1803.192,
           "end": 1836.34,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s6004fc3d",
@@ -3319,7 +3466,8 @@
           "start": 1836.34,
           "end": 1867.43,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s1b1b502f",
@@ -3327,7 +3475,8 @@
           "start": 1867.43,
           "end": 1888.93,
           "conf": 0.9,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s6ef5e104",
@@ -3335,7 +3484,8 @@
           "start": 1888.93,
           "end": 1899.88,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-sb9e65a89",
@@ -3343,7 +3493,8 @@
           "start": 1899.88,
           "end": 1918.724,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         },
         {
           "pid": "p-s76df92f1",
@@ -3351,7 +3502,8 @@
           "start": 1918.724,
           "end": 1922.183,
           "conf": 0.85,
-          "method": "dtw-evid"
+          "method": "ngram",
+          "confirmed": false
         }
       ]
     },
