@@ -1,14 +1,6 @@
 /* books2ebook 附加樣式 —— 僅供 ebook 使用，補足散文/經文類內容的呈現。
    設計代幣沿用 wenda2_ebook 的 :root 變數。 */
 
-/* 音檔播放器互斥：中央下方迷你播放器出現時，左下角續播膠囊必須隱藏。
-   兩者同時顯示會重複呈現播放狀態，也可能讓讀者誤以為有兩份進度。
-   08-qa-audio.js 先建立中央播放器、13-player-persist.js 再建立續播膠囊，
-   兩者皆為 body 的直系子節點，故可用相容舊瀏覽器的 sibling 選擇器。 */
-body > .qa-player.visible ~ .w2e-audio-resume {
-  display: none;
-}
-
 /* 經文與詩句引文 */
 .sutra-text {
   font-family: "Kaiti TC", "Kaiti SC", KaiTi, STKaiti, serif;

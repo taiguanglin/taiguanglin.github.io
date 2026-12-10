@@ -49,31 +49,12 @@ def test_books_css_dark_neutral_mirror_is_complete():
     )
 
 
-def test_qa_player_hides_resume_pill():
-    """中央下方播放器顯示時，左下角續播膠囊必須同步隱藏。
-
-    `.qa-player` 與 `.w2e-audio-resume` 是兩個不同的浮動播放區塊；兩者同時
-    可見會重複呈現播放狀態。播放器以 `.visible` 切換顯示，因此選擇器必須
-    直接依賴該狀態，而不是只依賴元素是否存在。
-    """
+def test_audio_resume_ui_is_removed():
+    """跨頁續播膠囊（含「回到段落」）已移除，不保留互斥樣式或模組。"""
     css = BOOKS_CSS.read_text(encoding="utf-8")
-    rule = re.search(
-        r"body\s*>\s*\.qa-player\.visible\s*~\s*\.w2e-audio-resume\s*\{[^}]*"
-        r"display\s*:\s*none\s*;?[^}]*\}",
-        css,
-        flags=re.S,
-    )
-    assert rule, "中央播放器顯示時，books.css 必須隱藏左下角續播膠囊"
-
-
-def test_audio_player_dom_order_supports_sibling_selector():
-    """互斥規則依賴 DOM 順序：中央播放器必須先於左下續播膠囊建立。"""
+    assert ".w2e-audio-resume" not in css
     modules = REPO_ROOT / "tool" / "word2ebook" / "assets" / "js" / "modules"
-    player_src = (modules / "08-qa-audio.js").read_text(encoding="utf-8")
-    resume_src = (modules / "13-player-persist.js").read_text(encoding="utf-8")
-    assert "document.body.appendChild(bar)" in player_src
-    assert "document.body.appendChild(pill)" in resume_src
-    assert (modules / "08-qa-audio.js").name < (modules / "13-player-persist.js").name
+    assert not (modules / "13-player-persist.js").exists()
 
 
 def test_built_books_css_matches_source():

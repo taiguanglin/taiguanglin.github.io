@@ -722,8 +722,6 @@ def test_real_js_bundle_contains_ux_modules():
     mgr = StaticAssetsManager()  # 預設即真實 assets 目錄
     js = mgr.get_full_js_content()
     for marker in [
-        "w2e:playerState",      # 13-player-persist
-        "w2e-audio-resume",     # 13-player-persist
         "kb-focus",             # 14-search-plus 鍵盤導覽
         "w2e-toc-backdrop",     # 15-mobile-toc
         "anchor-share",         # 16-jump-share（標題錨點分享）
@@ -813,6 +811,16 @@ def test_real_js_bundle_drops_reading_resume_module():
                 / "assets" / "js" / "modules" / "11-reading-resume.js").exists()
 
 
+def test_real_bundles_drop_audio_resume_module():
+    """跨頁續播膠囊與「回到段落」已於 2026-12 徹底移除（編號 13 保留空缺）。"""
+    mgr = StaticAssetsManager()
+    for bundle in (mgr.get_full_js_content(), mgr.get_full_css_content()):
+        for marker in ("w2e:playerState", "w2e-audio-resume", "回到段落",
+                       "13-player-persist.js"):
+            assert marker not in bundle, f"殘留跨頁續播功能：{marker}"
+    assert not (_JS_MODULES / "13-player-persist.js").exists()
+
+
 def test_langjump_consumed_by_search_return_module():
     """w2e:langjump（簡繁切換原位恢復）改由 10-search-return.js 消化：
     有 id 就精準定位、只有 frac 就比例恢復，讀完即清 key。"""
@@ -828,7 +836,6 @@ def test_real_css_bundle_contains_ux_module():
     css = mgr.get_full_css_content()
     for marker in [
         ".dark-neutral",        # 墨夜面板
-        ".w2e-audio-resume",
         ".anchor-share",
         "mark.w2e-hl",
     ]:

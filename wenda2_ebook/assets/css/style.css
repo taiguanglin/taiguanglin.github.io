@@ -2884,9 +2884,8 @@ p.source-filename a:active {
 /* ============================================================
    06-ux-plus.css — 2026-09 UX 改善元件樣式（無 @media；斷點在 05）
 
-   涵蓋：閱讀位置提示條、書籤管理區塊、音檔續播膠囊、目錄計數跳轉、
-   標題錨點分享、章節關鍵字高亮、搜尋鍵盤焦點、行動版目錄 backdrop、
-   回到頂端鈕、無音檔提示、深色「墨夜」面板、目錄縮排導引線。
+   涵蓋：深色「墨夜」面板、目錄計數跳轉、標題錨點分享、
+   章節關鍵字高亮、搜尋鍵盤焦點、行動版目錄 backdrop、目錄縮排導引線。
    ============================================================ */
 
 /* ---- 深色「墨夜」面板（body.dark-neutral；html 同掛為防閃爍暫態） ---- */
@@ -2931,55 +2930,6 @@ body.dark-neutral .answer-text { color: var(--color-neutral-text); }
 body.dark-neutral .answerer { color: #e0b36a; }
 body.dark-neutral .nav-footer a { background: #2a2f3a; color: #e6dcc8; box-shadow: none; }
 body.dark-neutral .w2e-toc-backdrop { background: rgba(0, 0, 0, 0.55); }
-
-/* ---- 音檔續播膠囊（13-player-persist.js） ---- */
-.w2e-audio-resume {
-    position: fixed;
-    left: 14px;
-    bottom: 14px;
-    display: flex;
-    align-items: center;
-    gap: var(--radius-md);
-    padding: var(--radius-md) 12px;
-    background: #fff;
-    border: 1px solid var(--color-accent-pale);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-lg);
-    z-index: 9994;
-    max-width: min(420px, 86vw);
-    transform: translateY(140%);
-    opacity: 0;
-    transition: transform 0.3s ease, opacity 0.3s ease;
-    font-size: 13px;
-}
-.w2e-audio-resume.visible { transform: translateY(0); opacity: 1; }
-.w2e-audio-resume-play {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    border: none;
-    background: var(--gradient-primary);
-    color: #fff;
-    font-size: 14px;
-    cursor: pointer;
-    flex-shrink: 0;
-}
-.w2e-audio-resume-info { min-width: 0; }
-.w2e-audio-resume-file {
-    max-width: 220px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    color: #333;
-}
-.w2e-audio-resume-time { color: #999; font-size: 12px; }
-.w2e-audio-resume-back { font-size: 12px; white-space: nowrap; }
-.w2e-audio-resume-close { border: none; background: none; color: #bbb; cursor: pointer; }
-.w2e-audio-resume-close:hover { color: var(--color-primary-deep); }
-body.dark-mode .w2e-audio-resume { background: #4a2c3a; border-color: #5a2d49; }
-body.dark-mode .w2e-audio-resume-file { color: #fddde6; }
-body.dark-neutral .w2e-audio-resume { background: var(--color-neutral-surface); border-color: var(--color-neutral-hairline); }
-body.dark-neutral .w2e-audio-resume-file { color: var(--color-neutral-text); }
 
 /* ---- 目錄計數可點（16-jump-share.js ①） ---- */
 .toc-count[role="button"] {
