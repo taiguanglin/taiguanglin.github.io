@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 23,
+  "round": 4,
+  "created_at": "2026-12-10T18:23:57.314898+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r4_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "after_verdicts": {
+    "skip_ok": 18,
+    "span_ok": 74,
+    "unknown": 30,
+    "span_bad": 6
+  },
+  "rows": [
+    {
+      "pid": "p-sc1583640",
+      "i": 9,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 60.164,
+      "end": 63.638,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.408,
+        "t_head": 57.95,
+        "d_blk": 0.251
+      },
+      "adjudication": "t_head=57.95是前段看原文；SUTRA由(有)60.580誼童子，start=60.164在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s59c8b86f",
+      "i": 14,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 167.617,
+      "end": 209.535,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.817,
+        "t_head": 168.13,
+        "d_blk": 0.096
+      },
+      "adjudication": "t_head=168.13正是在這裡我們要弄清楚見性；start=167.617在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s06ffe5d1",
+      "i": 22,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 402.443,
+      "end": 408.778,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.279,
+        "t_head": 401.21,
+        "d_blk": 0.023
+      },
+      "adjudication": "t_head=401.21是前段人很心率；SUTRA會來問問，start=402.443在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s59be4edf",
+      "i": 25,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 475.2,
+      "end": 495.833,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.221,
+        "t_head": 488.1,
+        "d_blk": 0.407,
+        "probe": 0.852
+      },
+      "adjudication": "t_head=488.10是前段內心的錯誤；COMM然後這下邊才是重點解釋，start=475.200在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s028352bf",
+      "i": 27,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 531.4,
+      "end": 533.695,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.188,
+        "t_head": 530.98,
+        "d_blk": 0.01
+      },
+      "adjudication": "t_head=530.98是前段問題你呢；SUTRA汝言亦痛亦不痛如何，start=531.400在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s14399fa7",
+      "i": 32,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 616.5,
+      "end": 618.246,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.4,
+        "t_head": 613.02,
+        "d_blk": 0.148,
+        "probe": 0.34
+      },
+      "adjudication": "t_head=613.02是前段這個會能教訓；SUTRA神會禮拜悔謝，start=616.500在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s05614712",
+      "i": 34,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 666.83,
+      "end": 670.215,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.125,
+        "t_head": 665.98,
+        "d_blk": 0.087
+      },
+      "adjudication": "t_head=665.98是前段見與不見；SUTRA吾見自知豈代汝迷，start=666.830與前段末字相接，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s49addb40",
+      "i": 38,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 756.052,
+      "end": 765.671,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.479,
+        "t_head": 756.22,
+        "d_blk": 0.161
+      },
+      "adjudication": "t_head=756.22正是學會再禮拜；SUTRA神會再禮百餘拜求謝過愆，start=756.052在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se26c064f",
+      "i": 41,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 823.57,
+      "end": 827.23,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.254,
+        "t_head": 822.2,
+        "d_blk": -0.004
+      },
+      "adjudication": "t_head=822.20是前段還知道嗎才認識嗎；SUTRA神會出曰是諸佛之本源，start=823.570在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s29d29376",
+      "i": 44,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 913.73,
+      "end": 921.351,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.496,
+        "t_head": 912.92,
+        "d_blk": 0.486
+      },
+      "adjudication": "t_head=912.92是前段個陳正好下一句；SUTRA祖師滅後會入京洛，start=913.730在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s41a5fcbc",
+      "i": 47,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 974.24,
+      "end": 978.68,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.142,
+        "t_head": 973.69,
+        "d_blk": -0.015
+      },
+      "adjudication": "t_head=973.69是前段一句身定初衷；SUTRA師見諸宗難問，start=974.240在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sabac09e5",
+      "i": 49,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1022.856,
+      "end": 1024.88,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.288,
+        "t_head": 1023.09,
+        "d_blk": 0.288
+      },
+      "adjudication": "t_head=1023.09正是無二之性；SUTRA無二之性是名實性，start=1022.856在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s2d8029bf",
+      "i": 64,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1105.107,
+      "end": 1107.514,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.065,
+        "t_head": 1103.63,
+        "d_blk": 0.065
+      },
+      "adjudication": "t_head=1103.63是前段有沒有什麼更深入的例力；SUTRA神龍元年上元日，start=1105.107在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s5fe28392",
+      "i": 67,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1208.04,
+      "end": 1210.901,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.233,
+        "t_head": 1207.12,
+        "d_blk": 0.162
+      },
+      "adjudication": "t_head=1207.12是前段你是否到安裝功能；SUTRA萬機之暇每究一乘，start=1208.040在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s0d745b8b",
+      "i": 69,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 1264.398,
+      "end": 1273.234,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.328,
+        "t_head": 1262.92,
+        "d_blk": 0.328
+      },
+      "adjudication": "t_head=1262.92是前段可請筆問；SUTRA今遣內侍薛簡馳詔迎請，start=1264.398在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s767d6bef",
+      "i": 70,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1273.234,
+      "end": 1289.99,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.35,
+        "t_head": 1271.9,
+        "d_blk": 0.364
+      },
+      "adjudication": "t_head=1271.90是前段樹谷上勁；COMM所以今天就請內侍一個官，start=1273.234在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sb25257a5",
+      "i": 71,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 1289.99,
+      "end": 1294.375,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.208,
+        "t_head": 1288.99,
+        "d_blk": -0.056
+      },
+      "adjudication": "t_head=1288.99是前段當時到長安哪；SUTRA師上表辭疾願終林麓，start=1289.990在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sc69502c1",
+      "i": 78,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1443.461,
+      "end": 1447.902,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.475,
+        "t_head": 1444.85,
+        "d_blk": 0.285
+      },
+      "adjudication": "t_head=1444.85是前段經云故言；SUTRA若言如來若坐若臥是行邪道，start=1443.461在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s0faae65a",
+      "i": 80,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1482.248,
+      "end": 1484.53,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.383,
+        "t_head": 1480.94,
+        "d_blk": 0.383
+      },
+      "adjudication": "t_head=1480.94是前段清淨層；SUTRA諸法空寂是如來清淨坐，start=1482.248在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s3fa551fd",
+      "i": 82,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1505.26,
+      "end": 1508.51,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.167,
+        "t_head": 1505.83,
+        "d_blk": 0.111
+      },
+      "adjudication": "t_head=1505.83是前段景運弟子；SUTRA簡曰弟子回京主上必問，start=1505.260在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s3ab8672c",
+      "i": 85,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1564.38,
+      "end": 1569.76,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.481,
+        "t_head": 1563.41,
+        "d_blk": 0.481
+      },
+      "adjudication": "t_head=1563.41是前段有錢有勢的人們；SUTRA譬如一燈然百千燈，start=1564.380在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s56b47c18",
+      "i": 87,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1610.55,
+      "end": 1615.643,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.438,
+        "t_head": 1610.71,
+        "d_blk": 0.438
+      },
+      "adjudication": "t_head=1610.71是前段一句我失明；SUTRA道無明暗自代謝之義，start=1610.550在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sd8cb1a84",
+      "i": 90,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1667.281,
+      "end": 1671.398,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.425,
+        "t_head": 1667.53,
+        "d_blk": 0.396
+      },
+      "adjudication": "t_head=1667.53是前段這些事物哈；SUTRA明明無盡亦是有盡，start=1667.281在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sa76d5008",
+      "i": 97,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1804.999,
+      "end": 1809.576,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.429,
+        "t_head": 1805.25,
+        "d_blk": 0.348
+      },
+      "adjudication": "t_head=1805.25是前段如以智慧造破煩惱者；SUTRA若以智慧照破煩惱者，start=1804.999在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sfabda586",
+      "i": 99,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1845.719,
+      "end": 1850.026,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.154,
+        "t_head": 1844.24,
+        "d_blk": 0.159
+      },
+      "adjudication": "t_head=1844.24是前段回成了嗎記統不是；SUTRA如何是大乘見解，start=1845.719在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se85c0414",
+      "i": 101,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1884.23,
+      "end": 1886.007,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.309,
+        "t_head": 1878.58,
+        "d_blk": 0.309,
+        "probe": 0.783
+      },
+      "adjudication": "t_head=1878.58是前段性質是不二就是說；SUTRA無二之性即是實性，start=1884.230在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s234bdced",
+      "i": 103,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1914.75,
+      "end": 1922.819,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.492,
+        "t_head": 1918.47,
+        "d_blk": 0.492,
+        "probe": 0.492
+      },
+      "adjudication": "t_head=1918.47是前段一個意思不煩惱而；SUTRA住煩惱而不亂居禪定而不寂，start=1914.750在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s4ed02897",
+      "i": 105,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 1958.228,
+      "end": 1960.4,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.4,
+        "t_head": 1958.58,
+        "d_blk": 0.4
+      },
+      "adjudication": "t_head=1958.58是前段不斷不長不來不去；SUTRA不斷不常不來不去，start=1958.228在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s51f887b2",
+      "i": 109,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 2029.666,
+      "end": 2034.537,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.238,
+        "t_head": 2028.8,
+        "d_blk": 0.054
+      },
+      "adjudication": "t_head=2028.80是前段叫道行前日誰說；SUTRA簡曰師說不生不滅何異外道，start=2029.666在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sa730ec73",
+      "i": 115,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 2194.08,
+      "end": 2197.437,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.863,
+        "t_head": 2193.72,
+        "d_blk": 0.396
+      },
+      "adjudication": "t_head=2193.72是前段面說我說不生；SUTRA我說不生不滅者本自無生，start=2194.080在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-scdfbbc36",
+      "i": 117,
+      "method": "dtw-evid",
+      "conf": 0.75,
+      "start": 2249.94,
+      "end": 2257.158,
+      "is_sutra": true,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.45,
+        "t_head": 2245.57,
+        "d_blk": 0.3,
+        "probe": 0.41
+      },
+      "adjudication": "t_head=2245.57是前段可以怎麼用指教；SUTRA簡蒙指教豁然大悟，start=2249.940在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s8e54b9b3",
+      "i": 118,
+      "method": "dtw-evid",
+      "conf": 0.8,
+      "start": 2257.158,
+      "end": 2320.22,
+      "is_sutra": false,
+      "verdict": "span_bad",
+      "ev": {
+        "d_head": 0.496,
+        "t_head": 2260.88,
+        "d_blk": 0.529,
+        "probe": 0.529
+      },
+      "adjudication": "t_head=2260.88是前段得到教教法；COMM薛簡得到教法之後豁然大悟，start=2257.158在strict/soft實停內，span_bad為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-se7252bb3",
+      "i": 120,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 2341.528,
+      "end": 2349.899,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.325,
+        "t_head": 2342.91,
+        "d_blk": 0.325
+      },
+      "adjudication": "t_head=2342.91是前段這是國家的福田；SUTRA師若淨名托疾毗耶，start=2341.528在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-sd923f1e0",
+      "i": 124,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 2444.548,
+      "end": 2457.988,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.538,
+        "t_head": 2443.88,
+        "d_blk": 0.509
+      },
+      "adjudication": "t_head=2443.88是前段別性的那個法；SUTRA薛簡傳師指授如來知見，start=2444.548在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s37913c1e",
+      "i": 126,
+      "method": "dtw-evid",
+      "conf": 0.85,
+      "start": 2502.918,
+      "end": 2523.06,
+      "is_sutra": true,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.346,
+        "t_head": 2501.57,
+        "d_blk": 0.381
+      },
+      "adjudication": "t_head=2501.57是前段謝的意思；SUTRA並奉磨衲袈裟及水晶鉢，start=2502.918在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "pid": "p-s8db5b6ad",
+      "i": 127,
+      "method": "dtw-evid",
+      "conf": 0.9,
+      "start": 2523.06,
+      "end": 2536.692,
+      "is_sutra": false,
+      "verdict": "unknown",
+      "ev": {
+        "d_head": 0.288,
+        "t_head": 2521.63,
+        "d_blk": 0.45
+      },
+      "adjudication": "t_head=2521.63是前段為國安寺；COMM就是賜了一個袈裟和水晶鉢，start=2523.060在strict/soft實停內，屬合理lead。",
+      "action": "keep"
+    }
+  ]
+}

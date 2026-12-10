@@ -1,0 +1,772 @@
+[
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "root重讀開場主dump：完整講首談經第二十三期，0.890在首字前且strict/soft止於首字前，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "root重讀前段顯宗記與把南惠能定為頓教北神秀定為漸教：strict/soft 24.202958–24.635208支持24.401，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "root重讀前段原文與有一童子名神會襄陽高氏子：strict/soft 59.064396–60.439292支持60.164，首次經文不由後面白話取代，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "root重讀前段高氏子與有一個孩子這個時候十三歲：strict/soft 63.480375–63.847854支持63.638，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "root重讀前段很辛苦與然後呢還將得本來否：strict/soft 113.945312–114.372896支持114.146，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "root重讀前段說說看與會曰以無住為本見即是主：strict/soft 146.892979–147.601625支持147.293，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "root重讀前段見即是主與不執著為本無住可以我們說是不執著：strict/soft 150.818771–151.347042支持151.110，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "root重讀前段主人公與在這裡我們要弄清楚見性這個詞：strict/soft 167.112604–168.028625支持167.617，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "root重讀前段主謂賓與這樣看的话我真正體悟了見性：strict/soft 209.244604–209.773229支持209.535，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "root重讀前段沒有辦法與那麼在這裡他說見即是主：strict/soft 258.937667–259.298500支持257.930，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "root重讀前段這麼一說與師曰這沙彌爭合取次語：strict/soft 290.056729–290.455750支持290.240，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "root重讀前段取次語與就是說你這個沙彌你說話很輕率：strict/soft 292.111354–292.374271支持292.150，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "root重讀前段這種問題與這就相當於我們說我現在病得很痛：strict/soft 304.168792–304.497833支持304.318，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "root重讀前段這個問題與但是你這麼一通來什麼空我打你一頓你痛不痛：strict/soft 334.798125–335.394687支持335.127，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "root重讀前段這個意思與那麼在這裡也是惠能講的是在那個境界裡：strict/soft 351.536979–352.422042支持353.510，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "root重讀前段很輕率與會乃問曰和尚坐禪還見不見：strict/soft 402.140792–402.686250支持402.443，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "root重讀前段見不見與神會又問那麼反過來說你到底是見還是不見：strict/soft 408.344958–409.130812支持408.778，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "root重讀前段這個思我與師云吾之所見常見自心過愆：strict/soft 467.578375–468.205062支持467.924，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "root重讀前段不見與然後這下邊才是他這段對話的一個重點解釋：strict/soft 475.347229–475.788500支持475.200，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "root重讀前段主語與所以他想說的是我們就在當下的境界裡講我們能理解的話：strict/soft 495.418792–496.169396支持495.833，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "root重讀前段問題與汝言亦痛亦不痛如何：strict/soft 531.366521–531.566542支持531.400，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "root重讀前段如何與你說的痛和不痛是什麼意思：strict/soft 533.377625–533.956250支持533.695，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "root重讀前段觸覺與那麼在這裡汝向前見不見是二邊痛不痛是生滅：strict/soft 585.457417–587.327437支持586.957，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "root重讀前段佛理與汝自性且不見敢爾弄人：strict/soft 600.300562–600.795833支持600.572，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "root重讀前段弄人與汝自性且不見你還沒有見到自性敢爾弄人：strict/soft 603.424792–603.786687支持603.592，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "root重讀前段教訓與神會禮拜悔謝師又曰汝若心迷不見：strict/soft 618.107604–618.425000支持616.500，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "root重讀前段相會與神會呢禮拜了一下然後承認錯誤：strict/soft 619.182812–619.659479支持618.246，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "root重讀前段見與不見與吾見自知豈代汝迷：contact=666.830，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "root重讀前段代表名與我見還是沒見我自己知道不會替你迷：strict/soft 669.230542–669.677792支持670.215，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "root重讀前段見與不見與這個意思就是說你求法就老老實實求法：contact=699.361，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "root重讀前段這點問題與我覺得他惠能的這段語言的意思就是這個：strict/soft 732.454646–732.936896支持731.065，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "root重讀前段悟不悟與神會再禮百餘拜求謝過愆：strict/soft 754.900188–755.880896支持756.052，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "root重讀前段左右與神會又拜了一百多個頭：strict/soft 765.377729–765.907146支持765.671，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "root重讀前段故事與惠能說惠能有一天對大眾說我有一物：strict/soft 805.335396–805.900146支持805.659，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "root重讀前段認識與神會出曰是諸佛之本源神會之佛性：strict/soft 823.175375–823.450917支持823.570，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "root重讀前段國性與神會出來說是諸佛之本源應該是諸佛之本體：strict/soft 826.852479–827.082417支持827.230，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "root重讀前段這樣的人與這個是我們通常所說的學僧：strict/soft 886.472937–887.840646支持888.456，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "root重讀前段下一句與祖師滅後會入京洛大弘曹溪頓教：strict/soft 912.128833–912.643792支持913.730，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "root重讀前段荷澤與這個惠能入滅之後神會進入京洛：strict/soft 920.905375–921.706104支持921.351，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "root重讀前段荷澤與後面最後一段註解裡最後一句說神會示寂於上元元年：strict/soft 950.614000–951.744521支持951.523，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "root重讀前段下一句與師見諸宗難問咸起惡心：strict/soft 972.423812–973.333562支持974.240，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "root重讀前段難問與諸宗難問各個宗派不同的派系修行人们：strict/soft 977.915813–978.587917支持978.680，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "root重讀前段名於自性與無二之性是名實性：strict/soft 1022.039229–1023.152417支持1022.856，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "root重讀前段實性與無二就是沒有分別心沒有分別心的境界才是真正的實性：strict/soft 1023.958729–1024.357937支持1024.880，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "root重讀前段自見與諸人聞說總皆作禮請事為師：strict/soft 1073.752875–1074.079021支持1073.889，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "root重讀前段文式與這些人聽說之後便向惠能行禮請示為師：strict/soft 1080.638500–1080.963250支持1080.787，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "root重讀前段指導與咱們接著往下看護法品第九：strict/soft 1092.954958–1093.678187支持1093.490，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "root重讀前段例力與神龍元年上元日則天中宗詔云：strict/soft 1104.939938–1105.316625支持1105.107，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "root重讀前段上文日與神龍元年這個是你網上查的話：strict/soft 1108.744792–1109.530812支持1107.514，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "root重讀前段宮中供養與想請安和秀兩位上師大師到宮中供養：strict/soft 1172.123771–1172.689833支持1172.434，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "root重讀前段安裝功能與萬機之暇每究一乘二師推讓云：strict/soft 1207.669958–1208.342208支持1208.040，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "root重讀前段就一次與萬機就是日理萬機自己事務很繁忙：strict/soft 1210.834437–1211.475646支持1210.901，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "root重讀前段他去問與今遣內侍薛簡馳詔迎請願師慈念速赴上京：strict/soft 1263.750687–1264.622708支持1264.398，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "root重讀前段樹谷上勁與所以今天就請內侍一個官叫薛簡的官：strict/soft 1272.739458–1273.632667支持1273.234，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "root重讀前段到長安與師上表辭疾願終林麓薛簡曰：strict/soft 1289.099833–1289.540229支持1289.990，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "root重讀前段正中林路與惠能呢就上表辭疾以疾病為由辭掉邀請：strict/soft 1294.200229–1294.585938支持1294.375，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "root重讀前段如何與師曰道由心悟豈在坐也：strict/soft 1342.013750–1342.412750支持1342.192，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "root重讀前段作用與惠能說道是靠心悟的並不是在坐這種形式上：strict/soft 1345.110271–1345.652896支持1345.410，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "root重讀前段這是修行與只不過身體要維持這樣的狀態就維持這個姿勢：strict/soft 1369.573875–1369.840750支持1368.719，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "root重讀前段躺著與你看一些醫院的患者們長時間躺著就會長褥瘡：strict/soft 1388.563833–1389.148583支持1388.885，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "root重讀前段問題與所以還是修行還是靠打坐：strict/soft 1428.536375–1428.785583支持1427.997，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "root重讀前段心來悟與經云若言如來若坐若臥是行邪道：strict/soft 1442.544396–1443.685792支持1443.461，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "root重讀前段邪道與這是金剛經裡的話如果說如來是有坐有臥：strict/soft 1447.717271–1448.104104支持1447.902，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "root重讀前段清淨層與諸法空寂是如來清淨坐究竟無證：strict/soft 1481.236333–1481.986604支持1482.248，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "root重讀前段法風氣與諸法空寂一切法都消失了妄想分別執著都消失了：strict/soft 1484.405438–1484.659396支持1484.530，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "root重讀前段下一句與簡曰弟子回京主上必問願師慈悲指示心要：strict/soft 1504.849438–1505.593667支持1505.260，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "root重讀前段弟子規心與薛簡說我回到京城後皇上肯定會問的：contact=1508.510，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "root重讀前段學道與唐朝在第二本書裡講過唐朝佛法興盛：strict/soft 1534.662208–1535.666500支持1535.344，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "root重讀前段有勢的人們與譬如一燈然百千燈冥者皆明：strict/soft 1563.931437–1564.756167支持1564.380，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "root重讀前段明無盡與這是一個比喻在這裡在維摩詰經裡說過：strict/soft 1568.035771–1568.406313支持1569.760，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "root重讀前段下一句與師云道無明暗自代謝之義：strict/soft 1608.834958–1610.458458支持1610.550，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "root重讀前段代受自己與道呢是它沒有明暗之分別的：strict/soft 1615.096437–1616.072083支持1615.643，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "root重讀前段港州與從我講第二本書裡黑暗是怎麼來的：strict/soft 1633.141729–1633.606083支持1633.399，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "root重讀前段這些事物與明明無盡亦是有盡相待立名：strict/soft 1667.065021–1667.536812支持1667.281，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "root重讀前段這個明明與明明無盡時候的無尽亦是有盡：strict/soft 1671.233146–1671.568375支持1671.398，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "root重讀前段分配金與簡曰明喻智慧暗喻煩惱修道之人：strict/soft 1706.174313–1706.469437支持1706.231，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "root重讀前段如合處理與他就沒有明確明白這個意思所以又問明喻智慧：strict/soft 1713.298500–1713.938667支持1714.890，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "root重讀前段能處理與他在這裡還認為是煩惱是靠智慧照破的：strict/soft 1742.265167–1742.798917支持1742.562，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "root重讀前段慢升起與惠能回答說煩惱即是菩提：strict/soft 1772.792500–1774.047104支持1773.791，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "root重讀前段煩惱回事與若以智慧照破煩惱者此是二乘見解：strict/soft 1804.397833–1805.275208支持1804.999，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "root重讀前段二證見成與所以說若以智慧照破煩惱者：strict/soft 1808.562667–1809.827875支持1809.576，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "root重讀前段不如是與簡曰如何是大乘見解師曰明與無明凡夫見二：strict/soft 1845.554062–1845.904646支持1845.719，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "root重讀前段大風見證與那麼什麼是大乘見解呢這位薛簡又問：strict/soft 1849.729042–1850.261792支持1850.026，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "root重讀前段分別與無二之性即是實性實性者處凡愚而不減：strict/soft 1883.350542–1884.444958支持1884.230，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "root重讀前段無二之性與在沒有分別心的境界裡無二之性：strict/soft 1883.350542–1884.444958支持1886.007，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "root重讀前段不增與住煩惱而不亂居禪定而不寂：strict/soft 1914.427292–1914.915062支持1914.750，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "root重讀前段不見與這樣的人呢在真正悟到實性的人呢在煩惱住煩惱中而不亂：strict/soft 1922.433771–1923.123021支持1922.819，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "root重讀前段分氣與不斷不常不來不去不在中間及其內外：strict/soft 1957.716125–1958.640625支持1958.228，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "root重讀前段不來不去與自性它是不是斷的也不是常的：strict/soft 1960.424437–1960.662479支持1960.400，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "root重讀前段像你說與不生不滅性相如如常住不遷名之曰道：strict/soft 1991.063000–1991.585479支持1991.295，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "root重讀前段越高與不生不滅自性它是不生不滅性相如如：strict/soft 1994.866229–1995.558417支持1995.250，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "root重讀前段道行與簡曰師說不生不滅何異外道：strict/soft 2029.385458–2029.910729支持2029.666，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "root重讀前段外導航與薛簡又問師父說的不生不滅和外道所說有什麼區別：strict/soft 2034.111792–2034.880812支持2034.537，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 111,
+    "verdict": "accept",
+    "reason": "root重讀前段又說不生與那麼我們知道道教是求長生的：strict/soft 2076.139875–2077.255958支持2076.831，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "root重讀前段這個境界與還有一種修法他們是抓住中陰身而不放：strict/soft 2098.960958–2099.842229支持2099.450，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "root重讀前段理解與那麼有一種修行就是這樣一直躲著生：strict/soft 2144.334417–2144.604542支持2144.180，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "root重讀前段生命與而佛法裡所說的就是無生：strict/soft 2168.768687–2169.081542支持2167.150，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "root重讀前段生命與我說不生不滅者本自無生今亦不滅：strict/soft 2195.767042–2196.286687支持2194.080，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "root重讀前段本質無生與所以惠能說我們所說的我說的我們佛法裡所說的不生不滅者：strict/soft 2197.427583–2197.684688支持2197.437，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "root重讀前段指教與簡蒙指教豁然大悟禮辭歸闕：strict/soft 2249.930021–2250.199729支持2249.940，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "root重讀前段奏詩禮與薛簡得到教法之後豁然大悟：strict/soft 2257.028750–2257.427792支持2257.158，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "root重讀前段至交與皇帝一般是沒有朋友但是從小有那麼幾個人是一起玩大的：strict/soft 2321.316333–2321.519583支持2320.220，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 120,
+    "verdict": "accept",
+    "reason": "root重讀前段國之富典與師若淨名托疾毗耶闡揚大乘傳諸佛心談不二法：strict/soft 2341.073729–2342.081458支持2341.528，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 121,
+    "verdict": "accept",
+    "reason": "root重讀前段核心傳播與師若淨明淨明這裡是指維摩詰：strict/soft 2349.680604–2350.155750支持2349.899，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 122,
+    "verdict": "accept",
+    "reason": "root重讀前段是平等的與所以結果是所有人這些人都說自己沒有資格和維摩詰平等探討：strict/soft 2395.672937–2395.891000支持2395.696，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 123,
+    "verdict": "accept",
+    "reason": "root重讀前段內容與闡揚大乘傳諸佛心談不二法：strict/soft 2416.759437–2417.856417支持2418.160，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 124,
+    "verdict": "accept",
+    "reason": "root重讀前段那個法與薛簡傳師指授如來知見朕積善餘慶：strict/soft 2444.384812–2444.802125支持2444.548，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 125,
+    "verdict": "accept",
+    "reason": "root重讀前段這個十一與薛簡把惠能所指導的這些內容如來知見傳到兩宮：strict/soft 2457.473333–2458.385854支持2457.988，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 126,
+    "verdict": "accept",
+    "reason": "root重讀前段謝的意思與並奉磨衲袈裟及水晶鉢敕韶州刺史修飾寺宇：strict/soft 2501.671667–2502.749854支持2502.918，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 127,
+    "verdict": "accept",
+    "reason": "root重讀前段呢就起個與就是賜了一個袈裟和水晶鉢然後叫地方官修寺：strict/soft 2523.588792–2523.873271支持2523.060，末end=duration，接受。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

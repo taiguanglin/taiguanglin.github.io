@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "series": "liuzutanjing",
-  "workflow": "L22_r4_complete_L22_r5_residual_amendment",
-  "status": "lecture_22_r5_amendment_pending_sandbox",
+  "workflow": "L22_r5_complete_L23_r4",
+  "status": "lecture_23_r4_sandbox_passed_pending_apply",
   "lecture_order": [
     12,
     13,
@@ -21,11 +21,14 @@
     26,
     27
   ],
-  "current_lecture": 22,
-  "current_audio": "2025年11月13日Tai师父讲经·六祖坛经(22).opus",
-  "current_paragraph_count": 124,
+  "current_lecture": 23,
+  "current_audio": "2025年11月14日Tai师父讲经·六祖坛经(23).opus",
+  "current_paragraph_count": 128,
   "next_i": null,
   "completed_indices": [
+    7,
+    8,
+    9,
     10,
     11,
     12,
@@ -69,16 +72,6 @@
     50,
     51,
     52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
     63,
     64,
     65,
@@ -111,7 +104,6 @@
     92,
     93,
     94,
-    95,
     96,
     97,
     98,
@@ -139,7 +131,11 @@
     120,
     121,
     122,
-    123
+    123,
+    124,
+    125,
+    126,
+    127
   ],
   "completed_lectures": [
     12,
@@ -151,289 +147,293 @@
     18,
     19,
     20,
-    21
+    21,
+    22
   ],
   "pending_lectures": [
-    22,
     23,
     24,
     25
   ],
   "batch_history": [
     {
-      "lo": 10,
-      "hi": 15,
+      "lo": 7,
+      "hi": 12,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        7,
+        8,
+        9,
         10,
         11,
-        12,
+        12
+      ]
+    },
+    {
+      "lo": 13,
+      "hi": 18,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
         13,
         14,
-        15
-      ]
-    },
-    {
-      "lo": 16,
-      "hi": 21,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        15,
         16,
         17,
-        18,
+        18
+      ]
+    },
+    {
+      "lo": 19,
+      "hi": 24,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
         19,
         20,
-        21
-      ]
-    },
-    {
-      "lo": 22,
-      "hi": 27,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        21,
         22,
         23,
-        24,
+        24
+      ]
+    },
+    {
+      "lo": 25,
+      "hi": 30,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
         25,
         26,
-        27
-      ]
-    },
-    {
-      "lo": 28,
-      "hi": 33,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        27,
         28,
         29,
-        30,
+        30
+      ]
+    },
+    {
+      "lo": 31,
+      "hi": 36,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
         31,
         32,
-        33
-      ]
-    },
-    {
-      "lo": 34,
-      "hi": 39,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        33,
         34,
         35,
-        36,
+        36
+      ]
+    },
+    {
+      "lo": 37,
+      "hi": 42,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
         37,
         38,
-        39
-      ]
-    },
-    {
-      "lo": 40,
-      "hi": 45,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        39,
         40,
         41,
-        42,
+        42
+      ]
+    },
+    {
+      "lo": 43,
+      "hi": 48,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
         43,
         44,
-        45
-      ]
-    },
-    {
-      "lo": 46,
-      "hi": 51,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        45,
         46,
         47,
-        48,
+        48
+      ]
+    },
+    {
+      "lo": 49,
+      "hi": 52,
+      "count": 4,
+      "readback_valid": true,
+      "high_risk": [
         49,
         50,
-        51
+        51,
+        52
       ]
     },
     {
-      "lo": 52,
-      "hi": 57,
+      "lo": 63,
+      "hi": 68,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        52,
-        53,
-        54,
-        55,
-        56,
-        57
-      ]
-    },
-    {
-      "lo": 58,
-      "hi": 63,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        58,
-        59,
-        60,
-        61,
-        62,
-        63
-      ]
-    },
-    {
-      "lo": 64,
-      "hi": 69,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
+        63,
         64,
         65,
         66,
         67,
-        68,
-        69
+        68
       ]
     },
     {
-      "lo": 70,
-      "hi": 75,
+      "lo": 69,
+      "hi": 74,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        69,
         70,
         71,
         72,
         73,
-        74,
-        75
+        74
       ]
     },
     {
-      "lo": 76,
-      "hi": 81,
+      "lo": 75,
+      "hi": 80,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        75,
         76,
         77,
         78,
         79,
-        80,
-        81
+        80
       ]
     },
     {
-      "lo": 82,
-      "hi": 87,
+      "lo": 81,
+      "hi": 86,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        81,
         82,
         83,
         84,
         85,
-        86,
-        87
+        86
       ]
     },
     {
-      "lo": 88,
-      "hi": 93,
+      "lo": 87,
+      "hi": 92,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
+        87,
         88,
         89,
         90,
         91,
-        92,
-        93
+        92
       ]
     },
     {
-      "lo": 94,
-      "hi": 99,
+      "lo": 93,
+      "hi": 94,
+      "count": 2,
+      "readback_valid": true,
+      "high_risk": [
+        93,
+        94
+      ]
+    },
+    {
+      "lo": 96,
+      "hi": 101,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        94,
-        95,
         96,
         97,
         98,
-        99
+        99,
+        100,
+        101
       ]
     },
     {
-      "lo": 100,
-      "hi": 105,
+      "lo": 102,
+      "hi": 107,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        100,
-        101,
         102,
         103,
         104,
-        105
+        105,
+        106,
+        107
       ]
     },
     {
-      "lo": 106,
-      "hi": 111,
+      "lo": 108,
+      "hi": 113,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        106,
-        107,
         108,
         109,
         110,
-        111
+        111,
+        112,
+        113
       ]
     },
     {
-      "lo": 112,
-      "hi": 117,
+      "lo": 114,
+      "hi": 119,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        112,
-        113,
         114,
         115,
         116,
-        117
+        117,
+        118,
+        119
       ]
     },
     {
-      "lo": 118,
-      "hi": 123,
+      "lo": 120,
+      "hi": 125,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        118,
-        119,
         120,
         121,
         122,
-        123
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "lo": 126,
+      "hi": 127,
+      "count": 2,
+      "readback_valid": true,
+      "high_risk": [
+        126,
+        127
       ]
     }
   ],
-  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L22_adjudication_r5_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L22_adjudication_r5.json",
+  "work_table": "tool/jiangjing_para_map/reports/liuzutanjing_L23_adjudication_r4_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L23_adjudication_r4.json",
   "baseline": {
-    "snapshot": "/tmp/liuzutanjing_before_L22_r4.json",
-    "sha256": "b1df7baf072a3cca6e8f951475698d3f54c119d9b884ea96c3fe3a3e7a5ec43e",
-    "current_SoT_sha256": "b1df7baf072a3cca6e8f951475698d3f54c119d9b884ea96c3fe3a3e7a5ec43e",
-    "protection": "L1-L16 and L26-L27 latest human golden frozen; L17-L21 applied non-target frozen; all non-target lectures canonical JSON byte-identical"
+    "snapshot": "/tmp/liuzutanjing_before_L23_r4.json",
+    "sha256": "d87d7344baea3c8ee815749629a74128cf5e4eb13fc69a61bdd7b6fd3b3a5eaf",
+    "current_SoT_sha256": "d87d7344baea3c8ee815749629a74128cf5e4eb13fc69a61bdd7b6fd3b3a5eaf",
+    "protection": "L1-L16 and L26-L27 latest human golden frozen; L17-L22 applied non-target frozen; all non-target lectures canonical JSON byte-identical"
   },
   "evidence": {
     "10": {
@@ -798,7 +798,31 @@
     "23": {
       "dump": "/tmp/funasr_cache/liuzutanjing/23.json",
       "sha256": "e4d169c8d7bea0ccfe4db472a28bf72cac81224e0130f20d09fdb1fe6edf546f",
-      "bytes": 547283
+      "bytes": 547283,
+      "r4_audio": {
+        "path": "/Users/paul/tai/taiguanglin.github.io/audio/jiangjing/2025年11月14日Tai师父讲经·六祖坛经(23).opus",
+        "duration": 2536.691958,
+        "sha256": "c16231cfbeaa82097dc2d5aa0f828ad768fc395668554de3e5e7f4d287673dd0"
+      },
+      "r4_strict": {
+        "path": "/tmp/l23_r4_pauses/strict.log",
+        "sha256": "9ba8545764f0e84542a78f78115ba654bd9d7b2961cc1d95312a6cbf0c32c517",
+        "bytes": 148176,
+        "threshold": "-28dB:d=0.20"
+      },
+      "r4_soft": {
+        "path": "/tmp/l23_r4_pauses/soft.log",
+        "sha256": "5f00d00fc9dda7007f2e98d3a8b6c17c35745805c2abc29932b3223e2cac08a2",
+        "bytes": 163709,
+        "threshold": "-22dB:d=0.20"
+      },
+      "r4_volume": {
+        "path": "/tmp/l23_r4_pauses/volume.log",
+        "sha256": "8f76369333fb6f23fbc52263b4c2cc893cf8b3cffc520d51be2cc26054a70f8e",
+        "bytes": 1512,
+        "threshold": "volumedetect"
+      },
+      "r4_volume_mean": "-10.6 dB"
     },
     "24": {
       "dump": "/tmp/funasr_cache/liuzutanjing/24.json",
@@ -821,7 +845,7 @@
       "bytes": 415099
     }
   },
-  "updated_at": "2026-12-10T15:37:22.104830+08:00",
+  "updated_at": "2026-12-10T18:29:38.505361+08:00",
   "lecture_history": [
     {
       "lecture": 12,
@@ -1301,15 +1325,71 @@
       "lecture": 21,
       "status": "completed",
       "completed_at": "2026-12-10T13:44:32.055631+08:00"
+    },
+    {
+      "final_table": "tool/jiangjing_para_map/reports/liuzutanjing_L22_adjudication_r5.json",
+      "final_table_sha256": "02855adb93b67a6d8ea92d6139fae19e0bc08f715671aba4b3196f189c10bb49",
+      "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r5.json",
+      "final_review_sha256": "c2b09164341817fe7022a23e4af9f30233917774db607a7724f3bf975de7da1e",
+      "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r5_work.json",
+      "review_work_sha256": "c2b09164341817fe7022a23e4af9f30233917774db607a7724f3bf975de7da1e",
+      "structural": "tool/jiangjing_para_map/reports/liuzutanjing_L22_structural_r5.json",
+      "structural_sha256": "2194413562200494ed3972dfa3cedc5cbd6d17146fc4fb5161bcd9906a8ea8a6",
+      "structural_applied": "tool/jiangjing_para_map/reports/liuzutanjing_L22_structural_applied_r5.json",
+      "structural_applied_sha256": "8902f996de8407e9206b7af2676ac9b27cd4df9829e65dc960a51190f6938d78",
+      "sandbox": "tool/jiangjing_para_map/reports/liuzutanjing_L22_sandbox_r5.json",
+      "sandbox_sha256": "3595c5a51592bddb9a8601c078f7244f92b1b43ce051a21bb2419a36019e9f25",
+      "earcheck": "tool/jiangjing_para_map/reports/liuzutanjing_L22_earcheck_r5.md",
+      "earcheck_sha256": "4d5b9bcab9e9442bde071eaa92a8de30fcaf73d38579dbffce7f0232a1fcbc07",
+      "recitation_order": "tool/jiangjing_para_map/reports/liuzutanjing_L22_recitation_order_r5.json",
+      "recitation_order_sha256": "cd8a6d722b653e3524a271bf57f730b6f2653db86377f2a3a53643ffc97dab5e",
+      "metric_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L22_metric_residuals_r5.json",
+      "metric_residuals_sha256": "8380416c9b2a3b1d88b541948e206ce3f7c1ae323345bb574a9ad74d138df704",
+      "span_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L22_span_residuals_r5.json",
+      "span_residuals_sha256": "95c6eb3299f3c73c0fa6a858709c8aba2ebd326ee94124a51ad23166643b62d8",
+      "pin_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L22_pin_residuals_r5.json",
+      "pin_residuals_sha256": "3273b6ccfee458ebf26b2bf90adb7a16821bd5200f7526a2cbda701cce31bec8",
+      "applied_sha256": "d87d7344baea3c8ee815749629a74128cf5e4eb13fc69a61bdd7b6fd3b3a5eaf",
+      "applied_at": "2026-12-10T16:16:53.669668+08:00",
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "verification": {
+        "idempotent": "apply2=0, apply3=0; SoT SHA == sandbox SHA == d87d7344baea3c8ee815749629a74128cf5e4eb13fc69a61bdd7b6fd3b3a5eaf",
+        "structural_applied": "VERDICT: PASS; protection_errors=0 new_defects=0",
+        "pid": "all five series OK",
+        "span": "L22 span_ok 89 / span_bad 3 / unknown 22 / skip_ok 10; all 25 residuals adjudicated",
+        "pin": "L22 verbatim 27 / pinned 0 / lead-in 27 / bleed 0; all 27 residuals adjudicated",
+        "metric": "coverage 44; 15 outliers adjudicated; batch=0",
+        "recitation_order": "35 adjustable SUTRA checked; no S1S2E1E2 reversal; no merge required",
+        "post_metric_amendments": "r5 48 previous-END early-cut corrections; metric ±.3 2/45→19/44, ±.7 12/45→29/44",
+        "books2ebook_pytest": "118 passed",
+        "word2ebook_pytest": "687 passed, 5 warnings",
+        "check_site": "SITE CHECK OK",
+        "ebook": "rebuild completed; L22 reviewed=false so no new public injection, as designed",
+        "verify_artifact": "VERDICT: PASS — claims verified for SoT, progress, adjudication, review, earcheck, sandbox, structural_applied"
+      },
+      "review_summary": {
+        "total": 114,
+        "accept": 66,
+        "replace": 48,
+        "note_fix": 0,
+        "mode": "root_only_recheck_not_independent_reviewer",
+        "independent_reviewer": false
+      },
+      "lecture": 22,
+      "status": "completed",
+      "completed_at": "2026-12-10T16:16:53.669668+08:00"
     }
   ],
   "review_mode": "root_only_recheck_not_independent_reviewer",
   "skill": "audio_map3/skills/liuzutanjing-milli-align/SKILL.md",
   "skill_sha256": "3e9be81618d1a8df995e4642eb4cf695846447b8911bdca168e8b0270243d9d0",
   "golden_analysis": "audio_map3/skills/liuzutanjing-milli-align/GOLDEN_L10_L11_ANALYSIS.md",
-  "previous_progress_archive": "tool/jiangjing_para_map/reports/liuzutanjing_audio_boundary_progress_L22_r4_archive.json",
+  "previous_progress_archive": "tool/jiangjing_para_map/reports/liuzutanjing_audio_boundary_progress_L22_r5_archive.json",
   "review_pending_indices": [],
   "review_completed_indices": [
+    7,
+    8,
+    9,
     10,
     11,
     12,
@@ -1353,16 +1433,6 @@
     50,
     51,
     52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
     63,
     64,
     65,
@@ -1395,7 +1465,6 @@
     92,
     93,
     94,
-    95,
     96,
     97,
     98,
@@ -1423,7 +1492,11 @@
     120,
     121,
     122,
-    123
+    123,
+    124,
+    125,
+    126,
+    127
   ],
   "review_next_i": null,
   "readback_valid": true,
@@ -1434,7 +1507,7 @@
     "Second half requires earlier complete-head versus selected-head adjudication for every paragraph",
     "ASR dumps are reproducible /tmp evidence, not durable adjudication storage"
   ],
-  "work_table_sha256": "02855adb93b67a6d8ea92d6139fae19e0bc08f715671aba4b3196f189c10bb49",
+  "work_table_sha256": "30de97a6ea5e48b894e48f94f86fb078e284eddf3454990d3f9766a5c26eefbe",
   "baseline_reconciliations": [
     {
       "at": "2026-12-08T19:39:46.187195+08:00",
@@ -1501,14 +1574,14 @@
       "report": "tool/jiangjing_para_map/reports/liuzutanjing_L17_baseline_reconciliation_L16_human_r4.json"
     }
   ],
-  "next_action": "sandbox_L22_r5",
-  "last_checkpoint_at": "2026-12-10T15:37:22.104830+08:00",
-  "last_completed_i": 123,
-  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r5_work.json",
-  "review_initialized_at": "2026-12-10T15:03:29.836030+08:00",
+  "next_action": "milli_refine_dry_run_then_apply_L23_r4",
+  "last_checkpoint_at": "2026-12-10T18:29:38.505361+08:00",
+  "last_completed_i": 127,
+  "review_work": "tool/jiangjing_para_map/reports/liuzutanjing_L23_review_r4_work.json",
+  "review_initialized_at": "2026-12-10T18:08:41.168743+08:00",
   "review_completed": 0,
-  "review_total": 114,
-  "review_criteria": "full 114/114 root recheck from original char/pause evidence; second-half i62-123 explicit early complete-head comparison; no independent reviewer; no sub-agent",
+  "review_total": 110,
+  "review_criteria": "full 110/110 root recheck from original char/pause evidence; second-half i64-127 explicit early complete-head comparison; confirmed+zero [53]-[62] and [95] excluded; no independent reviewer; no sub-agent",
   "baseline_metric": "/tmp/l16_r4_metric_before.json",
   "pid_reconciliation": "tool/jiangjing_para_map/reports/liuzutanjing_L16_pid_reconciliation_r5.json",
   "pid_reconciliation_sha256": "ce26e4725c4bf31203fd50b27910a0d09ee1bf66a81aba79513829d153d9276c",
@@ -1540,26 +1613,29 @@
     }
   },
   "baseline_reconciled_at": "2026-12-09T18:46:01.541243+08:00",
-  "earcheck_sha256": "45ea4fdbbd9e159f80e6eb348d77fbca78671bec450454a11f2bf8374c3e9fec",
+  "earcheck_sha256": "f6d3fc07e3b12e2d8a74e4668e7e411c50ed95502dde2e4f73b786df3f9bc905",
   "review_complete": true,
-  "resumed_at": "2026-12-10T15:06:34.938664+08:00",
+  "resumed_at": "2026-12-10T18:10:37.112900+08:00",
   "resume_check": {
-    "SoT_sha256": "b1df7baf072a3cca6e8f951475698d3f54c119d9b884ea96c3fe3a3e7a5ec43e",
+    "SoT_sha256": "d87d7344baea3c8ee815749629a74128cf5e4eb13fc69a61bdd7b6fd3b3a5eaf",
     "baseline_sha256_matches": true,
-    "work_table_sha256_before": "7ef924823aa0fc55ac0c5082e3bc9aa5c75487d11cf44b899b8d6b8f4ae2e05d",
+    "work_table_sha256_before": "30de97a6ea5e48b894e48f94f86fb078e284eddf3454990d3f9766a5c26eefbe",
     "review_work_sha256_before": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "verified_review_entries": 0,
-    "actual_review_resume_i": 10,
-    "actual_resume_pid": "p-sf52f6fc7",
+    "actual_review_resume_i": 7,
+    "actual_resume_pid": "p-sc2076f45",
     "sequential": true,
     "pid_match": true,
     "readback_valid": true,
-    "work_table_sha256_after": "7ef924823aa0fc55ac0c5082e3bc9aa5c75487d11cf44b899b8d6b8f4ae2e05d",
-    "review_work_sha256_after": "1af69190a6facd2ff83ba03f38404c020494a31e0c4903080de1836aa428b35a"
+    "work_table_sha256_after": "30de97a6ea5e48b894e48f94f86fb078e284eddf3454990d3f9766a5c26eefbe",
+    "review_work_sha256_after": "4af7e64af96f6cf308b4505035d1dcf5d11840905bd5f7f09ff37e944a7527ba"
   },
-  "review_work_sha256": "c2b09164341817fe7022a23e4af9f30233917774db607a7724f3bf975de7da1e",
-  "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L22_review_r5.json",
+  "review_work_sha256": "e8be7301e50370c808cab9d22d87d58cd20d59067422ca99e7b1fae2ddb69476",
+  "final_review": "tool/jiangjing_para_map/reports/liuzutanjing_L23_review_r4.json",
   "review_union_indices": [
+    7,
+    8,
+    9,
     10,
     11,
     12,
@@ -1603,16 +1679,6 @@
     50,
     51,
     52,
-    53,
-    54,
-    55,
-    56,
-    57,
-    58,
-    59,
-    60,
-    61,
-    62,
     63,
     64,
     65,
@@ -1645,7 +1711,6 @@
     92,
     93,
     94,
-    95,
     96,
     97,
     98,
@@ -1673,109 +1738,113 @@
     120,
     121,
     122,
-    123
+    123,
+    124,
+    125,
+    126,
+    127
   ],
-  "last_reviewed_i": 123,
+  "last_reviewed_i": 127,
   "review_batch_history": [
     {
       "indices": [
+        7,
+        8,
+        9,
         10,
         11,
-        12,
+        12
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
         13,
         14,
-        15
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
+        15,
         16,
         17,
-        18,
+        18
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
         19,
         20,
-        21
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
+        21,
         22,
         23,
-        24,
+        24
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
         25,
         26,
-        27
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
+        27,
         28,
         29,
-        30,
+        30
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
         31,
         32,
-        33
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
+        33,
         34,
         35,
-        36,
+        36
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
         37,
         38,
-        39
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
+        39,
         40,
         41,
-        42,
+        42
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
         43,
         44,
-        45
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
+        45,
         46,
         47,
-        48,
+        48
+      ],
+      "count": 6,
+      "accept": 6,
+      "readback_valid": true
+    },
+    {
+      "indices": [
         49,
         50,
-        51
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
+        51,
         52,
-        53,
-        54,
-        55,
-        56,
-        57
+        63,
+        64
       ],
       "count": 6,
       "accept": 6,
@@ -1783,25 +1852,12 @@
     },
     {
       "indices": [
-        58,
-        59,
-        60,
-        61,
-        62,
-        63
-      ],
-      "count": 6,
-      "accept": 6,
-      "readback_valid": true
-    },
-    {
-      "indices": [
-        64,
         65,
         66,
         67,
         68,
-        69
+        69,
+        70
       ],
       "count": 6,
       "accept": 6,
@@ -1809,12 +1865,12 @@
     },
     {
       "indices": [
-        70,
         71,
         72,
         73,
         74,
-        75
+        75,
+        76
       ],
       "count": 6,
       "accept": 6,
@@ -1822,12 +1878,12 @@
     },
     {
       "indices": [
-        76,
         77,
         78,
         79,
         80,
-        81
+        81,
+        82
       ],
       "count": 6,
       "accept": 6,
@@ -1835,12 +1891,12 @@
     },
     {
       "indices": [
-        82,
         83,
         84,
         85,
         86,
-        87
+        87,
+        88
       ],
       "count": 6,
       "accept": 6,
@@ -1848,12 +1904,12 @@
     },
     {
       "indices": [
-        88,
         89,
         90,
         91,
         92,
-        93
+        93,
+        94
       ],
       "count": 6,
       "accept": 6,
@@ -1861,12 +1917,12 @@
     },
     {
       "indices": [
-        94,
-        95,
         96,
         97,
         98,
-        99
+        99,
+        100,
+        101
       ],
       "count": 6,
       "accept": 6,
@@ -1874,12 +1930,12 @@
     },
     {
       "indices": [
-        100,
-        101,
         102,
         103,
         104,
-        105
+        105,
+        106,
+        107
       ],
       "count": 6,
       "accept": 6,
@@ -1887,12 +1943,12 @@
     },
     {
       "indices": [
-        106,
-        107,
         108,
         109,
         110,
-        111
+        111,
+        112,
+        113
       ],
       "count": 6,
       "accept": 6,
@@ -1900,12 +1956,12 @@
     },
     {
       "indices": [
-        112,
-        113,
         114,
         115,
         116,
-        117
+        117,
+        118,
+        119
       ],
       "count": 6,
       "accept": 6,
@@ -1913,462 +1969,59 @@
     },
     {
       "indices": [
-        118,
-        119,
         120,
         121,
         122,
-        123
+        123,
+        124,
+        125
       ],
       "count": 6,
       "accept": 6,
       "readback_valid": true
+    },
+    {
+      "indices": [
+        126,
+        127
+      ],
+      "count": 2,
+      "accept": 2,
+      "readback_valid": true
     }
   ],
-  "final_table_sha256": "02855adb93b67a6d8ea92d6139fae19e0bc08f715671aba4b3196f189c10bb49",
-  "final_review_sha256": "c2b09164341817fe7022a23e4af9f30233917774db607a7724f3bf975de7da1e",
-  "recitation_order": "tool/jiangjing_para_map/reports/liuzutanjing_L22_recitation_order_r5.json",
-  "recitation_order_sha256": "cd8a6d722b653e3524a271bf57f730b6f2653db86377f2a3a53643ffc97dab5e",
   "review_summary": {
-    "total": 114,
-    "accept": 66,
-    "replace": 48,
+    "total": 110,
+    "accept": 110,
+    "replace": 0,
     "note_fix": 0,
     "mode": "root_only_recheck_not_independent_reviewer",
     "independent_reviewer": false
   },
-  "amendments": [
-    {
-      "i": 46,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 565.4,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 52,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 640.1,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 60,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 738.11,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 61,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 770.3,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 62,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 791.79,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 63,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 812.57,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 64,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 842.46,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 66,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 871.27,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 67,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 891.61,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 68,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 910.15,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 69,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 942.94,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 70,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 969.79,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 71,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 971.09,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 72,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 991.26,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 74,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1046.75,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 75,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1057.89,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 76,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1086.53,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 77,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1109.65,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 78,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1144.18,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 79,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1178.75,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 80,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1210.26,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 82,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1248.45,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 83,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1262.34,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 84,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1275.94,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 86,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1289.1,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 88,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1340.34,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 89,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1357.63,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 93,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1470.84,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 94,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1491.89,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 97,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1567.31,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 98,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1581.63,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 99,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1611.48,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 100,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1659.1,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 101,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1675.18,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 102,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1684.55,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 105,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1775.94,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 106,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1809.53,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 107,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1816.04,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 108,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1817.8,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 109,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1821.75,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 110,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1824.96,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 111,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1835.36,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 113,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1866.0,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 114,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1887.57,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 115,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1916.36,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 116,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1918.52,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 118,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1936.12,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    },
-    {
-      "i": 123,
-      "from_round": 4,
-      "to_round": 5,
-      "at": "2026-12-10T15:37:22.104830+08:00",
-      "new_start": 1994.8,
-      "reason": "metric residual: previous-END early-cut recheck",
-      "review": "replace"
-    }
-  ]
+  "final_table_sha256": "30de97a6ea5e48b894e48f94f86fb078e284eddf3454990d3f9766a5c26eefbe",
+  "final_review_sha256": "e8be7301e50370c808cab9d22d87d58cd20d59067422ca99e7b1fae2ddb69476",
+  "structural": "tool/jiangjing_para_map/reports/liuzutanjing_L23_structural_r4.json",
+  "structural_sha256": "f5de84e92a4f6d2d8c272fbdd2d48005feca734fcbdc1fc563532ff81a2e63d5",
+  "sandbox": "tool/jiangjing_para_map/reports/liuzutanjing_L23_sandbox_r4.json",
+  "sandbox_sha256": "82236b177c3ec53538a637343bab73fb1608ec0e69f85b7d6f199ef8d9d87fa0",
+  "earcheck": "tool/jiangjing_para_map/reports/liuzutanjing_L23_earcheck_r4.md",
+  "recitation_order": "tool/jiangjing_para_map/reports/liuzutanjing_L23_recitation_order_r4.json",
+  "recitation_order_sha256": "674eefede435327c18ee7b1150a3dca83ea9d780e1dd5bd50528923749f91de5",
+  "metric_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L23_metric_residuals_r4.json",
+  "metric_residuals_sha256": "84a6c95aff5a8c6d738a8019af5258376173ac6cbaa5a92a6774095744c32692",
+  "span_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L23_span_residuals_r4.json",
+  "span_residuals_sha256": "6f376c50d12f18b1c4b4ee97f511ec087377a47ec87db87f9ac05b3707314873",
+  "pin_residuals": "tool/jiangjing_para_map/reports/liuzutanjing_L23_pin_residuals_r4.json",
+  "pin_residuals_sha256": "f1987bcc9e0fe6ede23e2db5f997006858ac6693c024e8d9e90659cef2405134",
+  "verification_stage": {
+    "final_table_sandbox": "PASS — entries=110 changed=0 idempotent=3/3 structural=PASS",
+    "final_table_sandbox_sha256": "89e559f48b4b94aa46c4a44bf41720b1ac0a5adc95d2226e69dab09d4338b0ee",
+    "post_metric_amendments": "none; i41 original clip confirms complete fast recitation",
+    "span_after": "span_ok 74; span_bad 6; unknown 30; skip_ok 18",
+    "pin_L23": "verbatim 18; pinned 0; lead-in 18; bleed 0",
+    "metric_residuals_adjudicated": 9,
+    "batch_residuals_adjudicated": 4,
+    "span_residuals_adjudicated": 36,
+    "pin_residuals_adjudicated": 18
+  }
 }

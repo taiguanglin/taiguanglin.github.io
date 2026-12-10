@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 23,
+  "round": 4,
+  "created_at": "2026-12-10T18:23:57.314898+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r4_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "metric_coverage": 31,
+  "metric_outliers": 9,
+  "rows": [
+    {
+      "i": 15,
+      "start": 209.535,
+      "t_first": 210.65,
+      "d": -1.12,
+      "cov": 0.995,
+      "lead": 1.12,
+      "adjudication": "t_first=210.65是本段這樣看的话；start=209.535在其前1.115s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 43,
+      "start": 888.456,
+      "t_first": 885.76,
+      "d": 2.7,
+      "cov": 0.985,
+      "lead": -2.7,
+      "adjudication": "t_first=885.76是前段這樣的人；本段這個是我們通常所說的學僧自888.860起，start=888.456在這前0.404s，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 68,
+      "start": 1210.901,
+      "t_first": 1208.31,
+      "d": 2.59,
+      "cov": 0.855,
+      "lead": -2.59,
+      "adjudication": "t_first=1208.31是前段忘記技巧；本段萬機就是日理萬機自1212.070起，start=1210.901在strict/soft實停內，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 74,
+      "start": 1345.41,
+      "t_first": 1346.35,
+      "d": -0.94,
+      "cov": 0.93,
+      "lead": 0.94,
+      "adjudication": "t_first=1346.35是本段會能說；start=1345.410在其前0.940s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 75,
+      "start": 1368.719,
+      "t_first": 1369.98,
+      "d": -1.26,
+      "cov": 0.82,
+      "lead": 1.26,
+      "adjudication": "t_first=1369.98是本段只不過身體；start=1368.719在其前1.261s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 76,
+      "start": 1388.885,
+      "t_first": 1388.17,
+      "d": 0.71,
+      "cov": 0.775,
+      "lead": -0.71,
+      "adjudication": "t_first=1388.17是前段躺著的你去；本段你看一些醫院的患者們自1389.230起，start=1388.885在strict/soft實停內，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 93,
+      "start": 1714.89,
+      "t_first": 1715.87,
+      "d": -0.98,
+      "cov": 0.83,
+      "lead": 0.98,
+      "adjudication": "t_first=1715.87是本段他就沒有；start=1714.890在其前0.980s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 116,
+      "start": 2197.437,
+      "t_first": 2199.66,
+      "d": -2.22,
+      "cov": 0.93,
+      "lead": 2.22,
+      "adjudication": "t_first=2199.66是本段所以這個不能說；start=2197.437在其前2.223s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 119,
+      "start": 2320.22,
+      "t_first": 2321.55,
+      "d": -1.33,
+      "cov": 0.93,
+      "lead": 1.33,
+      "adjudication": "t_first=2321.55是本段皇帝一般；start=2320.220在其前1.330s且strict/soft覆蓋，屬合理lead。",
+      "action": "keep"
+    }
+  ],
+  "batch_rows": [
+    {
+      "i": 25,
+      "cls": "COMM",
+      "pid": "p-s59be4edf",
+      "start": 475.2,
+      "end": 495.833,
+      "conf": 0.85,
+      "zero": false,
+      "text": "然后这下边才是他这段对话的一个重点解释，为什么惠能说他，见即是主体这句话的时候，",
+      "d": [
+        "fuzzy-early? -12.9s"
+      ],
+      "fix": null,
+      "rate": 6.16,
+      "fuzzy": {
+        "score": 0.243,
+        "t": 488.1
+      },
+      "adjudication": "fuzzy score僅0.243且t=488.10是後面內心的錯誤解說；本段然後這下邊才是他這段對話的一個重點解釋由主dump與實停支持475.200，-12.90s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 41,
+      "cls": "SUTRA",
+      "pid": "p-se26c064f",
+      "start": 823.57,
+      "end": 827.23,
+      "conf": 0.85,
+      "zero": false,
+      "text": "神会出曰：“是诸佛之本源，神会之佛性。”师曰：“向汝道无名无字，汝便唤作本源佛性",
+      "d": [
+        "impossible rate 13.11475409836077 字/s"
+      ],
+      "fix": null,
+      "rate": 13.11,
+      "fuzzy": {
+        "score": 0.407,
+        "t": 823.38
+      },
+      "adjudication": "原切片818–832確認神823.41會823.57出823.81人823.93是824.39諸824.65婆824.83之825.01本825.11能825.29神825.65會825.89之826.19佛826.37性826.55啊826.95，完整快速宣讀成立；[42]白話自827.23起，13.11字／秒不是漏切。",
+      "action": "keep"
+    },
+    {
+      "i": 103,
+      "cls": "SUTRA",
+      "pid": "p-s234bdced",
+      "start": 1914.75,
+      "end": 1922.819,
+      "conf": 0.9,
+      "zero": false,
+      "text": "住烦恼而不乱，居禅定而不寂。",
+      "d": [
+        "fuzzy-early? -4.99s",
+        "引文瘦? 1.4871731317387606 字/s"
+      ],
+      "fix": null,
+      "rate": 1.49,
+      "fuzzy": {
+        "score": 0.492,
+        "t": 1919.74
+      },
+      "adjudication": "fuzzy t=1919.74是前段一個意思不煩惱而；SUTRA住煩惱而不亂居禪定而不寂，start=1914.750在strict/soft實停內，-4.99s不採。",
+      "action": "keep"
+    },
+    {
+      "i": 126,
+      "cls": "SUTRA",
+      "pid": "p-s37913c1e",
+      "start": 2502.918,
+      "end": 2523.06,
+      "conf": 0.85,
+      "zero": false,
+      "text": "并奉磨衲袈裟，及水晶钵，敕韶州刺史修饰寺宇，赐师旧居为国恩寺。”",
+      "d": [
+        "引文瘦? 1.340482573726553 字/s"
+      ],
+      "fix": null,
+      "rate": 1.34,
+      "fuzzy": {
+        "score": 0.386,
+        "t": 2503.19
+      },
+      "adjudication": "引文瘦但主dump映刻魔法教相及體用水晶管，start=2502.918在strict/soft 2501.671667–2502.749854覆蓋，完整並奉磨衲袈裟及水晶鉢成立。",
+      "action": "keep"
+    }
+  ]
+}

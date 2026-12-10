@@ -1,0 +1,254 @@
+{
+  "lecture": 23,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L23_adjudication_r4.json",
+  "baseline": "/tmp/liuzutanjing_before_L23_r4.json",
+  "entries": 110,
+  "changed": 0,
+  "over_2s": [],
+  "zero_flips": [],
+  "apply_sha256": [
+    "89e559f48b4b94aa46c4a44bf41720b1ac0a5adc95d2226e69dab09d4338b0ee",
+    "89e559f48b4b94aa46c4a44bf41720b1ac0a5adc95d2226e69dab09d4338b0ee",
+    "89e559f48b4b94aa46c4a44bf41720b1ac0a5adc95d2226e69dab09d4338b0ee"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 31,
+    "median": -0.44,
+    "mean": -0.246,
+    "within_03": 6,
+    "within_05": 13,
+    "within_07": 22,
+    "late_07": 3,
+    "early_07": 6,
+    "outliers": [
+      {
+        "i": 15,
+        "start": 209.535,
+        "t_first": 210.65,
+        "d": -1.12,
+        "cov": 0.995
+      },
+      {
+        "i": 43,
+        "start": 888.456,
+        "t_first": 885.76,
+        "d": 2.7,
+        "cov": 0.985
+      },
+      {
+        "i": 68,
+        "start": 1210.901,
+        "t_first": 1208.31,
+        "d": 2.59,
+        "cov": 0.855
+      },
+      {
+        "i": 74,
+        "start": 1345.41,
+        "t_first": 1346.35,
+        "d": -0.94,
+        "cov": 0.93
+      },
+      {
+        "i": 75,
+        "start": 1368.719,
+        "t_first": 1369.98,
+        "d": -1.26,
+        "cov": 0.82
+      },
+      {
+        "i": 76,
+        "start": 1388.885,
+        "t_first": 1388.17,
+        "d": 0.71,
+        "cov": 0.775
+      },
+      {
+        "i": 93,
+        "start": 1714.89,
+        "t_first": 1715.87,
+        "d": -0.98,
+        "cov": 0.83
+      },
+      {
+        "i": 116,
+        "start": 2197.437,
+        "t_first": 2199.66,
+        "d": -2.22,
+        "cov": 0.93
+      },
+      {
+        "i": 119,
+        "start": 2320.22,
+        "t_first": 2321.55,
+        "d": -1.33,
+        "cov": 0.93
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 31,
+    "median": -0.44,
+    "mean": -0.246,
+    "within_03": 6,
+    "within_05": 13,
+    "within_07": 22,
+    "late_07": 3,
+    "early_07": 6,
+    "outliers": [
+      {
+        "i": 15,
+        "start": 209.535,
+        "t_first": 210.65,
+        "d": -1.12,
+        "cov": 0.995
+      },
+      {
+        "i": 43,
+        "start": 888.456,
+        "t_first": 885.76,
+        "d": 2.7,
+        "cov": 0.985
+      },
+      {
+        "i": 68,
+        "start": 1210.901,
+        "t_first": 1208.31,
+        "d": 2.59,
+        "cov": 0.855
+      },
+      {
+        "i": 74,
+        "start": 1345.41,
+        "t_first": 1346.35,
+        "d": -0.94,
+        "cov": 0.93
+      },
+      {
+        "i": 75,
+        "start": 1368.719,
+        "t_first": 1369.98,
+        "d": -1.26,
+        "cov": 0.82
+      },
+      {
+        "i": 76,
+        "start": 1388.885,
+        "t_first": 1388.17,
+        "d": 0.71,
+        "cov": 0.775
+      },
+      {
+        "i": 93,
+        "start": 1714.89,
+        "t_first": 1715.87,
+        "d": -0.98,
+        "cov": 0.83
+      },
+      {
+        "i": 116,
+        "start": 2197.437,
+        "t_first": 2199.66,
+        "d": -2.22,
+        "cov": 0.93
+      },
+      {
+        "i": 119,
+        "start": 2320.22,
+        "t_first": 2321.55,
+        "d": -1.33,
+        "cov": 0.93
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 25,
+      "cls": "COMM",
+      "pid": "p-s59be4edf",
+      "start": 475.2,
+      "end": 495.833,
+      "conf": 0.85,
+      "zero": false,
+      "text": "然后这下边才是他这段对话的一个重点解释，为什么惠能说他，见即是主体这句话的时候，",
+      "d": [
+        "fuzzy-early? -12.9s"
+      ],
+      "fix": null,
+      "rate": 6.16,
+      "fuzzy": {
+        "score": 0.243,
+        "t": 488.1
+      }
+    },
+    {
+      "i": 41,
+      "cls": "SUTRA",
+      "pid": "p-se26c064f",
+      "start": 823.57,
+      "end": 827.23,
+      "conf": 0.85,
+      "zero": false,
+      "text": "神会出曰：“是诸佛之本源，神会之佛性。”师曰：“向汝道无名无字，汝便唤作本源佛性",
+      "d": [
+        "impossible rate 13.11475409836077 字/s"
+      ],
+      "fix": null,
+      "rate": 13.11,
+      "fuzzy": {
+        "score": 0.407,
+        "t": 823.38
+      }
+    },
+    {
+      "i": 103,
+      "cls": "SUTRA",
+      "pid": "p-s234bdced",
+      "start": 1914.75,
+      "end": 1922.819,
+      "conf": 0.9,
+      "zero": false,
+      "text": "住烦恼而不乱，居禅定而不寂。",
+      "d": [
+        "fuzzy-early? -4.99s",
+        "引文瘦? 1.4871731317387606 字/s"
+      ],
+      "fix": null,
+      "rate": 1.49,
+      "fuzzy": {
+        "score": 0.492,
+        "t": 1919.74
+      }
+    },
+    {
+      "i": 126,
+      "cls": "SUTRA",
+      "pid": "p-s37913c1e",
+      "start": 2502.918,
+      "end": 2523.06,
+      "conf": 0.85,
+      "zero": false,
+      "text": "并奉磨衲袈裟，及水晶钵，敕韶州刺史修饰寺宇，赐师旧居为国恩寺。”",
+      "d": [
+        "引文瘦? 1.340482573726553 字/s"
+      ],
+      "fix": null,
+      "rate": 1.34,
+      "fuzzy": {
+        "score": 0.386,
+        "t": 2503.19
+      }
+    }
+  ],
+  "ok": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "recitation_order": "39 adjustable SUTRA checked; consecutive=0 inversions=0 no_merge_required; [53]-[61] and [95] confirmed+zero protected",
+  "pin_L23": {
+    "verbatim": 18,
+    "pinned": 0,
+    "lead_in": 18,
+    "bleed": 0
+  },
+  "post_metric_amendments": "none; i41 original clip confirms complete fast recitation"
+}

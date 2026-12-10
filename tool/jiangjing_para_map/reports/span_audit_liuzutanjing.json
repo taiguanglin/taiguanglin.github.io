@@ -21225,7 +21225,7 @@
     {
      "pid": "p-sf52f6fc7",
      "i": 10,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 0.61,
      "end": 21.53,
@@ -21240,7 +21240,7 @@
     {
      "pid": "p-sd1aa32a5",
      "i": 11,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 21.53,
      "end": 26.71,
@@ -21255,7 +21255,7 @@
     {
      "pid": "p-s5e1496c6",
      "i": 12,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 26.71,
      "end": 46.271,
@@ -21270,7 +21270,7 @@
     {
      "pid": "p-s028e0e85",
      "i": 13,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 46.271,
      "end": 76.669,
@@ -21285,7 +21285,7 @@
     {
      "pid": "p-s277c7584",
      "i": 14,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 76.669,
      "end": 102.236,
@@ -21301,7 +21301,7 @@
     {
      "pid": "p-sb7016359",
      "i": 15,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 102.236,
      "end": 114.13,
@@ -21316,7 +21316,7 @@
     {
      "pid": "p-s733f8b66",
      "i": 16,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.7,
      "start": 114.13,
      "end": 121.449,
@@ -21331,7 +21331,7 @@
     {
      "pid": "p-scfdc7141",
      "i": 17,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.6,
      "start": 121.449,
      "end": 168.32,
@@ -21346,7 +21346,7 @@
     {
      "pid": "p-sf9aedf0a",
      "i": 18,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 168.32,
      "end": 171.92,
@@ -21361,7 +21361,7 @@
     {
      "pid": "p-s8d7d0d4e",
      "i": 19,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 171.92,
      "end": 218.653,
@@ -21376,7 +21376,7 @@
     {
      "pid": "p-sb7864329",
      "i": 20,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 218.653,
      "end": 223.6,
@@ -21391,7 +21391,7 @@
     {
      "pid": "p-sfe3c4542",
      "i": 21,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 223.6,
      "end": 248.83,
@@ -21406,7 +21406,7 @@
     {
      "pid": "p-sd237e043",
      "i": 22,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.7,
      "start": 248.83,
      "end": 252.038,
@@ -21422,7 +21422,7 @@
     {
      "pid": "p-s9ccdaad0",
      "i": 23,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 252.038,
      "end": 282.173,
@@ -21437,7 +21437,7 @@
     {
      "pid": "p-s3a97d0f8",
      "i": 24,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 282.173,
      "end": 288.34,
@@ -21452,7 +21452,7 @@
     {
      "pid": "p-s6308d79e",
      "i": 25,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 288.34,
      "end": 319.938,
@@ -21467,7 +21467,7 @@
     {
      "pid": "p-s23c55a44",
      "i": 26,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 319.938,
      "end": 341.858,
@@ -21482,7 +21482,7 @@
     {
      "pid": "p-s2855a8c1",
      "i": 27,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 341.858,
      "end": 346.519,
@@ -21497,7 +21497,7 @@
     {
      "pid": "p-scadf3d98",
      "i": 28,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 346.519,
      "end": 366.332,
@@ -21512,7 +21512,7 @@
     {
      "pid": "p-s926542cf",
      "i": 29,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 366.332,
      "end": 372.568,
@@ -21527,7 +21527,7 @@
     {
      "pid": "p-s8abb83f9",
      "i": 30,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 372.568,
      "end": 387.36,
@@ -21542,7 +21542,7 @@
     {
      "pid": "p-sd018ade8",
      "i": 31,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 387.36,
      "end": 390.19,
@@ -21557,7 +21557,7 @@
     {
      "pid": "p-s0fb5b2df",
      "i": 32,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 390.19,
      "end": 401.831,
@@ -21572,7 +21572,7 @@
     {
      "pid": "p-s0464ab98",
      "i": 33,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 401.831,
      "end": 409.509,
@@ -21587,7 +21587,7 @@
     {
      "pid": "p-sb98502e9",
      "i": 34,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 409.509,
      "end": 426.29,
@@ -21602,7 +21602,7 @@
     {
      "pid": "p-s9c579382",
      "i": 35,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 426.29,
      "end": 432.1,
@@ -21617,7 +21617,7 @@
     {
      "pid": "p-se2b39564",
      "i": 36,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 432.1,
      "end": 448.955,
@@ -21633,7 +21633,7 @@
     {
      "pid": "p-s075f93fc",
      "i": 37,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 448.955,
      "end": 451.8,
@@ -21648,7 +21648,7 @@
     {
      "pid": "p-s1f126ba6",
      "i": 38,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 451.8,
      "end": 478.689,
@@ -21663,7 +21663,7 @@
     {
      "pid": "p-s97cd1d86",
      "i": 39,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 478.689,
      "end": 484.838,
@@ -21678,7 +21678,7 @@
     {
      "pid": "p-s6afbf4fc",
      "i": 40,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 484.838,
      "end": 499.971,
@@ -21693,7 +21693,7 @@
     {
      "pid": "p-sc4f6bac0",
      "i": 41,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 499.971,
      "end": 506.22,
@@ -21708,7 +21708,7 @@
     {
      "pid": "p-s02910b7f",
      "i": 42,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 506.22,
      "end": 536.932,
@@ -21723,7 +21723,7 @@
     {
      "pid": "p-s6dc11b4d",
      "i": 43,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 536.932,
      "end": 540.49,
@@ -21738,7 +21738,7 @@
     {
      "pid": "p-s3afce7cc",
      "i": 44,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 540.49,
      "end": 560.69,
@@ -21753,10 +21753,10 @@
     {
      "pid": "p-s12866229",
      "i": 45,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 560.69,
-     "end": 564.438,
+     "end": 565.4,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
@@ -21768,9 +21768,9 @@
     {
      "pid": "p-s58ab15be",
      "i": 46,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 564.438,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 565.4,
      "end": 584.79,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -21783,7 +21783,7 @@
     {
      "pid": "p-sea41bd04",
      "i": 47,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 584.79,
      "end": 588.93,
@@ -21798,7 +21798,7 @@
     {
      "pid": "p-s024d30b1",
      "i": 48,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 588.93,
      "end": 616.037,
@@ -21813,7 +21813,7 @@
     {
      "pid": "p-sb6106d2a",
      "i": 49,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 616.037,
      "end": 624.011,
@@ -21828,7 +21828,7 @@
     {
      "pid": "p-s60390ede",
      "i": 50,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 624.011,
      "end": 637.277,
@@ -21843,24 +21843,24 @@
     {
      "pid": "p-s00bc3c94",
      "i": 51,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 637.277,
-     "end": 639.259,
+     "end": 640.1,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
-      "d_head": 0.438,
+      "d_head": 0.488,
       "t_head": 637.87,
-      "d_blk": 0.438
+      "d_blk": 0.488
      }
     },
     {
      "pid": "p-sdc599f1b",
      "i": 52,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 639.259,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 640.1,
      "end": 650.19,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -21873,7 +21873,7 @@
     {
      "pid": "p-s247e4c95",
      "i": 53,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 650.19,
      "end": 653.777,
@@ -21888,7 +21888,7 @@
     {
      "pid": "p-s599679e7",
      "i": 54,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 653.777,
      "end": 669.88,
@@ -21903,7 +21903,7 @@
     {
      "pid": "p-s3fc9422c",
      "i": 55,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 669.88,
      "end": 684.56,
@@ -21918,7 +21918,7 @@
     {
      "pid": "p-s9ee1bc67",
      "i": 56,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 684.56,
      "end": 686.4,
@@ -21934,7 +21934,7 @@
     {
      "pid": "p-s4ab25d3b",
      "i": 57,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 686.4,
      "end": 710.65,
@@ -21949,7 +21949,7 @@
     {
      "pid": "p-s17c2b71c",
      "i": 58,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 710.65,
      "end": 714.03,
@@ -21964,10 +21964,10 @@
     {
      "pid": "p-s59de4113",
      "i": 59,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 714.03,
-     "end": 736.762,
+     "end": 738.11,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -21979,10 +21979,10 @@
     {
      "pid": "p-s2c150d07",
      "i": 60,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 736.762,
-     "end": 769.492,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 738.11,
+     "end": 770.3,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -21994,54 +21994,54 @@
     {
      "pid": "p-s2e16f2a3",
      "i": 61,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 769.492,
-     "end": 791.28,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 770.3,
+     "end": 791.79,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.913,
-      "t_head": 770.2,
+      "t_head": 770.44,
       "d_blk": 0.849
      }
     },
     {
      "pid": "p-s600d727f",
      "i": 62,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
-     "start": 791.28,
-     "end": 811.661,
+     "start": 791.79,
+     "end": 812.57,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.883,
-      "t_head": 792.07,
+      "t_head": 792.57,
       "d_blk": 0.898
      }
     },
     {
      "pid": "p-sbaf02901",
      "i": 63,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 811.661,
-     "end": 840.917,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 812.57,
+     "end": 842.46,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.863,
-      "t_head": 812.91,
-      "d_blk": 0.891
+      "t_head": 812.31,
+      "d_blk": 0.902
      }
     },
     {
      "pid": "p-sd5c0c95f",
      "i": 64,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 840.917,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 842.46,
      "end": 852.68,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -22054,10 +22054,10 @@
     {
      "pid": "p-s343d3c44",
      "i": 65,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 852.68,
-     "end": 870.635,
+     "end": 871.27,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22069,59 +22069,60 @@
     {
      "pid": "p-sda9059ae",
      "i": 66,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
-     "start": 870.635,
-     "end": 890.247,
+     "start": 871.27,
+     "end": 891.61,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.904,
-      "t_head": 871.43,
+      "t_head": 870.05,
       "d_blk": 0.848
      }
     },
     {
      "pid": "p-s2717b557",
      "i": 67,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 890.247,
-     "end": 911.107,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 891.61,
+     "end": 910.15,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.854,
       "t_head": 891.83,
-      "d_blk": 0.691
+      "d_blk": 0.631
      }
     },
     {
      "pid": "p-scb5f11d4",
      "i": 68,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
-     "start": 911.107,
-     "end": 942.39,
+     "start": 910.15,
+     "end": 942.94,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.988,
-      "t_head": 913.61,
-      "d_blk": 0.975
+      "d_head": 0.987,
+      "t_head": 913.19,
+      "d_blk": 0.975,
+      "note": "head-in-span"
      }
     },
     {
      "pid": "p-sa013595f",
      "i": 69,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.7,
-     "start": 942.39,
-     "end": 969.59,
+     "start": 942.94,
+     "end": 969.79,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.662,
+      "d_head": 0.663,
       "t_head": 943.04,
       "d_blk": 0.82
      }
@@ -22129,55 +22130,55 @@
     {
      "pid": "p-s08c6a943",
      "i": 70,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 969.59,
-     "end": 970.59,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 969.79,
+     "end": 971.09,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
-      "d_head": 0.186,
-      "t_head": 970.47,
-      "d_blk": 0.186
+      "d_head": 0.286,
+      "t_head": 969.09,
+      "d_blk": 0.286
      }
     },
     {
      "pid": "p-sde8747f8",
      "i": 71,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 970.59,
-     "end": 989.75,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 971.09,
+     "end": 991.26,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.842,
-      "t_head": 969.99,
-      "d_blk": 0.836
+      "t_head": 971.19,
+      "d_blk": 0.854
      }
     },
     {
      "pid": "p-s84277214",
      "i": 72,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
-     "start": 989.75,
+     "start": 991.26,
      "end": 1037.411,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.746,
-      "t_head": 992.04,
+      "t_head": 991.76,
       "d_blk": 0.866
      }
     },
     {
      "pid": "p-se9cae87b",
      "i": 73,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1037.411,
-     "end": 1046.23,
+     "end": 1046.75,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -22189,25 +22190,25 @@
     {
      "pid": "p-s2808c639",
      "i": 74,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1046.23,
-     "end": 1057.53,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1046.75,
+     "end": 1057.89,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.896,
-      "t_head": 1046.61,
+      "t_head": 1046.87,
       "d_blk": 0.933
      }
     },
     {
      "pid": "p-se43360cc",
      "i": 75,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1057.53,
-     "end": 1085.672,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1057.89,
+     "end": 1086.53,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22219,10 +22220,10 @@
     {
      "pid": "p-s5cd2940d",
      "i": 76,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1085.672,
-     "end": 1109.34,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1086.53,
+     "end": 1109.65,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22234,25 +22235,25 @@
     {
      "pid": "p-se799e44a",
      "i": 77,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
-     "start": 1109.34,
-     "end": 1143.64,
+     "start": 1109.65,
+     "end": 1144.18,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.763,
-      "t_head": 1110.77,
+      "t_head": 1110.99,
       "d_blk": 0.875
      }
     },
     {
      "pid": "p-s668ebae2",
      "i": 78,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1143.64,
-     "end": 1178.33,
+     "start": 1144.18,
+     "end": 1178.75,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22264,10 +22265,10 @@
     {
      "pid": "p-s37dbac34",
      "i": 79,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1178.33,
-     "end": 1209.683,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1178.75,
+     "end": 1210.26,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22279,25 +22280,25 @@
     {
      "pid": "p-s9c2cf30e",
      "i": 80,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1209.683,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1210.26,
      "end": 1244.35,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.988,
-      "t_head": 1210.56,
+      "d_head": 0.987,
+      "t_head": 1209.34,
       "d_blk": 0.877
      }
     },
     {
      "pid": "p-s05d4c879",
      "i": 81,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 1244.35,
-     "end": 1247.953,
+     "end": 1248.45,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -22309,10 +22310,10 @@
     {
      "pid": "p-s0fd7e9e7",
      "i": 82,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1247.953,
-     "end": 1261.451,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1248.45,
+     "end": 1262.34,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22324,24 +22325,24 @@
     {
      "pid": "p-sc11e5399",
      "i": 83,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1261.451,
-     "end": 1275.195,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1262.34,
+     "end": 1275.94,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.929,
-      "t_head": 1262.58,
+      "t_head": 1261.94,
       "d_blk": 0.929
      }
     },
     {
      "pid": "p-sae631d90",
      "i": 84,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1275.195,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1275.94,
      "end": 1281.26,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -22354,10 +22355,10 @@
     {
      "pid": "p-s9df5a090",
      "i": 85,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1281.26,
-     "end": 1288.8,
+     "end": 1289.1,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -22369,9 +22370,9 @@
     {
      "pid": "p-s6db75ab1",
      "i": 86,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1288.8,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1289.1,
      "end": 1311.49,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -22384,10 +22385,10 @@
     {
      "pid": "p-s8ffb6355",
      "i": 87,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1311.49,
-     "end": 1339.718,
+     "end": 1340.34,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22399,24 +22400,24 @@
     {
      "pid": "p-s9401737a",
      "i": 88,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1339.718,
-     "end": 1356.769,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1340.34,
+     "end": 1357.63,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.833,
-      "t_head": 1340.34,
+      "t_head": 1340.64,
       "d_blk": 0.915
      }
     },
     {
      "pid": "p-sa88de93d",
      "i": 89,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1356.769,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1357.63,
      "end": 1413.53,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -22429,7 +22430,7 @@
     {
      "pid": "p-s99f5b901",
      "i": 90,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1413.53,
      "end": 1428.779,
@@ -22444,7 +22445,7 @@
     {
      "pid": "p-sc2e96ae7",
      "i": 91,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1428.779,
      "end": 1446.148,
@@ -22459,10 +22460,10 @@
     {
      "pid": "p-s22aa3263",
      "i": 92,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1446.148,
-     "end": 1470.604,
+     "end": 1470.84,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22474,10 +22475,10 @@
     {
      "pid": "p-s24eac50c",
      "i": 93,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1470.604,
-     "end": 1491.15,
+     "start": 1470.84,
+     "end": 1491.89,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22489,9 +22490,9 @@
     {
      "pid": "p-sec03b34a",
      "i": 94,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1491.15,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1491.89,
      "end": 1519.143,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -22504,7 +22505,7 @@
     {
      "pid": "p-sc6ead9f8",
      "i": 95,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1519.143,
      "end": 1537.514,
@@ -22519,10 +22520,10 @@
     {
      "pid": "p-s0625cc44",
      "i": 96,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 1537.514,
-     "end": 1566.315,
+     "end": 1567.31,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22534,10 +22535,10 @@
     {
      "pid": "p-se855f5d6",
      "i": 97,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1566.315,
-     "end": 1581.06,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1567.31,
+     "end": 1581.63,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22549,82 +22550,82 @@
     {
      "pid": "p-s20c3d8c0",
      "i": 98,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 1581.06,
-     "end": 1610.582,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1581.63,
+     "end": 1611.48,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.767,
-      "t_head": 1582.15,
+      "t_head": 1581.81,
       "d_blk": 0.744
      }
     },
     {
      "pid": "p-seca872cf",
      "i": 99,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
-     "start": 1610.582,
-     "end": 1657.68,
+     "start": 1611.48,
+     "end": 1659.1,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.621,
-      "t_head": 1611.48,
+      "t_head": 1611.72,
       "d_blk": 0.69
      }
     },
     {
      "pid": "p-sa6334f2e",
      "i": 100,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
-     "start": 1657.68,
-     "end": 1673.47,
+     "start": 1659.1,
+     "end": 1675.18,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.792,
-      "t_head": 1656.98,
-      "d_blk": 0.645
+      "d_head": 0.783,
+      "t_head": 1659.6,
+      "d_blk": 0.64
      }
     },
     {
      "pid": "p-sb5a35ed6",
      "i": 101,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
-     "start": 1673.47,
-     "end": 1683.94,
+     "start": 1675.18,
+     "end": 1684.55,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
-      "d_head": 0.713,
-      "t_head": 1673.41,
-      "d_blk": 0.6
+      "d_head": 0.675,
+      "t_head": 1674.25,
+      "d_blk": 0.574
      }
     },
     {
      "pid": "p-sc23d6622",
      "i": 102,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 1683.94,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1684.55,
      "end": 1705.501,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.875,
-      "t_head": 1683.97,
+      "t_head": 1684.79,
       "d_blk": 0.718
      }
     },
     {
      "pid": "p-sf02d1af6",
      "i": 103,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 1705.501,
      "end": 1733.35,
@@ -22639,10 +22640,10 @@
     {
      "pid": "p-sfb89684e",
      "i": 104,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1733.35,
-     "end": 1775.57,
+     "end": 1775.94,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22654,10 +22655,10 @@
     {
      "pid": "p-s33d9c6a9",
      "i": 105,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1775.57,
-     "end": 1808.803,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1775.94,
+     "end": 1809.53,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22669,25 +22670,25 @@
     {
      "pid": "p-s15a3f3e1",
      "i": 106,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 1808.803,
-     "end": 1815.01,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1809.53,
+     "end": 1816.04,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.654,
-      "t_head": 1809.13,
+      "t_head": 1809.39,
       "d_blk": 0.681
      }
     },
     {
      "pid": "p-sf5e093e9",
      "i": 107,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 1815.01,
-     "end": 1817.68,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1816.04,
+     "end": 1817.8,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
@@ -22699,10 +22700,10 @@
     {
      "pid": "p-sd82d83ee",
      "i": 108,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 1817.68,
-     "end": 1821.33,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1817.8,
+     "end": 1821.75,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22714,10 +22715,10 @@
     {
      "pid": "p-seb8a2522",
      "i": 109,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 1821.33,
-     "end": 1824.294,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1821.75,
+     "end": 1824.96,
      "is_sutra": true,
      "verdict": "unknown",
      "ev": {
@@ -22729,10 +22730,10 @@
     {
      "pid": "p-sc4e43d61",
      "i": 110,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1824.294,
-     "end": 1834.625,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1824.96,
+     "end": 1835.36,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22744,9 +22745,9 @@
     {
      "pid": "p-s9e959aa6",
      "i": 111,
-     "method": "ngram",
-     "conf": 0.85,
-     "start": 1834.625,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1835.36,
      "end": 1839.332,
      "is_sutra": true,
      "verdict": "span_ok",
@@ -22759,10 +22760,10 @@
     {
      "pid": "p-s348e8eed",
      "i": 112,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 1839.332,
-     "end": 1865.32,
+     "end": 1866.0,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22774,70 +22775,70 @@
     {
      "pid": "p-sc9e78e48",
      "i": 113,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1865.32,
-     "end": 1886.933,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1866.0,
+     "end": 1887.57,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.775,
-      "t_head": 1863.9,
+      "t_head": 1866.26,
       "d_blk": 0.811
      }
     },
     {
      "pid": "p-sd167ea72",
      "i": 114,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1886.933,
-     "end": 1915.79,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1887.57,
+     "end": 1916.36,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.838,
-      "t_head": 1887.97,
+      "t_head": 1887.45,
       "d_blk": 0.853
      }
     },
     {
      "pid": "p-sb407bdcc",
      "i": 115,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
-     "start": 1915.79,
-     "end": 1918.11,
+     "start": 1916.36,
+     "end": 1918.52,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.68,
-      "t_head": 1916.66,
+      "t_head": 1916.18,
       "d_blk": 0.68
      }
     },
     {
      "pid": "p-s8abba13e",
      "i": 116,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1918.11,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1918.52,
      "end": 1933.252,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.988,
-      "t_head": 1918.64,
+      "t_head": 1918.42,
       "d_blk": 0.852
      }
     },
     {
      "pid": "p-s3175648c",
      "i": 117,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 1933.252,
-     "end": 1935.83,
+     "end": 1936.12,
      "is_sutra": true,
      "verdict": "span_ok",
      "ev": {
@@ -22849,9 +22850,9 @@
     {
      "pid": "p-s200715ec",
      "i": 118,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1935.83,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1936.12,
      "end": 1953.291,
      "is_sutra": false,
      "verdict": "span_ok",
@@ -22864,7 +22865,7 @@
     {
      "pid": "p-s24675d21",
      "i": 119,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.7,
      "start": 1953.291,
      "end": 1957.45,
@@ -22879,7 +22880,7 @@
     {
      "pid": "p-sdb91e618",
      "i": 120,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1957.45,
      "end": 1970.21,
@@ -22894,7 +22895,7 @@
     {
      "pid": "p-sc78977c6",
      "i": 121,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 1970.21,
      "end": 1972.801,
@@ -22909,10 +22910,10 @@
     {
      "pid": "p-s60b4552b",
      "i": 122,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1972.801,
-     "end": 1994.16,
+     "end": 1994.8,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
@@ -22924,16 +22925,16 @@
     {
      "pid": "p-sc3ef1f4d",
      "i": 123,
-     "method": "ngram",
-     "conf": 0.9,
-     "start": 1994.16,
+     "method": "dtw-evid",
+     "conf": 0.8,
+     "start": 1994.8,
      "end": 2002.699,
      "is_sutra": false,
      "verdict": "span_ok",
      "ev": {
       "d_head": 0.942,
-      "t_head": 1995.77,
-      "d_blk": 0.787
+      "t_head": 1994.8,
+      "d_blk": 0.788
      }
     }
    ]
@@ -23041,7 +23042,7 @@
     {
      "pid": "p-sc2076f45",
      "i": 7,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 0.89,
      "end": 24.401,
@@ -23056,7 +23057,7 @@
     {
      "pid": "p-s437094b4",
      "i": 8,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 24.401,
      "end": 60.164,
@@ -23071,7 +23072,7 @@
     {
      "pid": "p-sc1583640",
      "i": 9,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 60.164,
      "end": 63.638,
@@ -23086,7 +23087,7 @@
     {
      "pid": "p-s6ec37662",
      "i": 10,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 63.638,
      "end": 114.146,
@@ -23101,7 +23102,7 @@
     {
      "pid": "p-sa1345aca",
      "i": 11,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 114.146,
      "end": 147.293,
@@ -23116,7 +23117,7 @@
     {
      "pid": "p-s4a8a92d7",
      "i": 12,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 147.293,
      "end": 151.11,
@@ -23131,7 +23132,7 @@
     {
      "pid": "p-secad1e0e",
      "i": 13,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 151.11,
      "end": 167.617,
@@ -23146,7 +23147,7 @@
     {
      "pid": "p-s59c8b86f",
      "i": 14,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 167.617,
      "end": 209.535,
@@ -23161,7 +23162,7 @@
     {
      "pid": "p-s9c982bd6",
      "i": 15,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 209.535,
      "end": 257.93,
@@ -23176,7 +23177,7 @@
     {
      "pid": "p-s61018e99",
      "i": 16,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 257.93,
      "end": 290.24,
@@ -23191,7 +23192,7 @@
     {
      "pid": "p-sbdf41026",
      "i": 17,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 290.24,
      "end": 292.15,
@@ -23206,7 +23207,7 @@
     {
      "pid": "p-se7d50ae2",
      "i": 18,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 292.15,
      "end": 304.318,
@@ -23221,7 +23222,7 @@
     {
      "pid": "p-sb5d567ec",
      "i": 19,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 304.318,
      "end": 335.127,
@@ -23236,7 +23237,7 @@
     {
      "pid": "p-s3c330801",
      "i": 20,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 335.127,
      "end": 353.51,
@@ -23251,7 +23252,7 @@
     {
      "pid": "p-s243cbc03",
      "i": 21,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 353.51,
      "end": 402.443,
@@ -23266,7 +23267,7 @@
     {
      "pid": "p-s06ffe5d1",
      "i": 22,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 402.443,
      "end": 408.778,
@@ -23281,7 +23282,7 @@
     {
      "pid": "p-sc76047dd",
      "i": 23,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 408.778,
      "end": 467.924,
@@ -23296,7 +23297,7 @@
     {
      "pid": "p-s4e0e34cc",
      "i": 24,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 467.924,
      "end": 475.2,
@@ -23311,7 +23312,7 @@
     {
      "pid": "p-s59be4edf",
      "i": 25,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 475.2,
      "end": 495.833,
@@ -23327,7 +23328,7 @@
     {
      "pid": "p-s113d9c46",
      "i": 26,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 495.833,
      "end": 531.4,
@@ -23342,7 +23343,7 @@
     {
      "pid": "p-s028352bf",
      "i": 27,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 531.4,
      "end": 533.695,
@@ -23357,7 +23358,7 @@
     {
      "pid": "p-s67f48cdc",
      "i": 28,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 533.695,
      "end": 586.957,
@@ -23372,7 +23373,7 @@
     {
      "pid": "p-s97dee90f",
      "i": 29,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 586.957,
      "end": 600.572,
@@ -23387,7 +23388,7 @@
     {
      "pid": "p-s53dcbd26",
      "i": 30,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 600.572,
      "end": 603.592,
@@ -23402,7 +23403,7 @@
     {
      "pid": "p-s147b5260",
      "i": 31,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 603.592,
      "end": 616.5,
@@ -23417,7 +23418,7 @@
     {
      "pid": "p-s14399fa7",
      "i": 32,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 616.5,
      "end": 618.246,
@@ -23433,7 +23434,7 @@
     {
      "pid": "p-sd388c270",
      "i": 33,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 618.246,
      "end": 666.83,
@@ -23448,7 +23449,7 @@
     {
      "pid": "p-s05614712",
      "i": 34,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 666.83,
      "end": 670.215,
@@ -23463,7 +23464,7 @@
     {
      "pid": "p-s4d85477c",
      "i": 35,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 670.215,
      "end": 699.361,
@@ -23478,7 +23479,7 @@
     {
      "pid": "p-sf8286f33",
      "i": 36,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 699.361,
      "end": 731.065,
@@ -23493,7 +23494,7 @@
     {
      "pid": "p-s1d0c9b6c",
      "i": 37,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 731.065,
      "end": 756.052,
@@ -23508,7 +23509,7 @@
     {
      "pid": "p-s49addb40",
      "i": 38,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 756.052,
      "end": 765.671,
@@ -23523,7 +23524,7 @@
     {
      "pid": "p-s96c002b4",
      "i": 39,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 765.671,
      "end": 805.659,
@@ -23538,7 +23539,7 @@
     {
      "pid": "p-sa7acbb11",
      "i": 40,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 805.659,
      "end": 823.57,
@@ -23553,7 +23554,7 @@
     {
      "pid": "p-se26c064f",
      "i": 41,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 823.57,
      "end": 827.23,
@@ -23568,7 +23569,7 @@
     {
      "pid": "p-sf75d311d",
      "i": 42,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 827.23,
      "end": 888.456,
@@ -23583,7 +23584,7 @@
     {
      "pid": "p-s087d95c7",
      "i": 43,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 888.456,
      "end": 913.73,
@@ -23598,7 +23599,7 @@
     {
      "pid": "p-s29d29376",
      "i": 44,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 913.73,
      "end": 921.351,
@@ -23613,7 +23614,7 @@
     {
      "pid": "p-sd27f1f76",
      "i": 45,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 921.351,
      "end": 951.523,
@@ -23628,7 +23629,7 @@
     {
      "pid": "p-s2270c9e1",
      "i": 46,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 951.523,
      "end": 974.24,
@@ -23643,7 +23644,7 @@
     {
      "pid": "p-s41a5fcbc",
      "i": 47,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 974.24,
      "end": 978.68,
@@ -23658,7 +23659,7 @@
     {
      "pid": "p-s8256a33e",
      "i": 48,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 978.68,
      "end": 1022.856,
@@ -23673,7 +23674,7 @@
     {
      "pid": "p-sabac09e5",
      "i": 49,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1022.856,
      "end": 1024.88,
@@ -23688,7 +23689,7 @@
     {
      "pid": "p-s14cb075e",
      "i": 50,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1024.88,
      "end": 1073.889,
@@ -23703,7 +23704,7 @@
     {
      "pid": "p-s25cdd227",
      "i": 51,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1073.889,
      "end": 1080.787,
@@ -23718,7 +23719,7 @@
     {
      "pid": "p-s36b73731",
      "i": 52,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1080.787,
      "end": 1093.49,
@@ -23863,7 +23864,7 @@
     {
      "pid": "p-s9a7d3c65",
      "i": 63,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1093.49,
      "end": 1105.107,
@@ -23878,7 +23879,7 @@
     {
      "pid": "p-s2d8029bf",
      "i": 64,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1105.107,
      "end": 1107.514,
@@ -23893,7 +23894,7 @@
     {
      "pid": "p-s5119f1c3",
      "i": 65,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1107.514,
      "end": 1172.434,
@@ -23908,7 +23909,7 @@
     {
      "pid": "p-s09190295",
      "i": 66,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1172.434,
      "end": 1208.04,
@@ -23923,7 +23924,7 @@
     {
      "pid": "p-s5fe28392",
      "i": 67,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1208.04,
      "end": 1210.901,
@@ -23938,7 +23939,7 @@
     {
      "pid": "p-s2ce4c71f",
      "i": 68,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1210.901,
      "end": 1264.398,
@@ -23953,7 +23954,7 @@
     {
      "pid": "p-s0d745b8b",
      "i": 69,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 1264.398,
      "end": 1273.234,
@@ -23968,7 +23969,7 @@
     {
      "pid": "p-s767d6bef",
      "i": 70,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1273.234,
      "end": 1289.99,
@@ -23983,7 +23984,7 @@
     {
      "pid": "p-sb25257a5",
      "i": 71,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 1289.99,
      "end": 1294.375,
@@ -23998,7 +23999,7 @@
     {
      "pid": "p-sfa027227",
      "i": 72,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1294.375,
      "end": 1342.192,
@@ -24013,7 +24014,7 @@
     {
      "pid": "p-sbc26f8fe",
      "i": 73,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1342.192,
      "end": 1345.41,
@@ -24028,7 +24029,7 @@
     {
      "pid": "p-s9649f81c",
      "i": 74,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1345.41,
      "end": 1368.719,
@@ -24043,7 +24044,7 @@
     {
      "pid": "p-sf91d8d02",
      "i": 75,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1368.719,
      "end": 1388.885,
@@ -24058,7 +24059,7 @@
     {
      "pid": "p-s1d210d9e",
      "i": 76,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1388.885,
      "end": 1427.997,
@@ -24073,7 +24074,7 @@
     {
      "pid": "p-s1127a7c2",
      "i": 77,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1427.997,
      "end": 1443.461,
@@ -24088,7 +24089,7 @@
     {
      "pid": "p-sc69502c1",
      "i": 78,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1443.461,
      "end": 1447.902,
@@ -24103,7 +24104,7 @@
     {
      "pid": "p-scbe1e459",
      "i": 79,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1447.902,
      "end": 1482.248,
@@ -24118,7 +24119,7 @@
     {
      "pid": "p-s0faae65a",
      "i": 80,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1482.248,
      "end": 1484.53,
@@ -24133,7 +24134,7 @@
     {
      "pid": "p-s0767fe2b",
      "i": 81,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1484.53,
      "end": 1505.26,
@@ -24148,7 +24149,7 @@
     {
      "pid": "p-s3fa551fd",
      "i": 82,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1505.26,
      "end": 1508.51,
@@ -24163,7 +24164,7 @@
     {
      "pid": "p-scbfd22df",
      "i": 83,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1508.51,
      "end": 1535.344,
@@ -24179,7 +24180,7 @@
     {
      "pid": "p-s93363b69",
      "i": 84,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1535.344,
      "end": 1564.38,
@@ -24194,7 +24195,7 @@
     {
      "pid": "p-s3ab8672c",
      "i": 85,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1564.38,
      "end": 1569.76,
@@ -24209,7 +24210,7 @@
     {
      "pid": "p-s36ed5621",
      "i": 86,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1569.76,
      "end": 1610.55,
@@ -24224,7 +24225,7 @@
     {
      "pid": "p-s56b47c18",
      "i": 87,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1610.55,
      "end": 1615.643,
@@ -24239,7 +24240,7 @@
     {
      "pid": "p-s4b6b3e7b",
      "i": 88,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1615.643,
      "end": 1633.399,
@@ -24254,7 +24255,7 @@
     {
      "pid": "p-sc73dad10",
      "i": 89,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1633.399,
      "end": 1667.281,
@@ -24269,7 +24270,7 @@
     {
      "pid": "p-sd8cb1a84",
      "i": 90,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1667.281,
      "end": 1671.398,
@@ -24284,7 +24285,7 @@
     {
      "pid": "p-s674a238e",
      "i": 91,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1671.398,
      "end": 1706.231,
@@ -24299,7 +24300,7 @@
     {
      "pid": "p-s14d60a41",
      "i": 92,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1706.231,
      "end": 1714.89,
@@ -24314,7 +24315,7 @@
     {
      "pid": "p-scf61554a",
      "i": 93,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1714.89,
      "end": 1742.562,
@@ -24329,7 +24330,7 @@
     {
      "pid": "p-s6d44cee3",
      "i": 94,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1742.562,
      "end": 1773.791,
@@ -24357,7 +24358,7 @@
     {
      "pid": "p-sf79d6ebe",
      "i": 96,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1773.791,
      "end": 1804.999,
@@ -24372,7 +24373,7 @@
     {
      "pid": "p-sa76d5008",
      "i": 97,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1804.999,
      "end": 1809.576,
@@ -24387,7 +24388,7 @@
     {
      "pid": "p-s51b078bb",
      "i": 98,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1809.576,
      "end": 1845.719,
@@ -24402,7 +24403,7 @@
     {
      "pid": "p-sfabda586",
      "i": 99,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1845.719,
      "end": 1850.026,
@@ -24417,7 +24418,7 @@
     {
      "pid": "p-s524b3e76",
      "i": 100,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1850.026,
      "end": 1884.23,
@@ -24432,7 +24433,7 @@
     {
      "pid": "p-se85c0414",
      "i": 101,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1884.23,
      "end": 1886.007,
@@ -24448,7 +24449,7 @@
     {
      "pid": "p-s8e827513",
      "i": 102,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1886.007,
      "end": 1914.75,
@@ -24463,7 +24464,7 @@
     {
      "pid": "p-s234bdced",
      "i": 103,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1914.75,
      "end": 1922.819,
@@ -24479,7 +24480,7 @@
     {
      "pid": "p-sf0a7c50a",
      "i": 104,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1922.819,
      "end": 1958.228,
@@ -24494,7 +24495,7 @@
     {
      "pid": "p-s4ed02897",
      "i": 105,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1958.228,
      "end": 1960.4,
@@ -24509,7 +24510,7 @@
     {
      "pid": "p-s97250d17",
      "i": 106,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1960.4,
      "end": 1991.295,
@@ -24524,7 +24525,7 @@
     {
      "pid": "p-s6e701bd1",
      "i": 107,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1991.295,
      "end": 1995.25,
@@ -24539,7 +24540,7 @@
     {
      "pid": "p-s547238e7",
      "i": 108,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 1995.25,
      "end": 2029.666,
@@ -24554,7 +24555,7 @@
     {
      "pid": "p-s51f887b2",
      "i": 109,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2029.666,
      "end": 2034.537,
@@ -24569,7 +24570,7 @@
     {
      "pid": "p-s481da27c",
      "i": 110,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2034.537,
      "end": 2076.831,
@@ -24584,7 +24585,7 @@
     {
      "pid": "p-s7537c8da",
      "i": 111,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2076.831,
      "end": 2099.45,
@@ -24599,7 +24600,7 @@
     {
      "pid": "p-s1fc152f5",
      "i": 112,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2099.45,
      "end": 2144.18,
@@ -24614,7 +24615,7 @@
     {
      "pid": "p-s763d2e9e",
      "i": 113,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2144.18,
      "end": 2167.15,
@@ -24629,7 +24630,7 @@
     {
      "pid": "p-s903a95c7",
      "i": 114,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2167.15,
      "end": 2194.08,
@@ -24644,7 +24645,7 @@
     {
      "pid": "p-sa730ec73",
      "i": 115,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2194.08,
      "end": 2197.437,
@@ -24659,7 +24660,7 @@
     {
      "pid": "p-s266f7c21",
      "i": 116,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2197.437,
      "end": 2249.94,
@@ -24674,7 +24675,7 @@
     {
      "pid": "p-scdfbbc36",
      "i": 117,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.75,
      "start": 2249.94,
      "end": 2257.158,
@@ -24690,7 +24691,7 @@
     {
      "pid": "p-s8e54b9b3",
      "i": 118,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.8,
      "start": 2257.158,
      "end": 2320.22,
@@ -24706,7 +24707,7 @@
     {
      "pid": "p-se6db31ad",
      "i": 119,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2320.22,
      "end": 2341.528,
@@ -24721,7 +24722,7 @@
     {
      "pid": "p-se7252bb3",
      "i": 120,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2341.528,
      "end": 2349.899,
@@ -24736,7 +24737,7 @@
     {
      "pid": "p-s5d6d7832",
      "i": 121,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2349.899,
      "end": 2395.696,
@@ -24751,7 +24752,7 @@
     {
      "pid": "p-sdf68fd2d",
      "i": 122,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2395.696,
      "end": 2418.16,
@@ -24766,7 +24767,7 @@
     {
      "pid": "p-sa70bf6ea",
      "i": 123,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2418.16,
      "end": 2444.548,
@@ -24781,7 +24782,7 @@
     {
      "pid": "p-sd923f1e0",
      "i": 124,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2444.548,
      "end": 2457.988,
@@ -24796,7 +24797,7 @@
     {
      "pid": "p-sab16d5a5",
      "i": 125,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2457.988,
      "end": 2502.918,
@@ -24811,7 +24812,7 @@
     {
      "pid": "p-s37913c1e",
      "i": 126,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.85,
      "start": 2502.918,
      "end": 2523.06,
@@ -24826,7 +24827,7 @@
     {
      "pid": "p-s8db5b6ad",
      "i": 127,
-     "method": "ngram",
+     "method": "dtw-evid",
      "conf": 0.9,
      "start": 2523.06,
      "end": 2536.692,

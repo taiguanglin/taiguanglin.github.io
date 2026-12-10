@@ -20394,8 +20394,7 @@
           "start": 0.61,
           "end": 21.53,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd1aa32a5",
@@ -20403,8 +20402,7 @@
           "start": 21.53,
           "end": 26.71,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5e1496c6",
@@ -20412,8 +20410,7 @@
           "start": 26.71,
           "end": 46.271,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s028e0e85",
@@ -20421,8 +20418,7 @@
           "start": 46.271,
           "end": 76.669,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s277c7584",
@@ -20430,8 +20426,7 @@
           "start": 76.669,
           "end": 102.236,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb7016359",
@@ -20439,8 +20434,7 @@
           "start": 102.236,
           "end": 114.13,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s733f8b66",
@@ -20448,8 +20442,7 @@
           "start": 114.13,
           "end": 121.449,
           "conf": 0.7,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scfdc7141",
@@ -20457,8 +20450,7 @@
           "start": 121.449,
           "end": 168.32,
           "conf": 0.6,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf9aedf0a",
@@ -20466,8 +20458,7 @@
           "start": 168.32,
           "end": 171.92,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8d7d0d4e",
@@ -20475,8 +20466,7 @@
           "start": 171.92,
           "end": 218.653,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb7864329",
@@ -20484,8 +20474,7 @@
           "start": 218.653,
           "end": 223.6,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfe3c4542",
@@ -20493,8 +20482,7 @@
           "start": 223.6,
           "end": 248.83,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd237e043",
@@ -20502,8 +20490,7 @@
           "start": 248.83,
           "end": 252.038,
           "conf": 0.7,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9ccdaad0",
@@ -20511,8 +20498,7 @@
           "start": 252.038,
           "end": 282.173,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3a97d0f8",
@@ -20520,8 +20506,7 @@
           "start": 282.173,
           "end": 288.34,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6308d79e",
@@ -20529,8 +20514,7 @@
           "start": 288.34,
           "end": 319.938,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s23c55a44",
@@ -20538,8 +20522,7 @@
           "start": 319.938,
           "end": 341.858,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2855a8c1",
@@ -20547,8 +20530,7 @@
           "start": 341.858,
           "end": 346.519,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scadf3d98",
@@ -20556,8 +20538,7 @@
           "start": 346.519,
           "end": 366.332,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s926542cf",
@@ -20565,8 +20546,7 @@
           "start": 366.332,
           "end": 372.568,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8abb83f9",
@@ -20574,8 +20554,7 @@
           "start": 372.568,
           "end": 387.36,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd018ade8",
@@ -20583,8 +20562,7 @@
           "start": 387.36,
           "end": 390.19,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0fb5b2df",
@@ -20592,8 +20570,7 @@
           "start": 390.19,
           "end": 401.831,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0464ab98",
@@ -20601,8 +20578,7 @@
           "start": 401.831,
           "end": 409.509,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb98502e9",
@@ -20610,8 +20586,7 @@
           "start": 409.509,
           "end": 426.29,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9c579382",
@@ -20619,8 +20594,7 @@
           "start": 426.29,
           "end": 432.1,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se2b39564",
@@ -20628,8 +20602,7 @@
           "start": 432.1,
           "end": 448.955,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s075f93fc",
@@ -20637,8 +20610,7 @@
           "start": 448.955,
           "end": 451.8,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1f126ba6",
@@ -20646,8 +20618,7 @@
           "start": 451.8,
           "end": 478.689,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s97cd1d86",
@@ -20655,8 +20626,7 @@
           "start": 478.689,
           "end": 484.838,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6afbf4fc",
@@ -20664,8 +20634,7 @@
           "start": 484.838,
           "end": 499.971,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc4f6bac0",
@@ -20673,8 +20642,7 @@
           "start": 499.971,
           "end": 506.22,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s02910b7f",
@@ -20682,8 +20650,7 @@
           "start": 506.22,
           "end": 536.932,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6dc11b4d",
@@ -20691,8 +20658,7 @@
           "start": 536.932,
           "end": 540.49,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3afce7cc",
@@ -20700,26 +20666,23 @@
           "start": 540.49,
           "end": 560.69,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s12866229",
           "text": "师曰：“吾传佛心印，安敢违于佛经？”曰：经说佛性是常，和尚却言无常；",
           "start": 560.69,
-          "end": 564.438,
+          "end": 565.4,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s58ab15be",
           "text": "惠能说，我只传佛的心是佛的正法，怎么敢说得和佛经不一样呢？佛经里说佛性是恒常的哈，和尚，你在说佛性无常。",
-          "start": 564.438,
+          "start": 565.4,
           "end": 584.79,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sea41bd04",
@@ -20727,8 +20690,7 @@
           "start": 584.79,
           "end": 588.93,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s024d30b1",
@@ -20736,8 +20698,7 @@
           "start": 588.93,
           "end": 616.037,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb6106d2a",
@@ -20745,8 +20706,7 @@
           "start": 616.037,
           "end": 624.011,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s60390ede",
@@ -20754,26 +20714,23 @@
           "start": 624.011,
           "end": 637.277,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s00bc3c94",
           "text": "乃至为汝，终无二说。",
           "start": 637.277,
-          "end": 639.259,
+          "end": 640.1,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdc599f1b",
           "text": "现在对你来说，对你来讲也不说其他的不一样的话。行昌就是志彻说，",
-          "start": 639.259,
+          "start": 640.1,
           "end": 650.19,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s247e4c95",
@@ -20781,8 +20738,7 @@
           "start": 650.19,
           "end": 653.777,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s599679e7",
@@ -20790,8 +20746,7 @@
           "start": 653.777,
           "end": 669.88,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3fc9422c",
@@ -20799,8 +20754,7 @@
           "start": 669.88,
           "end": 684.56,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9ee1bc67",
@@ -20808,8 +20762,7 @@
           "start": 684.56,
           "end": 686.4,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4ab25d3b",
@@ -20817,8 +20770,7 @@
           "start": 686.4,
           "end": 710.65,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s17c2b71c",
@@ -20826,287 +20778,255 @@
           "start": 710.65,
           "end": 714.03,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s59de4113",
           "text": "所以我说它是无常的，正是佛说真常之道也，这是佛说真常之道也。这一段什么意思？咱们对佛说的逻辑现在明白。什么是常，什么是无常。“常”，是恒常不变的东西叫常。“无常”，是变化中的就叫无常。",
           "start": 714.03,
-          "end": 736.762,
+          "end": 738.11,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2c150d07",
           "text": "那么佛说自性恒常的时候，或者佛性恒常的时候，它指的是存在，那么存在有几种状态？三种。一种是一直存在的叫恒常存在，一种是不存在的，也是恒常不存在。这个能听懂吧？恒常不存在，也可以说它常，是吧？永远不存在的，从来不出现的东西，我们也可以说它是常不存在，常。还有一种是一会出来一会不出来，有生有灭的这种东西叫无常。",
-          "start": 736.762,
-          "end": 769.492,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 738.11,
+          "end": 770.3,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2e16f2a3",
           "text": "到这里可以理解了，到无常，有生有灭叫无常，永远存在的也叫常。那么就可以说常的东西是有两种恒常不存在的，还有可以说无常的东西，只有这种有生灭的东西叫无常，到这里是第一层逻辑。",
-          "start": 769.492,
-          "end": 791.28,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 770.3,
+          "end": 791.79,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s600d727f",
           "text": "那么再往下一层是，已经认为我们已经知道了自性是恒常的，就是这个时候的自性恒常是指的是存在，自性是永恒存在的东西。他没讲其他的，只是它存在的问题，自性是恒常存在的东西，它不生不灭。",
-          "start": 791.28,
-          "end": 811.661,
+          "start": 791.79,
+          "end": 812.57,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbaf02901",
           "text": "那么在从这里延伸出来的第二个逻辑，是自性在恒常存在的前提下，它有两种不同的状态，有一种是没有妄想的状态，有一种是有妄想的状态，所以惠能指的是这个状态，他不说主语，他故意不说主语，他就是告诉你这个是佛性是无常的，这个时候指的是状态，状态有妄想和没有妄想，这两种可以随意切换的。",
-          "start": 811.661,
-          "end": 840.917,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 812.57,
+          "end": 842.46,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd5c0c95f",
           "text": "所以单论佛性的状态的话，可以说它无常，它可以有妄想、没有妄想之间，可以来回切换，生起妄想、妄想又消失了，这叫无常。",
-          "start": 840.917,
+          "start": 842.46,
           "end": 852.68,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s343d3c44",
           "text": "那么我们重新梳理开来，一个东西它从存在不存在的角度来看，有三种状态，永恒存在的和永恒不存在的，我们称之为常，一会出来一会不出来，就是一种有生有灭的东西，我们称之为无常。这是从存在的这个角度来说的。",
           "start": 852.68,
-          "end": 870.635,
+          "end": 871.27,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sda9059ae",
           "text": "第二个角度是这个东西的存在一个东西，它前提是存在之后它的状态是什么样？它的状态永恒不变的称之为常，它来回变的它不是生灭，一会出现一会不出现，而是它的状态一会变了一会不变了，这个叫无常。",
-          "start": 870.635,
-          "end": 890.247,
+          "start": 871.27,
+          "end": 891.61,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2717b557",
           "text": "理解了这一层意思的话，我们看第一段，“佛性若常”，如果说佛性是恒常的，在这里讲的是佛性的状态问题，他没有讲佛性存不存在的问题，而是讲的佛性的状态问题，这个自性，它的状态，如果佛性的状态是恒常的，那么怎么样？",
-          "start": 890.247,
-          "end": 911.107,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 891.61,
+          "end": 910.15,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scb5f11d4",
           "text": "佛性的状态是恒常的，那么如果他一直处在没有妄想的状态，他就变成了那种什么都生不起来的状态是吧？佛性如果是恒常的，那么他就不能生起妄想，他一直就没有妄想的状态，所以说“更说什么善恶诸法”，那就说不得什么善恶诸法了，因为他一直处在没有妄想的状态，善恶诸法都是妄想。",
-          "start": 911.107,
-          "end": 942.39,
+          "start": 910.15,
+          "end": 942.94,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa013595f",
           "text": "“乃至穷劫无有一人发菩提心者”，乃至很长时间都没有人可以发菩提心，因为菩提心也是从妄想里开始来的，也可以这么理解。所以说佛性或者自性它一直处在恒常的状态，它不生起任何妄想的话，它是状态，指的是状态。这个时候你别说什么善恶诸法，连菩提心都不可能生起。所以",
-          "start": 942.39,
-          "end": 969.59,
+          "start": 942.94,
+          "end": 969.79,
           "conf": 0.7,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s08c6a943",
           "text": "故吾说无常，正是佛说真常之道也。",
-          "start": 969.59,
-          "end": 970.59,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 969.79,
+          "end": 971.09,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sde8747f8",
           "text": "所以它是无常的，还是指的是状态，所以我说佛性或者自性它是无常的，因为它可以有变化，有生起妄想的这种变化。这就是佛说的真常之道也。这里的“真常”是永恒的真理的意思。",
-          "start": 970.59,
-          "end": 989.75,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 971.09,
+          "end": 991.26,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s84277214",
           "text": "我说的前面讲的，佛法的最核心的三个底层真相，自性恒常、初妄无因、诸佛同体，这个是真常之道，这是世界永恒不变的最底层的真相，它是永恒不变的，一直存在的，不管你是怎么想，反正和我们每一个个体都没有相关，不管谁说都一样，佛说也是这么说的，哪怕菩萨来讲也是这么说的，这是永恒不变的真相，并不是有人为的可以改变的东西。所以他说这是正是佛说真常之道，这就是佛说的世界永恒不变的底层真相。那么下一段，又是另一种一套逻辑。惠能说，",
-          "start": 989.75,
+          "start": 991.26,
           "end": 1037.411,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se9cae87b",
           "text": "又，一切诸法若无常者，即物物皆有自性，容受生死，而真常性有不遍之处。",
           "start": 1037.411,
-          "end": 1046.23,
+          "end": 1046.75,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2808c639",
           "text": "那么在这一段里，他同样不说主语，他是不说主语，就是让你去思考，它不是没有逻辑，而是让你去深入思考这个问题到底它指的是什么？",
-          "start": 1046.23,
-          "end": 1057.53,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1046.75,
+          "end": 1057.89,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se43360cc",
           "text": "如果是你按照佛经里的，佛经里的主语是佛性，讲佛性的时候，它的主语是存在，自性存在，这个时候它说是恒常，但是惠能他不说自性存在的问题，而是自性的状态问题，自性可以发生变化，是这个状态，从这个状态说它无常。同样在这里也是，他不讲佛经里的他默认的主语，而是又讲了另一个主语，只不过他不讲出来。",
-          "start": 1057.53,
-          "end": 1085.672,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1057.89,
+          "end": 1086.53,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5cd2940d",
           "text": "那么“一切诸法若无常者”，在这个时候，讲无常的时候，佛讲诸法的时候，诸法无常的这个时候的主语是什么？就是诸法本身。诸法它是不断变化的，所以他说是无常的。在这里惠能要讲的不是诸法本身，而是诸法的本体，这个叫性，本体也叫自性。",
-          "start": 1085.672,
-          "end": 1109.34,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1086.53,
+          "end": 1109.65,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se799e44a",
           "text": "咱们前面讲《楞伽经》时说过，《楞伽经》里把自性这个词滥用，一种解释是一种意思是，我们有不生不灭的自性，这个时候是指的是八识阿赖耶识。还有万法永无自性或者诸法无自性，这个时候的无自性是指的是本体。因为万法或者诸法都是妄想的统称，妄想分别执着的统称，妄想分别执着它都没有自性，它没有本体，所以我们可以灭它，它是幻觉。如果它有自性它有本体的话，我们就灭不了它。",
-          "start": 1109.34,
-          "end": 1143.64,
+          "start": 1109.65,
+          "end": 1144.18,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s668ebae2",
           "text": "佛的逻辑是这样的，那么在这里讲“一切诸法若无常者”，就是说诸法是恒常的，那么他指的主体并不是妄想本身，而是妄想的本体，也就是自性。自性不是八识阿赖耶识那个自性，而是指的是妄想它的本体。那么妄想它的本体是个恒常的，妄想的本体是恒常的，恒常怎么样？恒常不存在的是吧？妄想没有本体，所以叫无生，不管你有没有妄想，佛都可以说是无生。",
-          "start": 1143.64,
-          "end": 1178.33,
+          "start": 1144.18,
+          "end": 1178.75,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s37dbac34",
           "text": "从佛的角度来说，你的妄想就是无生，因为它没有本体，所以从本体上来讲，妄想是恒常的，所以在这里惠能又换了主语，然后说如果诸法若无常者，“一切诸法若无常者”，就是说如果所有的万法、诸法它是有主体的话，有本体的话，本体是恒常的，如果本体是无常的，那么诸法的本体它会生起来又消失，是吧？",
-          "start": 1178.33,
-          "end": 1209.683,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1178.75,
+          "end": 1210.26,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9c2cf30e",
           "text": "如果是无常的话就会有生有死，这样的话，即“物物皆有自性”。那么物物都有自性，任何事物它都有本体，如果本体是可以变化的话，“容受生死”，那些这些东西的都有本体，同时本体会“容受生死“，承受生死，有生有死这样的状态。而“真常性有不遍之处“，而我们说的这个常性，恒常性，它就有了不能覆盖的地方，所以它就矛盾了。下一句，",
-          "start": 1209.683,
+          "start": 1210.26,
           "end": 1244.35,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s05d4c879",
           "text": "故吾说常者，正是佛说真无常义。",
           "start": 1244.35,
-          "end": 1247.953,
+          "end": 1248.45,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0fd7e9e7",
           "text": "所以我说常者就是佛说的真无常义，我说常者，我说常的时候是妄想分别执着，它没有本体这个状态，没有本体的状态是恒常的。",
-          "start": 1247.953,
-          "end": 1261.451,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1248.45,
+          "end": 1262.34,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc11e5399",
           "text": "所以恒常正是佛说真无常义，这就是佛说的真正的无常之意。无常的前提，妄想是无常的前提，它是没有本体的，所以它可以无常，它是一直无常的。",
-          "start": 1261.451,
-          "end": 1275.195,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1262.34,
+          "end": 1275.94,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sae631d90",
           "text": "大家能理解这一处的一段话吧，那么再重新好好读一遍，这一段。",
-          "start": 1275.195,
+          "start": 1275.94,
           "end": 1281.26,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9df5a090",
           "text": "又，一切诸法若无常者，即物物皆有自性，容受生死，而真常性有不遍之处。",
           "start": 1281.26,
-          "end": 1288.8,
+          "end": 1289.1,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6db75ab1",
           "text": "这一段用我们的话来翻译的话，一切诸法的本体是无常的话，本体是无常的话，那么每一个物，每一个死物都有自性，都有本体，它正在容受生死，这些有本体的东西都会容受生死。",
-          "start": 1288.8,
+          "start": 1289.1,
           "end": 1311.49,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8ffb6355",
           "text": "因为前面说了它是无常的，本体是无常的，本体是有生有死的，那么”物物皆有自性“，这些本体它都会“容受生死”，而“真常性有不遍之处”，而真正的恒常性它就没有不能覆盖的地方，所以我说常者。那么常是什么呢？诸法是本体，诸法的本体是恒常不存在的，这也叫常，前面的逻辑是一样的。",
           "start": 1311.49,
-          "end": 1339.718,
+          "end": 1340.34,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9401737a",
           "text": "诸法之本体恒常不存在，这叫常。“正是佛说真无常义”，这就是佛说的真正的无常之义，它的上一层逻辑是佛指的是妄想，妄想本身它是无常的，而在这里惠能说的是妄想的本体是常的。",
-          "start": 1339.718,
-          "end": 1356.769,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1340.34,
+          "end": 1357.63,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa88de93d",
           "text": "你拆解开来理解之后就发现，惠能有点偷换概念的意思，佛说的是这个，他说的是那个，在佛性方面，佛说的恒常是指的是存在的问题，而他说的是状态问题。在这里，在妄想这里，问题是佛说的是妄想本身它是无常变化的，不断变化的，但是他说妄想的自性，妄想的本体是恒常不存在的，它就是故意拆解开来，或者说去怎么说，就提不同的问题，拿不同的问题来讲，这就是偷换概念，是用现在的我们说法来说是偷换概念。但是这样的说法反而让人脑洞大开，想很长时间然后突然间悟了什么，所以在这里这整本书里，这个逻辑是最难懂的。我们看下一句，",
-          "start": 1356.769,
+          "start": 1357.63,
           "end": 1413.53,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s99f5b901",
@@ -21114,8 +21034,7 @@
           "start": 1413.53,
           "end": 1428.779,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc2e96ae7",
@@ -21123,35 +21042,31 @@
           "start": 1428.779,
           "end": 1446.148,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s22aa3263",
           "text": "“诸二乘人于常计无常，共成八倒”，二乘人，声闻乘、缘觉乘，这些人从常当中，虚妄计度出无常来，就是恒常的物质世界当中或者说恒常不变的某些东西当中，想象出一个无常的东西来，然后又执着于它，这也是错误的。",
           "start": 1446.148,
-          "end": 1470.604,
+          "end": 1470.84,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s24eac50c",
           "text": "在讲《楞伽经》里讲过了，佛讲的非法是什么？有两种，一种是与法相对应的，法是存在的妄想分别执着，那么我们认为它不存在的，就是空见，这个也叫非法，还有一种非法，你脑子里存凭空想象出来这些东西，这也是非法。",
-          "start": 1470.604,
-          "end": 1491.15,
+          "start": 1470.84,
+          "end": 1491.89,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sec03b34a",
           "text": "那么前面的那种非法，已经从有的东西当中想象出没有的状态，从而说它是无的状态，这么说这也是一种错误的见解。所以正法是超越法与非法，实际上就是超越了一切执着，就是你认为有或者没有，它都是你的认为，就是你的我见这个执着，所以你得超越我见这个执着那才能出轮回，至少能成为阿罗汉。",
-          "start": 1491.15,
+          "start": 1491.89,
           "end": 1519.143,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc6ead9f8",
@@ -21159,71 +21074,63 @@
           "start": 1519.143,
           "end": 1537.514,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0625cc44",
           "text": "“诸二乘人于常计无常”，佛告诉大家这些都是无常的，然后这些人就从恒常的东西当中，又想象出了无常的东西。不是真实的看到了世界的无常，而是想象出来的一种无常，原来世界会变化的，然后就想象出来了。在我们短暂的生命当中，宇宙的确是恒常的，因为一直存在，因为我们看不到宇宙会灭亡的那一刻。",
           "start": 1537.514,
-          "end": 1566.315,
+          "end": 1567.31,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se855f5d6",
           "text": "所以我们只能以为是宇宙是恒常的存在，但是佛告诉我们宇宙不是恒常存在的，它有生住灭空，这种成、住、坏、空四个状态。",
-          "start": 1566.315,
-          "end": 1581.06,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1567.31,
+          "end": 1581.63,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s20c3d8c0",
           "text": "所以原来我们又听了佛说之后，原来这个世界是无常变化的，然后又得开始无常，开始有执着认为这个世界是无常的，这个认为本身就是执着，所以佛让你就突破执着。所以外道，凡夫外道执着的邪常和二乘人执着的无常，成为八倒，“共成八倒”，每个常都是常乐我净这么分开来说的。",
-          "start": 1581.06,
-          "end": 1610.582,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1581.63,
+          "end": 1611.48,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-seca872cf",
           "text": "“故于涅槃了义教中，破彼偏见，而显说真常真乐真我真净”，所以在涅槃了义当中，“了义教”就是了义的是最终极的理论，前面的很多方便法都称为非了义，涅槃就是最终极的状态，到佛的状态，所以“涅槃了义教”就是最终极的法。传最终极的法，为了“破彼偏见”，为了破他们的外道、凡夫和诸二乘人的偏见，他们的我见，而说出了“显说真常真乐真我真净”。“显说”就是用语言表出来，用语言表达出来，真常、真乐、真我、真净。",
-          "start": 1610.582,
-          "end": 1657.68,
+          "start": 1611.48,
+          "end": 1659.1,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa6334f2e",
           "text": "“真常”不是这些人二乘人所执着的常，而是真正的常，是超越了我见的真正的常，所以就“显说常乐我净”，前面都加了真。",
-          "start": 1657.68,
-          "end": 1673.47,
+          "start": 1659.1,
+          "end": 1675.18,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb5a35ed6",
           "text": "汝今依言背义，以断灭无常，及确定死常，而错解佛之圆妙最后微言，纵览千遍，有何所益？",
-          "start": 1673.47,
-          "end": 1683.94,
+          "start": 1675.18,
+          "end": 1684.55,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc23d6622",
           "text": "你只根据语言、文字语言来理解佛经而背义，违背了佛的佛要讲的真义。“以断灭无常，及确定死常，而错解佛之圆妙之最后微言”以断灭之无常和确定的死常，来这样理解佛所说的常与无常。",
-          "start": 1683.94,
+          "start": 1684.55,
           "end": 1705.501,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf02d1af6",
@@ -21231,143 +21138,127 @@
           "start": 1705.501,
           "end": 1733.35,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfb89684e",
           "text": "下一句“及确定死常”，佛性是恒常存在的，你把它就认为是一个死板的东西，僵死的东西，认为它一直恒常的那样，但是它的状态是可以变化的，它是无常的，从状态来讲它是无常的，所以你也不要把佛说的真常，不是佛说的自性恒常那一句，佛性恒常那一句当做永恒的那种义理，永恒不变的那种义理来接受。也就是说，佛说的都是两面话，两面话，就是让你超越常与无常的执着，是为了把你引到没有执着的境界中去，是这个目标。",
           "start": 1733.35,
-          "end": 1775.57,
+          "end": 1775.94,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s33d9c6a9",
           "text": "所以你这样以断灭论无常，然后确定死来认为是常，这都是“错解佛之圆妙最后微言”，这都是错误的理解了佛的最后的圆满的教导。佛的目的就是让你灭执着，灭最后的我见，当你认为这个应该是这样的，肯定是解脱不了的，只能是凡夫，最高境界的什么非想非非想处天的众生，最多也就到那里，你得放下我见才能解脱。",
-          "start": 1775.57,
-          "end": 1808.803,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1775.94,
+          "end": 1809.53,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s15a3f3e1",
           "text": "“纵览千遍，有何所益？”你就算看一千遍《涅槃经》，那还有什么意义呢？",
-          "start": 1808.803,
-          "end": 1815.01,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1809.53,
+          "end": 1816.04,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf5e093e9",
           "text": "行昌忽然大悟，说偈曰：",
-          "start": 1815.01,
-          "end": 1817.68,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1816.04,
+          "end": 1817.8,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd82d83ee",
           "text": "行昌终于悟了，他说了一段偈。",
-          "start": 1817.68,
-          "end": 1821.33,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1817.8,
+          "end": 1821.75,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-seb8a2522",
           "text": "因守无常心，佛说有常性；",
-          "start": 1821.33,
-          "end": 1824.294,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1821.75,
+          "end": 1824.96,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc4e43d61",
           "text": "因为我们这些个凡夫们都守着无常变化的心，所以佛就说有常性，他说背后还有一个恒常不变的自性。",
-          "start": 1824.294,
-          "end": 1834.625,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1824.96,
+          "end": 1835.36,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9e959aa6",
           "text": "不知方便者，犹春池拾砾。",
-          "start": 1834.625,
+          "start": 1835.36,
           "end": 1839.332,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s348e8eed",
           "text": "不知道这个是方便说法的人们，就像春池里池塘里捡石头一样。“捡石头”是什么？它不是看到全部，而是一个一个的增加，就是知识点一个一个的增加。你这样一直增加下去，你也很难把它做成一个大框架来，佛法的大框架，指的是这个意思。佛法的大框架之后就是最圆满的本来的真相。",
           "start": 1839.332,
-          "end": 1865.32,
+          "end": 1866.0,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc9e78e48",
           "text": "你只是佛说一段法你就记住了，然后佛又说一段法，你又记住了。那你的脑子里这个佛法倒是很多了，但是你又你不能看到圆满的真相，那只是一加一加一式的学习而已，并不是悟，悟是让你看到佛的境界的，佛的境界体悟，这个是一种比喻。",
-          "start": 1865.32,
-          "end": 1886.933,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1866.0,
+          "end": 1887.57,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd167ea72",
           "text": "不知道讲法的方便的人，就像捡石头一样一个一个的捡，捡完了他就记住了，原来佛是这么说的，又捡了一个石头，又听到一段法，这个法理和这个法理又有稍微不一样的地方，他就开始疑惑。从更高维度从佛的境界往下看，每一段法讲出来的法那都是方便法，就是为了当时的听众而讲出来的，为让当时的听众开悟而讲出来的。下一句，",
-          "start": 1886.933,
-          "end": 1915.79,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1887.57,
+          "end": 1916.36,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb407bdcc",
           "text": "我今不施功，佛性而现前；",
-          "start": 1915.79,
-          "end": 1918.11,
+          "start": 1916.36,
+          "end": 1918.52,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8abba13e",
           "text": "我今天没有做什么功，就是不努力，没有做什么有所作为的事情。但是“佛性而现前”，恒常不变的自性出现在我的面前，它本来就在那里，是我悟到了它看到了它。",
-          "start": 1918.11,
+          "start": 1918.52,
           "end": 1933.252,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3175648c",
           "text": "非师相授与，我亦无所得。",
           "start": 1933.252,
-          "end": 1935.83,
+          "end": 1936.12,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s200715ec",
           "text": "并不是师父我给的、教我的，“我亦无所得”。“我亦是无所得”，我也没有任何所得，它本来就在那里。惠能说，",
-          "start": 1935.83,
+          "start": 1936.12,
           "end": 1953.291,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s24675d21",
@@ -21375,8 +21266,7 @@
           "start": 1953.291,
           "end": 1957.45,
           "conf": 0.7,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdb91e618",
@@ -21384,8 +21274,7 @@
           "start": 1957.45,
           "end": 1970.21,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc78977c6",
@@ -21393,26 +21282,23 @@
           "start": 1970.21,
           "end": 1972.801,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s60b4552b",
           "text": "到这里我们讲完了一段，在最后是惠能给他改了名，从这里开始叫志彻，前面的还是应该叫行昌，但是我们讲经就是把前后都通读之后再给大家讲，所以前面有时候说他是志彻，这个就无所谓了，无关义理的事情就不用纠结。",
           "start": 1972.801,
-          "end": 1994.16,
+          "end": 1994.8,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc3ef1f4d",
           "text": "这一段看似最难的部分给大家讲解完了，不知道能不能理解。今天就讲到这里。",
-          "start": 1994.16,
+          "start": 1994.8,
           "end": 2002.699,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         }
       ]
     },
@@ -21498,8 +21384,7 @@
           "start": 0.89,
           "end": 24.401,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s437094b4",
@@ -21507,8 +21392,7 @@
           "start": 24.401,
           "end": 60.164,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc1583640",
@@ -21516,8 +21400,7 @@
           "start": 60.164,
           "end": 63.638,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6ec37662",
@@ -21525,8 +21408,7 @@
           "start": 63.638,
           "end": 114.146,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa1345aca",
@@ -21534,8 +21416,7 @@
           "start": 114.146,
           "end": 147.293,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4a8a92d7",
@@ -21543,8 +21424,7 @@
           "start": 147.293,
           "end": 151.11,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-secad1e0e",
@@ -21552,8 +21432,7 @@
           "start": 151.11,
           "end": 167.617,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s59c8b86f",
@@ -21561,8 +21440,7 @@
           "start": 167.617,
           "end": 209.535,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9c982bd6",
@@ -21570,8 +21448,7 @@
           "start": 209.535,
           "end": 257.93,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s61018e99",
@@ -21579,8 +21456,7 @@
           "start": 257.93,
           "end": 290.24,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbdf41026",
@@ -21588,8 +21464,7 @@
           "start": 290.24,
           "end": 292.15,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se7d50ae2",
@@ -21597,8 +21472,7 @@
           "start": 292.15,
           "end": 304.318,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb5d567ec",
@@ -21606,8 +21480,7 @@
           "start": 304.318,
           "end": 335.127,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3c330801",
@@ -21615,8 +21488,7 @@
           "start": 335.127,
           "end": 353.51,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s243cbc03",
@@ -21624,8 +21496,7 @@
           "start": 353.51,
           "end": 402.443,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s06ffe5d1",
@@ -21633,8 +21504,7 @@
           "start": 402.443,
           "end": 408.778,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc76047dd",
@@ -21642,8 +21512,7 @@
           "start": 408.778,
           "end": 467.924,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4e0e34cc",
@@ -21651,8 +21520,7 @@
           "start": 467.924,
           "end": 475.2,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s59be4edf",
@@ -21660,8 +21528,7 @@
           "start": 475.2,
           "end": 495.833,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s113d9c46",
@@ -21669,8 +21536,7 @@
           "start": 495.833,
           "end": 531.4,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s028352bf",
@@ -21678,8 +21544,7 @@
           "start": 531.4,
           "end": 533.695,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s67f48cdc",
@@ -21687,8 +21552,7 @@
           "start": 533.695,
           "end": 586.957,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s97dee90f",
@@ -21696,8 +21560,7 @@
           "start": 586.957,
           "end": 600.572,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s53dcbd26",
@@ -21705,8 +21568,7 @@
           "start": 600.572,
           "end": 603.592,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s147b5260",
@@ -21714,8 +21576,7 @@
           "start": 603.592,
           "end": 616.5,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s14399fa7",
@@ -21723,8 +21584,7 @@
           "start": 616.5,
           "end": 618.246,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd388c270",
@@ -21732,8 +21592,7 @@
           "start": 618.246,
           "end": 666.83,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s05614712",
@@ -21741,8 +21600,7 @@
           "start": 666.83,
           "end": 670.215,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4d85477c",
@@ -21750,8 +21608,7 @@
           "start": 670.215,
           "end": 699.361,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf8286f33",
@@ -21759,8 +21616,7 @@
           "start": 699.361,
           "end": 731.065,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1d0c9b6c",
@@ -21768,8 +21624,7 @@
           "start": 731.065,
           "end": 756.052,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s49addb40",
@@ -21777,8 +21632,7 @@
           "start": 756.052,
           "end": 765.671,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s96c002b4",
@@ -21786,8 +21640,7 @@
           "start": 765.671,
           "end": 805.659,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa7acbb11",
@@ -21795,8 +21648,7 @@
           "start": 805.659,
           "end": 823.57,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se26c064f",
@@ -21804,8 +21656,7 @@
           "start": 823.57,
           "end": 827.23,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf75d311d",
@@ -21813,8 +21664,7 @@
           "start": 827.23,
           "end": 888.456,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s087d95c7",
@@ -21822,8 +21672,7 @@
           "start": 888.456,
           "end": 913.73,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s29d29376",
@@ -21831,8 +21680,7 @@
           "start": 913.73,
           "end": 921.351,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd27f1f76",
@@ -21840,8 +21688,7 @@
           "start": 921.351,
           "end": 951.523,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2270c9e1",
@@ -21849,8 +21696,7 @@
           "start": 951.523,
           "end": 974.24,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s41a5fcbc",
@@ -21858,8 +21704,7 @@
           "start": 974.24,
           "end": 978.68,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8256a33e",
@@ -21867,8 +21712,7 @@
           "start": 978.68,
           "end": 1022.856,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sabac09e5",
@@ -21876,8 +21720,7 @@
           "start": 1022.856,
           "end": 1024.88,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s14cb075e",
@@ -21885,8 +21728,7 @@
           "start": 1024.88,
           "end": 1073.889,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s25cdd227",
@@ -21894,8 +21736,7 @@
           "start": 1073.889,
           "end": 1080.787,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36b73731",
@@ -21903,8 +21744,7 @@
           "start": 1080.787,
           "end": 1093.49,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc71dfc38",
@@ -22012,8 +21852,7 @@
           "start": 1093.49,
           "end": 1105.107,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2d8029bf",
@@ -22021,8 +21860,7 @@
           "start": 1105.107,
           "end": 1107.514,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5119f1c3",
@@ -22030,8 +21868,7 @@
           "start": 1107.514,
           "end": 1172.434,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s09190295",
@@ -22039,8 +21876,7 @@
           "start": 1172.434,
           "end": 1208.04,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5fe28392",
@@ -22048,8 +21884,7 @@
           "start": 1208.04,
           "end": 1210.901,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2ce4c71f",
@@ -22057,8 +21892,7 @@
           "start": 1210.901,
           "end": 1264.398,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0d745b8b",
@@ -22066,8 +21900,7 @@
           "start": 1264.398,
           "end": 1273.234,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s767d6bef",
@@ -22075,8 +21908,7 @@
           "start": 1273.234,
           "end": 1289.99,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb25257a5",
@@ -22084,8 +21916,7 @@
           "start": 1289.99,
           "end": 1294.375,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfa027227",
@@ -22093,8 +21924,7 @@
           "start": 1294.375,
           "end": 1342.192,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbc26f8fe",
@@ -22102,8 +21932,7 @@
           "start": 1342.192,
           "end": 1345.41,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9649f81c",
@@ -22111,8 +21940,7 @@
           "start": 1345.41,
           "end": 1368.719,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf91d8d02",
@@ -22120,8 +21948,7 @@
           "start": 1368.719,
           "end": 1388.885,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1d210d9e",
@@ -22129,8 +21956,7 @@
           "start": 1388.885,
           "end": 1427.997,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1127a7c2",
@@ -22138,8 +21964,7 @@
           "start": 1427.997,
           "end": 1443.461,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc69502c1",
@@ -22147,8 +21972,7 @@
           "start": 1443.461,
           "end": 1447.902,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scbe1e459",
@@ -22156,8 +21980,7 @@
           "start": 1447.902,
           "end": 1482.248,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0faae65a",
@@ -22165,8 +21988,7 @@
           "start": 1482.248,
           "end": 1484.53,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0767fe2b",
@@ -22174,8 +21996,7 @@
           "start": 1484.53,
           "end": 1505.26,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3fa551fd",
@@ -22183,8 +22004,7 @@
           "start": 1505.26,
           "end": 1508.51,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scbfd22df",
@@ -22192,8 +22012,7 @@
           "start": 1508.51,
           "end": 1535.344,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s93363b69",
@@ -22201,8 +22020,7 @@
           "start": 1535.344,
           "end": 1564.38,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3ab8672c",
@@ -22210,8 +22028,7 @@
           "start": 1564.38,
           "end": 1569.76,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36ed5621",
@@ -22219,8 +22036,7 @@
           "start": 1569.76,
           "end": 1610.55,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s56b47c18",
@@ -22228,8 +22044,7 @@
           "start": 1610.55,
           "end": 1615.643,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4b6b3e7b",
@@ -22237,8 +22052,7 @@
           "start": 1615.643,
           "end": 1633.399,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc73dad10",
@@ -22246,8 +22060,7 @@
           "start": 1633.399,
           "end": 1667.281,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd8cb1a84",
@@ -22255,8 +22068,7 @@
           "start": 1667.281,
           "end": 1671.398,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s674a238e",
@@ -22264,8 +22076,7 @@
           "start": 1671.398,
           "end": 1706.231,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s14d60a41",
@@ -22273,8 +22084,7 @@
           "start": 1706.231,
           "end": 1714.89,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scf61554a",
@@ -22282,8 +22092,7 @@
           "start": 1714.89,
           "end": 1742.562,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6d44cee3",
@@ -22291,8 +22100,7 @@
           "start": 1742.562,
           "end": 1773.791,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se8a9ddd6",
@@ -22310,8 +22118,7 @@
           "start": 1773.791,
           "end": 1804.999,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa76d5008",
@@ -22319,8 +22126,7 @@
           "start": 1804.999,
           "end": 1809.576,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s51b078bb",
@@ -22328,8 +22134,7 @@
           "start": 1809.576,
           "end": 1845.719,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfabda586",
@@ -22337,8 +22142,7 @@
           "start": 1845.719,
           "end": 1850.026,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s524b3e76",
@@ -22346,8 +22150,7 @@
           "start": 1850.026,
           "end": 1884.23,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se85c0414",
@@ -22355,8 +22158,7 @@
           "start": 1884.23,
           "end": 1886.007,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8e827513",
@@ -22364,8 +22166,7 @@
           "start": 1886.007,
           "end": 1914.75,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s234bdced",
@@ -22373,8 +22174,7 @@
           "start": 1914.75,
           "end": 1922.819,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf0a7c50a",
@@ -22382,8 +22182,7 @@
           "start": 1922.819,
           "end": 1958.228,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4ed02897",
@@ -22391,8 +22190,7 @@
           "start": 1958.228,
           "end": 1960.4,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s97250d17",
@@ -22400,8 +22198,7 @@
           "start": 1960.4,
           "end": 1991.295,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6e701bd1",
@@ -22409,8 +22206,7 @@
           "start": 1991.295,
           "end": 1995.25,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s547238e7",
@@ -22418,8 +22214,7 @@
           "start": 1995.25,
           "end": 2029.666,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s51f887b2",
@@ -22427,8 +22222,7 @@
           "start": 2029.666,
           "end": 2034.537,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s481da27c",
@@ -22436,8 +22230,7 @@
           "start": 2034.537,
           "end": 2076.831,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7537c8da",
@@ -22445,8 +22238,7 @@
           "start": 2076.831,
           "end": 2099.45,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1fc152f5",
@@ -22454,8 +22246,7 @@
           "start": 2099.45,
           "end": 2144.18,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s763d2e9e",
@@ -22463,8 +22254,7 @@
           "start": 2144.18,
           "end": 2167.15,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s903a95c7",
@@ -22472,8 +22262,7 @@
           "start": 2167.15,
           "end": 2194.08,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa730ec73",
@@ -22481,8 +22270,7 @@
           "start": 2194.08,
           "end": 2197.437,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s266f7c21",
@@ -22490,8 +22278,7 @@
           "start": 2197.437,
           "end": 2249.94,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scdfbbc36",
@@ -22499,8 +22286,7 @@
           "start": 2249.94,
           "end": 2257.158,
           "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8e54b9b3",
@@ -22508,8 +22294,7 @@
           "start": 2257.158,
           "end": 2320.22,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se6db31ad",
@@ -22517,8 +22302,7 @@
           "start": 2320.22,
           "end": 2341.528,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se7252bb3",
@@ -22526,8 +22310,7 @@
           "start": 2341.528,
           "end": 2349.899,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5d6d7832",
@@ -22535,8 +22318,7 @@
           "start": 2349.899,
           "end": 2395.696,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdf68fd2d",
@@ -22544,8 +22326,7 @@
           "start": 2395.696,
           "end": 2418.16,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa70bf6ea",
@@ -22553,8 +22334,7 @@
           "start": 2418.16,
           "end": 2444.548,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd923f1e0",
@@ -22562,8 +22342,7 @@
           "start": 2444.548,
           "end": 2457.988,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sab16d5a5",
@@ -22571,8 +22350,7 @@
           "start": 2457.988,
           "end": 2502.918,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s37913c1e",
@@ -22580,8 +22358,7 @@
           "start": 2502.918,
           "end": 2523.06,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8db5b6ad",
@@ -22589,8 +22366,7 @@
           "start": 2523.06,
           "end": 2536.692,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         }
       ]
     },

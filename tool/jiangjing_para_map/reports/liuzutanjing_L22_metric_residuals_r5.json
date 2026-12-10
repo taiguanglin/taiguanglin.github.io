@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 22,
+  "round": 5,
+  "created_at": "2026-12-10T15:55:20.178116+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "decision": "keep_final_r5_table_no_additional_time_changes",
+  "limitations": "Tool non-coverage is not proof. Residuals were adjudicated from original char/clip evidence and strict/soft pauses. Weak rows remain in earcheck.",
+  "metric_coverage": 44,
+  "metric_outliers": 15,
+  "rows": [
+    {
+      "i": 38,
+      "start": 451.8,
+      "t_first": 452.67,
+      "d": -0.87,
+      "cov": 0.815,
+      "lead": 0.87,
+      "adjudication": "t_first=452.670是昨不是昨天的意思；start=451.800保留前方和尚們上罪對的未印出引子，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 62,
+      "start": 791.79,
+      "t_first": 792.57,
+      "d": -0.78,
+      "cov": 0.88,
+      "lead": 0.78,
+      "adjudication": "r5已將start移至前段第一層邏輯的輯END791.790；t_first=792.570是本段那麼再往下一層，0.780s為合理lead，不再切前段。",
+      "action": "keep"
+    },
+    {
+      "i": 71,
+      "start": 971.09,
+      "t_first": 969.99,
+      "d": 1.1,
+      "cov": 0.75,
+      "lead": -1.1,
+      "adjudication": "t_first=969.990是前段故吾說無常的所；r5 start=971.090接前段償END，保留本段所以它是無常的完整開頭，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 72,
+      "start": 991.26,
+      "t_first": 992.04,
+      "d": -0.78,
+      "cov": 0.785,
+      "lead": 0.78,
+      "adjudication": "r5已將start移至前段真理的意思的思END991.260；t_first=992.040是本段我說的前面講的，0.780s為合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 73,
+      "start": 1037.411,
+      "t_first": 1038.51,
+      "d": -1.1,
+      "cov": 0.87,
+      "lead": 1.1,
+      "adjudication": "t_first=1038.510是又一切諸法；start=1037.411保留不能說又的未印出引子，且不接前段理解邏輯，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 80,
+      "start": 1210.26,
+      "t_first": 1209.34,
+      "d": 0.92,
+      "cov": 0.99,
+      "lead": -0.92,
+      "adjudication": "t_first=1209.340是前段本體生起來又消失是的來入；r5 start=1210.260接前段是END，本段如果是無常的話自1210.560起，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 82,
+      "start": 1248.45,
+      "t_first": 1247.51,
+      "d": 0.94,
+      "cov": 0.795,
+      "lead": -0.94,
+      "adjudication": "t_first=1247.510是前段真無常義的說；r5 start=1248.450接前段意END，本段所以我說常者自1248.910起，正d為前段假命中。",
+      "action": "keep"
+    },
+    {
+      "i": 86,
+      "start": 1289.1,
+      "t_first": 1290.27,
+      "d": -1.17,
+      "cov": 0.81,
+      "lead": 1.17,
+      "adjudication": "r5已將start移至前段不遍之處的處END1289.100；t_first=1290.270是本段這一段用我們的話來翻譯，1.170s為合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 89,
+      "start": 1357.63,
+      "t_first": 1358.79,
+      "d": -1.16,
+      "cov": 0.77,
+      "lead": 1.16,
+      "adjudication": "r5已將start移至前段本體是常的的END1357.630；t_first=1358.790是本段你拆解開來理解之後，1.160s為合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 90,
+      "start": 1413.53,
+      "t_first": 1414.95,
+      "d": -1.42,
+      "cov": 0.805,
+      "lead": 1.42,
+      "adjudication": "t_first=1414.950是佛必為凡夫；start=1413.530保留下一句佛的未印出引子，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 91,
+      "start": 1428.779,
+      "t_first": 1429.85,
+      "d": -1.07,
+      "cov": 0.8,
+      "lead": 1.07,
+      "adjudication": "t_first=1429.850是這叫什麼意思；start=1428.779保留我尊敬這的未印出引子，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 93,
+      "start": 1470.84,
+      "t_first": 1472.18,
+      "d": -1.34,
+      "cov": 0.825,
+      "lead": 1.34,
+      "adjudication": "r5已將start移至前段錯誤的哈END1470.840；t_first=1472.180是本段在講楞伽經裡講過了，1.340s為合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 96,
+      "start": 1537.514,
+      "t_first": 1538.78,
+      "d": -1.27,
+      "cov": 0.76,
+      "lead": 1.27,
+      "adjudication": "t_first=1538.780是這個床祝二村人；start=1537.514保留認為這個的未印出引子，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 112,
+      "start": 1839.332,
+      "t_first": 1840.64,
+      "d": -1.31,
+      "cov": 0.93,
+      "lead": 1.31,
+      "adjudication": "t_first=1840.640是不知道這個是方便說法；start=1839.332保留是另兩種的未印出引子，屬合理lead。",
+      "action": "keep"
+    },
+    {
+      "i": 123,
+      "start": 1994.8,
+      "t_first": 1995.77,
+      "d": -0.97,
+      "cov": 0.8,
+      "lead": 0.97,
+      "adjudication": "r5已將start移至前段不用糾結的結END1994.800；t_first=1995.770是本段這一段看似最難，0.970s為合理lead。",
+      "action": "keep"
+    }
+  ],
+  "batch_rows": []
+}

@@ -54,5 +54,180 @@
     "raw_context_rechecked": true,
     "reason": "前段句END=536.600、長@536.720，soft僅0.204s不足0.3s，contact正確。舊536.580為近似鏈值，本輪依精確字級END微調+0.020。",
     "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 539.849–540.277夾在前段生與我@540.240之間，540.055在中點；過場我當了這個與阿難自己想均保留。我onset略入strict尾已記conf0.80，維持。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段落END=614.460、我@614.760；soft僅0.237s不足0.3s，contact正確。地藏經裡ASR作第三經理已由重複與前文確認，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "最後strict 641.045–642.917夾在開始學佛與那@642.860之間，642.663在中點；不與較早停任意合併。那onset入末停尾已記conf0.80，維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "最後strict 682.655–683.092夾在更細微更多與還@683.330之間，682.811在中點；不與680.874–682.389較早停合併。維持現值，長停分群已核。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段個END=728.030、夫(佛)@728.270，soft僅0.222s不足0.3s，contact正確。佛ASR作夫，善哉阿難上下文完整，維持+0.210微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "最後strict 781.224–782.650夾在無始總結與生@783.250之間，782.883在中點；不與較早停混用，多個連續實停採own_first前最後事件，維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段呢END=870.295、第@870.480，soft僅0.236s不足0.3s，contact正確。868.307停在這是第一之前，871.817已在第二原因白話中，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段因END=882.870、還@882.930，接觸明確；883.622–883.996雖有實停但會吞還有就是，881.601停在第二原因總結中。contact正確，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 906.796–908.636夾在業與下@908.600之間，908.404在中點；不與906.736–908.102較早停任意合併。下onset入末停尾已記conf0.80，維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 913.820–914.496夾在真發明性與你@914.440之間，914.143在中點；912.778–913.445為較早停，不與後停混用。維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段問END=937.485，明(你)@937.760、白@937.880、听@938.140、清@938.300；soft僅0.232s不足0.3s，contact正確。段首為改述而非逐字重引，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 954.989–955.997夾在你應該這樣回答與然@955.950之間，955.475在中點；953.533停在你應該這樣回答之前。維持現值，「然後後面說」所有權正確。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1039.069–1039.586夾在第一心就應該知道與因@1039.700之間，1039.325在中點；1036.992停在就應該知道之前，1039.971已在所有眾生自性。維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1147.041–1147.437夾在認真面對問題與所@1147.580之間，1147.220在中點；1143.00後dump間隙仍在對與不對句中，1148.602已在所以我們看看這個中。維持現值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段的END=1180.350、我@1180.610；1181.107–1182.904長停落在本段我把這｜些完成了中間，不可作左界。contact正確，改述開頭完整，維持conf0.80。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段碼END=1196.440、不(如)@1196.460，接觸明確；1194.468停在隱藏的那種之前，1198.559已在中間永無之前。contact正確，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段向END=1200.160、不(如)@1200.160，接觸明確；1198.552停在永無諸委曲相之前。COMM以引文開頭，own_first取該重引，contact正確，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段言END與下onset同為1242.260，strict/soft在言END至下onset無實停；1238.814–1241.069長停在諂曲之言之前，1243.480已在下一句之後。contact正確，維持微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "strict 1243.495–1243.926夾在下一句導言尾與了(阿)@1243.890之間，1243.698在中點；了／呢／我／先／物／流雖同音錯字，當汝發心與如來三十二相上下文明確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段樂END=1250.420、我@1250.560、先@1250.820，接觸明確；1248.635停在將何所見之前，1251.500已在我先叫他用之後。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段事END=1284.850、苍(阿)@1285.010，接觸明確；1281.880長停在喜歡這個相之前，1286.280會吞阿難白佛言。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段死END=1296.060、然@1296.060，soft僅0.246s不足0.3s，contact正確；1295.299停在願捨生死之前，1297.675已吞阿難說世尊這。維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段應END=1328.960、下@1328.960，strict/soft在回END與下onset相接；1325.198長停在出輪回之前，1329.383軟停落在下一句的一｜句之間。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段句END=1329.920、佛@1330.060，接觸明確；1331.819停頓已吞佛告阿難如汝，1333.499已在真所愛樂中。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段嗎END=1340.690、就@1340.690，接觸明確；1339.257停在降伏塵勞句中，1342.254已在遵守愛的永遠心裡。contact正確，維持+0.060微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]
