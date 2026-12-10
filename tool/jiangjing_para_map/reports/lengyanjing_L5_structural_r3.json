@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 5,
+  "passed": true,
+  "baseline": "/tmp/lengyanjing_before_L5_r3.json",
+  "candidate": "/Users/paul/tai/taiguanglin.github.io/audio_map3/lengyanjing_sandbox.json",
+  "baseline_sha256": "28d580eb8ae96e7b75e57355b58e9267a93d99323191633d1c39322299315fe9",
+  "candidate_sha256": "ec07a6567cee1d96ece3b5754482f3ba722163f8947c3d689b21501f81a65a48",
+  "table": "tool/jiangjing_para_map/reports/lengyanjing_L5_adjudication_r3.json",
+  "table_coverage": 92,
+  "confirmed_indices": [
+    0,
+    1,
+    2
+  ],
+  "checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "negative_spans": [],
+  "unlinked": [],
+  "table_mismatches": [],
+  "baseline_start_inversions": [],
+  "start_inversions": [],
+  "short_fat_spans_for_adjudication": [],
+  "review_mode": "root_only_recheck_not_independent_reviewer"
+}

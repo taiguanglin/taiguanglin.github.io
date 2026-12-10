@@ -229,5 +229,82 @@
     "raw_context_rechecked": true,
     "reason": "前段嗎END=1340.690、就@1340.690，接觸明確；1339.257停在降伏塵勞句中，1342.254已在遵守愛的永遠心裡。contact正確，維持+0.060微調。",
     "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段的END=1372.420、重(凡)@1372.420，接觸明確；先凡夫打結再進在這個凡夫的境界，1359.740仍属塵勞解釋，1371.634停在成為阿羅漢之前。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段了END=1388.170、然@1388.170，接觸明確；1385.594長停在成為阿羅漢之前，1388.033軟停落在然後內部。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段句END=1389.290、這(譬)@1389.520，接觸明確；1390.049軟停落在譬如｜國王之間，1391.700切在所onset並吞譬如國王為賊。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段在END=1395.970、這@1395.970，接觸明確；1394.613停在要當知賊所在之前，1396.248已在這個是一種中。contact正確，維持+0.150微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段的END=1443.340、如@1443.540，接觸明確；1442.379實停落在我｜這裡聽來的前段句中，1446.92後停在怎麼滅情緒中。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段嗎END=1473.490、那@1473.490，strict/soft在嗎END與那onset相接，contact正確；1471.902停在是有用的嗎之前，1474.330切在肯onset並吞那是。維持+0.060微調。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段經END=1518.400、這@1518.560，接觸明確；1517.912實停落在到處講｜經內部，1516.480／1516.975均在然後就開始句中。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段德END=1543.450、那@1543.450，接觸明確；1540.701長停在法助人功德之前，1544.941已在下一段汝流轉中。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段答END=1583.760、如(阿)@1583.760，接觸明確；1583.342–1583.659軟停在直接開口回答的答之前，取中點會錯配回答。contact正確，維持conf0.80。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段內END=1736.750、在@1736.920，接觸明確；1732.627長停在我面之前，1735.190軟停在時居身內之前。contact正確，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "raw_context_rechecked": true,
+    "reason": "前段裡END=1798.180、這@1798.370，接觸明確；1794.388長停在就現在這個身體內之前，1799.409已在這一期就講中。contact正確，末READ end=duration 1809.777，維持原值。",
+    "mode": "root_only_recheck_not_independent_reviewer"
   }
 ]

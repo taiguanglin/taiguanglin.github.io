@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 5,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "28d580eb8ae96e7b75e57355b58e9267a93d99323191633d1c39322299315fe9",
+  "sandbox_sha256": "ec07a6567cee1d96ece3b5754482f3ba722163f8947c3d689b21501f81a65a48",
+  "actual_SoT_sha256": "ec07a6567cee1d96ece3b5754482f3ba722163f8947c3d689b21501f81a65a48",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    92,
+    0,
+    0
+  ],
+  "structural_sha256": "0e1425c12e02db52334b1844b28bce873de39e143ebdddbe25bf6cd62665e27a",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "total": 44,
+    "verdicts": {
+      "accept": 44
+    },
+    "replace_indices": []
+  },
+  "change_summary": {
+    "rows": 92,
+    "start_changed": 17,
+    "forward": 7,
+    "later": 10,
+    "unchanged": 75,
+    "median_delta_seconds": 0.0,
+    "mean_delta_seconds": 0.004,
+    "min_delta_seconds": -0.24,
+    "max_delta_seconds": 0.21,
+    "pause_supported_rows": 58
+  },
+  "metric": {
+    "covered_read_rows": 34,
+    "late_over_0_7": [
+      {
+        "i": 5,
+        "start": 18.444,
+        "t_first": 17.62,
+        "d": 0.82,
+        "cov": 0.81
+      },
+      {
+        "i": 23,
+        "start": 440.272,
+        "t_first": 439.18,
+        "d": 1.09,
+        "cov": 0.83
+      },
+      {
+        "i": 43,
+        "start": 870.295,
+        "t_first": 868.96,
+        "d": 1.33,
+        "cov": 0.935
+      },
+      {
+        "i": 62,
+        "start": 1186.69,
+        "t_first": 1185.33,
+        "d": 1.36,
+        "cov": 0.825
+      }
+    ],
+    "interpretation": "late為刻意lead-in或前段同字誤命中，不以此改值"
+  },
+  "metric_late_adjudications": [
+    {
+      "i": 5,
+      "d": 0.82,
+      "disposition": "start在strict停頓內，先@17.620已包含，屬刻意lead-in"
+    },
+    {
+      "i": 23,
+      "d": 1.09,
+      "disposition": "t_first=439.18是前段天倫之樂相關文字，非本段當初發心"
+    },
+    {
+      "i": 43,
+      "d": 1.33,
+      "disposition": "t_first=868.96是前段第一個原因，contact=870.295保住第二個原因"
+    },
+    {
+      "i": 62,
+      "d": 1.36,
+      "disposition": "t_first=1185.33是前段新(心)，contact=1186.690為前段故END"
+    }
+  ],
+  "span": {
+    "span_ok": 85,
+    "skip_ok": 3,
+    "span_bad": 2,
+    "unknown": 5,
+    "residuals": [
+      {
+        "i": 19,
+        "verdict": "unknown",
+        "reason": "t_head=365.98是前段第一手資料，短導言下一句，非錯位"
+      },
+      {
+        "i": 50,
+        "verdict": "unknown",
+        "reason": "t_head=954.27是前段你應該這樣回答，短導言"
+      },
+      {
+        "i": 60,
+        "verdict": "unknown",
+        "reason": "t_head=1180.07是前段程度，改述開頭，contact正確"
+      },
+      {
+        "i": 66,
+        "verdict": "unknown",
+        "reason": "t_head=1242.24是前段下一句，阿難我今問汝同音證據不足"
+      },
+      {
+        "i": 80,
+        "verdict": "span_bad",
+        "reason": "t_head=1492.69是後段重要，不是本段因此說這個先遇到正法，strict停頓正確"
+      },
+      {
+        "i": 84,
+        "verdict": "unknown",
+        "reason": "t_head=1549.39是前段今何所在，contact正確"
+      },
+      {
+        "i": 85,
+        "verdict": "span_bad",
+        "reason": "t_head=1556.87是前段原因，非阿難白佛言世尊"
+      }
+    ]
+  },
+  "pin": {
+    "lecture_only": true,
+    "verbatim_verifiable": 13,
+    "pinned": 1,
+    "lead_in": 12,
+    "bleed": 0,
+    "no_verbatim_hit": 82
+  },
+  "batch_and_milli": {
+    "short_guide_indices": [
+      19,
+      25,
+      29,
+      45,
+      50
+    ],
+    "short_guide_reason": "下一句短文本不足6字，no-evidence不是錯位證明",
+    "fuzzy_false_anchor_indices": [
+      39,
+      85
+    ],
+    "auto_fix_applied": 0
+  },
+  "limitations": [
+    "agent逐段原音／ASR／實停對齊不是使用者人耳確認",
+    "confirmed/reviewed未代勾，L5 reviewed=false",
+    "span仍有2 bad與5 unknown，已逐項解釋，未假稱全綠"
+  ]
+}
