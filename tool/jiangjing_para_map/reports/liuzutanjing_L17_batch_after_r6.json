@@ -1,0 +1,145 @@
+[
+  {
+    "i": 11,
+    "cls": "COMM",
+    "pid": "p-s3b67f0a0",
+    "start": 0.67,
+    "end": 34.171,
+    "conf": 0.95,
+    "zero": false,
+    "text": "《坛经》第十七期，这本书的一百一十二页，僧法达问《法华经》的事，但是没有讲完。上",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 2.39
+  },
+  {
+    "i": 12,
+    "cls": "SUTRA",
+    "pid": "p-s283a792c",
+    "start": 34.171,
+    "end": 41.026,
+    "conf": 0.9,
+    "zero": false,
+    "text": "达曰：“若然者，但得解义，不劳诵经耶？”",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 2.04
+  },
+  {
+    "i": 13,
+    "cls": "COMM",
+    "pid": "p-s5dc9ab64",
+    "start": 41.026,
+    "end": 52.351,
+    "conf": 0.75,
+    "zero": false,
+    "text": "如果按照你说的那样，只要了解了佛经的义理，就不需要诵经吗？",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 2.3
+  },
+  {
+    "i": 14,
+    "cls": "SUTRA",
+    "pid": "p-s5df827e2",
+    "start": 52.351,
+    "end": 54.572,
+    "conf": 0.75,
+    "zero": false,
+    "text": "师曰：“经有何过，岂障汝念！只为迷悟在人，损益由己。口诵心行，即是转经；口诵心不",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 18.91
+  },
+  {
+    "i": 34,
+    "cls": "SUTRA",
+    "pid": "p-s9fdc958b",
+    "start": 372.525,
+    "end": 375.13,
+    "conf": 0.65,
+    "zero": false,
+    "text": "佛本为凡夫说，不为佛说。",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 3.84
+  },
+  {
+    "i": 35,
+    "cls": "COMM",
+    "pid": "p-s6f6e0333",
+    "start": 375.13,
+    "end": 419.031,
+    "conf": 0.65,
+    "zero": false,
+    "text": "佛说的所有佛经，只要是拿出来给人看的，那肯定是方便法。它也有高低之分，因为根据不",
+    "d": [
+      "fuzzy-early? -35.89s"
+    ],
+    "fix": null,
+    "rate": 2.96,
+    "fuzzy": {
+      "score": 0.25,
+      "t": 411.02
+    }
+  },
+  {
+    "i": 38,
+    "cls": "SUTRA",
+    "pid": "p-s47db62de",
+    "start": 468.965,
+    "end": 471.889,
+    "conf": 0.8,
+    "zero": false,
+    "text": "此理若不肯信者，从他退席。殊不知坐却白牛车，更于门外觅三车。",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 8.89
+  },
+  {
+    "i": 39,
+    "cls": "COMM",
+    "pid": "p-sb917135b",
+    "start": 471.889,
+    "end": 522.102,
+    "conf": 0.85,
+    "zero": false,
+    "text": "对这个《法华经》的义理都不能接受、不信的人，就从法会里离开。《法华经》里说，佛讲",
+    "d": [
+      "fuzzy-early? -10.6s"
+    ],
+    "fix": null,
+    "rate": 2.43,
+    "fuzzy": {
+      "score": 0.271,
+      "t": 482.49
+    }
+  },
+  {
+    "i": 88,
+    "cls": "SUTRA",
+    "pid": "p-s1133d3d8",
+    "start": 1582.831,
+    "end": 1589.54,
+    "conf": 0.5,
+    "zero": false,
+    "text": "听吾偈曰：自性具三身，发明成四智。",
+    "d": [
+      "no-evidence（頭部逐字/拼音皆無窗內命中）"
+    ],
+    "fix": null,
+    "rate": 2.09
+  }
+]

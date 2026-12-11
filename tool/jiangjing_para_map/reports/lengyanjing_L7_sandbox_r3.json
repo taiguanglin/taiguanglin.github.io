@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 7,
+  "status": "pass",
+  "baseline_sha256": "d9d594bd773a53147ce344770fff324fe941b28cd188a2ab013eaa4f49452e46",
+  "sandbox_sha256": "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c",
+  "final_table_sha256": "c755cc69c17d5b7fe9c92dbc104863f43f95cbc0edeffb4a953d633371274d22",
+  "structural_report": "tool/jiangjing_para_map/reports/lengyanjing_L7_structural_r3.json",
+  "structural_sha256": "7e068f58bb3cef0de18b27868afe878ffaad09e9f078ba2f25f4f9d7ee7c66ea",
+  "apply_1_changes": 115,
+  "apply_2_changes": 0,
+  "apply_3_changes": 0,
+  "apply_hashes": [
+    "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c",
+    "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c",
+    "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c"
+  ],
+  "non_target_byte_identical": true,
+  "confirmed_reviewed_preserved": true,
+  "pid_text_preserved": true,
+  "merge_check": "tool/jiangjing_para_map/reports/lengyanjing_L7_merge_check_r3.json",
+  "merge_check_sha256": "0531bbb00e950464b90f624819a4ec25e33dde6cd1a153509f0ecc2537a5b1e2",
+  "metric_comparison": {
+    "before": {
+      "late_gt_0_3": 2,
+      "early_gt_0_3": 31,
+      "within_0_3": 30,
+      "late_gt_0_7": 0,
+      "early_gt_0_7": 16,
+      "within_0_7": 47,
+      "median": -0.3,
+      "mean": -0.44,
+      "n": 63
+    },
+    "after": {
+      "late_gt_0_3": 0,
+      "early_gt_0_3": 33,
+      "within_0_3": 30,
+      "late_gt_0_7": 0,
+      "early_gt_0_7": 17,
+      "within_0_7": 46,
+      "median": -0.35,
+      "mean": -0.48,
+      "n": 63
+    },
+    "residual_adjudications": [
+      {
+        "i": 75,
+        "verdict": "corrected_post_validation",
+        "reason": "首字有@1202.180被舊1202.616切掉，改strict中點1201.966。"
+      },
+      {
+        "i": 111,
+        "verdict": "corrected_post_validation",
+        "reason": "首字如@1940.130被舊1940.495切掉，contact=性END 1939.430。"
+      },
+      {
+        "early_design": "17/48/58/70/77/81/85等早切均有長實停；不把它當晚切或錯位。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 4,
+    "after_defects": 4,
+    "chain_breaks_before": 0,
+    "chain_breaks_after": 0,
+    "no_evidence_after_indices": [
+      62
+    ],
+    "note": "62為短導言下一句，原字流與長實停支持，confirmed zero 0–2不動。"
+  },
+  "batch_verify": {
+    "before_suspects": 1,
+    "after_suspects": 1,
+    "auto_fix_not_adopted_i": 62,
+    "reason": "無新增auto-fix；短導言已逐字與實停覆核。"
+  },
+  "pin_check": {
+    "before": {
+      "verifiable": 62,
+      "pinned": 3,
+      "leadin": 58,
+      "bleed": 1,
+      "no_hit": 186
+    },
+    "after": {
+      "verifiable": 62,
+      "pinned": 3,
+      "leadin": 58,
+      "bleed": 1,
+      "no_hit": 186
+    },
+    "note": "bleed 1→1無新增；停頓轉場lead-in為設計。"
+  },
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "second_half_audit": {
+    "completed": 59,
+    "replacement_indices": [
+      75,
+      111
+    ]
+  },
+  "post_validation_amendment": "tool/jiangjing_para_map/reports/lengyanjing_L7_post_review_amendments_r3.json",
+  "post_validation_amendment_sha256": "20fcc0a5bc9de6dc1349c4970daee6d45e6fb5726a30890dcca657c2e94f0a5d"
+}

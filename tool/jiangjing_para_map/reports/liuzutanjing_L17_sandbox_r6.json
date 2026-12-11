@@ -1,0 +1,463 @@
+{
+  "lecture": 17,
+  "table": "tool/jiangjing_para_map/reports/liuzutanjing_L17_adjudication_r6.json",
+  "baseline": "/tmp/liuzutanjing_before_L17_r6.json",
+  "entries": 59,
+  "changed": 55,
+  "over_2s": [],
+  "zero_flips": [],
+  "pre_roll": {
+    "ok": true,
+    "entries": 59,
+    "groups": {
+      "contact": {
+        "n": 50,
+        "median_lead": 0.56,
+        "short_03": 0,
+        "negative": 0
+      },
+      "pause": {
+        "n": 9,
+        "median_lead": 0.916,
+        "short_03": 3,
+        "negative": 0
+      }
+    },
+    "short_contact_exception_rate": 0.0,
+    "errors": [],
+    "warnings": [
+      {
+        "i": 86,
+        "kind": "short-pause-lead",
+        "detail": "lead=0.029s; review pause/onset identity"
+      }
+    ]
+  },
+  "allowed_confirmed_boundaries": [
+    [
+      69,
+      70
+    ]
+  ],
+  "apply_sha256": [
+    "cfd1ce384e266693ac92d9de64cfb7e5d67f9b6f0dc891a1bba00050fadf0ea8",
+    "cfd1ce384e266693ac92d9de64cfb7e5d67f9b6f0dc891a1bba00050fadf0ea8",
+    "cfd1ce384e266693ac92d9de64cfb7e5d67f9b6f0dc891a1bba00050fadf0ea8"
+  ],
+  "structural_rc": 0,
+  "metric_before": {
+    "n": 36,
+    "median": -0.17,
+    "mean": -0.266,
+    "within_03": 16,
+    "within_05": 18,
+    "within_07": 20,
+    "late_07": 4,
+    "early_07": 12,
+    "outliers": [
+      {
+        "i": 23,
+        "start": 165.274,
+        "t_first": 167.65,
+        "d": -2.38,
+        "cov": 0.765
+      },
+      {
+        "i": 36,
+        "start": 419.031,
+        "t_first": 420.29,
+        "d": -1.26,
+        "cov": 0.89
+      },
+      {
+        "i": 54,
+        "start": 749.14,
+        "t_first": 749.95,
+        "d": -0.81,
+        "cov": 0.785
+      },
+      {
+        "i": 58,
+        "start": 796.282,
+        "t_first": 797.4,
+        "d": -1.12,
+        "cov": 0.825
+      },
+      {
+        "i": 60,
+        "start": 818.729,
+        "t_first": 820.33,
+        "d": -1.6,
+        "cov": 0.825
+      },
+      {
+        "i": 62,
+        "start": 881,
+        "t_first": 882.05,
+        "d": -1.05,
+        "cov": 0.76
+      },
+      {
+        "i": 64,
+        "start": 947.93,
+        "t_first": 949.03,
+        "d": -1.1,
+        "cov": 0.81
+      },
+      {
+        "i": 65,
+        "start": 976.918,
+        "t_first": 977.89,
+        "d": -0.97,
+        "cov": 0.75
+      },
+      {
+        "i": 66,
+        "start": 1003.905,
+        "t_first": 1004.74,
+        "d": -0.84,
+        "cov": 0.86
+      },
+      {
+        "i": 67,
+        "start": 1014.219,
+        "t_first": 1015.38,
+        "d": -1.16,
+        "cov": 0.895
+      },
+      {
+        "i": 68,
+        "start": 1055.004,
+        "t_first": 1056.24,
+        "d": -1.24,
+        "cov": 0.95
+      },
+      {
+        "i": 78,
+        "start": 1265.21,
+        "t_first": 1263.29,
+        "d": 1.92,
+        "cov": 0.79
+      },
+      {
+        "i": 85,
+        "start": 1501.16,
+        "t_first": 1499.6,
+        "d": 1.56,
+        "cov": 0.825
+      },
+      {
+        "i": 109,
+        "start": 1900.99,
+        "t_first": 1900.11,
+        "d": 0.88,
+        "cov": 0.865
+      },
+      {
+        "i": 113,
+        "start": 2037.77,
+        "t_first": 2034.7,
+        "d": 3.07,
+        "cov": 0.775
+      },
+      {
+        "i": 123,
+        "start": 2317.56,
+        "t_first": 2320.04,
+        "d": -2.48,
+        "cov": 0.755
+      }
+    ]
+  },
+  "metric_after": {
+    "n": 36,
+    "median": -0.62,
+    "mean": -0.672,
+    "within_03": 2,
+    "within_05": 11,
+    "within_07": 17,
+    "late_07": 2,
+    "early_07": 17,
+    "outliers": [
+      {
+        "i": 23,
+        "start": 165.274,
+        "t_first": 167.65,
+        "d": -2.38,
+        "cov": 0.765
+      },
+      {
+        "i": 36,
+        "start": 419.031,
+        "t_first": 420.29,
+        "d": -1.26,
+        "cov": 0.89
+      },
+      {
+        "i": 54,
+        "start": 749.14,
+        "t_first": 749.95,
+        "d": -0.81,
+        "cov": 0.785
+      },
+      {
+        "i": 58,
+        "start": 796.282,
+        "t_first": 797.4,
+        "d": -1.12,
+        "cov": 0.825
+      },
+      {
+        "i": 60,
+        "start": 818.729,
+        "t_first": 820.33,
+        "d": -1.6,
+        "cov": 0.825
+      },
+      {
+        "i": 62,
+        "start": 881,
+        "t_first": 882.05,
+        "d": -1.05,
+        "cov": 0.76
+      },
+      {
+        "i": 64,
+        "start": 947.93,
+        "t_first": 949.03,
+        "d": -1.1,
+        "cov": 0.81
+      },
+      {
+        "i": 65,
+        "start": 976.918,
+        "t_first": 977.89,
+        "d": -0.97,
+        "cov": 0.75
+      },
+      {
+        "i": 66,
+        "start": 1003.905,
+        "t_first": 1004.74,
+        "d": -0.84,
+        "cov": 0.86
+      },
+      {
+        "i": 67,
+        "start": 1014.219,
+        "t_first": 1015.38,
+        "d": -1.16,
+        "cov": 0.895
+      },
+      {
+        "i": 68,
+        "start": 1055.004,
+        "t_first": 1056.24,
+        "d": -1.24,
+        "cov": 0.95
+      },
+      {
+        "i": 70,
+        "start": 1114.28,
+        "t_first": 1115.28,
+        "d": -1.0,
+        "cov": 0.85
+      },
+      {
+        "i": 78,
+        "start": 1264.69,
+        "t_first": 1263.79,
+        "d": 0.9,
+        "cov": 0.91
+      },
+      {
+        "i": 105,
+        "start": 1796.02,
+        "t_first": 1796.74,
+        "d": -0.72,
+        "cov": 0.845
+      },
+      {
+        "i": 113,
+        "start": 2036.92,
+        "t_first": 2034.7,
+        "d": 2.22,
+        "cov": 0.775
+      },
+      {
+        "i": 116,
+        "start": 2151.09,
+        "t_first": 2151.83,
+        "d": -0.74,
+        "cov": 0.82
+      },
+      {
+        "i": 123,
+        "start": 2317.0,
+        "t_first": 2320.04,
+        "d": -3.04,
+        "cov": 0.755
+      },
+      {
+        "i": 126,
+        "start": 2358.72,
+        "t_first": 2359.49,
+        "d": -0.77,
+        "cov": 0.88
+      },
+      {
+        "i": 127,
+        "start": 2385.58,
+        "t_first": 2386.4,
+        "d": -0.82,
+        "cov": 0.865
+      }
+    ]
+  },
+  "batch_suspects": [
+    {
+      "i": 11,
+      "cls": "COMM",
+      "pid": "p-s3b67f0a0",
+      "start": 0.67,
+      "end": 34.171,
+      "conf": 0.95,
+      "zero": false,
+      "text": "《坛经》第十七期，这本书的一百一十二页，僧法达问《法华经》的事，但是没有讲完。上",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.39
+    },
+    {
+      "i": 12,
+      "cls": "SUTRA",
+      "pid": "p-s283a792c",
+      "start": 34.171,
+      "end": 41.026,
+      "conf": 0.9,
+      "zero": false,
+      "text": "达曰：“若然者，但得解义，不劳诵经耶？”",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.04
+    },
+    {
+      "i": 13,
+      "cls": "COMM",
+      "pid": "p-s5dc9ab64",
+      "start": 41.026,
+      "end": 52.351,
+      "conf": 0.75,
+      "zero": false,
+      "text": "如果按照你说的那样，只要了解了佛经的义理，就不需要诵经吗？",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.3
+    },
+    {
+      "i": 14,
+      "cls": "SUTRA",
+      "pid": "p-s5df827e2",
+      "start": 52.351,
+      "end": 54.572,
+      "conf": 0.75,
+      "zero": false,
+      "text": "师曰：“经有何过，岂障汝念！只为迷悟在人，损益由己。口诵心行，即是转经；口诵心不",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 18.91
+    },
+    {
+      "i": 34,
+      "cls": "SUTRA",
+      "pid": "p-s9fdc958b",
+      "start": 372.525,
+      "end": 375.13,
+      "conf": 0.65,
+      "zero": false,
+      "text": "佛本为凡夫说，不为佛说。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 3.84
+    },
+    {
+      "i": 35,
+      "cls": "COMM",
+      "pid": "p-s6f6e0333",
+      "start": 375.13,
+      "end": 419.031,
+      "conf": 0.65,
+      "zero": false,
+      "text": "佛说的所有佛经，只要是拿出来给人看的，那肯定是方便法。它也有高低之分，因为根据不",
+      "d": [
+        "fuzzy-early? -35.89s"
+      ],
+      "fix": null,
+      "rate": 2.96,
+      "fuzzy": {
+        "score": 0.25,
+        "t": 411.02
+      }
+    },
+    {
+      "i": 38,
+      "cls": "SUTRA",
+      "pid": "p-s47db62de",
+      "start": 468.965,
+      "end": 471.889,
+      "conf": 0.8,
+      "zero": false,
+      "text": "此理若不肯信者，从他退席。殊不知坐却白牛车，更于门外觅三车。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 8.89
+    },
+    {
+      "i": 39,
+      "cls": "COMM",
+      "pid": "p-sb917135b",
+      "start": 471.889,
+      "end": 522.102,
+      "conf": 0.85,
+      "zero": false,
+      "text": "对这个《法华经》的义理都不能接受、不信的人，就从法会里离开。《法华经》里说，佛讲",
+      "d": [
+        "fuzzy-early? -10.6s"
+      ],
+      "fix": null,
+      "rate": 2.43,
+      "fuzzy": {
+        "score": 0.271,
+        "t": 482.49
+      }
+    },
+    {
+      "i": 88,
+      "cls": "SUTRA",
+      "pid": "p-s1133d3d8",
+      "start": 1582.831,
+      "end": 1589.54,
+      "conf": 0.5,
+      "zero": false,
+      "text": "听吾偈曰：自性具三身，发明成四智。",
+      "d": [
+        "no-evidence（頭部逐字/拼音皆無窗內命中）"
+      ],
+      "fix": null,
+      "rate": 2.09
+    }
+  ],
+  "ok": true
+}

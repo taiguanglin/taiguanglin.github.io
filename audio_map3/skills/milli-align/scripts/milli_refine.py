@@ -2,10 +2,14 @@
 """milli_refine — 套用 adjudication table 到目標講次（milli-align skill §7.4）.
 
 table 格式（JSON list）：每筆 {"i", "start", "end"?, "conf", "method"?, "zero"?, "note"?}
-  - start 為本段「實際念出第一個字」的 run-onset（毫秒級）。
+  - start 為本段播放起點（毫秒級）；若系列採 own_first／段前預留制，另在 table
+    以 own_first、lead 記錄語義首字與預留，不得把 start 強制解讀為首字 onset。
   - 缺 end → 由鏈推導（end[i] = start[next READ]；末段 = duration）。
   - 音訊證實的插講交疊可加 "preserve_end": true 保留明示 end；須附 note，
     不得用於 zero 或末個 READ。這是例外通道，一般 end 仍由鏈重推。
+  - 下一 READ 已前移、上一 READ 卻是 confirmed 時，可在下一 READ 加
+    "preserve_confirmed_boundary": true＋音訊 note，保留上一人工 end 與交疊／留縫；
+    未明示時照舊 abort，絕不改寫 confirmed 段。
   - 缺 start（null）→ 保留現值，只改 conf/zero。
   - 未列出的段落 → 完全保留現值；鏈 pass 會修其 end。
 
@@ -130,6 +134,22 @@ def main():
     reads = sorted((reads_before - table_zero) | table_read)
     preserved_ends = {i: float(e["end"]) for i, e in by_i.items()
                       if e.get("preserve_end")}
+    preserved_confirmed = set()
+    for b, e in by_i.items():
+        if not e.get("preserve_confirmed_boundary"):
+            continue
+        earlier = [a for a in reads if a < b]
+        if not earlier:
+            print(f"abort: preserve_confirmed_boundary 段 [{b}] 沒有前一 READ")
+            sys.exit(2)
+        a = earlier[-1]
+        if not paras[a].get("confirmed") or paras[b].get("confirmed"):
+            print(f"abort: preserve_confirmed_boundary {(a, b)} 必須是 confirmed→未 confirmed")
+            sys.exit(2)
+        if not e.get("note"):
+            print(f"abort: preserve_confirmed_boundary 段 [{b}] 缺少音訊例外 note")
+            sys.exit(2)
+        preserved_confirmed.add((a, b))
     for i in preserved_ends:
         if by_i[i].get("zero") or by_i[i].get("end") is None:
             print(f"abort: preserve_end 段 [{i}] 必須是有明示 end 的非 zero READ")
@@ -141,6 +161,12 @@ def main():
             print(f"abort: preserve_end 段 [{i}] 缺少音訊例外 note")
             sys.exit(2)
     for a, b in zip(reads, reads[1:]):
+        if (a, b) in preserved_confirmed:
+            continue  # 人工 end 不可侵犯；交疊／留縫由下方安全網逐對核准。
+        if paras[a].get("confirmed") and paras[a]["end"] != paras[b]["start"]:
+            print(f"abort: 鏈接 {(a, b)} 會改寫 confirmed 段 [{a}] 的 end；"
+                  f"請在 [{b}] 明示 preserve_confirmed_boundary＋音訊 note，或重裁")
+            sys.exit(2)
         if paras[a]["end"] != paras[b]["start"]:
             paras[a]["end"] = paras[b]["start"]
     if reads and dur:
@@ -157,12 +183,14 @@ def main():
               f"（段 {bad_span}）—— table 的 start 互相衝突？")
         sys.exit(2)
     unlinked = [(a, b) for a, b in zip(reads, reads[1:])
-                if paras[a]["end"] != paras[b]["start"] and a not in preserved_ends]
+                if paras[a]["end"] != paras[b]["start"]
+                and a not in preserved_ends and (a, b) not in preserved_confirmed]
     if unlinked:
         print(f"abort: 鏈仍有破口 {unlinked}")
         sys.exit(2)
-    if preserved_ends:
-        print(f"warn: 音訊例外 preserve_end {sorted(preserved_ends)}；"
+    if preserved_ends or preserved_confirmed:
+        print(f"warn: 音訊例外 preserve_end {sorted(preserved_ends)}、"
+              f"preserve_confirmed_boundary {sorted(preserved_confirmed)}；"
               "這些交疊／留縫已逐段記錄，不算鏈破口")
 
     def prev_read_end(i):

@@ -40,7 +40,7 @@ def digest(value) -> str:
     return hashlib.sha256(canonical(value).encode()).hexdigest()
 
 
-def audit_lecture(number: str, lecture: dict) -> dict:
+def audit_lecture(number: str, lecture: dict, allowed_confirmed_boundaries=frozenset()) -> dict:
     ps = lecture["paragraphs"]
     duration = lecture.get("duration")
     reads = [i for i, p in enumerate(ps) if p["end"] > p["start"]]
@@ -49,8 +49,17 @@ def audit_lecture(number: str, lecture: dict) -> dict:
     inversions = [{"i": i, "previous_start": ps[i - 1]["start"], "start": ps[i]["start"]}
                   for i in range(1, len(ps)) if ps[i]["start"] < ps[i - 1]["start"]]
     chain = []
+    allowed_deltas = []
+    invalid_allowances = []
     for a, b in zip(reads, reads[1:]):
         delta = ps[a]["end"] - ps[b]["start"]
+        if (a, b) in allowed_confirmed_boundaries:
+            item = {"i": a, "next_read": b, "delta": round(delta, 6),
+                    "kind": "overlap" if delta > 0 else "gap"}
+            if ps[a].get("confirmed") and not ps[b].get("confirmed") and abs(delta) > 0.0005:
+                allowed_deltas.append(item)
+                continue
+            invalid_allowances.append(item)
         if abs(delta) > 0.0005:
             chain.append({"i": a, "next_read": b, "delta": round(delta, 6),
                           "kind": "overlap" if delta > 0 else "gap"})
@@ -68,6 +77,8 @@ def audit_lecture(number: str, lecture: dict) -> dict:
         "confirmed": sum(bool(p.get("confirmed")) for p in ps),
         "reviewed": bool(lecture.get("reviewed")), "negative": negative,
         "inversions": inversions, "chain_defects": chain,
+        "allowed_confirmed_boundary_deltas": allowed_deltas,
+        "invalid_allowed_confirmed_boundaries": invalid_allowances,
         "wide_zero": wide_zero, "unflagged_zero": unflagged_zero,
         "last_read_error": last_error, "duplicate_pids": sorted({p for p in pids if pids.count(p) > 1}),
         "defect_count": (len(negative) + len(inversions) + len(chain) + len(wide_zero)
@@ -81,7 +92,19 @@ def main() -> int:
     ap.add_argument("--lectures", default="6-27")
     ap.add_argument("--out", type=Path)
     ap.add_argument("--require-clean", action="store_true")
+    ap.add_argument("--allow-confirmed-boundary", action="append", default=[],
+                    metavar="LECTURE:PREV:NEXT", help="documented confirmed READ boundary exception")
     args = ap.parse_args()
+    allowed = {}
+    for spec in args.allow_confirmed_boundary:
+        try:
+            lecture, prev, nxt = (str(int(x)) for x in spec.split(":"))
+            if int(nxt) <= int(prev):
+                raise ValueError("next READ index must exceed previous READ index")
+        except ValueError as exc:
+            print(f"FATAL: invalid --allow-confirmed-boundary {spec!r}: {exc}")
+            return 2
+        allowed.setdefault(lecture, set()).add((int(prev), int(nxt)))
     current = json.loads(SO_T.read_text(encoding="utf-8"))
     baseline = json.loads(args.baseline.read_text(encoding="utf-8"))
     targets = set(parse_lectures(args.lectures))
@@ -95,7 +118,7 @@ def main() -> int:
             fatal = True
             continue
         before = audit_lecture(number, old)
-        after = audit_lecture(number, lecture)
+        after = audit_lecture(number, lecture, allowed.get(number, set()))
         after["baseline_sha256"] = before["sha256"]
         report["lectures"][number] = after
         old_ps, new_ps = old["paragraphs"], lecture["paragraphs"]
@@ -111,6 +134,9 @@ def main() -> int:
                     if canonical(a) != canonical(b):
                         report["protection_errors"].append({"lecture": number, "i": i, "kind": "confirmed/golden"})
                         fatal = True
+        if after["invalid_allowed_confirmed_boundaries"]:
+            report["protection_errors"].append({"lecture": number, "kind": "invalid-confirmed-boundary-allowance"})
+            fatal = True
         if old.get("reviewed") != lecture.get("reviewed"):
             report["protection_errors"].append({"lecture": number, "kind": "reviewed"})
             fatal = True

@@ -1,0 +1,205 @@
+[
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "重看正@0.820、嚴@1.140、經@1.420、第@1.980、七@2.380、期@2.680；strict=0.212229–0.841771、soft=0.207708–0.845354，0.620在開場實停且早於正，後續1.779667–2.032542已在第七期詞中，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "重看前段看@30.100–30.220與阿@32.340、難@32.480、言@32.660；strict兩片30.503396–31.577146與31.586854–32.090125間隔0.009708s，合併後31.835在長實停且早於阿，來源[4,6]共用首次經文，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "重看前段眾@34.620–34.860與阿@35.440、難@35.580、說@35.760、我@36.280、經@36.480、我@36.900、以@37.100、前@37.200；strict/soft=34.850354–35.159729，35.006在實停中點且早於阿難說我以前，合併[5,7]白話集中，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "重看60–68／62–70切片，前段統稱後是心@62.71/62.76、呢@62.95/62.98、那@63.53/63.58、個@63.71/63.76，再到《楞伽經》理；舊63.443會切掉心呢那個。strict=61.813667–62.722292，62.268在實停且早於雙窗心，−1.175s修正成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "重看前段的@81.060–81.360與還@81.750、有@81.890、其@82.610、他@82.750、眾@82.950、生@83.110；strict=81.231271–81.813979，81.509在實停且早於還有其他眾生，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "重看前段的@98.650–98.920與但@99.910、是@100.030、這@100.190、在@100.670；strict兩片98.825271–99.609833與99.614854–99.974562間隔0.005021s，合併後99.787在實停且早於但是在這裡，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "重看227–235／229–237切片，前段心法哈@229.01後是對@231.83/231.85、我@232.09/232.13、們@232.19/232.21、繼@232.37、續@232.53；strict=229.253417–231.909979，230.576在長實停且早於對我們繼續，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "重看前段看@233.230–233.650與我@235.230、今@235.450、思@235.750、維@235.930、記(即)@236.410；strict=233.639375–235.348125，234.492在長實停且早於我今思惟，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "重看前段心@254.490–254.710與水(隨)@255.440、手(所)@255.640、何@255.800、處@255.980、心@256.260、著@256.440；strict=255.017896–255.426542，255.217在實停且早於隨所何處，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "重看前段著看@299.140–299.460與我@300.010、怎@300.190、麼@300.290、說@300.390、我@300.730、告@300.910、他@301.090、們@301.250；strict=299.716000–300.029250，299.873在實停且早於佛告口語，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "重看前段看@405.500–405.740與所@405.860、有@406.040、題(體)@406.260、者@406.480；看END至所onset無strict/soft實停，406.542292後的停頓已在若有體者之後，contact=405.740正確。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "重看463–471／465–473切片，前段你的面後是這@467.56/467.60、樣@467.70/467.74、一@467.86/467.88、說@467.96、話@468.22/468.36、阿@468.40/468.46、南@468.50；strict=465.276458–467.147625，466.205在長實停且早於這樣一說，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "重看前段象@517.700–517.920與那@518.350、麼@518.490、阿@518.730、納@518.850、斯@519.030、強@519.210、調@519.370；strict=517.798333–518.394396，518.091在實停且早於那麼阿難強調，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "重看前段西@623.400–623.630與我(若)@623.960、見@624.140、物@624.340、者@624.580；西END至若onset無實停，contact=623.630正確，未吸附625.903187後的停頓。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "重看前段心@639.750–639.990與這@640.310、個@640.470、了@640.570、能@640.770、了@640.950、之@641.110、的@641.290、心@641.410；contact=心END 639.990正確，未吸附642.659771後的停頓。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "重看918–926／920–928切片，前段一體說法不能成立@920.01–920.35後是這@922.92/922.94、一/段@923.04/923.08、重@923.36、新@923.50/923.52、總@923.78/923.80、結@923.92/923.94；strict=920.702875–922.621125，921.640在長實停且早於這一段，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "重看前段話@953.270–953.510與多@952.790、體@952.990、的@953.170、話@953.270、則@953.650、從@953.870、多@954.070、人@954.210；strict=953.441146–953.709104，953.589在實停且早於多體者則成多人，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "重看954–964／956–966切片，前段合體維度@956.15/956.35後是我(有)@960.57、多@960.87、題@961.13、者@961.31、啊@961.61/961.63、為@961.79/961.81、什@961.95/961.97、麼@962.03/962.05；strict=956.884312–958.391625，957.638在長實停且早於有多體者，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "重看前段到@997.950–998.250與狗(若)@999.280、不@999.500、變(遍)@999.660、者@999.880、登(當)@1000.670、魯(汝)@1000.870、出(觸)@1001.070、土(頭)@1001.270；strict=998.690021–999.008375，998.847在實停且早於若不遍者，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "重看前段見@1183.750–1183.990與那@1185.910、麼@1186.090、接@1186.230、下@1186.390、來@1186.510、我@1186.690、又@1186.850、回@1187.030、到@1187.210；strict=1184.167688–1186.054750，1185.105在長實停且早於那麼接下來，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "重看1414–1422／1416–1424切片，前段當在中間@1415.61–1416.15後是先@1418.83/1418.87、說@1419.05/1419.09、內@1419.39/1419.43、無@1419.63/1419.69、內@1420.11/1420.13、無@1420.29/1420.33、所@1420.47、見@1420.63/1420.69；strict=1416.375167–1418.904667，1416.961在長實停且早於先說內無所見，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "重看前段的@1538.310–1538.490與我@1539.130、在@1539.370、深@1539.590、我@1540.550、在@1540.710、順@1540.890、德@1541.090；strict=1538.489167–1539.130062，1538.918在實停且早於若在身者，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "重看1587–1595／1589–1597切片，前段但是你看不到啊所以心也不在内到1590.82，之後才是我@1591.47/1591.51、在@1591.67/1591.73、處@1591.97/1591.99、著@1592.19/1592.21、為@1592.61/1592.63、有@1592.75/1592.79、所@1592.93/1592.97、表@1593.09/1593.15；strict=1590.836083–1591.538021，1591.187在實停且早於若在處者，+4.107s修正成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "重看1697–1705／1699–1707切片，前段雜亂的問題啊@1699.79/1699.81後是接@1702.30、下@1702.46、來@1702.58及阿難又說；strict=1699.819458–1702.268479，1700.776在長實停且早於接下來，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "重看1700–1708／1702–1710切片，前段接下來阿難又說完整到1704.16附近，之後是我@1704.45/1704.49、所@1704.69/1704.71、說@1704.93、中@1705.15/1705.17、非@1705.39/1705.41、此@1705.63/1705.65、二@1705.83/1705.85、種@1705.99/1706.01；strict=1704.204271–1704.575000，1704.390在實停且早於我所說中，+1.190s修正成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "重看前段況@1722.440–1722.730與瞬(如)@1723.780、間(世)@1724.000、不@1724.980、是@1725.220、尊@1725.400、严@1725.540、以@1726.110；strict=1722.683417–1723.353813，1723.010在實停且早於如世尊言，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "重看前段中@1870.270–1870.510與如@1871.350、果@1871.530、你@1872.070、的@1872.250、心@1872.430、同@1872.770、時@1872.970、有@1873.130、知@1874.310；strict=1870.525125–1871.444833，1870.983在實停且早於如果你的心同時，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "重看前段了@1913.960–1914.180與因@1914.400、為@1914.560、心@1914.900、心@1915.700、是@1915.940、知@1916.140、道@1916.300；了END至因onset無strict/soft實停，contact=1913.960正確，未吸附1915.278583後的停頓。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "重看前段哈@2078.700–2078.990與這@2079.930、一@2080.090、期@2080.170、就@2080.450、講@2080.830、到@2081.070、這@2081.330、里@2081.470–2081.590；strict=2078.887271–2079.676167，2079.276在實停且早於這一期，末READ end=duration=2083.420，未改動成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

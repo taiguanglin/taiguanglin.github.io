@@ -8,12 +8,14 @@
 > [`skills/lengyanjing-milli-align/SKILL.md`](skills/lengyanjing-milli-align/SKILL.md)；差異實證見
 > [`GOLDEN_ANALYSIS.md`](skills/lengyanjing-milli-align/GOLDEN_ANALYSIS.md) 與
 > `tool/jiangjing_para_map/reports/lengyanjing_golden_review_analysis_20261211.json`。
-> **《六祖壇經》專用規則（L2–L11 人工 golden 校准）** →
+> **《六祖壇經》專用規則（L2–L11 全講＋L17 前70段人工 golden 校准）** →
 > [`skills/liuzutanjing-milli-align/SKILL.md`](skills/liuzutanjing-milli-align/SKILL.md)；
 > L2/L3 差異見 [`GOLDEN_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_ANALYSIS.md)，
 > L4/L5 回歸見 [`GOLDEN_L4_L5_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_L4_L5_ANALYSIS.md)，
 > L6/L7 最新人工反例見 [`GOLDEN_L6_L7_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_L6_L7_ANALYSIS.md)；
-> L10/L11 後半場晚切與停頓／預留量校準見 [`GOLDEN_L10_L11_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_L10_L11_ANALYSIS.md)。
+> L10/L11 後半場晚切與停頓／預留量校準見 [`GOLDEN_L10_L11_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_L10_L11_ANALYSIS.md)；
+> L17 前70段人工 diff、contact 系統性晚切與強制 lead 防線見
+> [`GOLDEN_L17_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_L17_ANALYSIS.md)。
 > 本檔＝資料模型、產線、UI 操作、已知限制。SoT JSON：`audio_map3/<series>.json`
 > （`ganen / sishierzhang / lengqie / liuzutanjing / lengyanjing`）。
 

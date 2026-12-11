@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 17,
+  "round": 6,
+  "created_at": "2026-12-11T18:24:43.318315+08:00",
+  "SoT": "audio_map3/liuzutanjing.json",
+  "SoT_sha256": "cfd1ce384e266693ac92d9de64cfb7e5d67f9b6f0dc891a1bba00050fadf0ea8",
+  "sandbox_sha256": "cfd1ce384e266693ac92d9de64cfb7e5d67f9b6f0dc891a1bba00050fadf0ea8",
+  "SoT_equals_sandbox": true,
+  "target_indices": [
+    70,
+    128
+  ],
+  "target_count": 59,
+  "changed_starts": 55,
+  "human_confirmed_indices_protected": [
+    0,
+    69
+  ],
+  "non_target_lectures_identical": true,
+  "pid_text_unchanged": true,
+  "reviewed": false,
+  "agent_did_not_set_confirmed_or_reviewed": true,
+  "independent_review": {
+    "accept": 11,
+    "replace": 36,
+    "note_fix": 12,
+    "raw_context_rechecked": true
+  },
+  "pre_roll": {
+    "contact": {
+      "n": 50,
+      "median_lead": 0.56,
+      "short_03": 0,
+      "negative": 0
+    },
+    "pause": {
+      "n": 9,
+      "median_lead": 0.916,
+      "short_03": 3,
+      "negative": 0
+    }
+  },
+  "pre_roll_errors": 0,
+  "pre_roll_warnings": 1,
+  "idempotence": {
+    "apply1_changes_including_method_end": 59,
+    "apply2_changes": 0,
+    "apply3_changes": 0
+  },
+  "structural": {
+    "negative": 0,
+    "inversions": 0,
+    "unauthorized_chain_defects": 0,
+    "allowed_confirmed_boundary": [
+      [
+        69,
+        70
+      ]
+    ],
+    "last_read_end": 2437.263,
+    "duration": 2437.263
+  },
+  "residuals": {
+    "metric_target_outliers": 8,
+    "batch_target_suspects": [
+      88
+    ],
+    "span_target_bad": [
+      88
+    ],
+    "span_target_unknown": [
+      86,
+      87,
+      98,
+      112,
+      120
+    ],
+    "pin_target_lead_in": 8,
+    "pin_target_bleed": 0
+  },
+  "recitation_order": "no_merge_required",
+  "verification_commands": {
+    "sync_para_pids": "OK all five series",
+    "books2ebook_pytest": "117 passed",
+    "word2ebook_pytest": "688 passed, 5 warnings",
+    "check_site": "SITE CHECK OK",
+    "git_diff_check": "PASS"
+  },
+  "earcheck": "tool/jiangjing_para_map/reports/liuzutanjing_L17_earcheck_r6.md",
+  "limitations": [
+    "[88] remains span_bad with conf=0.50 and highest-priority human earcheck",
+    "metric/span/pin non-coverage is not proof of correctness",
+    "L17 reviewed=false; public ebook intentionally does not inject this lecture yet"
+  ]
+}

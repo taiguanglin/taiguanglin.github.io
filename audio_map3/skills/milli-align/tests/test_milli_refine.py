@@ -89,6 +89,30 @@ class MilliRefineTests(unittest.TestCase):
         self.apply(table)
         self.assertEqual(self.path.read_text(encoding="utf-8"), second)
 
+    def test_confirmed_boundary_requires_explicit_exception(self):
+        self.write_doc([para(0.0, 10.0, confirmed=True), para(10.0, 20.0), para(20.0, 30.0)])
+        before = self.path.read_text(encoding="utf-8")
+        with self.assertRaises(SystemExit) as cm:
+            self.apply([{"i": 1, "start": 9.0, "zero": False},
+                        {"i": 2, "start": 20.0, "zero": False}])
+        self.assertEqual(cm.exception.code, 2)
+        self.assertEqual(self.path.read_text(encoding="utf-8"), before)
+
+    def test_preserve_confirmed_boundary_allows_only_documented_overlap(self):
+        self.write_doc([para(0.0, 10.0, confirmed=True), para(10.0, 20.0), para(20.0, 30.0)])
+        table = [{"i": 1, "start": 9.0, "zero": False,
+                  "preserve_confirmed_boundary": True,
+                  "note": "L17 人工前段 END 不動；本段保留 1 秒段前預留"},
+                 {"i": 2, "start": 20.0, "zero": False}]
+        self.apply(table)
+        ps = json.loads(self.path.read_text())["lectures"]["1"]["paragraphs"]
+        self.assertEqual((ps[0]["start"], ps[0]["end"]), (0.0, 10.0))
+        self.assertEqual((ps[1]["start"], ps[1]["end"]), (9.0, 20.0))
+        self.assertTrue(ps[0]["confirmed"])
+        second = self.path.read_text(encoding="utf-8")
+        self.apply(table)
+        self.assertEqual(self.path.read_text(encoding="utf-8"), second)
+
     def test_new_inversion_behind_confirmed_zero_aborts_without_write(self):
         self.write_doc([para(0.0, 10.0), para(10.0, 10.0, zero=True, confirmed=True),
                         para(20.0, 30.0)])

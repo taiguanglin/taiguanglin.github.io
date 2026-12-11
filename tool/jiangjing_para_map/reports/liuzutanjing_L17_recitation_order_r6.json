@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "series": "liuzutanjing",
+  "lecture": 17,
+  "round": 6,
+  "stage": "applied_r6",
+  "ebook_SoT_pid_text_match": true,
+  "paragraphs": 129,
+  "sutra_segments_checked": 12,
+  "consecutive_unprotected_sutra_pairs": [],
+  "start_inversions": [],
+  "recited_together_candidates": [],
+  "decision": "no_merge_required",
+  "reason": "Final target SUTRA segments remain chronologically followed by COMM; no S1S2E1E2 reversal. Parser/text/pids unchanged.",
+  "sutra_order": [
+    {
+      "i": 73,
+      "start": 1204.62,
+      "next_kind": "COMM",
+      "next_start": 1206.354
+    },
+    {
+      "i": 75,
+      "start": 1224.31,
+      "next_kind": "COMM",
+      "next_start": 1231.66
+    },
+    {
+      "i": 86,
+      "start": 1539.801,
+      "next_kind": "COMM",
+      "next_start": 1542.96
+    },
+    {
+      "i": 88,
+      "start": 1582.831,
+      "next_kind": "COMM",
+      "next_start": 1589.54
+    },
+    {
+      "i": 90,
+      "start": 1625.9,
+      "next_kind": "COMM",
+      "next_start": 1629.54
+    },
+    {
+      "i": 92,
+      "start": 1637.85,
+      "next_kind": "COMM",
+      "next_start": 1641.54
+    },
+    {
+      "i": 94,
+      "start": 1646.38,
+      "next_kind": "COMM",
+      "next_start": 1649.61
+    },
+    {
+      "i": 96,
+      "start": 1659.89,
+      "next_kind": "COMM",
+      "next_start": 1663.19
+    },
+    {
+      "i": 98,
+      "start": 1666.24,
+      "next_kind": "COMM",
+      "next_start": 1671.53
+    },
+    {
+      "i": 100,
+      "start": 1696.4,
+      "next_kind": "COMM",
+      "next_start": 1704.966
+    },
+    {
+      "i": 112,
+      "start": 2033.68,
+      "next_kind": "COMM",
+      "next_start": 2036.92
+    },
+    {
+      "i": 120,
+      "start": 2283.56,
+      "next_kind": "COMM",
+      "next_start": 2285.02
+    }
+  ],
+  "work_table_sha256": "276352f4dfa1b3fe3163094f1df0c417d6a0a8faa63cb75d8976cb6da1c5be24",
+  "applied_sha256": "cfd1ce384e266693ac92d9de64cfb7e5d67f9b6f0dc891a1bba00050fadf0ea8"
+}

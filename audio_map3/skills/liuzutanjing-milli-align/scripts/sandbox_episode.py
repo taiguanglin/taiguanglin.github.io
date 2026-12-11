@@ -79,6 +79,25 @@ def main() -> int:
         return 2
     summary = {"lecture": int(n), "table": str(args.table), "baseline": str(args.baseline),
                "entries": len(table), "changed": 0, "over_2s": [], "zero_flips": []}
+    pre_roll = load_module("sandbox_pre_roll", DEDICATED / "pre_roll_audit.py")
+    pre_roll_report = pre_roll.audit_table(table)
+    (args.workdir / "pre_roll.json").write_text(
+        json.dumps(pre_roll_report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    summary["pre_roll"] = {k: v for k, v in pre_roll_report.items() if k != "rows"}
+    if not pre_roll_report["ok"]:
+        print(f"FATAL: pre-roll audit failed；見 {args.workdir / 'pre_roll.json'}")
+        return 2
+    allowed_confirmed = []
+    for e in table:
+        if not e.get("preserve_confirmed_boundary"):
+            continue
+        b = e["i"]
+        earlier = [j for j in range(b) if ps[j]["end"] > ps[j]["start"]]
+        if not earlier:
+            print(f"FATAL: preserve_confirmed_boundary [{b}] 沒有前一 READ")
+            return 2
+        allowed_confirmed.append((earlier[-1], b))
+    summary["allowed_confirmed_boundaries"] = allowed_confirmed
     for e in table:
         p = ps[e["i"]]
         delta = float(e["start"]) - p["start"]
@@ -107,6 +126,8 @@ def main() -> int:
     audit.SO_T = target
     sys.argv = ["audit_alignment.py", "--baseline", str(args.baseline), "--lectures", n,
                 "--out", str(args.workdir / "structural.json")]
+    for a, b in allowed_confirmed:
+        sys.argv.extend(["--allow-confirmed-boundary", f"{n}:{a}:{b}"])
     if args.require_clean:
         sys.argv.append("--require-clean")
     with (args.workdir / "structural.txt").open("w", encoding="utf-8") as log:
