@@ -1,20 +1,21 @@
 ---
 name: lengyanjing-milli-align
 description: >-
-  《楞嚴經》專用「段落↔音檔」毫秒級對齊 skill。依 L1、L2 全講及 L3 前半人工
-  confirmed golden 校准：逐一重查原音與字級流，先合併近鄰實體停頓，再判內容轉場；
-  禁止把 contact 一律落到前段末字 END、只看 own_first 前最後停頓或整批固定減秒。
+  《楞嚴經》專用「段落↔音檔」毫秒級對齊 skill。依 L1–L3 全講人工 confirmed
+  golden 校准：逐一重查原音與字級流，先合併近鄰實體停頓，再判內容轉場；
+  後半段強制比較較早／現選完整段頭，禁止 contact 一律落到前段末字 END、
+  長洞或印字詞組硬否決、短收尾一概歸下段，以及整批固定減秒。
   用於 audio_map3/lengyanjing.json 的段落校時、zero/READ 覆核與後續講次對齊。
 ---
 
 # 楞嚴經專用毫秒級段落對齊
 
-本 skill 優先於 `../milli-align/SKILL.md` 的通用 contact／最後停頓規則；通用工具、ASR 洞與保護流程仍適用。人工差異數據與案例見 [`GOLDEN_ANALYSIS.md`](GOLDEN_ANALYSIS.md)，跨 session 與逐段 checkpoint 見 `../audio-boundary-review/SKILL.md`。
+本 skill 優先於 `../milli-align/SKILL.md` 的通用 contact／最後停頓規則；通用工具、ASR 洞與保護流程仍適用。人工差異數據與案例見 [`GOLDEN_ANALYSIS.md`](GOLDEN_ANALYSIS.md)，可重算明細見 `tool/jiangjing_para_map/reports/lengyanjing_golden_review_analysis_20261211.json`，跨 session 與逐段 checkpoint 見 `../audio-boundary-review/SKILL.md`。
 
 ## 1. 人工 golden 與施工範圍
 
 1. 開始前 `git fetch origin main`，核對本地／遠端與工作樹；不得以舊裁決表覆蓋較新人工版。先快照 SoT 並記 SHA-256。
-2. 2026-12-09 基準 `237c244`：L1 99/99、L2 80/80 confirmed 且 reviewed=true；L3[0]–[50] confirmed。這些段的 `pid/text/start/end/conf/method/confirmed/zero` 及講層 `reviewed` 全凍結。之後若有新版，以新版為準。
+2. 2026-12-11 對帳基準：SoT SHA-256 `1dd7dde5ea06d9bfa2010e1b9b1c43d9f07f8e31f71e907364809f8fdfc3ffea`；**L1 99/99、L2 80/80、L3 101/101 confirmed 且 reviewed=true**。這些段的 `pid/text/start/end/conf/method/confirmed/zero` 及講層 `reviewed` 全凍結。舊基準 `237c244` 的「L3 僅[0]–[50]人工」已被完整人工版取代；之後若有新版，以新版為準。
 3. **confirmed 段尾也是鐵錨**：調整下一個未確認段 start 會改前一 confirmed 段 end 時，該邊界不可動。此段仍可核 own_first、zero 與右邊界，note 明記左邊界受保護。
 4. 只動指定的未確認段；其他講次與非目標段 canonical JSON byte-identical。agent 永不代勾 `confirmed`／`reviewed`。
 5. `method=ngram` 可能只是 UI 存回格式，不能据它推斷證據或演算法。
@@ -24,7 +25,7 @@ description: >-
 
 1. 依各講 `audio` 檔名解析日期，**日期升冪、同日期再依講次數字升冪**；講內依 `paragraphs[]` 索引逐一處理，不跳講、不跳段、不由最新日期倒做。使用者人工 confirmed 段只保護與對帳，不重裁。
 2. 總進度固定為 `tool/jiangjing_para_map/reports/lengyanjing_audio_boundary_progress.json`；當講完整累積工作表為 `lengyanjing_L<N>_adjudication_rN_work.json`。每段 commit 後立即更新 `current_lecture/current_audio/next_i/completed_indices/completed_lectures/pending_lectures/baseline/evidence/work_table/final_table`、兩份 SHA 與 `readback_valid`。
-3. 每講依序完成：逐段初裁 → root 高風險覆核 → 正式表 → structural／sandbox／earcheck → SoT 三次冪等套用。全部齊備才把該講列入 `completed_lectures`，再初始化下一個日期的講次；舊 rN 與 `lecture_history` 永不覆寫。
+3. 每講依序完成：逐段初裁 → root 高風險覆核 → **後半全量補強稽核與合併檢查** → 正式表 → structural／sandbox／earcheck → SoT 三次冪等套用。全部齊備才把該講列入 `completed_lectures`，再初始化下一個日期的講次；舊 rN 與 `lecture_history` 永不覆寫。後半稽核另存 `<series>_L<N>_second_half_audit_rN_work.json`，並在總進度 `second_half_audit` 逐段記 `completed_indices/next_i/replacement_indices/SHA/readback_valid`。
 4. 新 session 先讀本 skill、`../audio-boundary-review/SKILL.md` §0.1、總進度與工作表，再執行：
    ```bash
    python3 audio_map3/skills/audio-boundary-review/scripts/progress_checkpoint.py inspect --series lengyanjing
@@ -52,10 +53,10 @@ description: >-
 4. **建立完整停頓候選**：至少掃 `own_first−12s … own_first+0.3s`，並涵蓋前段短收尾句之前及舊 start 前後。列出 strict/soft 全部候選，不得只列「own_first 前最後一個」。
 5. **先合併停頓碎片**：同門檻相鄰事件間隔 **≤0.10s** 先合併，再量長度與取位。strict/soft 可互補證明，但不得把不同門檻的事件無條件疊成超長停頓。
 6. **選內容轉場**：前段主體在左、本段話題在右才是轉場。前段短收尾句可以作下段聽覺 lead-in；不能只因收尾句印字屬前段就否決它前面的停頓。
-7. **否決錯候選，而非自動退 contact**：切在詞中、經文主句中、長篇前段材料續講或 ASR 假隙者淘汰，繼續比較其他較早／較晚實停。若被吞文字其實是本段開頭，先修 own_first。**L3 r3 覆核反例：[75] 早停切「途｜中」、[91] 切「出｜去」、[92] 拆「一個人出去了」，三者都必須撤回前移並取前段末字 END；「有更早實停」絕不等於「可以切詞組」。**
+7. **否決錯候選，而非自動退 contact**：切在經文主句、長篇前段材料續講或 ASR 假隙者淘汰，繼續比較其他較早／較晚實停；若被吞文字其實是本段開頭，先修 own_first。**但印字詞組不是絕對邊界**：完整人工版 L3[75]=1352.633 採用「途｜中獨歸」短收尾前實停，[92]=1760.318 採用「一個｜人出去了」之間的實停；因此短收尾可作 lead-in 時不能僅憑「切詞」硬否決。仍須證明沒有吞掉前段長篇主句、沒有破壞本段完整首詞；[91]=1745.820 也不是舊 contact 1746.620，顯示每例都要回到原音，不能拿案例當固定 offset。
 8. **取位**：已選停頓後才比較候選位置。通用 `.374/.560/.650/.780 × gap` 只作起點；長停另看 .65–.85，短停看停頓末−0.1s。人工值離散，禁止固定係數或全域 ±0.1／−1.3s。
 9. **contact 是最後退路**：只有完整候選掃完、strict/soft 都沒有可用實停，才取前段末內容字精確 END。若停頓邊緣與自然語句起點略有偏移，須記實停與字級證據，不得為遷就公式腰斬詞語。
-10. **打結逐例判**：第一遍若已開啟本段話題，邊界取第一遍前的轉場停頓；若只是前段口吃，才取完整後遍。不得一律丟棄不完整第一遍（L3[26] 人工反例）。
+10. **打結逐例判**：第一遍若已開啟本段話題，邊界取第一遍前的轉場停頓；若只是前段口吃，才取完整後遍。不得一律丟棄不完整第一遍（L3[26]），也不能一律取第一遍：L3[88] 人工 1662.900 比 r3 的 1661.744 後移 1.156s，落在兩次「精舍」之間的停頓，證明重複專名也要判內容所有權與實際轉場。
 11. **立即 checkpoint**：每段寫 `i/pid/start/zero/conf/method/note/old_start`，note 必含前段主尾與短收尾、own_first、合併後停頓、其他候選淘汰、R 所有權、舊值差與限制。原子寫工作表＋總進度並讀回後才做下一段。
 
 ## 4. 楞嚴經專用判讀重點
@@ -67,9 +68,20 @@ description: >-
 - **長咒／ASR 失效**：以原音、切片文字、實停與語速為限，弱證據 conf≤.65 並列耳核；不灌高 conf。
 - **結尾**：末 READ `end=duration`，最後收場也要逐字核，不得只沿用舊 start。
 
+## 4A. 後半段全量補強稽核（L4 起強制）
+
+完整人工版證明後半段是高風險區，而不是只需抽查工具旗標：L1[51]–末段有 45/48 段被人工改動、39 段前移，31 段差 0.3–1.5s；L3 r2 後半 50/50 段全改，median −1.447s；即使 r3 後仍有 41/50 段與人工不同。L2 後半則多為微調，證明不得跨講次套固定 offset。
+
+1. **每個後半段都要三欄取捨**：note 必含「較早完整段頭／現選完整段頭／兩者取捨」，搜尋至少涵蓋舊 start 前 10s、前段主尾與短收尾；不可只掃舊值後方或拿最近同字充數。初裁完成後另跑 64/64 式的後半全量補強表，不能只抽高風險。
+2. **長 ASR 洞不等於無效停頓**：L3[70] r3 淘汰長洞並取 1300.561，人工卻為 1298.887，落在 1296.874–1299.312 長實停內。洞內要以原音音量、strict/soft 與內容順序判斷；不可因「後方仍有短收尾字」就整段否決。
+3. **短收尾／結果句沒有固定所有權**：L3[75][92] 可成下段 lead-in；但 [97] r3 把「會死掉，所以禁止遠游」提前歸下段而得 1864.815，人工卻後移至 1866.989。必須區分短語氣收尾與前段結果主句，不能一概提前或一概 contact。
+4. **無近鄰實停也不自動等於 contact**：L3 後半人工有 12/50 無近鄰 strict 停；[100] 人工 1919.574 不是 r3 的前段末字 END 1920.730。先核完整首詞、語義轉場及可聽預留，證據不足才退 contact，並降 conf／列耳核。
+5. **confirmed 左界只保護當次施工**：L3[51] r3 因人工[50]段尾而保留 1009.330，完整人工版後為 1008.347。agent 當下絕不可改 confirmed；但不得把保護值當成永久真值或用舊表覆蓋後續人工版。
+6. **補強表也逐段 checkpoint**：記 `i/pid/start/earlier_complete_head/current_complete_head/decision/verdict/new_start/raw_context_rechecked`；replace 先寫補強工作表，全部後半掃完才合併正式表、重跑 sandbox。原 review 不改寫，另記 `post_validation_amendments` 與 `pre_apply_old_start`。
+
 ## 5. 自我覆核與隔離驗收
 
-1. 初裁全部落盤後，固定高風險聯集：`abs(新舊)>2s`、conf≤.65、zero 翻轉、ASR 洞、首次／重引、打結、短導言、非停頓落點、所有未改動段抽樣；另掃全表加入漏項。
+1. 初裁全部落盤後，固定高風險聯集：`abs(新舊)>2s`、conf≤.65、zero 翻轉、ASR 洞、首次／重引、打結、短導言、非停頓落點、所有未改動段抽樣；另掃全表加入漏項。**此高風險聯集不能取代 §4A 的後半全量補強稽核。**
 2. root 自我覆核必須重看原字流、原音停頓及前／本／後段，不接受初裁 note 作結論。每筆 `accept/replace/note_fix` 逐段 checkpoint；replace 同步修完整工作表並重驗鏈。
 3. 先在 `/tmp` sandbox 套用，驗：範圍恰好、confirmed/reviewed/pid/text 不變、其他講次不變、start 單調、無負長度、零寬一致、末段 duration、三次套用第 2/3 次 0 變更。
 4. 人工 golden 擋住鏈修復時保留人工值並記例外，不為全綠改 golden。
