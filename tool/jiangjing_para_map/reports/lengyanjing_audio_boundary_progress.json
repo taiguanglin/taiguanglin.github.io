@@ -3,11 +3,14 @@
   "series": "lengyanjing",
   "workflow": "audio-boundary-review",
   "status": "lecture_second_half_audit_in_progress",
-  "current_lecture": 8,
-  "current_audio": "2026年1月9日Tai师父讲经·楞严经(8).opus",
-  "current_paragraph_count": 105,
+  "current_lecture": 9,
+  "current_audio": "2026年1月10日Tai师父讲经·楞严经(9).opus",
+  "current_paragraph_count": 108,
   "next_i": null,
   "completed_indices": [
+    3,
+    4,
+    5,
     6,
     7,
     8,
@@ -38,8 +41,11 @@
     33,
     34,
     35,
+    36,
     37,
+    38,
     39,
+    40,
     41,
     42,
     43,
@@ -102,7 +108,11 @@
     100,
     101,
     102,
-    103
+    103,
+    104,
+    105,
+    106,
+    107
   ],
   "completed_lectures": [
     1,
@@ -111,10 +121,10 @@
     4,
     5,
     6,
-    7
+    7,
+    8
   ],
   "pending_lectures": [
-    8,
     9,
     10,
     11,
@@ -130,173 +140,61 @@
     21
   ],
   "baseline": {
-    "SoT": "/tmp/lengyanjing_before_L8_r3.json",
-    "sha256": "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c",
-    "current_SoT_sha256": "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c",
+    "SoT": "/tmp/lengyanjing_before_L9_r3.json",
+    "sha256": "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+    "current_SoT_sha256": "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
     "confirmed_indices": [
       0,
       1,
-      2,
-      3,
-      4,
-      5,
-      36,
-      38,
-      40,
-      104
+      2
     ],
     "reviewed": false,
-    "duration": 1766.343
+    "duration": 2018.439
   },
   "evidence": {
-    "asr": "/tmp/funasr_cache/lengyanjing/8.json",
+    "asr": "/tmp/funasr_cache/lengyanjing/9.json",
     "asr_status": "ready",
-    "asr_background_job": "bash-510ddd22e2364949",
-    "pauses": "/tmp/lengyanjing_L8_pauses.json",
+    "asr_background_job": "bash-19f23d27d5ba40cf",
+    "pauses": "/tmp/lengyanjing_L9_pauses.json",
     "pauses_status": "ready",
-    "pauses_sha256": "a283d12105daa56e355938c43b354b83f7d84cffda541b8741c13b989c7a7c43",
-    "old_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_adjudication_r2.json",
-    "old_table_reason": "L8 r2 has 105 paragraphs matching current SoT; no merge change.",
+    "pauses_sha256": "c4983ac5945c20f16be72c65565967f2e3b773d0c444407b5b088c0057609f8e",
+    "old_table": "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_adjudication_r2.json",
+    "old_table_reason": "L9 merged r2 has 108 paragraphs matching current SoT; original unmerged r2 has 132 and must not be applied.",
     "strict_threshold": "-28dB:d=0.30",
     "soft_threshold": "-22dB:d=0.20",
     "pause_merge_gap_seconds": 0.1,
-    "asr_sha256": "21aee0bb4fa9cd7d7d18991e50aaabd0fb6d938beb1a3b2f9d4dfb52016a2cc8",
-    "asr_timestamp_pairs": 7400,
+    "asr_sha256": "319ee04b072f9ca96032fbec5b52a4379dec80e1041ec0d12eefe74f76220079",
+    "asr_timestamp_pairs": 8524,
     "asr_nonfinite_values": 0,
     "clip_probes": [
       {
-        "path": "/tmp/lengyanjing_L8_r3_clip_294_304.txt",
-        "sha256": "059ec06f6d399feeff3e2f3199bbad3362cc29fe9ca16ca9f37b78b280958fa8",
+        "path": "/tmp/lengyanjing_L9_r3_clip_1168_1210.txt",
+        "sha256": "6e51a40a40911b92841e15707f8a3853090d03daaf3b5ac1ca859d3cb93a7288",
         "windows": [
-          "294-302",
-          "296-304"
+          "1168-1198",
+          "1180-1210"
         ],
         "boundary_i": [
-          19
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_357_367.txt",
-        "sha256": "3b1435162ff1c6bca349c30aa76ff2a09f0cf171018074df34665a6cf46ba4eb",
-        "windows": [
-          "357-365",
-          "359-367"
-        ],
-        "boundary_i": [
-          23
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_783_793.txt",
-        "sha256": "723292e3e3bb9c2768e0b39d7756c3d6f0741658141d612e8073c506a75c4306",
-        "windows": [
-          "783-791",
-          "785-793"
-        ],
-        "boundary_i": [
-          55
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_874_884.txt",
-        "sha256": "b9425d360086a2e0fbf91eae64b360aafb4cdf38f078dd5028c584172b0aaa20",
-        "windows": [
-          "874-882",
-          "876-884"
-        ],
-        "boundary_i": [
-          57
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_1163_1173.txt",
-        "sha256": "3f3dd48b72a07635a68afa01cb8b07bc6705a978a294e08dad0bf05ddaba4916",
-        "windows": [
-          "1163-1171",
-          "1165-1173"
-        ],
-        "boundary_i": [
-          69
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_1252_1262.txt",
-        "sha256": "643bc43f1d5a062da17682f78ea9cdddf8fb14720a1075fea574b87d781246be",
-        "windows": [
-          "1252-1260",
-          "1254-1262"
-        ],
-        "boundary_i": [
-          73
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_1311_1321.txt",
-        "sha256": "7abdf1729666d47cb1d45cf06e865d9af94f1e7e768c5e503346a9c82a2d5b5c",
-        "windows": [
-          "1311-1319",
-          "1313-1321"
-        ],
-        "boundary_i": [
-          79
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_1378_1388.txt",
-        "sha256": "46f36bb98333e99b29c9d158bfad5bdcd979c754c4e7ae682b992a1799173843",
-        "windows": [
-          "1378-1386",
-          "1380-1388"
-        ],
-        "boundary_i": [
-          83
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_1614_1624.txt",
-        "sha256": "75ad3aa6296fbac46552c3c3fa001069aa7335ddc7346022b2b0f3e830327b20",
-        "windows": [
-          "1614-1622",
-          "1616-1624"
-        ],
-        "boundary_i": [
-          98
-        ],
-        "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
-      },
-      {
-        "path": "/tmp/lengyanjing_L8_r3_clip_1673_1683.txt",
-        "sha256": "0fe401a2423bae8a8f669a688a818c6675ab5d0ce14601bdea6cba75b14e2441",
-        "windows": [
-          "1673-1681",
-          "1675-1683"
-        ],
-        "boundary_i": [
-          100
+          65,
+          66,
+          67
         ],
         "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
       }
     ]
   },
-  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_adjudication_r3_work.json",
-  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_adjudication_r3.json",
+  "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L9_adjudication_r3_work.json",
+  "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L9_adjudication_r3.json",
   "previous_reports_preserved": [
-    "tool/jiangjing_para_map/reports/lengyanjing_L8_adjudication_r2.json",
-    "tool/jiangjing_para_map/reports/lengyanjing_L8_review_r2.json",
-    "tool/jiangjing_para_map/reports/lengyanjing_L8_structural_r2.json",
-    "tool/jiangjing_para_map/reports/lengyanjing_L8_sandbox_r2.json",
-    "tool/jiangjing_para_map/reports/lengyanjing_L8_earcheck_r2.md"
+    "tool/jiangjing_para_map/reports/lengyanjing_L9_adjudication_r2.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_adjudication_r2.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_review_r2.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_structural_r2.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_sandbox_r2.json",
+    "tool/jiangjing_para_map/reports/lengyanjing_L9_merged_earcheck_r2.md"
   ],
   "durable_work_table": true,
-  "next_action": "second_half_audit_i_72",
+  "next_action": "second_half_audit_i_99",
   "ordered_lectures": [
     1,
     2,
@@ -321,9 +219,9 @@
     21
   ],
   "source_json": "audio_map3/lengyanjing.json",
-  "updated_at": "2026-12-11T18:42:17.345315+08:00",
-  "last_checkpoint_at": "2026-12-11T18:42:17.345315+08:00",
-  "last_completed_i": 103,
+  "updated_at": "2026-12-11T20:55:24.086533+08:00",
+  "last_checkpoint_at": "2026-12-11T20:55:24.086533+08:00",
+  "last_completed_i": 107,
   "readback_valid": true,
   "merge_progress": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
   "merge_reset": {
@@ -12246,6 +12144,732 @@
         "adjudication": "VERDICT: PASS — claims verified",
         "earcheck": "VERDICT: PASS — claims verified"
       }
+    },
+    {
+      "lecture": 8,
+      "workflow_round": "r3",
+      "status": "completed",
+      "paragraphs": 105,
+      "baseline": {
+        "SoT": "/tmp/lengyanjing_before_L8_r3.json",
+        "sha256": "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c",
+        "current_SoT_sha256": "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+        "confirmed_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          36,
+          38,
+          40,
+          104
+        ],
+        "reviewed": false,
+        "duration": 1766.343
+      },
+      "evidence": {
+        "asr": "/tmp/funasr_cache/lengyanjing/8.json",
+        "asr_status": "ready",
+        "asr_background_job": "bash-510ddd22e2364949",
+        "pauses": "/tmp/lengyanjing_L8_pauses.json",
+        "pauses_status": "ready",
+        "pauses_sha256": "a283d12105daa56e355938c43b354b83f7d84cffda541b8741c13b989c7a7c43",
+        "old_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_adjudication_r2.json",
+        "old_table_reason": "L8 r2 has 105 paragraphs matching current SoT; no merge change.",
+        "strict_threshold": "-28dB:d=0.30",
+        "soft_threshold": "-22dB:d=0.20",
+        "pause_merge_gap_seconds": 0.1,
+        "asr_sha256": "21aee0bb4fa9cd7d7d18991e50aaabd0fb6d938beb1a3b2f9d4dfb52016a2cc8",
+        "asr_timestamp_pairs": 7400,
+        "asr_nonfinite_values": 0,
+        "clip_probes": [
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_294_304.txt",
+            "sha256": "059ec06f6d399feeff3e2f3199bbad3362cc29fe9ca16ca9f37b78b280958fa8",
+            "windows": [
+              "294-302",
+              "296-304"
+            ],
+            "boundary_i": [
+              19
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_357_367.txt",
+            "sha256": "3b1435162ff1c6bca349c30aa76ff2a09f0cf171018074df34665a6cf46ba4eb",
+            "windows": [
+              "357-365",
+              "359-367"
+            ],
+            "boundary_i": [
+              23
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_783_793.txt",
+            "sha256": "723292e3e3bb9c2768e0b39d7756c3d6f0741658141d612e8073c506a75c4306",
+            "windows": [
+              "783-791",
+              "785-793"
+            ],
+            "boundary_i": [
+              55
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_874_884.txt",
+            "sha256": "b9425d360086a2e0fbf91eae64b360aafb4cdf38f078dd5028c584172b0aaa20",
+            "windows": [
+              "874-882",
+              "876-884"
+            ],
+            "boundary_i": [
+              57
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_1163_1173.txt",
+            "sha256": "3f3dd48b72a07635a68afa01cb8b07bc6705a978a294e08dad0bf05ddaba4916",
+            "windows": [
+              "1163-1171",
+              "1165-1173"
+            ],
+            "boundary_i": [
+              69
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_1252_1262.txt",
+            "sha256": "643bc43f1d5a062da17682f78ea9cdddf8fb14720a1075fea574b87d781246be",
+            "windows": [
+              "1252-1260",
+              "1254-1262"
+            ],
+            "boundary_i": [
+              73
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_1311_1321.txt",
+            "sha256": "7abdf1729666d47cb1d45cf06e865d9af94f1e7e768c5e503346a9c82a2d5b5c",
+            "windows": [
+              "1311-1319",
+              "1313-1321"
+            ],
+            "boundary_i": [
+              79
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_1378_1388.txt",
+            "sha256": "46f36bb98333e99b29c9d158bfad5bdcd979c754c4e7ae682b992a1799173843",
+            "windows": [
+              "1378-1386",
+              "1380-1388"
+            ],
+            "boundary_i": [
+              83
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_1614_1624.txt",
+            "sha256": "75ad3aa6296fbac46552c3c3fa001069aa7335ddc7346022b2b0f3e830327b20",
+            "windows": [
+              "1614-1622",
+              "1616-1624"
+            ],
+            "boundary_i": [
+              98
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_1673_1683.txt",
+            "sha256": "0fe401a2423bae8a8f669a688a818c6675ab5d0ce14601bdea6cba75b14e2441",
+            "windows": [
+              "1673-1681",
+              "1675-1683"
+            ],
+            "boundary_i": [
+              100
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          },
+          {
+            "path": "/tmp/lengyanjing_L8_r3_clip_1339_1349.txt",
+            "sha256": "65d4c4861a012b98dc149bfc96dc98d17f3128c4e06357b108b82753a741d77d",
+            "windows": [
+              "1339-1347",
+              "1341-1349"
+            ],
+            "boundary_i": [
+              81,
+              82
+            ],
+            "usage": "Transcript/content ownership only; boundary seconds use physical pauses, not clip timestamps."
+          }
+        ]
+      },
+      "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_adjudication_r3.json",
+      "final_review": "tool/jiangjing_para_map/reports/lengyanjing_L8_review_r3.json",
+      "structural": "tool/jiangjing_para_map/reports/lengyanjing_L8_structural_r3.json",
+      "sandbox": "tool/jiangjing_para_map/reports/lengyanjing_L8_sandbox_r3.json",
+      "earcheck": "tool/jiangjing_para_map/reports/lengyanjing_L8_earcheck_r3.md",
+      "merge_check": "tool/jiangjing_para_map/reports/lengyanjing_L8_merge_check_r3.json",
+      "apply": {
+        "SoT_sha256": "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+        "non_target_byte_identical": true,
+        "SoT_byte_identical_to_sandbox": true,
+        "apply_1_changes": 95,
+        "apply_2_changes": 0,
+        "apply_3_changes": 0,
+        "formal_apply_log_sha256": {
+          "1": "0aff76205a264769981e05011f69f30ef40df736ad4b0c95d09d2935e3c7ad5a",
+          "2": "ed344eca6df37aa2d48b9e1a4ec6a6dee569b781d83586dcc93c8f1ea5302d5e",
+          "3": "ed344eca6df37aa2d48b9e1a4ec6a6dee569b781d83586dcc93c8f1ea5302d5e"
+        }
+      },
+      "review_summary": {
+        "mode": "root_only_recheck_not_independent_reviewer",
+        "total_reviewed": 35,
+        "accept_count": 20,
+        "replace_count": 15,
+        "replacement_indices": [
+          50,
+          55,
+          57,
+          64,
+          65,
+          66,
+          67,
+          69,
+          73,
+          79,
+          83,
+          85,
+          96,
+          98,
+          100
+        ],
+        "note_fix_count": 0,
+        "raw_context_rechecked": true,
+        "independent_reviewer_claimed": false
+      },
+      "second_half_audit": {
+        "status": "completed_validated_pending_formal_apply",
+        "range": [
+          52,
+          103
+        ],
+        "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_second_half_audit_r3_work.json",
+        "work_table_sha256": "66c2856603490961d3370e1c130b42d7c4d0f2d177e8dfdc6998e7af6c3936dc",
+        "completed_indices": [
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103
+        ],
+        "next_i": null,
+        "replacement_indices": [
+          52,
+          53,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          68,
+          70,
+          71,
+          72,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          93,
+          94,
+          95,
+          97,
+          99,
+          101
+        ],
+        "readback_valid": true,
+        "required_columns": [
+          "earlier_complete_head",
+          "current_complete_head",
+          "decision"
+        ],
+        "last_completed_i": 103,
+        "last_checkpoint_at": "2026-12-11T18:56:42.339627+08:00",
+        "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_second_half_audit_r3.json",
+        "final_table_sha256": "66c2856603490961d3370e1c130b42d7c4d0f2d177e8dfdc6998e7af6c3936dc"
+      },
+      "span_comparison": {
+        "before": {
+          "span_bad": 1,
+          "unknown": 5,
+          "ok_rate": 0.9428571428571428
+        },
+        "after": {
+          "span_bad": 2,
+          "unknown": 4,
+          "ok_rate": 0.9428571428571428
+        },
+        "new_bad_indices": [
+          55
+        ],
+        "new_bad_adjudication": {
+          "55": "false_positive_long_pause：start=786.601在strict=785.129875–788.071625且早於首字對@788.370；t_head=789.84不是段頭，d_blk=0.686證明本文在span內，不能為了HEAD_TOL_S把邊界推向錯誤位置。"
+        },
+        "resolved_unknown_indices": [
+          89
+        ],
+        "residual": {
+          "18": "pre-existing unknown，前段比END contact成立。",
+          "21": "pre-existing unknown，短strict+soft與就我無著成立。",
+          "30": "pre-existing unknown，無則同於首次經文成立。",
+          "55": "new false positive，見new_bad_adjudication。",
+          "81": "pre-existing unknown變更後仍unknown，但切片證明首次宣讀與3.824s實寬，不再是0.044s錯位。",
+          "104": "pre-existing confirmed zero span_bad，confirmed不動。"
+        }
+      },
+      "post_validation_amendments": [
+        {
+          "i": 8,
+          "previous_start": 27.125,
+          "new_start": 25.69,
+          "reason": "舊27.125落在阿@26.470之後，切掉阿難首字阿，metric晚切0.655s證實非假象",
+          "report": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+          "report_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb"
+        },
+        {
+          "i": 22,
+          "previous_start": 347.962,
+          "new_start": 346.98,
+          "reason": "舊347.962落在那@347.160之後，切掉那麼，metric晚切0.802s證實非假象",
+          "report": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+          "report_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb"
+        },
+        {
+          "i": 46,
+          "previous_start": 602.402,
+          "new_start": 599.5,
+          "reason": "舊602.402落在第六章是之後，切掉第六征是，metric晚切2.172s證實非假象",
+          "report": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+          "report_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb"
+        },
+        {
+          "i": 48,
+          "previous_start": 661.16,
+          "new_start": 659.797,
+          "reason": "舊661.160落在下@660.850之後，切掉下一段首字下，metric晚切0.310s證實非假象",
+          "report": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+          "report_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb"
+        },
+        {
+          "i": 51,
+          "previous_start": 678.77,
+          "new_start": 677.5,
+          "reason": "舊678.770落在我@678.360之後，切掉我是如來首字我，metric晚切0.410s證實非假象",
+          "report": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+          "report_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb"
+        },
+        {
+          "i": 77,
+          "previous_start": 1277.877,
+          "new_start": 1276.35,
+          "reason": "舊1277.877落在所以這個之後，切掉所以這個，不能用較晚停頓換取表面中點",
+          "report": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+          "report_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb"
+        },
+        {
+          "i": 81,
+          "previous_start": 1344.678,
+          "new_start": 1340.898,
+          "reason": "舊1344.678落在首次宣讀業种自然如惡叉聚之後，只保留下一次業种自然前的0.044s，milli_audit no-evidence與畸形span證實非半讀，切片證明首次宣讀必須取1342.55前的完整段頭",
+          "report": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+          "report_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb"
+        }
+      ],
+      "batch_history": [
+        {
+          "lo": 6,
+          "hi": 11,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 12,
+          "hi": 17,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            12
+          ]
+        },
+        {
+          "lo": 18,
+          "hi": 23,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            19,
+            20,
+            23
+          ]
+        },
+        {
+          "lo": 24,
+          "hi": 29,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            25
+          ]
+        },
+        {
+          "lo": 30,
+          "hi": 35,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 37,
+          "hi": 37,
+          "count": 1,
+          "readback_valid": true
+        },
+        {
+          "lo": 39,
+          "hi": 39,
+          "count": 1,
+          "readback_valid": true
+        },
+        {
+          "lo": 41,
+          "hi": 46,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 47,
+          "hi": 52,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 53,
+          "hi": 58,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            55,
+            57
+          ]
+        },
+        {
+          "lo": 59,
+          "hi": 64,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 65,
+          "hi": 70,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            69
+          ]
+        },
+        {
+          "lo": 71,
+          "hi": 76,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            73
+          ]
+        },
+        {
+          "lo": 77,
+          "hi": 82,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            79
+          ]
+        },
+        {
+          "lo": 83,
+          "hi": 88,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            83
+          ]
+        },
+        {
+          "lo": 89,
+          "hi": 94,
+          "count": 6,
+          "readback_valid": true
+        },
+        {
+          "lo": 95,
+          "hi": 100,
+          "count": 6,
+          "readback_valid": true,
+          "high_risk": [
+            98,
+            100
+          ]
+        },
+        {
+          "lo": 101,
+          "hi": 103,
+          "count": 3,
+          "readback_valid": true,
+          "high_risk": [
+            102,
+            103
+          ]
+        }
+      ],
+      "review_batch_history": [
+        {
+          "indices": [
+            6,
+            12,
+            18,
+            19,
+            20,
+            21
+          ],
+          "count": 6,
+          "accept": 6,
+          "readback_valid": true
+        },
+        {
+          "indices": [
+            23,
+            25,
+            34,
+            37,
+            39,
+            41
+          ],
+          "count": 6,
+          "accept": 6,
+          "readback_valid": true
+        },
+        {
+          "indices": [
+            47,
+            49,
+            50,
+            54,
+            55,
+            57
+          ],
+          "count": 6,
+          "accept": 3,
+          "readback_valid": true,
+          "replace": 3
+        },
+        {
+          "indices": [
+            63,
+            64,
+            65,
+            66,
+            67,
+            69
+          ],
+          "count": 6,
+          "accept": 1,
+          "readback_valid": true,
+          "replace": 5
+        },
+        {
+          "indices": [
+            73,
+            79,
+            81,
+            83,
+            85,
+            92
+          ],
+          "count": 6,
+          "replace": 4,
+          "readback_valid": true,
+          "accept": 2
+        },
+        {
+          "indices": [
+            96,
+            98,
+            100,
+            102,
+            103
+          ],
+          "count": 5,
+          "replace": 3,
+          "readback_valid": true,
+          "accept": 2
+        }
+      ],
+      "review_criteria": {
+        "changed_indices": [
+          12,
+          25,
+          102,
+          103
+        ],
+        "high_risk_indices": [
+          12,
+          19,
+          20,
+          23,
+          25,
+          55,
+          57,
+          69,
+          73,
+          79,
+          83,
+          98,
+          100,
+          102,
+          103
+        ],
+        "low_confidence_or_short_strict": [
+          6,
+          18,
+          20,
+          21,
+          34,
+          47,
+          49,
+          50,
+          54,
+          63,
+          65,
+          66,
+          81,
+          85,
+          96
+        ],
+        "confirmed_zero_adjacent": [
+          37,
+          39,
+          41
+        ],
+        "fragmented_pause": [
+          92
+        ],
+        "clip_probe_indices": [
+          19,
+          23,
+          55,
+          57,
+          69,
+          73,
+          79,
+          83,
+          98,
+          100
+        ],
+        "note": "Root-only fresh raw recheck; not an independent reviewer.",
+        "neighbor_chain_repair_indices": [
+          64,
+          65,
+          66,
+          67
+        ]
+      },
+      "SoT_sha256": "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+      "ebook_verification": {
+        "sync_para_pids": "all series OK",
+        "books2ebook_pytest": "117 passed",
+        "word2ebook_pytest": "688 passed",
+        "site_check": "SITE CHECK OK",
+        "ebook_diff": "none (reviewed=false gate)"
+      },
+      "review_mode": "root_only_recheck_not_independent_reviewer",
+      "artifact_verdicts": {
+        "adjudication": "VERDICT: PASS — claims verified",
+        "earcheck": "VERDICT: PASS — claims verified"
+      }
     }
   ],
   "resumed_at": "2026-12-11T15:18:08.153229+08:00",
@@ -12271,149 +12895,132 @@
   "next_lecture": null,
   "reviewed": false,
   "confirmed_count": 0,
-  "work_table_sha256": "c5734f38ce8a5218511e7ae7cff83776db1a20ac784bcf2bf5eea4fc8856c80f",
+  "work_table_sha256": "0700b662f643220cd731dff638695d25e0dde09508d838bec8951bc312dc4a5a",
   "batch_history": [
     {
-      "lo": 6,
-      "hi": 11,
+      "lo": 3,
+      "hi": 8,
       "count": 6,
       "readback_valid": true
     },
     {
-      "lo": 12,
-      "hi": 17,
+      "lo": 9,
+      "hi": 14,
       "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        12
-      ]
+      "readback_valid": true
     },
     {
-      "lo": 18,
-      "hi": 23,
+      "lo": 15,
+      "hi": 20,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
         19,
-        20,
-        23
+        20
       ]
     },
     {
-      "lo": 24,
-      "hi": 29,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        25
-      ]
-    },
-    {
-      "lo": 30,
-      "hi": 35,
+      "lo": 21,
+      "hi": 26,
       "count": 6,
       "readback_valid": true
     },
     {
-      "lo": 37,
-      "hi": 37,
-      "count": 1,
+      "lo": 27,
+      "hi": 32,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 33,
+      "hi": 38,
+      "count": 6,
       "readback_valid": true
     },
     {
       "lo": 39,
-      "hi": 39,
-      "count": 1,
-      "readback_valid": true
-    },
-    {
-      "lo": 41,
-      "hi": 46,
+      "hi": 44,
       "count": 6,
       "readback_valid": true
     },
     {
-      "lo": 47,
-      "hi": 52,
+      "lo": 45,
+      "hi": 50,
       "count": 6,
       "readback_valid": true
     },
     {
-      "lo": 53,
-      "hi": 58,
+      "lo": 51,
+      "hi": 56,
       "count": 6,
       "readback_valid": true,
       "high_risk": [
-        55,
+        52
+      ]
+    },
+    {
+      "lo": 57,
+      "hi": 62,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
         57
       ]
     },
     {
-      "lo": 59,
-      "hi": 64,
+      "lo": 63,
+      "hi": 68,
+      "count": 6,
+      "readback_valid": true,
+      "high_risk": [
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "lo": 69,
+      "hi": 74,
       "count": 6,
       "readback_valid": true
     },
     {
-      "lo": 65,
-      "hi": 70,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        69
-      ]
-    },
-    {
-      "lo": 71,
-      "hi": 76,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        73
-      ]
-    },
-    {
-      "lo": 77,
-      "hi": 82,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        79
-      ]
-    },
-    {
-      "lo": 83,
-      "hi": 88,
-      "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        83
-      ]
-    },
-    {
-      "lo": 89,
-      "hi": 94,
+      "lo": 75,
+      "hi": 80,
       "count": 6,
       "readback_valid": true
     },
     {
-      "lo": 95,
-      "hi": 100,
+      "lo": 81,
+      "hi": 86,
       "count": 6,
-      "readback_valid": true,
-      "high_risk": [
-        98,
-        100
-      ]
+      "readback_valid": true
     },
     {
-      "lo": 101,
-      "hi": 103,
+      "lo": 87,
+      "hi": 92,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 93,
+      "hi": 98,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 99,
+      "hi": 104,
+      "count": 6,
+      "readback_valid": true
+    },
+    {
+      "lo": 105,
+      "hi": 107,
       "count": 3,
       "readback_valid": true,
       "high_risk": [
-        102,
-        103
+        105
       ]
     }
   ],
@@ -12466,7 +13073,7 @@
   ],
   "adjustable_range": {
     "first": 0,
-    "last": 104
+    "last": 107
   },
   "last_human_merge": {
     "series": "lengyanjing",
@@ -12490,14 +13097,12 @@
   "second_half_audit": {
     "status": "in_progress",
     "range": [
-      52,
-      103
+      54,
+      107
     ],
-    "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L8_second_half_audit_r3_work.json",
-    "work_table_sha256": "aaeb6e4dd31f09970ae338d06f168d63c02e86f05eecac342ff7a3d3afdab302",
+    "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L9_second_half_audit_r3_work.json",
+    "work_table_sha256": "21b361f3ae22b856a7db1ff6d5c112426d20fd846b53f6e2f165b7c969e9b469",
     "completed_indices": [
-      52,
-      53,
       54,
       55,
       56,
@@ -12515,150 +13120,139 @@
       68,
       69,
       70,
-      71
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
     ],
-    "next_i": 72,
-    "replacement_indices": [
-      52,
-      53,
-      57,
-      58,
-      59,
-      60,
-      61,
-      62,
-      68,
-      70,
-      71
-    ],
+    "next_i": 99,
+    "replacement_indices": [],
     "readback_valid": true,
     "required_columns": [
       "earlier_complete_head",
       "current_complete_head",
       "decision"
     ],
-    "last_completed_i": 71,
-    "last_checkpoint_at": "2026-12-11T18:42:17.345315+08:00"
+    "last_completed_i": 98,
+    "last_checkpoint_at": "2026-12-11T20:55:24.086533+08:00"
   },
   "review_completed_indices": [
-    6,
-    12,
-    18,
     19,
     20,
-    21,
-    23,
-    25,
+    22,
+    33,
     34,
+    35,
+    36,
     37,
-    39,
-    41,
+    43,
+    44,
+    45,
+    46,
     47,
-    49,
     50,
+    52,
     54,
     55,
     57,
-    63,
-    64,
+    61,
+    62,
     65,
     66,
     67,
-    69,
-    73,
-    79,
-    81,
-    83,
-    85,
-    92,
-    96,
-    98,
-    100,
-    102,
-    103
+    75,
+    76,
+    105,
+    107
   ],
   "review_pending_indices": [],
   "review_next_i": null,
   "review_complete": true,
   "review_criteria": {
     "changed_indices": [
-      12,
-      25,
-      102,
-      103
-    ],
-    "high_risk_indices": [
-      12,
-      19,
-      20,
-      23,
-      25,
-      55,
+      52,
       57,
-      69,
-      73,
-      79,
-      83,
-      98,
-      100,
-      102,
-      103
-    ],
-    "low_confidence_or_short_strict": [
-      6,
-      18,
-      20,
-      21,
-      34,
-      47,
-      49,
-      50,
-      54,
-      63,
       65,
       66,
-      81,
-      85,
-      96
+      67,
+      105
     ],
-    "confirmed_zero_adjacent": [
-      37,
-      39,
-      41
+    "high_risk_indices": [
+      19,
+      20,
+      52,
+      57,
+      65,
+      66,
+      67,
+      105
     ],
-    "fragmented_pause": [
-      92
+    "low_confidence_indices": [
+      19,
+      20,
+      22,
+      50,
+      107
     ],
     "clip_probe_indices": [
-      19,
-      23,
-      55,
-      57,
-      69,
-      73,
-      79,
-      83,
-      98,
-      100
-    ],
-    "note": "Root-only fresh raw recheck; not an independent reviewer.",
-    "neighbor_chain_repair_indices": [
-      64,
       65,
       66,
       67
-    ]
+    ],
+    "merged_group_indices": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      43,
+      44,
+      45,
+      46,
+      47,
+      54,
+      55,
+      61,
+      62,
+      75,
+      76
+    ],
+    "note": "Root-only fresh raw recheck; not an independent reviewer."
   },
-  "last_reviewed_i": 103,
+  "last_reviewed_i": 107,
   "review_batch_history": [
     {
       "indices": [
-        6,
-        12,
-        18,
         19,
         20,
-        21
+        22,
+        33,
+        34,
+        35
       ],
       "count": 6,
       "accept": 6,
@@ -12666,12 +13260,12 @@
     },
     {
       "indices": [
-        23,
-        25,
-        34,
+        36,
         37,
-        39,
-        41
+        43,
+        44,
+        45,
+        46
       ],
       "count": 6,
       "accept": 6,
@@ -12680,97 +13274,39 @@
     {
       "indices": [
         47,
-        49,
         50,
+        52,
         54,
         55,
         57
       ],
       "count": 6,
-      "accept": 3,
-      "readback_valid": true,
-      "replace": 3
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
-        63,
-        64,
+        61,
+        62,
         65,
         66,
         67,
-        69
+        75
       ],
       "count": 6,
-      "accept": 1,
-      "readback_valid": true,
-      "replace": 5
+      "accept": 6,
+      "readback_valid": true
     },
     {
       "indices": [
-        73,
-        79,
-        81,
-        83,
-        85,
-        92
+        76,
+        105,
+        107
       ],
-      "count": 6,
-      "replace": 4,
-      "readback_valid": true,
-      "accept": 2
-    },
-    {
-      "indices": [
-        96,
-        98,
-        100,
-        102,
-        103
-      ],
-      "count": 5,
-      "replace": 3,
-      "readback_valid": true,
-      "accept": 2
+      "count": 3,
+      "accept": 3,
+      "readback_valid": true
     }
-  ],
-  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L8_review_r3_work.json",
-  "review_work_sha256": "d5eaa98ee8f7fc72c2da80cb285422e11e653ef6d7d492271dee3b510b9e481d",
-  "review_union_indices": [
-    6,
-    12,
-    18,
-    19,
-    20,
-    21,
-    23,
-    25,
-    34,
-    37,
-    39,
-    41,
-    47,
-    49,
-    50,
-    54,
-    55,
-    57,
-    63,
-    64,
-    65,
-    66,
-    67,
-    69,
-    73,
-    79,
-    81,
-    83,
-    85,
-    92,
-    96,
-    98,
-    100,
-    102,
-    103
   ],
   "amendments": [
     {
@@ -12894,30 +13430,44 @@
       "work_table_sha256": "7f86db6164bc03226e3ef7b6089e3e8a05c4703f70b86f0b44493d59130bb485"
     }
   ],
-  "final_review": "tool/jiangjing_para_map/reports/lengyanjing_L8_review_r3.json",
-  "final_review_sha256": "d5eaa98ee8f7fc72c2da80cb285422e11e653ef6d7d492271dee3b510b9e481d",
+  "review_work": "tool/jiangjing_para_map/reports/lengyanjing_L9_review_r3_work.json",
+  "review_work_sha256": "9f8b33e0c787c4ff567d7ce91aa38abcb3c791bc63bf2d38baf4efb2aba579f6",
+  "review_union_indices": [
+    19,
+    20,
+    22,
+    33,
+    34,
+    35,
+    36,
+    37,
+    43,
+    44,
+    45,
+    46,
+    47,
+    50,
+    52,
+    54,
+    55,
+    57,
+    61,
+    62,
+    65,
+    66,
+    67,
+    75,
+    76,
+    105,
+    107
+  ],
+  "final_review": "tool/jiangjing_para_map/reports/lengyanjing_L9_review_r3.json",
+  "final_review_sha256": "9f8b33e0c787c4ff567d7ce91aa38abcb3c791bc63bf2d38baf4efb2aba579f6",
   "review_summary": {
     "mode": "root_only_recheck_not_independent_reviewer",
-    "total_reviewed": 35,
-    "accept_count": 20,
-    "replace_count": 15,
-    "replacement_indices": [
-      50,
-      55,
-      57,
-      64,
-      65,
-      66,
-      67,
-      69,
-      73,
-      79,
-      83,
-      85,
-      96,
-      98,
-      100
-    ],
+    "total_reviewed": 27,
+    "accept_count": 27,
+    "replace_count": 0,
     "note_fix_count": 0,
     "raw_context_rechecked": true,
     "independent_reviewer_claimed": false

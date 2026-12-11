@@ -6371,26 +6371,23 @@
           "start": 0.87,
           "end": 14.561,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8aab3d90",
           "text": "阿难白佛言：“世尊，我昔见佛与大目连、须菩提、富楼那、舍利弗四大弟子共转法轮，",
           "start": 14.561,
-          "end": 27.125,
+          "end": 25.69,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s28c7dd79",
           "text": "阿难说，他过去见到佛和四大弟子们一起讲法，讲法叫转法轮，转法轮子有碾破无明之意，碾破外道，碾破无明之意，还有就是轮回说法之意，不停地轮回说法。",
-          "start": 27.125,
+          "start": 25.69,
           "end": 45.941,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se1b469d0",
@@ -6398,8 +6395,7 @@
           "start": 45.941,
           "end": 80.563,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s31ad75c0",
@@ -6407,26 +6403,23 @@
           "start": 80.563,
           "end": 116.858,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0fa1e2c0",
           "text": "我们佛法因为它讲的就是真相，所以传播过程中，几千年是三千年时间里不断地有再来人出现，把错解的地方给它补上来，当时的人们执着什么就给它再补上。",
           "start": 116.858,
-          "end": 133.29,
+          "end": 133.52,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc3e30e6f",
           "text": "像惠能时代的人都是相信佛度、他度，惠能就补上，人要自度，回到自性当中去，这样适合当时的人进行传法，这就是转法轮的意义。",
-          "start": 133.29,
+          "start": 133.52,
           "end": 150.4,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s78aead37",
@@ -6434,8 +6427,7 @@
           "start": 150.4,
           "end": 176.332,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa2b9bf0e",
@@ -6443,8 +6435,7 @@
           "start": 176.332,
           "end": 199.201,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc136fff2",
@@ -6452,8 +6443,7 @@
           "start": 199.201,
           "end": 223.063,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s61fca737",
@@ -6461,8 +6451,7 @@
           "start": 223.063,
           "end": 241.33,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4f5ab26e",
@@ -6470,8 +6459,7 @@
           "start": 241.33,
           "end": 277.49,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s883171bd",
@@ -6479,8 +6467,7 @@
           "start": 277.49,
           "end": 298.423,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8b72fdf2",
@@ -6488,8 +6475,7 @@
           "start": 298.423,
           "end": 310.119,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9c3d417a",
@@ -6497,53 +6483,47 @@
           "start": 310.119,
           "end": 344.65,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3917bc67",
           "text": "则我无著，名为心不？”",
           "start": 344.65,
-          "end": 347.962,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 346.98,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s94d9032a",
           "text": "那么我这个无著不附着于一切的称之为心吗？在这里它没有存在的问题。所以后面看佛开始先讲存在的问题。",
-          "start": 347.962,
+          "start": 346.98,
           "end": 359.216,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1a0a109a",
           "text": "佛告阿难：“汝言觉知分别心性，俱无在者，",
           "start": 359.216,
           "end": 366.092,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s214c96ed",
           "text": "你说这个可以觉知的可以分别了知的心性，它不在。“俱”，俱是一切，后面解释了一切，在这一切当中都不在。那么什么是俱，指什么是一切？后面下一句。",
           "start": 366.092,
-          "end": 380.86,
+          "end": 380.88,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1db8df7c",
           "text": "世间虚空水陆飞行，诸所物象，名为一切。",
-          "start": 380.86,
+          "start": 380.88,
           "end": 385.146,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saec63d92",
@@ -6551,8 +6531,7 @@
           "start": 385.146,
           "end": 410.56,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s05348dda",
@@ -6560,8 +6539,7 @@
           "start": 410.56,
           "end": 413.004,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2dd653fe",
@@ -6569,8 +6547,7 @@
           "start": 413.004,
           "end": 441.985,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1ef383cc",
@@ -6578,17 +6555,15 @@
           "start": 441.985,
           "end": 445.251,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd7a9795f",
           "text": "无则同于龟毛、兔角，云何不著？",
           "start": 445.251,
           "end": 448.368,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa079e38e",
@@ -6596,17 +6571,15 @@
           "start": 448.368,
           "end": 467.482,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc6bb493e",
           "text": "有不著者，不可名无。",
           "start": 467.482,
           "end": 473.83,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf37c56ce",
@@ -6614,17 +6587,15 @@
           "start": 473.83,
           "end": 486.498,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sebadb138",
           "text": "无相则无，",
           "start": 486.498,
           "end": 487.812,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s81689f5f",
@@ -6632,8 +6603,7 @@
           "start": 487.812,
           "end": 503.14,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6f8238ca",
@@ -6651,8 +6621,7 @@
           "start": 503.14,
           "end": 511.853,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saa3b5c31",
@@ -6670,8 +6639,7 @@
           "start": 511.853,
           "end": 517.317,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s39cd409a",
@@ -6689,8 +6657,7 @@
           "start": 517.317,
           "end": 527.032,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfbe39248",
@@ -6698,8 +6665,7 @@
           "start": 527.032,
           "end": 531.057,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s944dc0fc",
@@ -6707,8 +6673,7 @@
           "start": 531.057,
           "end": 549.577,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9898af10",
@@ -6716,539 +6681,479 @@
           "start": 549.577,
           "end": 562.351,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd6fe66f6",
           "text": "第一种说是心在内，佛说是错误的，然后第二种是心在外，也是错误的。阿难说那么心潜藏在根内，佛说也是错误的。第四种是睁眼、开眼见明，名为见外，闭眼见暗名为见内，佛说这也是错误的说法。第五章阿难又说使我心性随所何处，和根尘相合之时心会产生这种说法，佛说也是错误的。",
           "start": 562.351,
-          "end": 602.402,
+          "end": 599.5,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3f328d90",
           "text": "第六征是心不在内，亦不在外，而在中间。阿难说这个中间是根尘的中间，并不是某个有触手的物理空间上的中间，而是根尘之中，根尘的中间。佛也是驳斥了这样的说法。最后第七种是无著，心为无著，“名为心否？”如果无著于一切的时候称之为心吗？这么问，佛也驳斥了这个说法。那么心到底在哪里？我们是先知道了正确答案之后，再看这本书的。",
-          "start": 602.402,
+          "start": 599.5,
           "end": 640.259,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc425fa94",
           "text": "心就在，就是意识遍虚空，我们所看到的一切都是在我们心里显现出来的幻象，这么理解就可以了，前面这个逻辑，七处征心的逻辑你一下子没明白过来也无所谓，你只要知道正确答案就可以了。",
           "start": 640.259,
-          "end": 661.16,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "end": 659.797,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se98e611f",
           "text": "下一段开始佛讲轮回的二种根本，我们就看原文。",
-          "start": 661.16,
+          "start": 659.797,
           "end": 667.424,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se71d5bc0",
           "text": "尔时，阿难在大众中即从座起，偏袒右肩，右膝著地，合掌恭敬而白佛 言：",
           "start": 667.424,
-          "end": 674.63,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 673.603,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0fdc03bf",
           "text": "这样的段落就不解释了。",
-          "start": 674.63,
-          "end": 678.77,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 673.603,
+          "end": 677.5,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8014021b",
           "text": "“我是如来最小之弟，蒙佛慈爱，虽今出家，犹恃㤭怜，所以多闻，未得无漏，不能折伏娑毗罗咒，为彼所转，溺于淫舍，当由不知真际所诣。",
-          "start": 678.77,
-          "end": 699.42,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 677.5,
+          "end": 697.611,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdedb82c5",
           "text": "阿难说他是如来最小的弟子，最小之弟，不是弟子是堂弟。阿难是四王八子中年龄最小的就是他这一辈，佛陀这一辈分当中应该是年龄最小的，所以蒙佛慈爱随心出家，虽然出了家，但是“犹恃㤭怜”，就是乘着这个佛的怜爱，“所以多闻，未得无漏”。就喜欢多闻喜欢听法，但是没有专注于修禅，所以没有得到无漏。无漏一般指阿罗汉，在这里就指阿罗汉。",
-          "start": 699.42,
-          "end": 744.09,
+          "start": 697.611,
+          "end": 743.006,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5ad019b5",
           "text": "“不能折服娑毗罗咒”，所以不能折服这个，对抗不了外道的仙梵天咒。“为彼所转，溺于淫舍。”所以被这个咒给抓住了，“溺于淫舍”，被抓进淫舍里。“当由不知真际所诣”，应该是不知道真际所诣，就是这个世界的真相，或者说，一直在讲，佛前面一直在讲真心在哪里这个问题，所以也可以理解为不知道我们的真心到底在哪里这个问题。",
-          "start": 744.09,
+          "start": 743.006,
           "end": 779.195,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc33ac33e",
           "text": "唯愿世尊，大慈哀愍，开示我等奢摩他路，令诸阐提，隳弥戾车。”",
           "start": 779.195,
-          "end": 789.17,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "end": 786.601,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s16fa1b7e",
           "text": "在这里阿难说请佛“大慈哀悯开示我等”，向我们讲法奢摩他路，奢摩他路就是修行的法门，修行的方法，或者也包括真相，在这里，前面佛还没有讲出到底真心在哪里这个问题，所以也在求法。“令诸阐提，隳弥戾车”。一阐提就是断善根之人，不能成佛的人。以前小乘里或者说大乘没有讲全之前叫一阐提，就是说一阐提不能成佛。",
-          "start": 789.17,
+          "start": 786.601,
           "end": 825.966,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s716af7dc",
           "text": "一阐提解释过来就是一种是不信因果，还有一种是攻击正法，这两种原因会令成一阐提。还有一种是菩萨不愿意入正觉，也不愿意入涅槃，愿意继续度人的也叫一阐提。但是菩萨是可以随时放下念想，然后去成佛的。至于阐提，大乘讲到后边之后这些阐提就算攻击过正法，就算不信因果，他只要改变念想，学习正法之后忏悔以往的过去，把那些曾经攻击正法产生的后果都消除掉，然后多传播正法，最终都可以成佛的。",
           "start": 825.966,
-          "end": 879.9,
+          "end": 877.69,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4a417c8b",
           "text": "那么在这里阐提的问题还有一个公案，就是道生法师的。最早法显法师，东晋的法显法师，这个人比唐玄奘，玄奘法师更早的去那烂陀寺求经的人，他回来之后译了一本叫《大般泥洹经》，在这里主张一阐提不能成佛，就是大乘佛经只拿来了一半，没拿后边的来。所以这个说法是当时所接受的，当时大部分主流法师们都接受，主流佛教界都接受这种说法。",
-          "start": 879.9,
-          "end": 919.16,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 877.69,
+          "end": 918.304,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sed8f2afe",
           "text": "后来道生法师讲涅槃经时，他根据上半部不全的内容，讲到后边自己领悟，自己领悟觉得阐提也应该是可以成佛的，所以他就开始讲阐提可以成佛，他主张这种说法，就被其他的主流法师们不认可，他都被自己的城里赶出来了，赶出之后就去了苏州虎丘山，在那里对着石头讲经，讲《大般涅槃经》，讲到阐提无佛性时，他应该是问这些石头，问阐提，我认为阐提还是有佛性的，你们说对吗？结果这些石头还点头了，所以现在苏州虎丘山应该有旅游点、石头点、顽石点头的旅游点，有这么一个公案。",
-          "start": 919.16,
-          "end": 979.59,
+          "start": 918.304,
+          "end": 978.029,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s849ad321",
           "text": "所以说道生法师他不是按照佛经里完全那么接受和理解的那种人，通过自己的思维逻辑去想，去进入、进行深一步的那种剖析，然后把里边一些逻辑上看似不通的问题都给理顺了，有这样的智慧的人。",
-          "start": 979.59,
-          "end": 1001.851,
+          "start": 978.029,
+          "end": 999.66,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s713bb2df",
           "text": "我们接着讲下一个词，“隳弥戾车”，隳，和堕落的堕是一个意思。弥戾车是梵文用意，弥戾车，意为边地之卑贱无知种族，就是智慧低下，还有身份低贱生在边地的这些境界低的众生。在这里阿难是求佛开示真正的正法，让这些阐提也好，这些边地的身份低贱的没有智慧的人也都能开悟。",
-          "start": 1001.851,
-          "end": 1044.21,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 999.66,
+          "end": 1041.971,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s22a5489f",
           "text": "作是语已，五体投地。及诸大众，倾渴翘伫，钦闻示诲。",
-          "start": 1044.21,
-          "end": 1050.55,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1041.971,
+          "end": 1049.733,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scfb2acd4",
           "text": "他说完之后五体投地，阿难五体投地，“及诸大众”也跟着五体投地，然后“倾渴翘伫”，倾渴是倾仰，渴望，希望听到佛法。翘伫，伫是站着的意思，翘伫，翘成伫，伫带着佛说法，就是站着真诚地等待，“钦闻示诲”。",
-          "start": 1050.55,
+          "start": 1049.733,
           "end": 1074.93,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc8c8d15b",
           "text": "尔时，世尊从其面门放种种光。其光晃耀，如百千日，",
           "start": 1074.93,
-          "end": 1081.62,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1080.06,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se4e63c38",
           "text": "这个时候佛就放光了，这种话就不展开解释了，",
-          "start": 1081.62,
-          "end": 1086.57,
+          "start": 1080.06,
+          "end": 1084.89,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4fbcac41",
           "text": "佛一放光，",
-          "start": 1086.57,
-          "end": 1087.864,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1084.89,
+          "end": 1086.01,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s927adacd",
           "text": "普佛世界六种震动，",
-          "start": 1087.864,
-          "end": 1089.44,
+          "start": 1086.01,
+          "end": 1087.868,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf29bf94f",
           "text": "这个世界都是六种震动了，六种震动这个也是有不同说法的，我们看这后面解注释就可以了。还有为什么会有六种震动这种事情？在记载上说也有，有人得道的时候有六种震动，还有佛讲法的时候也有六种震动。有人得道有六种震动，其中有一个在《坛经》里也讲过，跟着惠能法师有过对答的有一个僧人，他回去之后悟道了，然后就天空当中就有声音说某某悟道了，这样的说法，这个也是一种震动，这叫声震动，大地震动和声震动有两种。",
-          "start": 1089.44,
-          "end": 1138.87,
+          "start": 1087.868,
+          "end": 1136.276,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se312ec32",
           "text": "那么在这里说是“动涌起”是行震动，动是摇动，涌是急声，有如涌泉一样喷起，起是慢慢升起，还有“震吼击”是声震动，震是震荡破裂，吼是吼叫声，击是互相冲击。这六种震动形式叫六种震动。",
-          "start": 1138.87,
-          "end": 1168.44,
+          "start": 1136.276,
+          "end": 1165.949,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s25077d4b",
           "text": "还有佛后面也会讲到，有人悟道了，有人要解脱了，这个时候就连天上的他化自在天的魔宫都跟着一起震动。甚至是有人成佛悟道，就算不能成佛，哪怕是成个阿罗汉，这个时候都夸张地说，魔宫都崩塌了，有这种说法。这个在逻辑上是什么意思？怎么理解？",
-          "start": 1168.44,
-          "end": 1195.52,
+          "start": 1165.949,
+          "end": 1194.158,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf9fb9908",
           "text": "从物理学上看，我们物质世界都是所有众生的执着所形成的。所以我们每一个众生的执着都给这个世界带来了一份稳定性，可以这么理解。有越多的众生加入到这个梦境里，这个梦境就变得越来越坚固。",
-          "start": 1195.52,
-          "end": 1213.53,
+          "start": 1194.158,
+          "end": 1211.718,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0ad280c8",
           "text": "所以当有人悟道解脱的时候，整体的坚固度会下降一分，所以你的修为足够高的话，你就会感知到这种细微的下降程度。坚固度下降的这个程度。所以天界的天王，魔宫的魔王波旬他是有神通的，他能感知到，有人解脱了，整个世界的坚固度稍微下降了一下，所以他感觉到天空都在震动，用逻辑来理解是这样的。",
-          "start": 1213.53,
-          "end": 1252.37,
+          "start": 1211.718,
+          "end": 1250.55,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s983b28ca",
           "text": "如是十方微尘国土一时开现，",
-          "start": 1252.37,
-          "end": 1257.51,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1250.55,
+          "end": 1255.695,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s455b5e71",
           "text": "佛开始放光之后，十方微尘国土所有的佛世界都开始显现出来。",
-          "start": 1257.51,
-          "end": 1264.54,
+          "start": 1255.695,
+          "end": 1262.667,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s67f97bd2",
           "text": "佛之威神令诸世界合成一界。",
-          "start": 1264.54,
-          "end": 1267.53,
+          "start": 1262.667,
+          "end": 1265.495,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s72fa978d",
           "text": "佛用神通把所有世界合成一界，但是在后面又说，",
-          "start": 1267.53,
-          "end": 1273.97,
+          "start": 1265.495,
+          "end": 1272.83,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8ec74c4f",
           "text": "其世界中所有一切诸大菩萨，皆住本国，合掌承听。",
-          "start": 1273.97,
-          "end": 1278.59,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1272.83,
+          "end": 1276.35,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa394fd0e",
           "text": "所以世界当中的所有一切诸大菩萨，所有法界中的不同佛世界的大菩萨们皆在本国，自己的世界里合掌承听。",
-          "start": 1278.59,
-          "end": 1288.66,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1276.35,
+          "end": 1286.7,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s11c6a062",
           "text": "在这里，虽然说所有的世界合成一界，但是还是粒粒分明的，每个世界区别开来。只是佛在佛的境界里他是没有分别心的，所以所有世界都可以合到一起，同时向所有这种世界的众生传法，但是他们之间各个世界众生之间，还是不、不一定会有直接接触，只是他们都能听到法而已。",
-          "start": 1288.66,
-          "end": 1316.92,
+          "start": 1286.7,
+          "end": 1313.885,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3cc108f0",
           "text": "佛告阿难：“一切众生从无始来种种颠倒，",
-          "start": 1316.92,
-          "end": 1322.02,
+          "start": 1313.885,
+          "end": 1320.063,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdce1bfb7",
           "text": "这个都理解，种种颠倒，颠倒有凡夫的四颠倒，常乐我净和无为的二乘的四颠倒，无为的四颠倒，叫无常颠倒，无乐颠倒，无我颠倒，无尽颠倒。在前面的书上都解释过了，在这就不重复讲了。",
-          "start": 1322.02,
-          "end": 1344.678,
+          "start": 1320.063,
+          "end": 1340.898,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-see47344c",
           "text": "业种自然如恶叉聚。",
-          "start": 1344.678,
-          "end": 1346.6,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1340.898,
+          "end": 1344.722,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s49bce243",
           "text": "业种自然，因为颠倒妄想或者说因为无明就会起惑，无明起惑。然后因惑造业，有了这个惑就会开始造业，造了业就会受果报，果报当中还是苦报较多，所以起惑造业受苦报受报，这三个聚在一起就像恶叉聚一样，恶叉聚是什么？恶叉聚是西域的一种果名，一地生三果，同聚而生，就是一次开出三个果来聚在一起的，所以拿这个做比喻。",
-          "start": 1346.6,
-          "end": 1383.35,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1344.722,
+          "end": 1382.495,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfca64047",
           "text": "那么“业种自然”里的业是怎么来的？业前面已经多次讲过和其他众生的互动称之为业，为什么会互动？因为先有了情绪，情绪当中有一个就是思情，他感到孤独了，想和其他众生互动了，所以就会开始互动。互动的方式用六根来进行互动，互动之后又产生了结果，结果就是互相有了情绪变化，对对方产生好的执着和不好的执着，这种都称之为业。",
-          "start": 1383.35,
+          "start": 1382.495,
           "end": 1410.886,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1f0f6d38",
           "text": "所以这个业力相互牵引，我们说的业力牵引就是相互之间的执着交织到一起，你对我有执着，我对你有执着，这样的结果就是相互之间有了业报，同时把我们都拖入到轮回当中。哪怕我自己想解脱，想解脱，但是我对别人造成的业，对别人造成的伤害让他们产生情绪变化，他们也会对我产生执着。这些执着都会从我的意识里展现出来，从菩萨境界看的话就是这样，所以就会把我拖入轮回当中，这就是轮回的根本原因。",
           "start": 1410.886,
-          "end": 1454.281,
+          "end": 1452.479,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfe801777",
           "text": "诸修行人不能得成无上菩提，乃至别成声闻、缘觉，及成外道、诸天魔王及魔眷属，",
-          "start": 1454.281,
-          "end": 1462.445,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1452.479,
+          "end": 1460.826,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa30de9d7",
           "text": "一些修行人们，他们不能成佛，得成无上菩提就理解成佛，这些修行人，很多修行人不能成佛，他们会成为声闻缘觉甚至外道，还有诸天魔王及诸眷属，成为这些外道或者天魔，这是什么原因？",
-          "start": 1462.445,
-          "end": 1482.58,
+          "start": 1460.826,
+          "end": 1481.77,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5590dc4d",
           "text": "皆由不知二种根本错乱修习。",
-          "start": 1482.58,
-          "end": 1487.583,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1481.77,
+          "end": 1485.968,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s621fe47f",
           "text": "都是因为他不知道两个根本问题，二种根本问题，因此会错乱修习错误的修习。",
-          "start": 1487.583,
-          "end": 1495.659,
+          "start": 1485.968,
+          "end": 1493.148,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s28363ee1",
           "text": "犹如煮沙欲成嘉馔，纵经尘劫终不能得。",
-          "start": 1495.659,
-          "end": 1500.97,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1493.148,
+          "end": 1498.273,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1912093d",
           "text": "就像煮沙欲成饭这个比喻，从这里来的。煮沙欲成饭，想把沙子煮成饭，但是在这里嘉馔是好饭的意思吧，馔就是饭团可以看作饭，想煮沙成饭，但是“纵经尘劫”，哪怕煮多久，最终也只是热沙而已，它不是饭，“终不能得”。",
-          "start": 1500.97,
-          "end": 1525.62,
+          "start": 1498.273,
+          "end": 1523.478,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd6cbc4a4",
           "text": "然后下边解释了什么是二种根本？",
-          "start": 1525.62,
+          "start": 1523.478,
           "end": 1527.58,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scae3141a",
           "text": "“云何二种？阿难，一者，无始生死根本。则汝今者，与诸众生用攀缘心为自性者。",
           "start": 1527.58,
-          "end": 1538.9,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1535.959,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9973663d",
           "text": "第一个原因是生死轮回的根本原因，你和这些众生们，“则汝今者，与诸众生”，你和这些众生们用攀缘心为自性者，把攀缘心当做自己的本心来看待。",
-          "start": 1538.9,
-          "end": 1558.52,
+          "start": 1535.959,
+          "end": 1557.122,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa0c11f40",
           "text": "我们现在认为的心都是执着所形成的心，我们把这个心当做我们的真心来看待，认为这就是自己。还有把我们这个躯壳肉身也当做自己，这就是凡夫的一个颠倒妄想，把我们当下用分别执着形成的心、这个幻心当做真心来看待。",
-          "start": 1558.52,
-          "end": 1581.4,
+          "start": 1557.122,
+          "end": 1579.32,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s86258d0b",
           "text": "第二个根本原因，",
-          "start": 1581.4,
-          "end": 1584.66,
+          "start": 1579.32,
+          "end": 1583.26,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1b1d3c74",
           "text": "二者无始菩提涅槃元清净体。则汝今者，识精元明能生诸缘缘所遗者。",
-          "start": 1584.66,
-          "end": 1593.6,
+          "start": 1583.26,
+          "end": 1592.081,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2dd4b588",
           "text": "看似复杂的一句话，但是实际上很简单，“无始菩提涅槃元清净体”，这就是自性嘛，自性。“则汝今者，识精元明能生诸缘缘所遗者”，你的自性它会生出诸缘来，“能生诸缘”，“缘所遗者”，有了缘之后你就忘记了前面的本来的自性，就叫“缘所遗者”。",
-          "start": 1593.6,
-          "end": 1620.65,
+          "start": 1592.081,
+          "end": 1617.03,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s506cea09",
           "text": "在这里缘是同时包括了两种，一种是无明缘行十二因缘法的缘，能生诸缘既包括缘，因为前面的妄想导致了后面的妄想，这样层层下去就变成很多妄想。还有一个缘，我们所说的人与人之间有缘的缘，就是我们和其他众生有过互动，那就造业了，有过互动称之为有缘，“能生诸缘”。",
-          "start": 1620.65,
-          "end": 1645.11,
+          "start": 1617.03,
+          "end": 1642.109,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd88a13d3",
           "text": "所以一个是妄想不断增多的因果关系的缘，还有一个就是和其他众生互动的缘，有了这些缘就会有所遗。遗是什么，就是遗忘，会忘记，忘记了什么，就是忘记我们本来有不生不灭的自性的这个真相，我们会忘记掉，把自性开始遗忘掉，虽然自性一直在，但是我们已经忘记了我们有这样的自性。",
-          "start": 1645.11,
-          "end": 1679.594,
+          "start": 1642.109,
+          "end": 1674.988,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7db35cd6",
           "text": "由诸众生遗此本明，虽终日行，而不自觉枉入诸趣。",
-          "start": 1679.594,
-          "end": 1685.35,
+          "start": 1674.988,
+          "end": 1682.77,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sec11a163",
           "text": "这些众生们遗忘了本明，本明就是自性，遗忘了我们本来有不生不灭的自性这个事实真相。然后“虽终日行”，然后天天修行和生活，虽终日行一个是修行，一个算是生活。总之每天都在忙碌着，而不自觉而不自知，不知道自己有不生不灭的自性。然后就会“枉入诸趣”，进入到诸趣当中不断轮回。",
-          "start": 1685.35,
-          "end": 1715.7,
+          "start": 1682.77,
+          "end": 1711.909,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfd1c953e",
           "text": "到这里，也算是解释了二种根本，但是二种根本合起来实际上就是一个真相而已，你知道自己有一个不生不灭的自性的话，就会把攀缘心，我们在这里所说的攀缘心，就是你现在能感知到的这些个用分别和执着形成的心当做幻境，当做假的当做虚幻来看，你就可以走在正确的修行路上。",
-          "start": 1715.7,
-          "end": 1744.24,
+          "start": 1711.909,
+          "end": 1740.865,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfc64d476",
           "text": "如果反过来说，你把假的用执着和分别形成的心把它当做真心，把它当做自己来看的话，你就等于是遗忘了自性，遗忘了自己有不生不灭自性的真相，那么你就会在轮回当中不断翻滚，不断翻滚，无法解脱。",
-          "start": 1744.24,
+          "start": 1740.865,
           "end": 1766.343,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8b8c312c",

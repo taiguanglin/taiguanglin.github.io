@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 8,
+  "status": "pass",
+  "baseline_sha256": "85bb196e2e43e68e0b9244be4bf7d00143398620174148273f2e135637a2d80c",
+  "sandbox_sha256": "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+  "final_table_sha256": "8d7a4296d377b8c61ce5ccd2960185f5cbad6152924b1b69b5ec17128601c6be",
+  "structural_report": "tool/jiangjing_para_map/reports/lengyanjing_L8_structural_r3.json",
+  "structural_sha256": "2ab976abaf94aed964e6fdb7e8abbc4d61515c473e6a2a4ba51455a0fe8c632a",
+  "apply_1_changes": 95,
+  "apply_2_changes": 0,
+  "apply_3_changes": 0,
+  "apply_hashes": [
+    "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+    "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+    "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b"
+  ],
+  "non_target_byte_identical": true,
+  "confirmed_reviewed_preserved": true,
+  "pid_text_preserved": true,
+  "merge_check": "tool/jiangjing_para_map/reports/lengyanjing_L8_merge_check_r3.json",
+  "merge_check_sha256": "0d37be169393e2cc556c2dcdcd7f34b72e8f5ae4ac63b3a4cb9b60c9bc5393ce",
+  "changed_start_count": 55,
+  "changed_start_indices": [
+    8,
+    12,
+    22,
+    25,
+    46,
+    48,
+    50,
+    51,
+    52,
+    53,
+    55,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+  ],
+  "metric_comparison": {
+    "before": {
+      "late_gt_0_3": 34,
+      "early_gt_0_3": 7,
+      "within_0_3": 9,
+      "late_gt_0_7": 28,
+      "early_gt_0_7": 4,
+      "within_0_7": 18,
+      "median": 0.94,
+      "mean": 0.73,
+      "n": 50
+    },
+    "after": {
+      "late_gt_0_3": 4,
+      "early_gt_0_3": 30,
+      "within_0_3": 16,
+      "late_gt_0_7": 4,
+      "early_gt_0_7": 15,
+      "within_0_7": 31,
+      "median": -0.38,
+      "mean": -0.45,
+      "n": 50
+    },
+    "residual_adjudications": [
+      {
+        "i": 9,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=44.78是前段不停地輪迴說法，不是本段第二個輪迴說法看似簡單。"
+      },
+      {
+        "i": 33,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=472.13是前段不可名無，不是本段不著在這裡。"
+      },
+      {
+        "i": 35,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=486.77是前段無相則無，不是本段無相在這裡。"
+      },
+      {
+        "i": 56,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=824.51是前段一闡提不能成佛，不是本段一闡提解釋過來。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 10,
+    "after_defects": 10,
+    "after_zero_defects_only": true,
+    "chain_breaks_before": 0,
+    "chain_breaks_after": 0,
+    "no_evidence_before": 0,
+    "no_evidence_after": 0,
+    "i81_span_seconds": 3.824
+  },
+  "batch_verify": {
+    "before_suspects": 7,
+    "after_suspects": 0,
+    "auto_fix_not_adopted": true
+  },
+  "pin_check": {
+    "before": {
+      "verifiable": 76,
+      "pinned": 3,
+      "leadin": 72,
+      "bleed": 1,
+      "no_hit": 277
+    },
+    "after": {
+      "verifiable": 90,
+      "pinned": 4,
+      "leadin": 85,
+      "bleed": 1,
+      "no_hit": 263
+    },
+    "note": "bleed 1→1無新增；停頓轉場lead-in為設計。"
+  },
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "root_review": {
+    "completed": 35,
+    "accept": 20,
+    "replace": 15
+  },
+  "second_half_audit": {
+    "completed": 52,
+    "replacement_count": 31,
+    "post_validation_replacements_added": [
+      77,
+      81
+    ]
+  },
+  "post_validation_amendment": "tool/jiangjing_para_map/reports/lengyanjing_L8_post_review_amendments_r3.json",
+  "post_validation_amendment_sha256": "0ec210dc4891be075c441400b9436d86d5f9758c3c36b22c892074f5f74edbfb",
+  "post_validation_amendment_indices": [
+    8,
+    22,
+    46,
+    48,
+    51,
+    77,
+    81
+  ]
+}

@@ -1,0 +1,191 @@
+[
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "重看新@265.260–265.560與就@266.100、是@266.260、我@266.380、的@266.500、信@266.620；strict=265.555458–265.937021，265.743在實停中點且早於就是我的信，咄字雖無逐字命中但後句此非汝心支持，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "重看我@269.280–269.680與我@270.290、或@270.820、者@270.940、说@271.080；strict=270.327687–270.651125，269.903在實停中點且早於我或者說，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "重看前段號@275.190–275.450與同@276.800、时@277.020、贺@277.470；strict=275.415667–276.464792，275.932在長實停中點且早於同時賀指，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "重看前段哈@499.150–499.390與報@499.510、告@499.670、阿@499.910、蘭@500.070；現值499.468在哈END之後且早於報告阿蘭，strict=501.354792–501.828125已在後文，接觸關係成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "重看前段想@505.780–506.070與這@506.370、兩@506.490、個@506.590；strict=506.066875–506.360229，506.208在實停中點且早於這兩個是區別開，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "重看前段生@517.350–517.670與猶@516.150、辱@516.330、无@516.510、耻@516.670；現值515.943早於猶辱無恥，strict=517.664604–517.943562在你從無史前，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "重看前段生@517.350–517.670與你@518.130、从@518.290、无@518.470、史@518.570；strict=517.664604–517.943562，517.802在實停中點且早於你從無史以來，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "重看前段哈@576.270–576.530與下@578.550、一@578.690、曲@578.790、他@579.690；strict=576.443750–578.301229，578.001在長實停中點且早於下一曲他們白佛，合併群組[47,54]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "重看前段了@742.200–742.300與那@743.960、我@744.160、們@744.260、接@744.520；strict=742.488521–743.957292，743.220在長實停中點且早於那我們接着看，合併[53,55]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "重看前段心@756.640–756.880與故@757.610、此@757.810、发@758.030、明@758.210；strict=757.238667–757.655417，757.443在實停中點且早於故此發明，合併[56,58]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "重看前段心@759.790–760.050與如@760.790、果@760.930、把@761.110；strict=760.052208–760.495458，760.274在實停中點且早於如果把，合併[57,59]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "重看前段了@781.510–781.750與別@782.190、何@782.430、如@782.670、来@782.830；strict=781.650979–782.245042，781.941在實停中點且早於別何如來，合併[60,62]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "重看前段心@783.690–783.990與我@784.360、是@784.520、进@784.720、步@784.860；strict=783.976479–784.382771，785.168在實停中點且早於我是進步為什麼，合併[61,63]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "重看前段悟@804.550–804.880與下@806.750、一@806.950、句@807.090；strict=804.870750–806.295083，805.568在長實停中點且早於下一句，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "重看前段了@832.410–832.530與教@835.420、授@835.620；舊strict=831.931021–832.294312在前段可以了之前，contact=832.530修正舊自我矛盾，保留可以了字尾且早於教，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "重看前段座@887.390–887.650與摸@888.750、阿@888.910、兰@889.030、顶@889.150；strict=887.662833–887.996771，887.823在實停中點且早於摸阿蘭頂，合併[70,72]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "重看前段露@893.430–893.570與常@895.050、说@895.210、诸@895.950；strict=895.528083–895.973625，890.090在實停中點且早於如來常說，合併[71,73]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "重看前段體@952.020–952.320與在@952.940、这@953.100、里@953.360；contact=952.320保住性一切心而自無體且早於在這裡佛說，+0.081s成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "重看前段諸@1049.270–1049.510與法@1049.780、所@1050.000、称@1050.160；strict=1049.419083–1049.791500，1048.620在實停中點且早於法所稱唯，合併[79,81]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "重看前段見@1051.260–1051.500與這@1051.840、样@1052.060、心@1052.180；strict=1054.392312–1054.761188在後文，現值1051.233早於這樣心可以讓珠法升起，合併[80,82]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "重看1168–1198切片，前段信@1167.010–1167.250與如@1169.39、果@1169.59、君@1169.79、者@1170.01；strict=1167.427437–1168.108646，1167.768在實停中點且早於如汝今者承聽我法，修正−3.604s成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "重看切片，前段別@1173.190–1173.350與對@1173.83、你@1174.21、就@1174.41、像@1174.53；strict=1171.108083–1171.645000，1171.377在實停中點且早於對你就像你現在聽我講法，修正−9.423s成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "重看1180–1210切片，前段史@1192.300–1192.820與眾@1196.42、念@1196.66、一@1196.88、切@1197.00；strict=1195.695042–1196.083437，1195.889在實停中點且早於縱滅一切見聞覺知，修正−6.976s成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "重看前段考@1362.500–1362.700與成@1363.440、非@1363.640、常@1363.860、度@1364.040；strict=1362.123083–1362.513042，1362.900在實停中點且早於成非常度，合併[95,97,99]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "重看前段時@1365.300–1365.540與此@1366.080、心@1366.300、则@1366.440、同@1366.560；strict=1365.570187–1366.176875，1367.880在實停中點且早於此心則同龜毛兔角，合併[96,98,100]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "重看前段到@1966.530–1966.610與這@1966.610、里@1966.710、我@1966.850；contact=到END 1966.610，早於我們可以都可以理解且保住前段到字尾，+0.060s成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "重看前段的@2016.300–2016.660與好@2017.820、了@2017.920；strict=2016.723854–2017.196146，2017.610在實停中點且早於好了這一期，末段duration=2018.439一致，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]
