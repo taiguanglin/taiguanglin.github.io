@@ -1,7 +1,7 @@
 {
   "series": "liuzutanjing",
   "book_number": 9,
-  "generated_at": "2026-12-11T10:58:59.763Z",
+  "generated_at": "2026-12-11T11:14:31.637Z",
   "lectures": {
     "1": {
       "audio": "2025年7月7日Tai师父讲经·六祖坛经(1).opus",
@@ -16449,20 +16449,20 @@
         {
           "pid": "p-s4789f150",
           "text": "《坛经》第十八期，从这本书的第一百二十一页开始，我们接着看下一个故事。",
-          "start": 0.85,
-          "end": 10.603,
+          "start": 0.55,
+          "end": 11.725,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s783c6daa",
           "text": "僧智常，信州贵溪人。髫年出家，志求见性。一日参礼。师问曰：“汝从何来，欲求何事？”",
-          "start": 10.603,
+          "start": 11.725,
           "end": 14.304,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s70de9a4a",
@@ -16471,34 +16471,34 @@
           "end": 46.055,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s93e0c307",
           "text": "曰：“学人近往洪州白峰山礼大通和尚，蒙示见性成佛之义，未决狐疑。远来投礼，伏望和尚慈悲指示。”",
           "start": 46.055,
-          "end": 54.517,
+          "end": 51.768,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1c0226db",
           "text": "我最近去拜见了大通和尚。大通和尚开示了见性成佛的义理，但没有完全明白，还有点疑问。因此，从远处来到这里参礼惠能师父，希望惠能给他慈悲开示。",
-          "start": 54.517,
-          "end": 80.007,
+          "start": 51.768,
+          "end": 81.494,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s07674a1c",
           "text": "师曰：“彼有何言句，汝试举看？”曰：“智常到彼，凡经三月，未蒙示诲。为法切故，一夕独入丈室，请问如何是某甲本心本性。大通乃曰：‘汝见虚空否？’对曰：‘见！’",
-          "start": 80.007,
+          "start": 81.494,
           "end": 85.754,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sae72ab73",
@@ -16507,7 +16507,7 @@
           "end": 149.006,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sdedef2dd",
@@ -16516,7 +16516,7 @@
           "end": 152.335,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s00312e2c",
@@ -16525,25 +16525,25 @@
           "end": 168.487,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc544b5b7",
           "text": "彼曰：‘汝之本性，犹如虚空，了无一物可见，是名正见；无一物可知，是名真知。无有青黄长短，但见本源清净，觉体圆明，即名见性成佛，亦名如来知见。’",
           "start": 168.487,
-          "end": 175.219,
+          "end": 174.41,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s974e3165",
           "text": "大通和尚说：你的自性就像虚空一样，什么都见不到，是名正见。没有一物可知，什么都不知道，这叫真知。没有青黄长短这些形象和颜色，自性的本源是清净的，它的觉体也是圆明的、圆满的。这就叫见性成佛，也叫如来知见。",
-          "start": 175.219,
+          "start": 174.41,
           "end": 216.922,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-scab7402a",
@@ -16552,61 +16552,61 @@
           "end": 222.541,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s62d2bea3",
           "text": "我听完之后，还是没有完全明白，恳求惠能法师开示。",
           "start": 222.541,
-          "end": 230.813,
+          "end": 230.713,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s50c843fc",
           "text": "师曰：“彼师所说，犹存见知，故令汝未了。吾今示汝一偈。”曰：",
-          "start": 230.813,
-          "end": 233.884,
+          "start": 230.713,
+          "end": 235.614,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s733f2615",
           "text": "那位大通和尚所说的义理中，还有对“见”和“知”的执着，这也可以看作另一种“知见”。“故令汝未了”，所以使你没有完全明白，没有开悟。我今天再给你一个偈。",
-          "start": 233.884,
-          "end": 261.378,
+          "start": 235.614,
+          "end": 261.178,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s68436fa8",
           "text": "不见一法存无见，大似浮云遮日面。",
-          "start": 261.378,
-          "end": 266.568,
+          "start": 261.178,
+          "end": 266.368,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbfba843b",
           "text": "前面大通和尚说，就像虚空一样“了无一物可见”，这叫正见。所以惠能说，“不见一法存无见”，“法”是妄想、分别、执着的统称。什么都看不见，这里有了对“无”的执着。“大似浮云遮日面”，就像浮云、云彩遮住太阳一样。",
-          "start": 266.568,
-          "end": 292.629,
+          "start": 266.368,
+          "end": 292.329,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9ca29305",
           "text": "不知一法守空知，还如太虚生闪电。",
-          "start": 292.629,
+          "start": 292.329,
           "end": 295.004,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s187fe7d2",
@@ -16615,52 +16615,52 @@
           "end": 322.491,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7f498626",
           "text": "此之知见瞥然兴，错认何曾解方便。",
           "start": 322.491,
-          "end": 328.78,
+          "end": 327.152,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s49062091",
           "text": "“瞥”是快速地看一下。这样的知见瞬间生起来。“错认”，错认的是正法。“何曾解方便”，什么时候能解得了随缘方便法呢？你有了这样错误的知见的话，就没有办法产生正知正见，即没有办法知道正法。",
-          "start": 328.78,
-          "end": 355.922,
+          "start": 327.152,
+          "end": 356.795,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb3813c0b",
           "text": "汝当一念自知非，自己灵光常显现。",
-          "start": 355.922,
-          "end": 360.911,
+          "start": 356.795,
+          "end": 360.811,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s36adfab3",
           "text": "你应当在一念间知道自己错了，自己的灵光“常显现”，好让自己的自性通明起来。没有妄想的时候就是灵光显现，智慧升起的时候。让自己的妄念灭掉，这样的错误的知见也丢掉，智慧自然就升起来了。",
-          "start": 360.911,
-          "end": 385.553,
+          "start": 360.811,
+          "end": 385.453,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa77a45a1",
           "text": "常闻偈已，心意豁然，乃述偈曰：",
-          "start": 385.553,
+          "start": 385.453,
           "end": 391.367,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se2129ac9",
@@ -16669,79 +16669,79 @@
           "end": 401.238,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s42f523d8",
           "text": "无端起知见，著相求菩提，情存一念悟，宁越昔时迷。",
           "start": 401.238,
-          "end": 404.46,
+          "end": 404.16,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9beb6db5",
           "text": "“无端起知见”，无端地、没有缘由地起了知见。“著相求菩提”，就是执着于相来求正法。“菩提”是正法的代名词。“情”，可以看作意识里。“情存一念悟”，意识里还有一念对悟的执着。“宁越昔时迷”，就没有办法处理过去的迷惑。",
-          "start": 404.46,
-          "end": 443.679,
+          "start": 404.16,
+          "end": 443.579,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa939700f",
           "text": "自性觉源体，随照枉迁流，不入祖师室，茫然趣两头。",
-          "start": 443.679,
-          "end": 447.89,
+          "start": 443.579,
+          "end": 448.918,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8dfb5133",
           "text": "“觉源体”，在这里指我们的自性本身。“自性觉源体”，我们的自性是圆满觉悟的，本来是这样的。“随照枉迁流”，“照”在这里应该指知见。有了知见的话，自性会跟着一起变化。“不入祖师室，茫然趣两头”，没有进入惠能的方丈室，或者没有见到惠能的话，就会依旧茫然地执着于两头当中。",
-          "start": 447.89,
-          "end": 483.803,
+          "start": 448.918,
+          "end": 488.087,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s082ed217",
           "text": "“趣两头”是趣二边的意思，我们要趣二边。但是往往法是这样的，我们因为执着于当下的某个执着，所以，佛说另一个执着。我们执着于“有”，佛就说“空”。如果我相信“空”，就会执着于“空”。这样的说法从理论上很容易理解，不应该这样，但是反过来说，如果你真修、实修的话，到底怎么超越对“空”的执着？",
-          "start": 483.803,
-          "end": 522.731,
+          "start": 488.087,
+          "end": 521.709,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbeae282b",
           "text": "我在《坐禅》这本书上讲过四禅下段和上段的区别，下段是对有黑暗的执着。在阳神状态下，我们普通人看到周边全是黑暗，正常的逻辑是不断地放大自己的意识，想用自己的阳神光去照破黑暗。但这么想是永远照破不了的，因为“你要照破黑暗”的这个想法里已经有了对黑暗的执着，你认为这个世界存在黑暗，所以想用阳神光去照破黑暗。这样的话，不管怎么放大阳神去照黑暗，宇宙会跟着一起膨胀，从物理上可以这么说，所以始终破不了这个黑暗。",
-          "start": 522.731,
+          "start": 521.709,
           "end": 568.559,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8fa9c0b3",
           "text": "所以，需要有一个比他境界高的或者已经解脱的人，在定中给他展示一下，在意识重叠情况下，让他看一下没有黑暗的世界，让他知道到底有黑暗的意识状态和没有黑暗的意识状态有什么区别。看到之后，就可以记住这个过程。其中过渡的过程是有一种感觉的，就像我前面讲的初禅有意识下沉的感觉一样。",
           "start": 568.559,
-          "end": 593.17,
+          "end": 596.662,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf37802ff",
           "text": "在禅定中，每升一个境界都有些感觉，这是没有办法用语言来描述的。你只要经历过，感受一下那种没有黑暗的境界之后，抓住这个感觉去修行就可以了。",
-          "start": 593.17,
+          "start": 596.662,
           "end": 612.875,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2edc5c70",
@@ -16750,43 +16750,43 @@
           "end": 629.403,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s868b761f",
           "text": "四禅上段和后边的空无边处定之间的差距是：四禅上段没有黑暗，但是意识还没有完全覆盖虚空，就是两个大小不一的圆套在一起，外边的圆是虚空，里边的圆是我的意识。我的意识虽然没有完全覆盖虚空，但是我的意识里散发出来的光芒——阳神光可以照破整个虚空。他的认知是这样的。就像灯泡挂在房间里，一打开整个房间都亮了，灯泡并没有覆盖整个房间，但是，它可以照破黑暗。",
           "start": 629.403,
-          "end": 676.17,
+          "end": 676.07,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2a7ef19f",
           "text": "再往上走，意识是没有边界的，覆盖所有虚空。这里也需要有人用阳神重叠的方式给他加持一下，他就可以闯过去。",
-          "start": 676.17,
-          "end": 690.854,
+          "start": 676.07,
+          "end": 690.554,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6a8ac416",
           "text": "当然，你听了这样的理论之后，理论上自己也能悟，甚至有少数人学外道理论之后，的确能升到非想非非想处天的境界，也有这样的可能性，但是越往上，自我突破的可能性越小。",
-          "start": 690.854,
-          "end": 711.756,
+          "start": 690.554,
+          "end": 711.656,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s12cda16b",
           "text": "到了空无边处天，意识覆盖整个虚空之后，再往上就是破空的执着——认为有虚空的执着。这个世界本来是没有虚空的，所以能不能破，也同样是用阳神重叠的方式往上带。",
-          "start": 711.756,
+          "start": 711.656,
           "end": 727.83,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd0ff8cb3",
@@ -16795,52 +16795,52 @@
           "end": 748.92,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s54939ce6",
           "text": "把这个“无”的执着灭掉了，就是非想非非想处天的执着。这里的执着是守住当下妄想或者维持当下妄想的执着，不管怎么说都一样，就是想一直维持着当下那个状态里的妄想。但是，妄想在不断地迁流变化，所以自己试图把妄想抓住，有这样的欲望生起，就会处在非想非非想处天的执着境界里。从这里往下是有死亡的境界。",
           "start": 748.92,
-          "end": 783.22,
+          "end": 785.396,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sef09de3b",
           "text": "再往上是阿罗汉的境界。阿罗汉怎么跌落到有生死的非想非非想处天，在《坐禅2》还是《坐禅》中都讲了。",
-          "start": 783.22,
-          "end": 799.434,
+          "start": 785.396,
+          "end": 799.334,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s17d577f3",
           "text": "所以，每个境界不是单靠语言——听了一段语言之后马上自己就可以破掉了。虽然在理论上是可以悟的，我们不应该有对无的执着，你仅仅听一下，就知道世界是没有的。只不过打坐的时候，能不能超越这个境界，就看个人因缘了。境界高、根器好的人有可能靠自己突破，但是概率很小。",
-          "start": 799.434,
+          "start": 799.334,
           "end": 831.787,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6fcf2298",
           "text": "从三禅、四禅开始，基本都是这样带的。三禅、四禅在理论上还是比较容易理解，最后轻微的情绪一放，就可以往上走。因为“情绪”这个名词是有明确的针对性的，有情绪时候的感觉，你能明确地知道；放下和抓起情绪有完全不同的感觉，这个可以理解。",
           "start": 831.787,
-          "end": 861.502,
+          "end": 865.215,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa4582e86",
           "text": "再往上每一个境界，光靠嘴说，理论上悟了，但是实际操作的时候会有一些难度，越往上走，越是这样。",
-          "start": 861.502,
+          "start": 865.215,
           "end": 876.219,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s38e3596b",
@@ -16849,7 +16849,7 @@
           "end": 928.56,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-see8143d6",
@@ -16858,160 +16858,160 @@
           "end": 931.065,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s68ddf8e3",
           "text": "这是另一个故事，虽然是同一个人，但是已经结束了前面的对答，开始下一个新的对答。",
           "start": 931.065,
-          "end": 938.026,
+          "end": 939.224,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4a21ff42",
           "text": "“佛说三乘法”，智常又来问三乘法。“又言最上乘”，为什么佛把教法分为三乘法呢？",
-          "start": 938.026,
-          "end": 955.895,
+          "start": 939.224,
+          "end": 957.535,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0cafab95",
           "text": "师曰：“汝观自本心，莫著外法相。法无四乘，人心自有等差。见闻转诵是小乘，悟法解义是中乘，依法修行是大乘。万法尽通，万法俱备，一切不染，离诸法相，一无所得，名最上乘。乘是行义，不在口争，汝须自修，莫问吾也。一切时中，自性自如。”",
-          "start": 955.895,
-          "end": 958.447,
+          "start": 957.535,
+          "end": 961.384,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9e9200d0",
           "text": "“汝观自本心，莫著外法相”，惠能说，你要观察自己的本心、自性，回到自己的自性当中，不要执着于外界的法相。这里的“法相”应该指佛法的相。“法无四乘”，佛法本来是没有四乘的。“人心自有等差”，我们众生、这些学佛的人有境界和根器的差异，所以才会讲四乘法。",
-          "start": 958.447,
+          "start": 961.384,
           "end": 989.851,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se7887907",
           "text": "“见闻转诵是小乘”，“见闻”的是佛经义理。“转诵”就是经常念。学了佛经义理后经常念诵，这是小乘。“悟法解义是中乘”，用理论、逻辑来理解它，解释这个语言文字的意思、义理，这叫中乘。“依法修行是大乘”，根据义理来真实地修行的人是大乘。",
           "start": 989.851,
-          "end": 1021.622,
+          "end": 1021.522,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1a2230e7",
           "text": "“万法尽通，万法俱备”，“万法”就是妄想、分别、执着的统称。对妄想、分别、执着全部理解了，都俱备了。“一切不染”，俱备之后，又不执着。“不染”是不执着。“离诸法相”，远离、不执着于一切法相。“一无所得”，什么都得不到，或者什么都没有的境界。“名最上乘”，这就叫最上乘。",
-          "start": 1021.622,
-          "end": 1054.32,
+          "start": 1021.522,
+          "end": 1049.304,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbffcd901",
           "text": "“乘是行义”，“行”指行为，即真实地修行。你要把听来的佛法落实到行为当中，真实地修行，“乘”是这个意思。“不在口争”，并不是用嘴来争的。“汝须自修，莫问吾也”，所以你应该自己修行，不要问我。",
-          "start": 1054.32,
+          "start": 1049.304,
           "end": 1074.39,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s148dcb41",
           "text": "“一切时中”是任何时候。“自性自如”，“自性”指我们本来就有的自性，第八识阿赖耶识；“如”通常指佛的境界。讲《楞伽经》时我们学过，“五法”是名、相、分别、正智、如如，最后一个“如如”对应佛的境界。所以，它指让你的自性一直维持在像佛一样的最高境界中，尽量做到这样，这才是真正的修行。",
           "start": 1074.39,
-          "end": 1119.082,
+          "end": 1118.882,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd23ab678",
           "text": "常礼谢执侍，终师之世。",
-          "start": 1119.082,
-          "end": 1127.825,
+          "start": 1117.766,
+          "end": 1117.966,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s582c5c31",
           "text": "这位智常和尚改投了惠能法师座下，一直侍奉惠能法师，直到惠能圆寂为止。我们看下一个故事，一百二十五页。",
-          "start": 1127.825,
-          "end": 1140.195,
+          "start": 1117.966,
+          "end": 1139.595,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s01826151",
           "text": "僧志道，广州南海人也。请益曰：“学人自出家，览涅槃经十载有余，未明大意，愿和尚垂诲。”",
-          "start": 1140.195,
+          "start": 1139.595,
           "end": 1151.987,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9d4099cd",
           "text": "志道说，自己出家后，一直读《涅槃经》，读了十多年，但还是没有明白其中真正的义理，希望惠能法师开示一下。",
           "start": 1151.987,
-          "end": 1165.917,
+          "end": 1165.114,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2f91bf98",
           "text": "师曰：“汝何处未明？”曰：“‘诸行无常，是生灭法；生灭灭已，寂灭为乐。’于此疑惑。”",
-          "start": 1165.917,
+          "start": 1165.114,
           "end": 1167.271,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s707ab92b",
           "text": "你什么地方不明白呢？志道读了一段偈语，这一段出自《涅槃经》，《楞严经》里也提过类似的说法，“生灭灭已，寂灭为乐”。",
           "start": 1167.271,
-          "end": 1193.721,
+          "end": 1192.532,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se31d4982",
           "text": "师曰：“汝作么生疑？”曰：“一切众生皆有二身，谓色身法身也。色身无常，有生有灭；法身有常，无知无觉。",
-          "start": 1193.721,
-          "end": 1204.58,
+          "start": 1192.532,
+          "end": 1194.64,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-secf0f61b",
           "text": "你是怎么生疑的？有什么不明白的地方？这一段对答是所有对答中逻辑上最为复杂的一段。因为对方不是单纯地直接来问你，而是先说了一套自己错误的见解，惠能要先破他错误的见解，再说正确的见解，所以有点难度。",
-          "start": 1204.58,
-          "end": 1229.918,
+          "start": 1194.64,
+          "end": 1230.527,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4b1abc4d",
           "text": "志道说，所有众生都有二身，一个是色身，一个是法身。先给自己设定一个框，把对方引到自己的框里来，这是一个辩论的基本技巧。先制定一套逻辑框框，把对方引到自己的框里，这样对方很难走出自己的那个框；对方如果不走出这个框的话，就很难说破他的错误的见解。所以，我们跟别人辩论，对方先说一通之后，你要是按照对方的逻辑来思维的话，反而辩不过；要跳出来，用第三者的视角来看他的逻辑，就有可能很容易找出破绽。",
-          "start": 1229.918,
+          "start": 1230.527,
           "end": 1281.293,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3162f9f4",
@@ -17020,7 +17020,7 @@
           "end": 1300.614,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se7503b50",
@@ -17029,34 +17029,34 @@
           "end": 1328.52,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s732ddb19",
           "text": "经云：生灭灭已，寂灭为乐者，不审何身寂灭？何身受乐？",
           "start": 1328.52,
-          "end": 1341.442,
+          "end": 1338.217,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s986fc4d3",
           "text": "佛经里说，妄想的生灭消失了，那么这样的状态称之为寂灭，以此为乐者是佛。所以志道问，不知道哪个身是寂灭的，哪个身是受乐的？",
-          "start": 1341.442,
-          "end": 1361.26,
+          "start": 1338.217,
+          "end": 1361.16,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd101950e",
           "text": "因为志道先设定了我们众生有色身、法身两个身，所以他不知道哪个身寂灭，哪个身受乐。",
-          "start": 1361.26,
+          "start": 1361.16,
           "end": 1369.03,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc18c8242",
