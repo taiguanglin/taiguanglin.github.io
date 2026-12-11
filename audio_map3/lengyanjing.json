@@ -4353,53 +4353,47 @@
           "start": 0.67,
           "end": 17.176,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc1bb3903",
           "text": "佛告阿难：“汝今现坐如来讲堂，观祇陀林今何所在？”",
           "start": 17.176,
           "end": 22.283,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7bb7c5af",
           "text": "佛问阿难，你坐在如来的讲堂里，观外边的祇陀林，外面有一片林子，这个是以祇陀太子的名字起的，“今何所在”，这个林在哪里？",
           "start": 22.283,
           "end": 38.657,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6201732c",
           "text": "“世尊，此大重阁清净讲堂在给孤园，今祇陀林实在堂外。”",
           "start": 38.657,
           "end": 46.134,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s80285797",
           "text": "阿难回答说，讲堂在给孤独园当中，给孤园，然后外面的祇陀林在堂外。",
           "start": 46.134,
           "end": 56.223,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s95f8d81b",
           "text": "接着看，",
           "start": 56.223,
           "end": 58.823,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfb6da614",
@@ -4407,8 +4401,7 @@
           "start": 58.823,
           "end": 68.105,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5c34fc89",
@@ -4416,8 +4409,7 @@
           "start": 68.105,
           "end": 86.905,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd6c40e6a",
@@ -4425,8 +4417,7 @@
           "start": 86.905,
           "end": 88.944,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s240ffb9d",
@@ -4434,107 +4425,95 @@
           "start": 88.944,
           "end": 98.926,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s300f1478",
           "text": "佛问，你是怎么看到外边的林园的？阿难回答说，讲堂窗户是开的，窗户开的所以我能通过窗户看到外边的林园。",
           "start": 98.926,
-          "end": 114.562,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 113.417,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb2e628bc",
           "text": "下一句，",
-          "start": 114.562,
-          "end": 114.98,
+          "start": 113.417,
+          "end": 114.562,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa46af629",
           "text": "佛告阿难：“如汝所言，身在讲堂，户牖开豁，远瞩林园。亦有众生在此堂中，不见如来，见堂外者？”",
-          "start": 114.98,
+          "start": 114.562,
           "end": 124.418,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s360e0e5d",
           "text": "佛问阿难，就像你说的一样，如果身在讲堂内，通过开阔的窗户能看到外面的话，有众生，还有众生在这样的堂中不见如来，现在没有看到如来，见堂外者，只看到外面的人、人们。",
           "start": 124.418,
-          "end": 148.071,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 146.221,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-seaa56c8c",
           "text": "阿难答言：“世尊，在堂不见如来，能见林泉，无有是处！”",
-          "start": 148.071,
+          "start": 146.221,
           "end": 153.774,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7b1bb813",
           "text": "他说，坐在讲堂里，不见到坐在里边的如来，而只看到外边的林泉，这是没有道理的，这是错误的。",
           "start": 153.774,
           "end": 164.959,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2b248af7",
           "text": "“阿难，汝亦如是。",
           "start": 164.959,
-          "end": 166.43,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "end": 166.22,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s78ad313f",
           "text": "佛说，你也一样。",
-          "start": 166.43,
+          "start": 166.22,
           "end": 169.462,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6042bb62",
           "text": "下一句，",
           "start": 169.462,
           "end": 171.051,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s29bf32c5",
           "text": "汝之心灵，一切明了。若汝现前所明了心，实在身内，尔时先合了知内身；",
           "start": 171.051,
           "end": 179.316,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s236537ab",
           "text": "佛说，你的心灵是明了的，是知晓的，心灵的功用，我们的心的一个功用，就是可以了知一切，至少我们能感知到的这个地方是可以感知到的，通过六根来感知。",
           "start": 179.316,
           "end": 195.247,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scdcb5a43",
@@ -4542,35 +4521,31 @@
           "start": 195.247,
           "end": 209.235,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scfe77435",
           "text": "颇有众生先见身中，后观外物？",
           "start": 209.235,
           "end": 212.468,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s59bfc1a2",
           "text": "有众生是可以先见到身体内部，然后有个看到外边的事物的吗？",
           "start": 212.468,
           "end": 222.747,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s60451e5d",
           "text": "纵不能见心、肝、脾、胃，爪生、发长、筋转、脉摇，诚合明了，如何不知？必不内知，云何知外？",
           "start": 222.747,
           "end": 236.112,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3e8ba26d",
@@ -4578,44 +4553,39 @@
           "start": 236.112,
           "end": 254.022,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb18fe204",
           "text": "“诚合明了，如何不知？”为什么如果心灵都是很明了的话，它为什么不知道我们体内的脏器，还有这种慢慢变化的，缓慢变化的身体变化过程？“如何不知”，为何不知呢？“必不内知，云何知外”，如果说我们不知道体内发生的事情，怎么可能又能知道外边的事情呢。",
           "start": 254.022,
           "end": 280.539,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc433c279",
           "text": "是故应知，汝言觉了能知之心，住在身内，无有是处。”",
           "start": 280.539,
           "end": 286.994,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3d9e3593",
           "text": "所以我们应该知道，你说的能知的心，能了知的心，在身体内部是错误的，也就是说，我们所说的意识在身体内，这个论断是错误的。",
           "start": 286.994,
           "end": 306.225,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s03da0ec2",
           "text": "阿难稽首而白佛言：“我闻如来如是法音，悟知我心实居身外。",
           "start": 306.225,
           "end": 313.058,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8d323e57",
@@ -4623,26 +4593,23 @@
           "start": 313.058,
           "end": 327.517,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1507c1e1",
           "text": "所以者何？譬如灯光然于室中，是灯必能先照室内，从其室门后及庭际。",
           "start": 327.517,
           "end": 335.479,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0b8b0d4e",
           "text": "就像这个灯光“然于室中”，灯光放到房间内，那么它是先照亮房间内部，然后通过门窗，再照到外边的庭院。",
           "start": 335.479,
           "end": 351.1,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1746dda4",
@@ -4650,8 +4617,7 @@
           "start": 351.1,
           "end": 356.527,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfdc3f1fc",
@@ -4659,8 +4625,7 @@
           "start": 356.527,
           "end": 374.503,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1be93968",
@@ -4668,26 +4633,23 @@
           "start": 374.503,
           "end": 380.585,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se48f7d11",
           "text": "这个道理，我觉得这个道理一定是对的，我不会再疑惑了，这和佛所说的义理应该是一样的，大概没有错吧。",
           "start": 380.585,
           "end": 391.067,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd41e97d4",
           "text": "佛告阿难：“是诸比丘，适来从我室罗筏城循乞抟食，归祇陀林。我已宿斋，汝观比丘，一人食时，诸人饱不？”",
           "start": 391.067,
           "end": 403.665,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1c4091c9",
@@ -4695,89 +4657,79 @@
           "start": 403.665,
           "end": 427.129,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se24e04a4",
           "text": "印度和斯里兰卡那边用手吃饭的人们，他们都是吃咖喱那种糊糊，饭上放到旁边，放咖喱糊糊，然后咖喱和饭这样捏成一个小球状，然后盛在四指前端，盛在四指前端，四指并拢，四指前端，然后用大拇指把它推进嘴里，把小球推进嘴里，这么吃的，我也是这么吃过一段时间，这样吃完手上咖喱味可能好几个月都洗不掉，这种吃法叫抟食。",
           "start": 427.129,
-          "end": 464.63,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 464.87,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc673b1ed",
           "text": "然后“归祇陀林”，这些比丘们出去一路乞讨，一路讨饭之外，这样吃饭，吃完饭又回到了祇陀林，“我已宿斋”我也是已经吃完了。",
-          "start": 464.63,
+          "start": 464.87,
           "end": 476.858,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s19eb4bd5",
           "text": "那么下一句，你看这些比丘们，佛问阿难，你看这些比丘们，一个人吃饭时，众人都能饱吗？所有人都能饱吗？",
           "start": 476.858,
-          "end": 492.349,
+          "end": 491.055,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4b489817",
           "text": "阿难答言：“不也，世尊。何以故？",
-          "start": 492.349,
-          "end": 493.547,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "start": 491.055,
+          "end": 494.76,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2a8dd9fd",
           "text": "为什么？",
-          "start": 493.547,
-          "end": 495.45,
+          "start": 494.76,
+          "end": 495.46,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7c7006d3",
           "text": "是诸比丘，虽阿罗汉，躯命不同。云何一人能令众饱？”",
-          "start": 495.45,
+          "start": 495.46,
           "end": 501.62,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb71993d3",
           "text": "阿难说，这些比丘们虽然都是阿罗汉，但是“躯命不同”，生命，“躯”是身体的身，生命不同，都是独立的一个生命体，每个人都是独立的生命体。“云何一人能令众饱”，为什么一个人吃了能其他人都一起饱？所以这个说法是错的。",
           "start": 501.62,
-          "end": 524.511,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 522.708,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s341b826a",
           "text": "佛告阿难：“若汝觉了知见之心，实在身外，身心相外，自不相干。则心所知，身不能觉；觉在身际，心不能知。",
-          "start": 524.511,
-          "end": 541.63,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "start": 522.708,
+          "end": 538.893,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1e8d7e0b",
           "text": "那么这里阿难说心在外，佛驳斥心在外的论断，他提了两点，一点，前面一点就是吃饭的问题，这什么逻辑呢？如果我们的心在外边，假设我们的心在外边，那么不光是我，其他所有众生的心都在外边，是吧？所有众生的心都在外边，这个虚空当中，这些心都是融合在一起的，心在外面都重叠在一起，所以一人饱，那么所有的心都会感知到饱，因为它们心都混在一起嘛，心都混在一起。",
-          "start": 541.63,
+          "start": 538.893,
           "end": 577.36,
-          "conf": 0.75,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.7,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6799fab3",
@@ -4785,17 +4737,15 @@
           "start": 577.36,
           "end": 596.602,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s90bd3040",
           "text": "下一个问题，第二个逻辑又讲心在外是错误的，第二个论断，第二个逻辑漏洞吧，错误吧。",
           "start": 596.602,
           "end": 606.187,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s53585534",
@@ -4803,35 +4753,31 @@
           "start": 606.187,
           "end": 618.667,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s906c4adc",
           "text": "佛说如果你说能知见的心，觉了知见的心，在身体外面的话，“身心相外，自不相干“，你的身体和心是隔离开的，身和心不在一起，隔离开了，“则心所知，身不能觉”，那么心能知道的事情，身体就不能觉知，“觉在身际，心不能知”，那么用身体感知到的这些感觉，“心不能知”心又是不能知道的，身心的感知能力是区别开来的、区分的，所以阿难说的，心在外是错误的，这是第二个逻辑上的错误。",
           "start": 618.667,
           "end": 659.178,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3a485d78",
           "text": "下一段，",
           "start": 659.178,
           "end": 660.712,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1e01fa76",
           "text": "我今示汝兜罗绵手，汝眼见时，心分别不？”阿难答言：“如是，世尊。”佛告阿难：“若相知者，云何在外？“",
           "start": 660.712,
           "end": 673.093,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s181537c4",
@@ -4839,80 +4785,71 @@
           "start": 673.093,
           "end": 694.034,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa2fe0be5",
           "text": "咱们就继续看，如果“汝眼见时”，如果用你的眼睛看到了，心能知道吗？心能分别了之吗？阿难答言，“如是”是的，世尊。佛告阿难，“若相知者，云何在外”，如果你的眼睛看到了，你的心马上能知道，那么心在外，怎么可能是心在外？",
           "start": 694.034,
           "end": 720.046,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3c04761b",
           "text": "下一句，",
           "start": 720.046,
-          "end": 721.48,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 721.45,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdf4f7f37",
           "text": "是故应知，汝言觉了能知之心，住在身外，无有是处？”",
-          "start": 721.48,
-          "end": 726.522,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "start": 721.45,
+          "end": 726.93,
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s00a86427",
           "text": "所以我们应该知道，你说的觉了能知的心住在身体外，这是错误的。",
-          "start": 726.522,
+          "start": 726.93,
           "end": 734.69,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se8296cc3",
           "text": "到这里是七处征心的第二征，第一征是阿难说，心在内，佛说，如果心在内的话，你应该能看到内部，身体内部的脏器，但是你看不到，因此心在内的论断是错误的。",
           "start": 734.69,
-          "end": 749.54,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 749.55,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc56f9d67",
           "text": "那么阿难马上又说，心在外，那么佛就提出了两个逻辑上的错误点，一个是心在外的话，所有众生的心混在一起，混在虚空当中，那一人吃饭所有人都得饱，这感知是共通的，但是我们没有这样的共通的感知，所以错误的。第二个论断是，心在外的话，身体的感知和心的知了，这个是区别开来的，但是就像我拿手晃一下你就能看见一样，你的心，眼睛看到了你的心马上就能知道，这说明心在外也是错误的。",
-          "start": 749.54,
+          "start": 749.55,
           "end": 788.392,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s74ab7c9d",
           "text": "那么看一再下一段，下一段是七处征心中的第三段，",
           "start": 788.392,
           "end": 794.378,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s527fe983",
           "text": "阿难白佛言：“世尊，如佛所言，不见内故，不居身内；身心相知，不相离故，不在身外。我今思惟，知在一处。”",
           "start": 794.378,
           "end": 804.877,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd3902e13",
@@ -4920,125 +4857,111 @@
           "start": 804.877,
           "end": 835.583,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4d3794e0",
           "text": "佛言：“处今何在？”阿难言：“此了知心，既不知内而能见外，如我思忖，潜伏根里。",
           "start": 835.583,
           "end": 847.466,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfd9b029c",
           "text": "佛问，那么这个处所，心的处所在哪里。阿难说，能知了的心，能了知的心，它既然不知道内部，却能看到外边，那么我想一想，“如我思忖，潜伏根里”，可能心就在，潜伏在这个根里。这里，下一句是阿难说的理由，他说心在根里，那么他提的理由是什么呢？",
           "start": 847.466,
-          "end": 880.196,
+          "end": 880.419,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3005d482",
           "text": "犹如有人，取琉璃碗合其两眼。虽有物合，而不留碍。彼根随见，随即分别。",
-          "start": 880.196,
+          "start": 880.419,
           "end": 887.723,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd588f8d3",
           "text": "就像有一个人拿琉璃碗，琉璃是透明的，像玻璃一样，在这里碗是，应该是小碟一样的状，就不追究当时的碗是什么样的，这种无关紧要的事情。“合其两眼。虽有物合，而不留碍”，就像拿透明的玻璃一样的东西，透明玻璃放到眼前，这样的话“彼根随见，随即分别”，我们可以透过这个玻璃来看到外边，根看到哪里就可以随即分别，分别了之，我们的心就会分别了之。",
           "start": 887.723,
           "end": 924.283,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0055dac4",
           "text": "然我觉了能知之心，不见内者为在根故。分明瞩外无障碍者，潜根内故。”",
           "start": 924.283,
           "end": 931.981,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf38330e8",
           "text": "因为能觉了的心，觉了能知之心，我们的心，“不见内者”，因为它看不见内部，是因为心在根内，心在根。那么“分明瞩外无障碍者，潜根内故”，对外边，看到外边是可以分别明了的，没有障碍的，就是因为心潜伏在根里。",
           "start": 931.981,
           "end": 961.037,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6d5f26e0",
           "text": "佛告阿难：“如汝所言，潜根内者犹如琉璃，彼人当以琉璃笼眼。当见山河，见琉璃不？”“如是，世尊。是人当以琉璃笼眼，实见琉璃。”，佛告阿难：“汝心若同琉璃合者，当见山河，何不见眼？",
           "start": 961.037,
           "end": 967.079,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4fcea585",
           "text": "从这里开始，佛又开始驳斥阿难的说法。如果心潜伏在根里，就像琉璃一样。如果这个人用玻璃，用琉璃罩住了眼睛，然后看见了，通过这个玻璃看见外边的山河，那么他有没有看见琉璃呢？阿难说，“如是，世尊。是人当以琉璃笼眼，实见琉璃”，是的，如果用琉璃罩住了眼睛，那么“实见琉璃”，琉璃也是能看见的。",
           "start": 967.079,
           "end": 1011.102,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf8dd6c13",
           "text": "下一句，如果你的心就像“玻璃合”一样，“玻璃合”，重叠吧，和玻璃重叠的一样，“当见山河，何不见眼”，那么我们的心为什么看到山，看到外边的山河，却看不着眼睛呢？假设心在根里的话，应该是先看到眼根，然后再通过眼根，看到外边的山河，但是我们做不到这样，所以佛的意思就是：心在眼根内是错误的。",
           "start": 1011.102,
-          "end": 1051.91,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1051.72,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa75034c8",
           "text": "下面又举了一个例子，",
-          "start": 1051.91,
+          "start": 1051.72,
           "end": 1053.674,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s20cf40b6",
           "text": "若见眼者，眼即同境，不得成随。若不能见，云何说言此了知心潜在根内，如琉璃合？",
           "start": 1053.674,
           "end": 1063.259,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd4d3a551",
           "text": "如果真的见到了眼睛的话，眼睛就和外面的境界一样，“不得成随”，心是不能重叠的。也就是说你真的用心来看到这个眼球的话，眼球如同你的外境，外部的世界一样，也就是说心和眼睛又分开了，所以“不得成随”。“若不能见，云何说言此了之心潜在根内，如琉璃合”。如果你不能见到眼睛的话，怎么能说”了知的心”潜伏在根里，就像“琉璃笼眼”一样。",
           "start": 1063.259,
           "end": 1102.754,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s42b3b1b5",
           "text": "是故应知，汝言觉了能知之心，潜伏根里，如琉璃合，无有是处。”",
           "start": 1102.754,
           "end": 1109.721,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saeba8326",
@@ -5046,35 +4969,31 @@
           "start": 1109.721,
           "end": 1121.958,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s525dc497",
           "text": "那么我们梳理一下这个逻辑，如果心在眼睛内，如果就像拿眼镜罩住眼睛、眼前，然后看世界一样，如果心在眼睛内的话，应该是先看到这个眼球，然后再通过眼球来看到外边，眼球也是能看见的，但是我们不能这样，所以这个说法是错误的。",
           "start": 1121.958,
-          "end": 1145.44,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1145.4,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf86d0d77",
           "text": "如果是真的通过眼球看见了自己的眼球，再看到外边的话，眼球和心又是隔离开来的，这样的话也是错误的。因为心和眼睛隔离开了，那眼睛所见，心就不应该了知，是吧？所以这里是两头堵，世尊说，心在眼睛那也是错误的，他选择了两边都驳斥的说法。",
-          "start": 1145.44,
+          "start": 1145.4,
           "end": 1172.002,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s277c9930",
           "text": "到这里算是三征，七处征心的三征，心不在内，心不在外，也不在根器内，这样看的话已经在物理空间上，已经否定了心的任何处所了。我们已经知道了真实的答案，真正的答案是：意识遍虚空，这看到的一切都在意识内，所以自性是覆盖一切的，我们是知道这个答案的。",
           "start": 1172.002,
           "end": 1199.866,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc956c419",
@@ -5082,26 +5001,23 @@
           "start": 1199.866,
           "end": 1221.88,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s19e61de2",
           "text": "阿难白佛言：“世尊，我今又作如是思惟，是众生身，腑藏在中，窍穴居外。 有藏则暗，有窍则明。",
           "start": 1221.88,
           "end": 1225.76,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se4e0d48b",
           "text": "我现在又有这样的想法了。我们众生的身体，“腑脏在中”，内脏在身体里边，“窍穴之外”能观察外部世界的根器，窍穴在外边，身体的外侧，那么“有藏则暗，有窍则明”，“有藏则暗”就是内部，里边指暗境，里边是暗的，“有窍”窍穴的地方则明，藏是什么？应该是心、肝、脾、肺、肾，在这里五脏六腑这些就不解释了，总之内脏，我们就简单理解为内脏。",
           "start": 1225.76,
           "end": 1274.859,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s04e9b4ee",
@@ -5109,17 +5025,15 @@
           "start": 1274.859,
           "end": 1277.158,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7352d6c3",
           "text": "今我对佛，开眼见明，名为见外。闭眼见暗，名为见内。是义云何？”",
           "start": 1277.158,
           "end": 1285.804,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s470d8d5d",
@@ -5127,8 +5041,7 @@
           "start": 1285.804,
           "end": 1325.947,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s41ee983a",
@@ -5136,26 +5049,23 @@
           "start": 1325.947,
           "end": 1337.512,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sae504768",
           "text": "这个是比较好理解的，当你闭着眼睛看到暗境的时候，这个眼前的暗境界是和眼根相对的，如果不相对的，“若与眼对”，“为不眼对”是相对还是不相对，“若与眼对”和眼根相对的，那么“暗在眼前，云何成内？”那么暗的境界是在你眼前的，怎么能称之为见内呢，看到了，把它当作是内部的暗镜。",
           "start": 1337.512,
           "end": 1371.11,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9aacc700",
           "text": "若成内者，居暗室中，无日月灯。此室暗中，皆汝焦府。若不对者，云何成见？“",
           "start": 1371.11,
           "end": 1381.638,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf659202d",
@@ -5163,8 +5073,7 @@
           "start": 1381.638,
           "end": 1406.308,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s765dce7d",
@@ -5172,26 +5081,23 @@
           "start": 1406.308,
           "end": 1428.031,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5ab0ea4e",
           "text": "在这里“焦腑”，“焦”是从中医上说是，上焦在胃上，然后中焦在胃脐之间，胃和肚脐之间，下焦在脐下，肚脐的下边，三焦属命腑，是六腑之一，所以叫焦腑。那么看下一句，",
           "start": 1428.031,
-          "end": 1448.6,
+          "end": 1448.67,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s591803bf",
           "text": "若离外见，内对所成。合眼见暗，名为身中。开眼见明，何不见面？",
-          "start": 1448.6,
+          "start": 1448.67,
           "end": 1455.935,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8aac7c70",
@@ -5199,161 +5105,143 @@
           "start": 1455.935,
           "end": 1480.684,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s817c13cb",
           "text": "“合眼见暗，名为身中”而且，阿难说，“合眼见暗”，闭了眼睛的，就会看到，见到暗境，暗境是身体内部，这么说的话，那么“开眼见明，何不见面”，那么开眼见到的外边的境界应该是通透的，应该是整合的，所以你看到的境界，根和外部的境界是相对应，那么你应该看到的是外部的脸面也属于外物，你的脸也应该能看见，你是闭着眼睛。",
           "start": 1480.684,
-          "end": 1512.69,
+          "end": 1513.94,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3a850d93",
           "text": "你说能看到的是里边的，身体内部的境界，但是，它因为藏在腑脏中，所以它是暗境。那么这样你说的话，睁开眼睛的时候看见的明亮境界，那也是全部通透的看见，而不是只能看到眼前之物。我看不到这个脸面，是这个意思。",
-          "start": 1512.69,
+          "start": 1513.94,
           "end": 1533.388,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s39c6288d",
           "text": "若不见面，内对不成。",
           "start": 1533.388,
           "end": 1535.507,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s73f15801",
           "text": "反过来说，如果你看不到你的脸面，那么内对也不成立，你说闭着眼睛能看到里边的相对境界，眼根和相对境界也不能成立。",
           "start": 1535.507,
-          "end": 1549.292,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1549.144,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36a584cd",
           "text": "见面若成，此了知心及与眼根，乃在虚空，何成在内？",
-          "start": 1549.292,
+          "start": 1549.144,
           "end": 1556.301,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s13363456",
           "text": "如果“见面若成”，开着眼睛时候，睁着眼睛时候，能看到自己的脸部的话，“见面若成，此了知心及于眼根，乃在虚空”，那么能了知的心和眼根都在虚空当中，“何成在内”，你那怎么能说是在内呢？",
           "start": 1556.301,
           "end": 1580.92,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sbd9fa4b3",
           "text": "下一句，",
           "start": 1580.92,
           "end": 1582.5,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s8bd9b216",
           "text": "若在虚空，自非汝体，即应如来今见汝面，亦是汝身。",
           "start": 1582.5,
           "end": 1588.747,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5ce1feff",
           "text": "如果眼和心，心和眼都在外边，那就不是你的身体了，心眼都飘在虚空当中，那就不是你的身体了。“即应如来今见汝面，亦是汝身”，那我这个如来在你面前看着你的身体，你的脸，那也算是你的身了，因为你的眼和身都飘在虚空中，也是身外，我在你面前也是身外，那也算是你的身了。",
           "start": 1588.747,
           "end": 1620.771,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9d53088c",
           "text": "汝眼已知，身合非觉，汝眼已知，身合非觉，必汝执言身、眼两觉，应有二知。即汝一身，应成两佛。",
           "start": 1620.771,
           "end": 1623.833,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sef0de87f",
           "text": "前面这段也是在证明他的想法是错误的。那么如果说眼睛在外边独自看见，那么身体也会有感觉，身和眼就变成两个感觉了，身、眼变成两个感觉。如果你有两个感觉的话，心眼在外边，它能感知，我们的身体也有感知，假设这两个感知都在的话，那么就有了两个感知，“即汝一身，应成两佛”，你这一个身体的你，就要变成两个佛了。",
           "start": 1623.833,
           "end": 1669.549,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9bd91d71",
           "text": "是故应知，汝言见暗，名见内者，无有是处。”",
           "start": 1669.549,
           "end": 1674.818,
-          "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-see556191",
           "text": "所以，应该你要知道，你说的见暗，闭着眼睛见暗，就是见内的说法，见到体内的说法是错误的。",
           "start": 1674.818,
           "end": 1685.146,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s2fcb6c03",
           "text": "这一段第四征，这段逻辑上有点难以理解，我们按照正常人来看，你只要闭着眼睛，眼睛始终是看着外边的，你只是眼皮盖住了眼睛，所以变成了黑暗的境界。",
           "start": 1685.146,
           "end": 1698.234,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf0f48112",
           "text": "怎么可能是往里，怎么能说他是往里看到了体内的黑暗境界，但是阿难硬是这么说，而佛也不用我们正常逻辑直接告诉你，闭着眼睛也是看着外边，只是眼皮盖住了而已，他没这么说，而是用逻辑来层层证明，而这个逻辑还和我们现在的逻辑有些不一样，有点难以理解。",
           "start": 1698.234,
           "end": 1721.322,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s10b399c1",
           "text": "那么我们重新梳理一下这一段逻辑。比较复杂，因为阿难在这里是用眼根的见和心的觉知，眼根是视觉的视，是看的意思，眼根是用来看的，而这里佛通常说的见是能觉知的心，用心来觉知，用心来觉知外部境界，但是要通过眼睛来看，然后再来觉知，外层通过六根然后反应到六识，而以六识来觉知六尘，是这个逻辑。",
           "start": 1721.322,
           "end": 1763.082,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4e7478d6",
           "text": "那么先说，阿难先说，“闭眼见暗，名为见内，睁眼见明，名为见外”。那么我睁开眼睛的时候看见的外部境界，同时觉知外部境界，闭着眼睛的时候，是这个眼前的黑暗境界是正在觉知内部境界，看到是内。",
           "start": 1763.082,
           "end": 1785.481,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9bde3a3b",
@@ -5361,8 +5249,7 @@
           "start": 1785.481,
           "end": 1812.456,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3a93b5c3",
@@ -5370,89 +5257,79 @@
           "start": 1812.456,
           "end": 1835.421,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s7ffeaf10",
           "text": "如果说看见的黑暗境界，处在黑暗的房间里，睁着眼睛看到这个黑暗境界和你的眼不相对的话，你怎么能又说是你看得见？到这里还是比较好理解的。",
           "start": 1835.421,
-          "end": 1851.7,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1851.93,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s50347c4d",
           "text": "下一段是有一点难，在这里，佛的意思是，你用眼皮的开合来决定到底是看内还是看外的话，那么内和外看的时候应该完全是通透的，你只关注在这个眼皮的开合上的话，那么闭着眼睛，就是看到的是内部，只不过，这个里边是藏着的，腑脏都是藏着，所以是暗的境界。",
-          "start": 1851.7,
+          "start": 1851.93,
           "end": 1879.056,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.75,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0a311579",
           "text": "那么开着眼睛，睁开眼睛看到的是应该是外部，那么外部是明亮的，应该全部是通透的，相对都是通透来说的。那么你应该看到，能看见你的脸面，脸面也属于外部境界，但是你又看不见。这样的话你看不见的话，反过来说，你这个看到能里边的内对也就不能成立，你既然不能外部的世界通透的时候，看不见自己的脸面，那么闭着眼睛的时候，你说看到里边，也应该是错误的。",
           "start": 1879.056,
           "end": 1913.224,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s69b66714",
           "text": "如果说你看到的，如果你说真的是你在睁开眼睛的时候，还能看到自己的脸面的话，你的眼根和心又飘到了虚空当中，那么这样的话你的眼根和心和你的身体就是区别开来，就出现了两个感觉，这样的话你就变成两个人、两个佛。",
           "start": 1913.224,
           "end": 1933.75,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sddbe8f34",
           "text": "所以从这个角度来往前推理的话，闭眼见暗，见内者，看到的黑暗境界，闭着眼睛都看得见黑暗境界是你自己的内部，看到是你体内这样的说法是错误的。",
           "start": 1933.75,
           "end": 1951.374,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc17469c7",
           "text": "我觉得这一段是可以说有点解释的多此一举，一般正常人，但凡正常人，他闭着眼睛不会想到说是，闭着眼睛就能看到身体里边，他只能是把眼前，眼皮障住了眼睛看到前面的境界而已，把眼皮盖住了，眼睛始终看着前面，正常人不可能想象到闭着眼睛能看到身体里边。",
           "start": 1951.374,
           "end": 1979.777,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s21f4d70f",
           "text": "如果有人这样坚持的话，如果我是佛的话，我会问你睁着眼睛看的时候是不是要有焦点？这个焦点是不是和你的瞳孔相对应的？瞳孔相对应，瞳孔转到哪里焦点就转到哪里，你闭着眼睛的时候，你要说看那端，你闭着眼睛的时候是不是眼珠往往里翻转160、180 度，眼球往里翻个180 度，这样才算是对内看。",
           "start": 1979.777,
-          "end": 2004.998,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 2004.6,
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-saddb92d8",
           "text": "但你眼球也不能往里翻转，如果你说你的眼球后面还有瞳孔，是冲着里边的，那么你可以挖出眼睛来看看，有没有这样的东西，有没有眼睛背后有没有这样的瞳孔。",
-          "start": 2004.998,
+          "start": 2004.6,
           "end": 2018.267,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s83c4bf67",
           "text": "这可能是我们现在人的逻辑，如果我是佛的话，我估计会，我是这么解释的，我不会跟他解释怎么闭着眼睛看到黑暗，是相对还是不相对，还有对外还是对内，这样一套讲出来，相当复杂，有点把自己都给绕进去了。",
           "start": 2018.267,
           "end": 2038.018,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.9,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s74315ee6",
@@ -5460,8 +5337,7 @@
           "start": 2038.018,
           "end": 2042.908,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         }
       ]
     },

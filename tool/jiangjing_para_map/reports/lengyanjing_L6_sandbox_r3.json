@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 6,
+  "status": "pass",
+  "baseline_sha256": "1dd7dde5ea06d9bfa2010e1b9b1c43d9f07f8e31f71e907364809f8fdfc3ffea",
+  "sandbox_sha256": "d9d594bd773a53147ce344770fff324fe941b28cd188a2ab013eaa4f49452e46",
+  "final_table_sha256": "91abf82847c9825084103a7eb519f5de0fe222329bc8e08ad329cd77d44f3c17",
+  "structural_report": "tool/jiangjing_para_map/reports/lengyanjing_L6_structural_r3.json",
+  "structural_sha256": "0602b239639f51240f9a62296e3daca4565c9b40432fdcfdd16a938253d1e3fd",
+  "apply_1_changes": 124,
+  "apply_2_changes": 0,
+  "apply_3_changes": 0,
+  "apply_hashes": [
+    "d9d594bd773a53147ce344770fff324fe941b28cd188a2ab013eaa4f49452e46",
+    "d9d594bd773a53147ce344770fff324fe941b28cd188a2ab013eaa4f49452e46",
+    "d9d594bd773a53147ce344770fff324fe941b28cd188a2ab013eaa4f49452e46"
+  ],
+  "non_target_byte_identical": true,
+  "confirmed_reviewed_preserved": true,
+  "pid_text_preserved": true,
+  "merge_check": "tool/jiangjing_para_map/reports/lengyanjing_L6_merge_check_r3.json",
+  "merge_check_sha256": "8fd44cad775c669a96eb426082b6b077bf3ac7f3c3a458430bb7d793bc02e9f5",
+  "metric_comparison": {
+    "before": {
+      "late_gt_0_3": 3,
+      "early_gt_0_3": 37,
+      "within_0_3": 19,
+      "late_gt_0_7": 1,
+      "early_gt_0_7": 21,
+      "within_0_7": 37,
+      "median": -0.5,
+      "mean": -0.53,
+      "n": 59
+    },
+    "after": {
+      "late_gt_0_3": 4,
+      "early_gt_0_3": 37,
+      "within_0_3": 18,
+      "late_gt_0_7": 3,
+      "early_gt_0_7": 19,
+      "within_0_7": 37,
+      "median": -0.47,
+      "mean": -0.46,
+      "n": 59
+    },
+    "residual_adjudications": [
+      {
+        "i": 25,
+        "verdict": "metric_false_positive_timebase",
+        "reason": "主dump汝@170.72早於雙窗汝@171.17/171.19；現值在strict/soft實停，未切實際首字。"
+      },
+      {
+        "i": 72,
+        "verdict": "metric_false_positive_previous_context",
+        "reason": "t_first=878.99是前段「理由」的由，不是本段猶如有人@880.48；現值在後段soft實停。"
+      },
+      {
+        "i": 102,
+        "verdict": "metric_false_positive_previous_paragraph",
+        "reason": "t_first=1512.96是i101「你是閉著眼睛」的你；本段實義是你說能看到@1513.94/1514.20，contact正確。"
+      },
+      {
+        "i": 109,
+        "verdict": "metric_false_positive_previous_sutra",
+        "reason": "t_first=1587.13是前段「亦是汝身」的汝；本段是如果眼和心@1589.11，非同一段。"
+      },
+      {
+        "i": 127,
+        "verdict": "corrected_post_validation",
+        "reason": "原metric晚切0.398s為真問題，已改start=2004.600；重跑後不再出現在晚切清單。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 12,
+    "after_defects": 11,
+    "chain_breaks_before": 0,
+    "chain_breaks_after": 0,
+    "no_evidence_after_indices": [
+      14,
+      17,
+      24,
+      58,
+      62
+    ],
+    "note": "五段皆短導言；14/17/24有切片文字證據，58/62有原字流與實停；confirmed zero 0–5不動。"
+  },
+  "batch_verify": {
+    "before_suspects": 7,
+    "after_suspects": 6,
+    "auto_fix_not_adopted_i": 89,
+    "reason": "主dump我@1225.60早於切片我@1225.81；現值1225.760在維END與我onset之間，不以單一dump改壞。"
+  },
+  "pin_check": {
+    "before": {
+      "verifiable": 34,
+      "pinned": 1,
+      "leadin": 32,
+      "bleed": 1,
+      "no_hit": 96
+    },
+    "after": {
+      "verifiable": 34,
+      "pinned": 2,
+      "leadin": 31,
+      "bleed": 1,
+      "no_hit": 96
+    },
+    "note": "bleed數1→1無新增；停頓轉場lead-in為設計，不作為唯一正確性指標。"
+  },
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "second_half_audit": {
+    "completed": 65,
+    "replacement_indices": [
+      127
+    ]
+  },
+  "post_validation_amendment": "tool/jiangjing_para_map/reports/lengyanjing_L6_post_review_amendments_r3.json",
+  "post_validation_amendment_sha256": "78faddbda31a098830d4fde4d09944011a76979929499912d7c01e16ba9859ee"
+}
