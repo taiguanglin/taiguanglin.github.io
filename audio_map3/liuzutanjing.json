@@ -1,7 +1,7 @@
 {
   "series": "liuzutanjing",
   "book_number": 9,
-  "generated_at": "2026-12-11T12:58:52.975Z",
+  "generated_at": "2026-12-12T10:52:44.122Z",
   "lectures": {
     "1": {
       "audio": "2025年7月7日Tai师父讲经·六祖坛经(1).opus",
@@ -17790,20 +17790,20 @@
         {
           "pid": "p-seeeac0da",
           "text": "《坛经》第十九期，这本书的一百三十三页，这里是讲了行思禅师和怀让禅师的对答。两个人，与惠能之间的对答。我们看原文。",
-          "start": 0.97,
-          "end": 17.131,
+          "start": 0.67,
+          "end": 16.931,
           "conf": 0.95,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb6ac45d5",
           "text": "行思禅师，生吉州安城刘氏，闻曹溪法席盛化，径来参礼。",
-          "start": 17.131,
+          "start": 16.931,
           "end": 21.499,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa423e684",
@@ -17812,7 +17812,7 @@
           "end": 40.34,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfcaf4245",
@@ -17821,7 +17821,7 @@
           "end": 44.826,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9fff4c5d",
@@ -17830,7 +17830,7 @@
           "end": 57.046,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc497f19c",
@@ -17839,52 +17839,52 @@
           "end": 104.245,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc90a0ba2",
           "text": "也有去掉四善根，只加妙觉，这样十信、十住、十行、十回向、十地加妙觉，这样就五十一个阶位的，也有的是五十二个阶的，总之等级分的不是只有一种说法的，这有多种说法。但是我们，我们就按照我们意识层面上来看，十信、十住、十行、十回向，我个人以前也讲过，这个是我认为是对于修行人的态度问题，也是讲的是态度、心态，而不是真实的和境界直接挂钩的次第。",
           "start": 104.245,
-          "end": 146.166,
+          "end": 145.966,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s13d5b61c",
           "text": "所以我们从凡夫这里开始看就是四禅八定，凡夫的禅定是四禅八定，总共八个定，加上如果把欲界定也算一个禅定的话就是九个境界，是凡夫九定。然后阿罗汉是九个境界，九种分别心，然后加上菩萨的十个和等觉，总共是这样是十地十八禅，就二十八个，加上等觉地的话二十九个，这是我认可的，我认为是这样的。",
-          "start": 146.166,
-          "end": 175.79,
+          "start": 145.966,
+          "end": 175.59,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfe835519",
           "text": "当然不同的书有不同说法，大家可以随便采信，对下面后边的我们当下凡夫这个阶段里没必要太考虑太多什么菩萨罗汉那边去的，当下我们能感受的境界里能修到四禅就已经很厉害了，所以后面的内容不值得拿来去争论或者争辩。所以对阶地这个问题，我们就，我是按照二十九个来采信的，其他的大家随意。",
-          "start": 175.79,
+          "start": 175.59,
           "end": 205.798,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6747e3ee",
           "text": "这里在问的是做什么才能不落到次第当中，问的应该是直指成佛怎么一下子成为佛，是这个意思吧？那么，",
           "start": 205.798,
-          "end": 217.99,
+          "end": 217.94,
           "conf": 0.65,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1582526d",
           "text": "师曰：“汝曾作什么来？”曰：“圣谛亦不为。”",
-          "start": 217.99,
+          "start": 217.94,
           "end": 220.056,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2c5be89d",
@@ -17893,305 +17893,304 @@
           "end": 232.308,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s034519a1",
           "text": "“圣谛”在有些书上解释为四圣谛，就苦、集、灭、道四圣谛，是佛法修行的一个过程。也有的书是直接解释为佛法，最上等的直指人心的那个佛法，因为他这个语言这个故事他对答，这样的话他在逻辑上是贯通的，因为我连最上乘的成佛的那个法我都不修，这样的话这个故事是个逻辑上够完整的。那么下边问，",
           "start": 232.308,
-          "end": 265.59,
+          "end": 265.39,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s518e7784",
           "text": "师曰：“落何阶级？”曰：“圣谛尚不为，何阶级之有？”",
-          "start": 265.59,
+          "start": 265.39,
           "end": 266.96,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8f86d93d",
           "text": "阶级落的是什么阶级呢？我连最上乘的佛法我也不修，还谈还有什么阶级可以可谈，哪有什么阶级呢？",
           "start": 266.96,
-          "end": 281.81,
+          "end": 280.81,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s19a60ec3",
           "text": "师深器之，令思首众。一日，师谓曰：“汝当分化一方，无令断绝。”",
-          "start": 281.81,
-          "end": 283.25,
+          "start": 280.81,
+          "end": 282.15,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7d483045",
           "text": "“令思首众”，就是让他当下边徒弟们或者引领的这些人当中的首徒，或者是首座。有一天这个惠能法师对他说，你应该去一个地方去分化一方，去当一个地方的负责人，传播佛法的负责人，别让佛法的断绝。",
-          "start": 283.25,
-          "end": 313.43,
+          "start": 282.15,
+          "end": 312.43,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sec9d4c7f",
           "text": "思既得法，遂回吉州青原山，弘法绍化。谥弘济禅师。",
-          "start": 313.43,
-          "end": 318.59,
+          "start": 312.43,
+          "end": 317.79,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4ff586a7",
           "text": "他得了法之后就回到了吉州青原山，继续传法度人。谥号是弘济禅师。谥号，通常是朝廷授的，一般肯定是皇帝什么大官、文官，这些人死后给他根据生前的功绩，上个谥号。",
-          "start": 318.59,
-          "end": 340.688,
+          "start": 317.79,
+          "end": 340.488,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s828fe402",
           "text": "那么这些个出家的僧人如果一生成就很大的话，朝廷也会授这样的谥号的。你看网上查一下的话，玄奘法师他的谥号叫“大遍觉”，“遍”是遍满十方的“遍”，“大”是大小的“大”，“觉”是觉悟的“ 觉”。“大遍觉”是高宗时期664 年他圆寂后朝廷追谥的。",
-          "start": 340.688,
+          "start": 340.488,
           "end": 366.91,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se118db47",
           "text": "有不少这个有名的禅师是有得到朝廷的谥号的，还有出家的道士也有影响大的，也有谥号，什么真人之类的他们是。",
           "start": 366.91,
-          "end": 378.11,
+          "end": 378.31,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se6346e36",
           "text": "我们继续往下看下一个故事吧，怀让禅师。这个怀让禅师还是很有名的人，因为他座下出了一位马祖道一，咱们看——",
-          "start": 378.11,
-          "end": 390.79,
+          "start": 378.31,
+          "end": 390.09,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5b76fd61",
           "text": "怀让禅师，金州杜氏子也。初谒嵩山安国师，安发之曹溪参扣。让至礼拜。",
-          "start": 390.79,
-          "end": 393.22,
+          "start": 390.09,
+          "end": 392.82,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5af6d129",
           "text": "是籍贯和姓氏。一开始是去嵩山，拜安国师。安就让他去曹溪，参拜惠能。",
-          "start": 393.22,
-          "end": 411.222,
+          "start": 392.82,
+          "end": 410.222,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s139ec10b",
           "text": "师曰：“甚处来？”曰：“嵩山。”师曰：“什么物，恁么来？”",
-          "start": 411.222,
-          "end": 413.54,
+          "start": 410.222,
+          "end": 434.161,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s07ee6bb4",
           "text": "师问他你是从哪里来的？他回答说他是来自嵩山。什么东西是怎么来的？师反问他在这里说是，不说是你是怎么来的，而是什么东西怎么来，这是一种禅语吧。怀让回答说，",
-          "start": 413.54,
-          "end": 435.06,
+          "start": 434.161,
+          "end": 434.34,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s03103e22",
           "text": "曰：“说似一物即不中。”师曰：“还可修证否？”曰：“修证即不无，污染即不得。”",
-          "start": 435.06,
-          "end": 437.35,
+          "start": 434.34,
+          "end": 436.09,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa1467b2c",
           "text": "他马上回答说，如果说像一个东西的话，那就是错了。还可以再有修证吗？修正不是没有，污染则不可得。",
-          "start": 437.35,
-          "end": 458.15,
+          "start": 436.09,
+          "end": 457.055,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5a893f4e",
           "text": "师曰：“只此不污染，诸佛之所护念。汝既如是，吾亦如是。",
-          "start": 458.15,
-          "end": 464.019,
+          "start": 457.055,
+          "end": 463.281,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sede45c08",
           "text": "他说，这个惠能说这个不污染是诸佛所护念的，是诸佛所认证的、认可和加持的，应该这个意思。也可以说诸佛都是这个状态的。“汝既如是、吾亦如是”，你也这样、我也这样，也就是认证了认可了怀让禅师的修为。",
-          "start": 464.019,
-          "end": 486.86,
+          "start": 463.281,
+          "end": 485.76,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8e707d32",
           "text": "西天般若多罗谶：‘汝足下出一马驹，踏杀天下人。’",
-          "start": 486.86,
-          "end": 486.86,
+          "start": 485.76,
+          "end": 488.519,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": true,
-          "zero": true
+          "confirmed": true
         },
         {
           "pid": "p-sbc87a096",
           "text": "西天波罗多罗谶，这位波罗多罗是西方的天竺那边的第二十七祖，达摩是第二十八祖，然后到惠能是三十三祖，从达摩开始数，往下六代到惠能这里，第三十三祖，那这位就是前面的印度那边的二十七祖，他曾预言——他说你的座下会出现一个一匹马，这是个比喻，后来出现的是马祖道一，然后“踏杀天下人”就是他的修为可让天下人可以说震惊吧，马是踏杀天下人，这也是一种比喻，就是让天下人都能叹服。",
-          "start": 486.86,
-          "end": 534.05,
+          "start": 488.519,
+          "end": 534.739,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd767c9b9",
           "text": "应在汝心，不须速说！”",
-          "start": 534.05,
-          "end": 538.69,
+          "start": 534.739,
+          "end": 537.39,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf77b9884",
           "text": "这就和你的心心心相印，“应在汝心，不须速说”，不要那么快地出来传法，你就记在心里是这个意思。",
-          "start": 538.69,
-          "end": 553.19,
+          "start": 537.39,
+          "end": 551.971,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s773be05e",
           "text": "让豁然契会，遂执侍左右一十五载，日臻玄奥。",
-          "start": 553.19,
-          "end": 560.04,
+          "start": 551.971,
+          "end": 559.249,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb40b2000",
           "text": "怀让领会了他的意思——惠能的意思，然后在惠能身边执事左右一十五载，待了十五年，侍奉惠能法师十五年，然后“日臻玄奥”就是修为越来越高了。",
-          "start": 560.04,
-          "end": 574.996,
+          "start": 559.249,
+          "end": 574.496,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd811d216",
           "text": "后往南岳，大阐禅宗。",
-          "start": 574.996,
-          "end": 579.64,
+          "start": 574.496,
+          "end": 578.846,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf988eac9",
           "text": "到了南岳衡山，后面去了南岳衡山，在那里弘扬佛法，禅宗，主要是禅宗。这位行思禅师和这位怀让禅师这两个人是相当于惠能的左右手，是两个大弟子。就像释迦摩尼佛身边的阿难、迦叶一样，而且在惠能去世的时候，惠能圆寂的时候，有人问他，有一个徒弟问他，师父活着的时候我们依止于你，你去世后、你圆寂之后我们应该找谁？",
-          "start": 579.64,
-          "end": 617.78,
+          "start": 578.846,
+          "end": 617.079,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0a80fe69",
           "text": "惠能说你寻思去，寻思，寻思按照我们现在用词、东北的用词“寻思”这个是想、我寻思这个意思。寻思，但是呢有一位老首座老和尚告诉他，“寻思”就是让你去找行思和尚，所以小师弟就去找了行思和尚。可以说这个惠能是把这个行思基本上当做是自己的传衣钵的人，虽然衣钵不再传了，但是认可了这位的修为。还有怀让也算是认可了，因为后面的真正有出名的这位马祖道一从他座下来的。",
-          "start": 617.78,
-          "end": 662.48,
+          "start": 617.079,
+          "end": 661.736,
           "conf": 0.75,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s66e82134",
           "text": "那么我们看前面的这几个对话，都是有人来向惠能求问，然后惠能回答；也有的是有错误的见解，惠能就把他错的见解破掉，然后建立新的见解。而这两个人的对答是行思和怀让之间向惠能提问之后，对答是印证的对答，是看你的修为，主要是看对佛法的见地是不是正见，是这个问题。",
-          "start": 662.48,
-          "end": 692.48,
+          "start": 661.736,
+          "end": 691.851,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s74b0daec",
           "text": "那么我们从逻辑上讲，我们就按照现在，现在人我们已经修到某个境界的现代人的那种逻辑来看的话，你想看一个人的修为，只需要你的阳神能覆盖掉对方，就可以看得出来。比你高的你看不出来，但是比你低的看得出来，但是他还需要这样问来问去的，这个是什么呢？",
-          "start": 692.48,
-          "end": 716.957,
+          "start": 691.851,
+          "end": 716.073,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7f26da0a",
           "text": "因为你的阳神如果是三禅四禅这个境界能盖住对方，只能知道当下的修为，只能知道当下他的状态，当下他什么状态，他想什么，这个是可以知道的，他的当下的想法知道的，但是你要想他想看他的知见，这个是又是一另一套神通原理，一般情况下得有宿命通。",
-          "start": 716.957,
-          "end": 744.37,
+          "start": 716.073,
+          "end": 743.579,
           "conf": 0.9,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s806f173a",
           "text": "宿命通是虽然最早出来，但是发挥的极致，想看任何人的过去所有修为行为，这个是有点难度的，但是有阳神可以出来，可以覆盖别人的话，可以当下这个状态还是能看得见的。",
-          "start": 744.37,
-          "end": 758.685,
+          "start": 743.579,
+          "end": 757.794,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s96478cff",
           "text": "所以如果两个人修为都很高的人，很高的人，他们互相看，用阳神互相覆盖对方来看一下，这个能做到当下的修为是怎么样的，能看得到，但是这个人对佛法的见解是什么，这就得往前推。",
-          "start": 758.685,
-          "end": 776.85,
+          "start": 757.794,
+          "end": 775.889,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfba1243f",
           "text": "看他这辈子，至少在这辈子都遇到了什么人，学到了什么书，读了哪部经，然后从他的言行当中找到，这个人可能对佛法应该有这样这样的认知，这个是需要稍微推理一点的，所以没有办法直接读取的情况下，就会相互之间就有这样的对话，用对话当中看看能不能套出对佛法真意的理解，我是这么理解的。",
-          "start": 776.85,
+          "start": 775.889,
           "end": 804.9,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s852c3f9d",
