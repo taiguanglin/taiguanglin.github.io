@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 10,
+  "status": "pass",
+  "baseline_sha256": "e40b23b49964eda4baf32c0e403f17e078116165711d73fea4b53277ba181c40",
+  "sandbox_sha256": "2e4c752176a3b07d2bdaa75bb7885e56b31b521dff5b46d698daea8843450993",
+  "final_table_sha256": "ccfc06fb8be48c7e6d055509381f7198fd551b7e461469cf588c4a9188d3efb4",
+  "structural_report": "tool/jiangjing_para_map/reports/lengyanjing_L10_structural_r3.json",
+  "structural_sha256": "461e93d412caa0b97c743acc7d7c0c412e5a49c478c2591cb6bec19d4f2dadb0",
+  "apply_1_changes": 113,
+  "apply_2_changes": 0,
+  "apply_3_changes": 0,
+  "apply_hashes": [
+    "2e4c752176a3b07d2bdaa75bb7885e56b31b521dff5b46d698daea8843450993",
+    "2e4c752176a3b07d2bdaa75bb7885e56b31b521dff5b46d698daea8843450993",
+    "2e4c752176a3b07d2bdaa75bb7885e56b31b521dff5b46d698daea8843450993"
+  ],
+  "non_target_byte_identical": true,
+  "confirmed_reviewed_preserved": true,
+  "pid_text_preserved": true,
+  "merge_check": "tool/jiangjing_para_map/reports/lengyanjing_L10_merge_check_r3.json",
+  "merge_check_sha256": "89d10f589de03f3e9c074c524e102a7d874ba2fb217cdab3735164ec9150fb1e",
+  "changed_start_count": 27,
+  "changed_start_indices": [
+    5,
+    61,
+    64,
+    65,
+    77,
+    78,
+    91,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    106,
+    107,
+    108,
+    109,
+    110,
+    112,
+    113,
+    114
+  ],
+  "metric_comparison": {
+    "before": {
+      "late_gt_0_3": 28,
+      "early_gt_0_3": 18,
+      "within_0_3": 5,
+      "late_gt_0_7": 13,
+      "early_gt_0_7": 8,
+      "within_0_7": 30,
+      "median": 0.44,
+      "mean": 0.21,
+      "n": 51
+    },
+    "after": {
+      "late_gt_0_3": 5,
+      "early_gt_0_3": 18,
+      "within_0_3": 28,
+      "late_gt_0_7": 2,
+      "early_gt_0_7": 8,
+      "within_0_7": 41,
+      "median": -0.06,
+      "mean": -0.03,
+      "n": 51
+    },
+    "residual_adjudications": [
+      {
+        "i": 18,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=279.36是前段大學這話有毛病嗎，不是本段大家想想看。"
+      },
+      {
+        "i": 29,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=543.96是前段圓覺經裡說是事障理障，不是本段所知障。"
+      },
+      {
+        "i": 37,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=647.97是前段希望如來哀悯窮路，不是本段窮路窮就是貧窮。"
+      },
+      {
+        "i": 52,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=914.43是前段下一句阿蘭言，不是本段阿難言由佛全體。"
+      },
+      {
+        "i": 110,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=1685.21是前段阿難所認為的那個心是錯誤心，不是本段那麼佛還要證明。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 6,
+    "after_defects": 6,
+    "chain_breaks_before": 0,
+    "chain_breaks_after": 0,
+    "no_evidence_before": 3,
+    "no_evidence_after": 3,
+    "remaining_no_evidence_indices": [
+      44,
+      55,
+      88
+    ],
+    "remaining_reason": {
+      "44": "短句下一句在main dump無逐字命中，但raw下@791.740、一@791.960、句@792.060成立。",
+      "55": "短經文我實眼觀五輪指端，raw是@986.590、眼@986.770、观@987.030成立。",
+      "88": "短句下一句在main dump無逐字命中，但raw我@1291.880、發@1292.020、了@1292.140與國務院後文成立。"
+    },
+    "i3": "impossible rate為既有低信心經文段，root覆核strict=12.554042–13.080146與他@12.940成立，未改為zero。"
+  },
+  "batch_verify": {
+    "before_suspects": 6,
+    "after_suspects": 6,
+    "auto_fix_not_adopted": true,
+    "auto_fix_count": 2,
+    "auto_fix_indices": [
+      56,
+      92
+    ],
+    "i56_reason": "auto-fix建議987.19，但本段我是用眼睛看到的完整段頭已由root/second-half raw確認987.410，未採納自動修正。",
+    "i92_reason": "auto-fix建議1335.33，但本段如你以此同樣的道理已由raw確認1335.550，未採納自動修正。"
+  },
+  "pin_check": {
+    "before": {
+      "verifiable": 125,
+      "pinned": 11,
+      "leadin": 110,
+      "bleed": 4,
+      "no_hit": 451
+    },
+    "after": {
+      "verifiable": 125,
+      "pinned": 11,
+      "leadin": 110,
+      "bleed": 4,
+      "no_hit": 451
+    },
+    "note": "bleed 4→4無新增；停頓轉場lead-in為設計。"
+  },
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "root_review": {
+    "completed": 18,
+    "accept": 18,
+    "replace": 0
+  },
+  "second_half_audit": {
+    "completed": 58,
+    "replacement_count": 26,
+    "post_validation_replacements_added": [
+      61,
+      64,
+      65,
+      77,
+      78,
+      91,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      106,
+      107,
+      108,
+      109,
+      110,
+      112,
+      113,
+      114
+    ]
+  },
+  "post_validation_amendment": "tool/jiangjing_para_map/reports/lengyanjing_L10_post_review_amendments_r3.json",
+  "post_validation_amendment_sha256": "d02ee8919f69e3472894e9ad3002d32a6456b27a5812d0debdf11fb0fdd87184",
+  "post_validation_amendment_count": 26,
+  "chain_repairs": [
+    77,
+    95
+  ]
+}

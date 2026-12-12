@@ -1,0 +1,128 @@
+[
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "重看前段文@12.300–12.540與他@12.940、呢@13.140、我@13.400、已@13.560；strict=12.554042–13.080146，12.809在實停中點且早於他呢我已，合併[3,5,9]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "重看前段掌@16.600–16.840與按@18.120、這@18.740、个@18.880、听@19.440；strict=17.604187–18.268833，17.931在實停中點且早於按這個聽到，合併[4,6]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "重看前段的@54.550–54.790與三@55.230、妹@55.390；contact=的END 54.790，保住前段定力的且早於三昧這個成對想，+0.020s成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "重看前段遍@73.430–73.780與幫@75.830、我@76.050、下@76.170、一@76.330；strict=73.799896–75.899250，75.612在長實停中點且早於幫我下一句，合併[8,10]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "重看前段去@121.890–122.070與譬@122.990、如@123.190、穷@123.370、子@123.530；strict=122.231333–123.022437，122.616在實停中點且早於譬如窮子，合併[12,15]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "重看前段哈@149.900–150.130與現@152.820、在@152.980、情@153.080、况@153.240；strict=150.913354–152.850562，152.160在長實停中點且早於現在情況今日，合併[14,16]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "重看前段忘@181.160–181.340與昨@182.480、天@182.620、修@182.880、饰@183.080；strict=181.782729–182.167958，182.158在實停中點且早於昨天修飾，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "重看前段真@524.820–525.140與我@525.650、等@525.830、惊@526.150、蛰@526.330；strict=525.189000–525.693562，524.577在實停中點且早於我等驚蟄，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "重看前段來@628.270–628.530與歡@628.830、迎@628.990、敏@629.110、琼@629.330；strict=628.532792–628.880979，628.698在實停中點且早於歡迎敏瓊路，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "重看前段內@671.660–671.900與開@672.980、我@673.180、道@673.340、远@673.820；strict=671.938896–672.437292，670.850在實停中點且早於開我道遠，合併[45,48]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "重看前段心@687.260–687.480與下@689.360、一@689.540、句@689.660、这@690.150；strict=687.694479–689.280813，687.270在長實停中點且早於下一句這是如來，合併[47,49]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "重看前段我@985.930–986.170與是@986.590、眼@986.770、观@987.030、我@987.190；strict=986.357604–986.719875，986.513在實停中點且早於是眼觀我，合併[63,65,67]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "重看前段觀@987.030–987.190與我@987.190、是@987.590、用@987.730、眼@987.910；strict=989.133667–989.609354，987.410在實停中點且早於我是用眼睛看到的，合併[64,66,68]不變，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "重看前段話@1036.930–1037.170與當@1037.970、然@1038.430、譬@1038.670、如@1038.870；strict=1037.250667–1037.919271，1037.578在實停中點且早於當然譬如，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "重看前段說@1098.310–1098.550與主@1102.090、言@1102.330、相@1102.590、类@1102.790；strict=1101.000937–1102.174979，1101.576在長實停中點且早於主言相類，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "重看前段劍@1218.300–1218.570與我@1220.640、们@1220.740、这@1220.880、些@1220.980；strict=1218.562521–1220.012521，1219.282在長實停中點且早於我們這些從從，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "重看前段我@1291.880–1292.020與國@1292.790、务@1292.990、院@1293.190、现@1293.390；strict=1292.462812–1292.823604，1292.639在實停中點且早於國務院現行，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 114,
+    "verdict": "accept",
+    "reason": "重看前段點@1792.540–1792.660與那@1792.820、么@1792.980、好@1793.120、这@1793.660；strict=1792.020521–1792.565750，1793.540在實停中點且早於那麼好這是學方，末段duration=1800.476一致，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

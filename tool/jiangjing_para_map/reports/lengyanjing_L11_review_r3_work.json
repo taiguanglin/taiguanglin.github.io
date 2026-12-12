@@ -1,0 +1,65 @@
+[
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "重看前段文@48.100–48.300與阿@48.300、難@48.620、誰@48.840、不@49.120；strict/soft=47.995542–48.258958，47.930在實停中點且早於阿難誰不得，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "重看前段事@272.940–273.180與在@273.660、這@273.900、里@274.020、這@274.220；strict/soft=273.547917–273.811000，273.481在實停中點且早於在這裡這個書上，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "重看前段了@496.010–496.210與這@496.930、一@497.070、下@497.170、這@497.390；strict/soft=496.149458–496.426229，496.435在實停中點且早於這一下這個母親，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "重看前段物@649.070–649.250與下@650.770、一@650.990、句@651.110、持@651.790；strict/soft=649.454229–650.908792，650.176在長實停中點且早於下一句持喬純如，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "重看前段語@866.790–867.030與不@867.610、是@867.810、虛@868.010、偽@868.090；strict/soft=867.481958–867.697563，867.491在實停中點且早於不是虛偽，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "重看前段人@1033.920–1034.230與這@1036.430、個@1036.570、時@1036.670、候@1036.750；strict/soft=1036.423396–1036.639042，1035.338在實停中點且早於這個時候這個如蘭，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "重看前段見@1050.920–1051.240與你@1051.930、看@1052.110、到@1052.270、了@1052.370；strict/soft=1051.253250–1051.509292，1051.260在實停中點且早於你看到了什麼，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "重看前段合@1067.740–1068.070與方@1070.740、問@1070.900、阿@1071.080、德@1071.180；strict/soft=1071.514854–1071.755667及1071.885125–1072.402042，1070.311在實停中點且早於方問阿德郎，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "重看前段的@1167.660–1167.900與所@1168.220、以@1168.380、說@1168.560、如@1169.360；strict/soft=1167.791917–1168.048542，1167.900在實停中點且早於所以說如果你問，成立。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

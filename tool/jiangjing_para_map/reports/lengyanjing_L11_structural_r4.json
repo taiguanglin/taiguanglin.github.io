@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 11,
+  "passed": true,
+  "baseline": "audio_map3/lengyanjing.json",
+  "candidate": "/tmp/lengyanjing_L11_sandbox_r4/audio_map3/lengyanjing.json",
+  "baseline_sha256": "898c930a2a5f3195571ef686efae03f89b6755c78db682629bfa1232674deff9",
+  "candidate_sha256": "1791e6c651e4c3661a06033e9f61817663a265f20b445bf7719f8b01d80ddfec",
+  "table": "tool/jiangjing_para_map/reports/lengyanjing_L11_adjudication_r4.json",
+  "table_coverage": 118,
+  "confirmed_indices": [
+    0,
+    114
+  ],
+  "checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "negative_spans": [],
+  "unlinked": [],
+  "table_mismatches": [],
+  "baseline_start_inversions": [],
+  "start_inversions": [],
+  "short_fat_spans_for_adjudication": [],
+  "review_mode": "root_only_recheck_not_independent_reviewer"
+}

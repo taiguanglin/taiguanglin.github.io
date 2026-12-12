@@ -1,0 +1,177 @@
+[
+ {
+  "i": 3,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 47.930 落在前段收尾「先看原文」的「原」字內（47.700–47.940）並越界切「文」@48.100–48.300，越前段印字收尾；取位 soft 實停中點（47.996–48.259）；淘汰候選=strict 45.986–47.047 會把「先看原文」整句搬給本段，屬前段主體否決；contact 48.300 會貼住阿字首；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 14,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 295.038 晚於 own_first 有@294.400–294.640 達 0.638s，吞掉首字「有」；取位 strict 實停中點（293.950–294.491）；淘汰候選=strict 294.890–295.310 在 own_first 之後，已屬本段句中停頓；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 16,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 345.650 落在前段末字「事」@345.500–345.680 字內 0.030s，微切前段收尾詞；取位 contact（前段末字「事」END 345.680）；淘汰候選=無近鄰可用實停（strict 空、soft 343.070–343.274 在更早），依 contact 退路；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 21,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 477.659 晚於 own_first 但@477.290–477.530 0.369s，切掉首字「但」；取位 contact（前段末字「來」END 476.890）；淘汰候選=soft 478.311–478.625 在本段句中；strict 474.964–475.327 會把前段「又長出肉來」搬進本段；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 38,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 726.702 雖在 strict 實停 726.471–726.933 內，但晚於 own_first 世@725.960–726.160、尊@726.160–726.400 共 0.742s，切掉經文首兩字；取位 contact（前段末字「說」END 725.380）；淘汰候選=strict 726.471–726.933 位於經文「世尊」之後，屬段中停頓；722.873–724.374 會把前段「㤭陳如說」整句搬進本段；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 39,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 736.670 落在前段末字「亡」@736.640–736.880 字內 0.030s，越界切前段收尾詞；取位 soft 實停中點（736.926–737.159）；淘汰候選=strict 734.789–735.193 落在前段經文朗讀中間（V1 否決）；contact 736.880 貼前段末字，取 soft 實停中點；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 42,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 777.849 在 soft 實停 777.606–778.098 內，但晚於 own_first 不@776.590–776.830、住@776.830–777.090、名@777.090–777.250、客@777.250–777.490 共 1.259s，切掉整句；取位 contact（前段末字「道」END 776.410）；淘汰候選=strict 777.606–778.098 位於本段首句之後，屬段中停頓；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 43,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 779.933（soft 實停中點）晚於 own_first 這@778.250 達 1.683s，切掉「這個不住的」整段；取位 strict 實停中點（777.606–778.098）；淘汰候選=soft 779.770–780.100 位於本段句中；strict 781.770–782.190 更晚；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 50,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 935.141 晚於 own_first 然@934.270 0.871s，切掉「然後既然成寂」；取位 strict 實停中點（933.874–934.323）；淘汰候選=strict 934.940–935.350 位於本段句中；前一實停 933.874–934.323 為內容轉場；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 52,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 977.560 落在前段末字「是」@977.400–977.580 字內 0.020s，微切前段 SUTRA 收尾；取位 contact（前段末字「是」END 977.580）；淘汰候選=strict 975.097–976.796 在前段朗讀前段，979.529–980.124 在本段句中；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 71,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1148.660 落在前段末字「助」@1148.650–1148.890 字內 0.010s，微切前段收尾詞；取位 contact（前段末字「助」END 1148.890）；淘汰候選=soft 1150.397–1150.841 在本段句中；無 strict 候選；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 75,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1225.300 落在前段末字「是」@1225.080–1225.320 字內 0.020s，微切前段 SUTRA 收尾；取位 contact（前段末字「是」END 1225.320）；淘汰候選=strict 1227.635–1228.061 在本段句中；1222.243–1224.327 在前段朗讀前；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 80,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1271.670 落在前段末字「動」@1271.400–1271.695 字內 0.025s，微切前段 SUTRA 收尾；取位 soft 實停中點（1271.650–1271.920）；淘汰候選=無 strict 候選；contact 1271.695 貼前段末字，取 soft 實停中點；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 81,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1275.190 落在前段末字「呢」@1274.960–1275.200 字內 0.010s，微切前段收尾詞；取位 contact（前段末字「呢」END 1275.200）；淘汰候選=soft 1276.094–1276.502 在本段句中；strict 1273.166–1273.540 距 own_first 過遠；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 84,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1292.220 落在前段末字「句」@1292.100–1292.280 字內 0.060s，微切前段短導言收尾；取位 contact（前段末字「句」END 1292.280）；淘汰候選=strict 1290.477–1291.874 在前段短導言「下一句」之前，會把「下一句」搬給本段；1293.186–1293.863 在本段句中；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 85,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1297.460 落在前段末字「動」@1297.460–1297.700 字內，切前段 SUTRA 收尾；取位 soft 實停中點（1297.759–1297.980）；淘汰候選=無 strict 候選；contact 1297.700 貼前段末字，取 soft 實停中點；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 87,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1310.100 等於前段「說」@1310.100–1310.340 的字首，把「阿難回答說」的「說」切給本段（越界 0.240s）；取位 contact（前段末字「說」END 1310.340）；淘汰候選=strict 1309.254–1309.637 落在前段「回答說」之前，會把「阿難回答」搬給本段；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 100,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1478.450 落在前段末字「問」@1478.300–1478.480 字內 0.030s，微切前段收尾詞；取位 contact（前段末字「問」END 1478.480）；淘汰候選=soft 1479.560–1479.990 在本段句中；無 strict 候選；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 105,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1539.760 晚於 own_first 信(性)@1539.510–1539.810，切掉首字；取位 soft 實停中點（1538.817–1539.124）；淘汰候選=strict 1537.766–1538.085 在前段「為己」朗讀前，會把前段 SUTRA 收尾搬給本段；1542.128–1542.855 在本段句中；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 107,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1556.260 落在本段首字「輪」@1556.250–1556.430 字內 0.010s，微切本段首字；取位 contact（前段末字「後」END 1556.250）；淘汰候選=soft 1557.728–1558.145 在本段句中；strict 1557.735–1558.142 同屬段中；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 111,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：本段是第二卷開頭的整段 SUTRA 全文塊，音檔中沒有把它整段讀出的獨立 R；1599.960–1603.700 讀的是第一個分句（＝i112 同文），與本講 i0 章首全文 confirmed zero 同型；取位 zero 錨＝鏈後 i112 的 start 1599.560；淘汰候選=維持 READ 會讓本段與 i112 爭同一段音訊，且使 i112 去接講解；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 112,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1603.914 落在本段句中，讓本段去接講解；實際本段宣讀 1599.960–1603.700（爾時…泰然），舊版誤把這段音訊歸 i111 全文塊；取位 strict 實停中點（1599.370–1599.750）；淘汰候選=contact 1599.240 貼前段末字，取 strict 實停中點；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 113,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1605.678 晚於 own_first 這@1604.300 1.378s，切掉講解開頭「這個…阿難和大眾呢」；取位 strict 實停中點（1603.710–1604.130）；淘汰候選=無其他近鄰 strict；soft 1605.650–1605.870 位於本段句中；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 116,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1624.500 貼前段末字「視」@1624.260–1624.450 且落在 soft 實停起點外 0.010s；取位 soft 實停中點（1624.490–1624.770）；淘汰候選=無 strict 候選；contact 1624.450 貼前段末字，取 soft 實停中點；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 119,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：舊值 1673.050 落在前段末字「動」@1672.990–1673.230 字內並越過前段語氣詞「哈」@1673.230–1673.470；取位 strict 實停開端（1673.445–1673.785）＋前段收尾；淘汰候選=實停中點 1673.666 距 own_first 下@1673.690 僅 0.024s，取實停開端 1673.470 較穩；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ }
+]

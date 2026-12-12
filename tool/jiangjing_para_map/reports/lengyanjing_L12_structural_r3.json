@@ -1,0 +1,46 @@
+{
+ "schema_version": 1,
+ "series": "lengyanjing",
+ "lecture": 12,
+ "passed": true,
+ "baseline": "audio_map3/lengyanjing.json",
+ "candidate": "/Users/paul/tai/taiguanglin.github.io/audio_map3/lengyanjing.json",
+ "baseline_sha256": "1791e6c651e4c3661a06033e9f61817663a265f20b445bf7719f8b01d80ddfec",
+ "candidate_sha256": "002e28791887eadbfb2d57580f02cf006caac8a9e3c02e512f0d1c4ae6decc4c",
+ "table": "tool/jiangjing_para_map/reports/lengyanjing_L12_adjudication_r3.json",
+ "table_coverage": 103,
+ "confirmed_indices": [
+  0,
+  1
+ ],
+ "checks": {
+  "table_exact_unconfirmed_coverage": true,
+  "non_target_canonical_identical": true,
+  "pid_text_unchanged": true,
+  "reviewed_unchanged": true,
+  "confirmed_byte_identical": true,
+  "no_confirmed_added": true,
+  "all_numbers_finite": true,
+  "no_new_start_inversions": true,
+  "no_negative_spans": true,
+  "zero_consistent": true,
+  "read_chain_linked": true,
+  "last_read_end_duration": true,
+  "table_values_match": true,
+  "confirmed_left_boundary_unchanged": true
+ },
+ "negative_spans": [],
+ "unlinked": [],
+ "table_mismatches": [],
+ "baseline_start_inversions": [],
+ "start_inversions": [],
+ "short_fat_spans_for_adjudication": [
+  96
+ ],
+ "short_fat_adjudication": {
+  "96": "i96 經文全文較長，但師父當場只朗讀「佛即豎臂」四字（佛@1643.260），其後「告阿難言…比類發明」由 i97 白話逐句引述並講解；i96 段僅覆蓋其實際朗讀部分，不擴張吞掉 i97。",
+  "73": "i73 經文師父只朗讀「王言：不也，世尊」（王@1263.87–不也世尊@1264.79），其餘「佛言：大王汝面雖皺…」由 i74 白話引述；段長僅 1.31s 屬正常（非缺陷）。"
+ },
+ "review_mode": "root_only_recheck_not_independent_reviewer",
+ "generated_at": "2026-12-12T06:43:10.990457+08:00"
+}

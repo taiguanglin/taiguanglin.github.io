@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "series": "lengyanjing",
+ "lecture": 11,
+ "status": "pass",
+ "baseline_sha256": "898c930a2a5f3195571ef686efae03f89b6755c78db682629bfa1232674deff9",
+ "sandbox_sha256": "1791e6c651e4c3661a06033e9f61817663a265f20b445bf7719f8b01d80ddfec",
+ "final_table_sha256": "1a9d5269a3da84623f648a9f05ab8f9a570c178a17bfe1e26e2c1f0dfcbf7041",
+ "final_table": "tool/jiangjing_para_map/reports/lengyanjing_L11_adjudication_r4.json",
+ "work_table": "tool/jiangjing_para_map/reports/lengyanjing_L11_adjudication_r4_work.json",
+ "structural_report": "tool/jiangjing_para_map/reports/lengyanjing_L11_structural_r4.json",
+ "structural_sha256": "55897c45990471be295b3f3d06c1f8628345bb4f158bec0ac33e7ad3a6c6c7f7",
+ "structural_passed": true,
+ "apply_1_changes": 25,
+ "apply_2_changes": 0,
+ "apply_3_changes": 0,
+ "apply_hashes": [
+  "1791e6c651e4c3661a06033e9f61817663a265f20b445bf7719f8b01d80ddfec",
+  "1791e6c651e4c3661a06033e9f61817663a265f20b445bf7719f8b01d80ddfec",
+  "1791e6c651e4c3661a06033e9f61817663a265f20b445bf7719f8b01d80ddfec"
+ ],
+ "sandbox_dir": "/tmp/lengyanjing_L11_sandbox_r4",
+ "non_target_byte_identical": true,
+ "confirmed_reviewed_preserved": true,
+ "pid_text_preserved": true,
+ "merge_check": "tool/jiangjing_para_map/reports/lengyanjing_L11_merge_check_r4.json",
+ "merge_check_sha256": "250dfd6b00ada336d6c3d9db9525c0767d7980544fb038df0ba905805e2f7c4c",
+ "changed_start_count": 25,
+ "changed_start_indices": [
+  3,
+  14,
+  16,
+  21,
+  38,
+  39,
+  42,
+  43,
+  50,
+  52,
+  71,
+  75,
+  80,
+  81,
+  84,
+  85,
+  87,
+  100,
+  105,
+  107,
+  111,
+  112,
+  113,
+  116,
+  119
+ ],
+ "zero_flip_indices": [
+  111
+ ],
+ "second_half_audit": "tool/jiangjing_para_map/reports/lengyanjing_L11_second_half_audit_r4.json",
+ "second_half_rows": 59,
+ "second_half_earlier_complete_head_hits": [],
+ "second_half_partial_head_hits": [
+  108,
+  118
+ ],
+ "review_table": "tool/jiangjing_para_map/reports/lengyanjing_L11_review_r4.json",
+ "review_sha256": "62f0eb9ddbc18adf1aaa17d2feb5ac17568c2e974e6f1d63ceba2d16055c3c12",
+ "review_mode": "root_only_recheck_not_independent_reviewer",
+ "metric_comparison": {
+  "before": {
+   "n": 49,
+   "within_0_3": 11,
+   "within_0_7": 37,
+   "late_gt_0_7": 6,
+   "early_gt_0_7": 6,
+   "median": -0.36,
+   "mean": -0.166,
+   "min": -1.09,
+   "max": 1.88
+  },
+  "after": {
+   "n": 48,
+   "within_0_3": 15,
+   "within_0_7": 37,
+   "late_gt_0_7": 5,
+   "early_gt_0_7": 6,
+   "median": -0.365,
+   "mean": -0.25,
+   "min": -1.09,
+   "max": 1.88
+  },
+  "residual_adjudications": [
+   {
+    "i": 2,
+    "verdict": "false_positive_earlier_duplicate",
+    "reason": "metric t_first=39.600 是同段頭「那麼我們看第二段」的更早一次出現；本段 own_first=那@42.120，邊界 41.444 落在 41.09–41.42 實停內且早於首字，判定工具假象。"
+   },
+   {
+    "i": 36,
+    "verdict": "false_positive_previous_tail",
+    "reason": "metric t_first=685.530 是前段末「滅結本際」的結；本段 own_first=結@686.310（重複同詞），邊界 686.260 在實停中且早於首字。"
+   },
+   {
+    "i": 43,
+    "verdict": "false_positive_previous_paragraph",
+    "reason": "metric t_first=776.590 是前段 i42 經文「不住名客」的讀音；本段 own_first=這@778.250，邊界 777.852 落在 777.606–778.098 實停中點。"
+   },
+   {
+    "i": 46,
+    "verdict": "false_positive_previous_tail",
+    "reason": "metric t_first=812.210 是前段「西風既然」的既；本段 own_first=寂@814.400，邊界 814.094 早於首字。"
+   },
+   {
+    "i": 49,
+    "verdict": "verified_in_pause",
+    "reason": "d=−0.95 為早切型（邊界刻意落在實停內），own_first=就@899.350，實停 898.68–899.16，中點成立。"
+   },
+   {
+    "i": 56,
+    "verdict": "verified_in_pause",
+    "reason": "d=−1.09 為早切型，own_first=這@1036.430，邊界 1035.338 落在前段收尾後實停區。"
+   },
+   {
+    "i": 62,
+    "verdict": "false_positive_previous_tail",
+    "reason": "metric t_first=1061.800 是前段「反復開合」的反；本段 own_first=好@1063.030，邊界 1062.593 在實停內。"
+   },
+   {
+    "i": 92,
+    "verdict": "verified_in_pause",
+    "reason": "d=−0.72 為早切型，own_first=如@1384.260，邊界 1383.538 落在實停中。"
+   },
+   {
+    "i": 98,
+    "verdict": "verified_in_pause",
+    "reason": "d=−0.78 為早切型，own_first=只@1450.540，邊界 1449.760 落在實停中。"
+   },
+   {
+    "i": 103,
+    "verdict": "verified_in_pause",
+    "reason": "d=−0.73 為早切型，own_first=為@1523.620，邊界 1522.886 落在實停中。"
+   },
+   {
+    "i": 110,
+    "verdict": "verified_in_pause",
+    "reason": "d=−0.98 為早切型，own_first=我@1595.200，邊界 1594.223 落在前段收尾後實停區。"
+   }
+  ]
+ },
+ "milli_audit": {
+  "before_defects": 11,
+  "after_defects": 11,
+  "before_suspects": 10,
+  "after_suspects": 9,
+  "after_flagged_indices": [
+   0,
+   30,
+   33,
+   44,
+   51,
+   58,
+   83,
+   93,
+   106,
+   111,
+   114
+  ],
+  "notes": "i111 為新增 zero（第二卷全文塊無獨立 R），i0/i114 為既有 confirmed zero；其餘 no-evidence 為 ASR 掉字/同音錯字造成，非邊界缺陷。"
+ },
+ "span_audit": {
+  "before_ok": 112,
+  "before_total": 120,
+  "before_rate": 0.933,
+  "after_ok": 114,
+  "after_total": 120,
+  "after_rate": 0.95,
+  "note": "L11 bad+unknown 8→6，ok-rate 93.3%→95.0%"
+ },
+ "pin_check": {
+  "series": "lengyanjing",
+  "verifiable_before": 364,
+  "verifiable_after": 367,
+  "pinned_0_05": 26,
+  "lead_in": 335,
+  "bleed": 6,
+  "bleed_before": 6,
+  "note": "bleed 未新增（6→6）；no-verbatim-hit 1050→1047"
+ },
+ "chain_breaks_before": 0,
+ "chain_breaks_after": 0,
+ "negative_spans_after": 0,
+ "idempotent_runs": 3,
+ "idempotent_changes_after_first": 0
+}

@@ -1,0 +1,121 @@
+[
+ {
+  "i": 8,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：原值 123.586 落在經文朗讀「便文如雷(願聞如來)」之後 1.516s，屬晚切；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 9,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：原值 125.560 切在 i8 經文朗讀「像向佛和李静和张」中間，屬吞前段主體；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 47,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：原值 837.998 落在 i47 自有內容「讓我仔細推究仔細想想的話」句中（晚切 3.078s）；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 53,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：原值 957.431 晚切 0.441s，吞掉首字「還」；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 63,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：原值 1117.470 等於 own_first「王」@1117.330 之後（晚切 0.140s，切掉「王」）；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 65,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：經文段 R 所有權：i65 的經文首次宣讀為「二十之時衰於十歲」二@1160.720，原值把經文句讀誤置於 i66（COMM）span 內；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 66,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：COMM 段應取「朗讀結束後、屬於自己的第一個內容」：原值 1160.680 起點在經文朗讀「二十之時衰於十歲」句中；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 77,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：經文首次宣讀「變者受滅」下@1306.210，原值 1307.095 在實停 1306.85–1307.34 內但晚於朗讀起點（晚切 0.885s，吞「變者受」）；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 94,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：經文首次宣讀「若世間人以此為倒」我@1610.020，原值 1610.220 晚切 0.200s 切掉「我」；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 96,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：經文首次宣讀「佛即豎臂」佛@1643.260，原值 1644.820 晚切 1.560s 且已越過 i97 自有內容「佛就按照阿難說的」起點；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 97,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：COMM 白話開頭「佛就按照阿難說的」佛@1644.200，原值 1645.216 晚切 1.016s（切掉「佛就按照」）；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 98,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：COMM 白話開頭「這就像我們在人路上行走」這@1687.480，原值 1688.673 晚切 1.193s；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 99,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：本段開頭引經「如來之身叫名正遍知」如@1746.510，原值 1747.770 晚切 1.260s（吞「如來之身叫名正」）；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 100,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：COMM 白話開頭「那麼和前面的這個比較」那@1793.320，原值 1795.340 晚切 2.020s；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 102,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：COMM 白話開頭「所以說菩薩投胎來這個世界」所@1863.740，原值 1866.040 晚切 2.300s（吞「菩薩投胎來」）；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 103,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：COMM 白話開頭「但是呢上豎的手臂但是我不把」但@1876.420，原值 1878.180 晚切 1.760s；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ },
+ {
+  "i": 104,
+  "verdict": "replace",
+  "reason": "重看原字流與前後段：COMM 白話開頭「這一期那就講到這裡…」這@1919.570，原值 1920.680 晚切 1.110s；own_first 與新值前後無切詞，verdict replace",
+  "raw_context_rechecked": true,
+  "mode": "root_only_recheck_not_independent_reviewer"
+ }
+]

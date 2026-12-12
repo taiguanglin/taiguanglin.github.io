@@ -1,0 +1,223 @@
+{
+ "schema_version": 1,
+ "series": "lengyanjing",
+ "lecture": 16,
+ "passed": true,
+ "baseline": "/tmp/lengyanjing_before_L16_r1.json",
+ "candidate": "/Users/paul/tai/taiguanglin.github.io/audio_map3/lengyanjing.json",
+ "baseline_sha256": "33ab0cdcf2dc542a19312f1b6e6dba8de044a14cb94dfe5b2e32ad1b5298e289",
+ "candidate_sha256": "6ca276a82e66eab4474d422c89f1cf34e576f9bc670db5b5800a88437dce8f6b",
+ "table": "tool/jiangjing_para_map/reports/lengyanjing_L16_adjudication_r1.json",
+ "table_sha256": "42faeffba315368d2b6a481443e15f0970f8ab6f05f3550f5ff786c4f6c26360",
+ "table_coverage": 118,
+ "confirmed_indices": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "checks": {
+  "table_exact_unconfirmed_coverage": true,
+  "non_target_canonical_identical": true,
+  "pid_text_unchanged": true,
+  "reviewed_unchanged": true,
+  "confirmed_byte_identical": true,
+  "no_confirmed_added": true,
+  "all_numbers_finite": true,
+  "no_new_start_inversions": true,
+  "no_negative_spans": true,
+  "zero_consistent": true,
+  "read_chain_linked": true,
+  "last_read_end_duration": true,
+  "table_values_match": true,
+  "confirmed_left_boundary_unchanged": true
+ },
+ "changed_indices": [
+  15,
+  34,
+  35,
+  37,
+  46,
+  50,
+  72,
+  77,
+  78,
+  96,
+  101,
+  109,
+  114,
+  115,
+  116,
+  117,
+  122,
+  123,
+  124
+ ],
+ "changed_count": 19,
+ "late_cuts": [
+  15,
+  34,
+  35,
+  37,
+  50,
+  72,
+  78,
+  96,
+  101
+ ],
+ "early_cuts": [
+  46,
+  77,
+  109,
+  114,
+  115,
+  116,
+  117,
+  122,
+  123,
+  124
+ ],
+ "structural_decisions": {
+  "15": "經文朗讀『若定方者，別安圓器，空應不圓…』實起於 若@116.38；舊值 115.680 切入前段尾（尾@115.76）→ own_first−0.05",
+  "34": "本段頭『就像我們做夢一樣…』實起於 也@462.66；舊值 461.789 早切 0.78s（實停 462.46–462.67 末−0.1）",
+  "35": "本段頭『因為我們這個世界本來就是假的…』實起於 這@490.26／因@490.31；舊值 489.244 早切 1.02s",
+  "37": "本段頭『那麼到這裡是十番顯見中的第七個——見性無礙…第八個見性不分』實起於實停 558.75–559.86 末（縮@559.91 第@562.09 八@562.85 個@563.41 見@563.97 分@568.45）；舊值 559.302 早切 0.46s。tool 與 batch_verify fuzzy-early 命中 570.68（那麼那麼）為次句誤配",
+  "46": "本段頭『辨我自身…』實起於 我@772.06；舊值 772.849 晚切 0.84s",
+  "50": "本段頭『那麼下面看，佛是怎麼…』實起於 那@890.53（落在實停內）；舊值 889.513 早切 1.02s",
+  "63": "維持舊值 979.164：tool own_first 976.91（隱@976.91）為 i62 經文朗讀『陰者是林明』之誤配，本段白話解說起於朗讀之後",
+  "72": "本段頭『你可以這個仔細…』實起於 嗯@1090.93；舊值 1090.085 早切 0.84s",
+  "77": "經文朗讀『世尊，如佛所說阿難…』實起於 至@1152.41（尊@1152.59 如@1153.48 佛@1153.62）；舊值 1152.390 幾乎貼合首字，判為不變（tool own_first 1152.13 為前句誤配）",
+  "78": "本段頭『就像我所說的一樣…』實起於 就@1166.17（落在實停內）；舊值 1165.234 早切 0.94s",
+  "96": "本段頭『下一個問題啊，下一段啊，何以故…』實起於 下@1451.28；舊值 1449.814 早切 1.47s",
+  "101": "本段頭『成了…如果把數當…』實起於 如@1474.40；舊值 1471.493 早切 2.91s",
+  "109": "經文『佛言：如是，如是』實起於 覆@1560.31（覆蓋≈佛言）；舊值 1561.145 晚切 0.89s",
+  "114": "本段頭『那麼他們為什麼會惶悚呢…』實起於 那@1636.99；舊值 1637.650 切入本段頭",
+  "115": "本段頭『下一句，』實起於 下@1730.29；舊值 1731.303 晚切 1.06s",
+  "116": "經文朗讀『如來知其魂慮變懾，心生憐愍』實起於 如@1731.44（來@1731.60 知@1731.86 起@1732.06 渾@1732.34 綠@1732.64 變@1733.02 色@1733.28 憐@1735.79 憫@1735.93）；舊值 1732.040 晚切 0.65s",
+  "117": "白話『如來知道這些人都是魂慮變懾…』實起於 如@1737.08；舊值 1737.550 晚切 0.52s（span_audit 命中 1731.44 為經文首讀誤配）",
+  "122": "本段頭『佛法真相…』實起於 佛@1808.32；舊值 1809.030 晚切 0.76s",
+  "123": "本段頭『那麼下一句…』實起於 那@1839.33；舊值 1839.740 晚切 0.46s",
+  "124": "本段頭『那麼到這裡講完了…』實起於 那@1865.60；舊值 1866.310 晚切 0.76s"
+ },
+ "short_fat_adjudications": [
+  {
+   "i": 37,
+   "span": [
+    559.76,
+    601.0
+   ],
+   "why": "batch_verify 判 fuzzy-early −10.92s，命中點 570.68（那麼那麼）",
+   "decision": "本段實起於實停末 559.760（縮@559.91…分@568.45）；tool 命中為次句誤配"
+  },
+  {
+   "i": 118,
+   "span": [
+    1749.35,
+    1750.97
+   ],
+   "why": "ASR 在 1739–1752 無字級輸出，無法以字流定位",
+   "decision": "保留舊值 1749.350，列耳聽複核"
+  },
+  {
+   "i": 119,
+   "span": [
+    1750.97,
+    1752.29
+   ],
+   "why": "同上（ASR 缺字區）",
+   "decision": "保留舊值 1750.970，列耳聽複核"
+  },
+  {
+   "i": 120,
+   "span": [
+    1752.29,
+    1757.631
+   ],
+   "why": "同上（ASR 缺字區）＋batch_verify no-evidence",
+   "decision": "保留舊值 1752.290，列耳聽複核"
+  },
+  {
+   "i": 121,
+   "span": [
+    1757.631,
+    1808.27
+   ],
+   "why": "batch_verify 判 fuzzy-early −43.07s",
+   "decision": "無字級證據可改，保留舊值 1757.631，列耳聽複核"
+  }
+ ],
+ "merge_check": {
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 16,
+  "merge_source": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
+  "premerge_snapshot": null,
+  "premerge_sha256": null,
+  "before_count": 125,
+  "after_count": 125,
+  "source_group_size_counts": {
+   "1": 125
+  },
+  "computed_reduction": 0,
+  "source_coverage_complete": true,
+  "source_duplicates": [],
+  "text_mismatch_indices": [],
+  "multi_source_groups": [],
+  "adjudication_rows": 118,
+  "second_half_rows": 61,
+  "changed_start_indices": [
+   15,
+   34,
+   35,
+   37,
+   46,
+   50,
+   72,
+   77,
+   78,
+   96,
+   101,
+   109,
+   114,
+   115,
+   116,
+   117,
+   122,
+   123,
+   124
+  ],
+  "changed_start_count": 19,
+  "start_monotonic": true,
+  "chain_issues": [],
+  "chain_issue_count": 0,
+  "pid_unchanged": true,
+  "text_unchanged": true,
+  "duration": 1873.507,
+  "confirmed_indices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "reviewed": false,
+  "status": "pass",
+  "merge_source_lecture_entry_present": false,
+  "notes": "r1 僅調整既有段落邊界（未合併／未切分）；before/after 段數皆 125，pid/text 未動；合併檢查＝段數不變、pid/text 不變、start 單調、non-zero 段相鄰 end==下一段 start（無縫無重疊）、confirmed 段未動。",
+  "table": "tool/jiangjing_para_map/reports/lengyanjing_L16_adjudication_r1.json",
+  "table_sha256": "42faeffba315368d2b6a481443e15f0970f8ab6f05f3550f5ff786c4f6c26360",
+  "candidate_SoT": "/Users/paul/tai/taiguanglin.github.io/audio_map3/lengyanjing.json",
+  "candidate_SoT_sha256": "6ca276a82e66eab4474d422c89f1cf34e576f9bc670db5b5800a88437dce8f6b",
+  "baseline_SoT": "/tmp/lengyanjing_before_L16_r1.json",
+  "baseline_SoT_sha256": "33ab0cdcf2dc542a19312f1b6e6dba8de044a14cb94dfe5b2e32ad1b5298e289",
+  "generated_at": "2026-12-12T08:15:16.815167+08:00",
+  "review_mode": "root_only_recheck_not_independent_reviewer"
+ },
+ "review_mode": "root_only_recheck_not_independent_reviewer",
+ "generated_at": "2026-12-12T08:16:00.433282+08:00"
+}

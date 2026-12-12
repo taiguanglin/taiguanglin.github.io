@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 9,
+  "status": "pass",
+  "baseline_sha256": "693015faf565e22c034c97552934a319ef6527c5a250254a9234b871db4ba89b",
+  "sandbox_sha256": "e40b23b49964eda4baf32c0e403f17e078116165711d73fea4b53277ba181c40",
+  "final_table_sha256": "055a54063c5241fee1334e7024b4f6fd4593451e82a569c03ce2f3c21e554bf6",
+  "structural_report": "tool/jiangjing_para_map/reports/lengyanjing_L9_structural_r3.json",
+  "structural_sha256": "456e29a488ec5d82a468c476d35a503628ea8266b547161b3def6ee4a16fac81",
+  "apply_1_changes": 105,
+  "apply_2_changes": 0,
+  "apply_3_changes": 0,
+  "apply_hashes": [
+    "e40b23b49964eda4baf32c0e403f17e078116165711d73fea4b53277ba181c40",
+    "e40b23b49964eda4baf32c0e403f17e078116165711d73fea4b53277ba181c40",
+    "e40b23b49964eda4baf32c0e403f17e078116165711d73fea4b53277ba181c40"
+  ],
+  "non_target_byte_identical": true,
+  "confirmed_reviewed_preserved": true,
+  "pid_text_preserved": true,
+  "merge_check": "tool/jiangjing_para_map/reports/lengyanjing_L9_merge_check_r3.json",
+  "merge_check_sha256": "a8e29aca79bd01e3b0a4cfd40b80a68e7d1458ed95b7b4a0ac88210638845c16",
+  "changed_start_count": 8,
+  "changed_start_indices": [
+    52,
+    56,
+    57,
+    65,
+    66,
+    67,
+    77,
+    105
+  ],
+  "metric_comparison": {
+    "before": {
+      "late_gt_0_3": 8,
+      "early_gt_0_3": 18,
+      "within_0_3": 27,
+      "late_gt_0_7": 5,
+      "early_gt_0_7": 4,
+      "within_0_7": 44,
+      "median": -0.06,
+      "mean": -0.04,
+      "n": 53
+    },
+    "after": {
+      "late_gt_0_3": 6,
+      "early_gt_0_3": 18,
+      "within_0_3": 29,
+      "late_gt_0_7": 5,
+      "early_gt_0_7": 4,
+      "within_0_7": 44,
+      "median": -0.12,
+      "mean": -0.07,
+      "n": 53
+    },
+    "residual_adjudications": [
+      {
+        "i": 26,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=320.86是前段那麼應當叫什麼，不是本段那麼心到底在哪里。"
+      },
+      {
+        "i": 28,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=383.8是前段佛也沒有細細展開，不是本段有情緒和沒情緒。"
+      },
+      {
+        "i": 31,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=453.66是前段眾生相壽者相，不是本段至少會重點提到。"
+      },
+      {
+        "i": 89,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=1681.1是前段注意力破滅，不是本段你會用全方位視角。"
+      },
+      {
+        "i": 90,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=1707.58是前段你的眼睛裡，不是本段你@1708.360有這樣的視角。"
+      },
+      {
+        "i": 101,
+        "verdict": "false_positive_previous_tail",
+        "reason": "t_first=1889.11是前段凡夫境界的產品，不是本段皆由執此生死妄想。"
+      }
+    ]
+  },
+  "milli_audit": {
+    "before_defects": 5,
+    "after_defects": 5,
+    "after_zero_defects_only": false,
+    "chain_breaks_before": 0,
+    "chain_breaks_after": 0,
+    "no_evidence_before": 2,
+    "no_evidence_after": 2,
+    "resolved_no_evidence_indices": [
+      65
+    ],
+    "remaining_no_evidence_indices": [
+      13,
+      66
+    ],
+    "remaining_reason": {
+      "13": "短句下一句在main dump無逐字命中，但raw下@160.080、一@160.280、句@160.400成立。",
+      "66": "main dump 1169.86→1200.01有30s ASR洞；兩窗切片證明就像你現在聽我講法與後文，不能判無音訊。"
+    }
+  },
+  "batch_verify": {
+    "before_suspects": 4,
+    "after_suspects": 3,
+    "auto_fix_not_adopted": true,
+    "residual_indices": [
+      13,
+      22,
+      66
+    ],
+    "i22_reason": "fuzzy-early為重複文字與低conf提示；root重看strict=275.415667–276.464792與同@276.800成立。"
+  },
+  "pin_check": {
+    "before": {
+      "verifiable": 112,
+      "pinned": 10,
+      "leadin": 100,
+      "bleed": 2,
+      "no_hit": 349
+    },
+    "after": {
+      "verifiable": 113,
+      "pinned": 10,
+      "leadin": 101,
+      "bleed": 2,
+      "no_hit": 348
+    },
+    "note": "bleed 2→2無新增；停頓轉場lead-in為設計。"
+  },
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "root_review": {
+    "completed": 27,
+    "accept": 27,
+    "replace": 0
+  },
+  "second_half_audit": {
+    "completed": 54,
+    "replacement_count": 2,
+    "post_validation_replacements_added": [
+      56,
+      77
+    ]
+  },
+  "post_validation_amendment": "tool/jiangjing_para_map/reports/lengyanjing_L9_post_review_amendments_r3.json",
+  "post_validation_amendment_sha256": "19d0880655f014143ad6c18a7e0b50857e1c9e223a01745abd4eff8ac364f8f4",
+  "post_validation_amendment_indices": [
+    56,
+    77
+  ]
+}

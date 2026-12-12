@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 10,
+  "merge_source": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
+  "premerge_snapshot": "/tmp/lengyanjing_premerge_1e340a0.json",
+  "premerge_sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
+  "before_count": 127,
+  "after_count": 115,
+  "source_group_size_counts": {
+    "1": 106,
+    "2": 6,
+    "3": 3
+  },
+  "computed_reduction": 12,
+  "source_coverage_complete": true,
+  "source_duplicates": [],
+  "text_mismatch_indices": [],
+  "multi_source_groups": [
+    {
+      "i": 3,
+      "sources": [
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "i": 4,
+      "sources": [
+        4,
+        6
+      ]
+    },
+    {
+      "i": 6,
+      "sources": [
+        8,
+        10
+      ]
+    },
+    {
+      "i": 8,
+      "sources": [
+        12,
+        15
+      ]
+    },
+    {
+      "i": 10,
+      "sources": [
+        14,
+        16
+      ]
+    },
+    {
+      "i": 39,
+      "sources": [
+        45,
+        48
+      ]
+    },
+    {
+      "i": 41,
+      "sources": [
+        47,
+        49
+      ]
+    },
+    {
+      "i": 55,
+      "sources": [
+        63,
+        65,
+        67
+      ]
+    },
+    {
+      "i": 56,
+      "sources": [
+        64,
+        66,
+        68
+      ]
+    }
+  ],
+  "adjudication_rows": 113,
+  "second_half_rows": 58,
+  "changed_start_indices": [
+    5,
+    61,
+    64,
+    65,
+    77,
+    78,
+    91,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    106,
+    107,
+    108,
+    109,
+    110,
+    112,
+    113,
+    114
+  ],
+  "changed_start_count": 27,
+  "start_monotonic": true,
+  "duration": 1800.476,
+  "confirmed_indices": [
+    0,
+    1
+  ],
+  "reviewed": false,
+  "status": "source_and_text_mapping_pass_sandbox_validated"
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 11,
+  "merge_source": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
+  "premerge_snapshot": null,
+  "premerge_sha256": null,
+  "before_count": 120,
+  "after_count": 120,
+  "source_group_size_counts": {
+    "1": 120
+  },
+  "computed_reduction": 0,
+  "source_coverage_complete": true,
+  "source_duplicates": [],
+  "text_mismatch_indices": [],
+  "multi_source_groups": [],
+  "adjudication_rows": 118,
+  "second_half_rows": 59,
+  "changed_start_indices": [],
+  "changed_start_count": 0,
+  "start_monotonic": true,
+  "duration": 1685.169,
+  "confirmed_indices": [
+    0,
+    114
+  ],
+  "reviewed": false,
+  "status": "no_merge_source_mapping_pass_pending_sandbox"
+}

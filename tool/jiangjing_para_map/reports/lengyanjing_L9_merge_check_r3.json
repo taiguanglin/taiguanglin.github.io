@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 9,
+  "merge_source": "tool/jiangjing_para_map/reports/lengyanjing_paragraph_merge_progress.json",
+  "premerge_snapshot": "/tmp/lengyanjing_premerge_1e340a0.json",
+  "premerge_sha256": "9b4fed3fb280b7871e2115a62d5e9afde4d2c33726785859ca414c4ea3083b2f",
+  "before_count": 132,
+  "after_count": 108,
+  "source_group_size_counts": {
+    "1": 90,
+    "2": 14,
+    "3": 2,
+    "4": 2
+  },
+  "computed_reduction": 24,
+  "source_coverage_complete": true,
+  "source_duplicates": [],
+  "text_mismatch_indices": [],
+  "multi_source_groups": [
+    {
+      "i": 14,
+      "sources": [
+        14,
+        16
+      ]
+    },
+    {
+      "i": 15,
+      "sources": [
+        15,
+        17
+      ]
+    },
+    {
+      "i": 33,
+      "sources": [
+        35,
+        37
+      ]
+    },
+    {
+      "i": 34,
+      "sources": [
+        36,
+        38
+      ]
+    },
+    {
+      "i": 35,
+      "sources": [
+        39,
+        41,
+        43,
+        45
+      ]
+    },
+    {
+      "i": 36,
+      "sources": [
+        40,
+        42,
+        44,
+        46
+      ]
+    },
+    {
+      "i": 37,
+      "sources": [
+        47,
+        54
+      ]
+    },
+    {
+      "i": 43,
+      "sources": [
+        53,
+        55
+      ]
+    },
+    {
+      "i": 44,
+      "sources": [
+        56,
+        58
+      ]
+    },
+    {
+      "i": 45,
+      "sources": [
+        57,
+        59
+      ]
+    },
+    {
+      "i": 46,
+      "sources": [
+        60,
+        62
+      ]
+    },
+    {
+      "i": 47,
+      "sources": [
+        61,
+        63
+      ]
+    },
+    {
+      "i": 54,
+      "sources": [
+        70,
+        72
+      ]
+    },
+    {
+      "i": 55,
+      "sources": [
+        71,
+        73
+      ]
+    },
+    {
+      "i": 61,
+      "sources": [
+        79,
+        81
+      ]
+    },
+    {
+      "i": 62,
+      "sources": [
+        80,
+        82
+      ]
+    },
+    {
+      "i": 75,
+      "sources": [
+        95,
+        97,
+        99
+      ]
+    },
+    {
+      "i": 76,
+      "sources": [
+        96,
+        98,
+        100
+      ]
+    }
+  ],
+  "adjudication_rows": 105,
+  "second_half_rows": 54,
+  "changed_start_indices": [
+    52,
+    56,
+    57,
+    65,
+    66,
+    67,
+    77,
+    105
+  ],
+  "changed_start_count": 8,
+  "start_monotonic": true,
+  "duration": 2018.439,
+  "confirmed_indices": [
+    0,
+    1,
+    2
+  ],
+  "reviewed": false,
+  "status": "source_and_text_mapping_pass_sandbox_validated"
+}
