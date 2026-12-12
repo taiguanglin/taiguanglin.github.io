@@ -1,0 +1,646 @@
+[
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1.02、clip=1.02、start=0.84、lead=+0.180。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=12.36、clip=12.41、start=12.345、lead=+0.065。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=17.62、clip=17.59、start=17.375、lead=+0.215。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=59.33、clip=59.34、start=59.288、lead=+0.052。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=99.12、clip=99.06、start=98.209、lead=+0.851。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=153.93、clip=154.0、start=153.159、lead=+0.841。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=170.16、clip=170.13、start=169.974、lead=+0.156。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=200.79、clip=200.65、start=200.537、lead=+0.113。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=227.44、clip=227.47、start=226.485、lead=+0.985。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=228.78、clip=228.72、start=228.31、lead=+0.410。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=240.01、clip=240.08、start=239.668、lead=+0.412。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=279.6、clip=278.79、start=278.74、lead=+0.050。前段「功用」與本段「十方」接觸；strict 279.010–279.657落在「十｜方」之間，淘汰，不能切斷完整首詞",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=289.8、clip=290.07、start=289.674、lead=+0.396。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=293.47、clip=293.19、start=292.624、lead=+0.566。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=313.95、clip=313.96、start=312.612、lead=+1.348。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=339.04、clip=338.99、start=338.441、lead=+0.549。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=368.32、clip=368.31、start=367.327、lead=+0.983。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=369.38、clip=369.38、start=368.8、lead=+0.580。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=379.08、clip=379.11、start=378.576、lead=+0.534。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=407.81、clip=407.7、start=406.777、lead=+0.923。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=440.95、clip=440.95、start=440.272、lead=+0.678。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=470.66、clip=470.7、start=470.344、lead=+0.356。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=479.07、clip=479.09、start=478.026、lead=+1.064。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=480.48、clip=480.47、start=479.948、lead=+0.522。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=489.18、clip=489.05、start=488.702、lead=+0.348。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=511.61、clip=511.54、start=511.57、lead=-0.030。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=536.02、clip=535.97、start=534.824、lead=+1.146。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=536.72、clip=536.69、start=536.6、lead=+0.090。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=540.24、clip=540.24、start=540.055、lead=+0.185。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=555.69、clip=555.62、start=555.256、lead=+0.364。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=565.51、clip=565.47、start=565.309、lead=+0.161。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=614.76、clip=614.74、start=614.46、lead=+0.280。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=642.86、clip=642.9、start=642.663、lead=+0.237。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=683.33、clip=683.33、start=682.811、lead=+0.519。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=726.57、clip=726.39、start=725.746、lead=+0.644。切片印字匹配誤中前段「然後他就變光頭」；本段實際「然後我們接著看」自726.39起，原strict轉場保留",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=728.27、clip=728.145、start=728.03、lead=+0.115。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=742.35、clip=742.34、start=740.736、lead=+1.604。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=783.25、clip=783.26、start=782.883、lead=+0.377。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=814.4、clip=813.74、start=813.7、lead=+0.040。前段「恆常」與本段「用諸妄想」接觸；strict 813.827–814.422落在「用｜諸」之間，淘汰",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=834.9、clip=834.93、start=834.048、lead=+0.882。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=870.48、clip=870.45、start=870.295、lead=+0.155。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=882.93、clip=882.94、start=882.87、lead=+0.070。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=908.6、clip=908.57、start=908.404、lead=+0.166。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=909.7、clip=909.27、start=909.08、lead=+0.190。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=914.44、clip=914.34、start=914.143、lead=+0.197。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=935.75、clip=935.07、start=934.032、lead=+1.038。前段短收尾「你想成佛的」作聽覺lead-in；本段「應當」完整",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=937.76、clip=937.21、start=937.485、lead=-0.275。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=955.95、clip=955.87、start=955.475、lead=+0.395。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=957.36、clip=957.33、start=956.83、lead=+0.500。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=961.55、clip=961.56、start=961.143、lead=+0.417。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=980.1、clip=980.13、start=979.771、lead=+0.359。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1016.05、clip=1016.01、start=1015.614、lead=+0.396。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1039.7、clip=1039.62、start=1039.325、lead=+0.295。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1059.19、clip=1059.09、start=1058.774、lead=+0.316。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1088.58、clip=1087.29、start=1085.557、lead=+1.733。前段短收尾「修行對修行的態度」作lead-in；本段「所以以前」完整",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1120.17、clip=1120.2、start=1119.303、lead=+0.897。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1147.58、clip=1147.56、start=1147.22、lead=+0.340。舊邊界未晚切超過0.3s，且沒有新的zero/READ或首次/重引反證。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1180.61、clip=1179.65、start=1179.078、lead=+0.572。內容轉場由soft實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1185.75、clip=1184.04、start=1183.94、lead=+0.100。長停1181.107–1182.904會吞前段[60]印字「皆以直心」，否決；在其後「心言直故」第一個心前接觸",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1186.89、clip=1185.32、start=1185.12、lead=+0.200。保留[61]心言直故至1184.58，本段重複「心心」第一遍自1185.32起",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1196.46、clip=1194.83、start=1194.63、lead=+0.200。內容轉場由soft實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1200.16、clip=1198.39、start=1198.34、lead=+0.050。前段委曲相末字向@1198.23與本段重引「如是」接觸；不切到重引第二字",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1242.02、clip=1241.07、start=1240.084、lead=+0.986。r3舊note所有權有誤；切片明確為短導言「下一句」@1241.07，前段諂曲直言已於1238.49結束",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1243.89、clip=1242.13、start=1241.789、lead=+0.341。切片「下一句」後接阿難我今問汝（ASR他問母親…）@1242.13；短導言與SUTRA分段",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1250.56、clip=1249.37、start=1248.949、lead=+0.421。切片本段白話佛先叫他自佛@1249.37起，前段經文誰為愛樂已結束",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1285.01、clip=1283.93、start=1283.038、lead=+0.892。切片阿難白佛（ASR他能白佛）@1283.93；前段喜歡這個相已結束，長停承擔轉場",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1296.06、clip=1294.8、start=1294.35、lead=+0.450。切片阿難說自阿@1294.80起，前段願捨生死已結束",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1328.96、clip=1327.87、start=1326.703、lead=+1.167。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1330.06、clip=1328.59、start=1328.39、lead=+0.200。附近實停會切詞或吞鄰段，保留低信心接觸型並列耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1340.69、clip=1339.76、start=1339.475、lead=+0.285。內容轉場由soft實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1372.42、clip=1370.85、start=1370.74、lead=+0.110。本段「凡夫」打結第一遍自重@1370.85起；soft 1371.634–1371.934在打結之後，會吞完整段頭，否決",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1388.18、clip=1387.32、start=1386.576、lead=+0.744。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1389.52、clip=1388.2、start=1388.0、lead=+0.200。附近實停會切詞或吞鄰段，保留低信心接觸型並列耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1395.97、clip=1395.04、start=1394.84、lead=+0.200。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1424.02、clip=1422.74、start=1421.561、lead=+1.179。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1443.54、clip=1442.6、start=1442.4、lead=+0.200。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1473.49、clip=1472.17、start=1472.103、lead=+0.067。切片過場「而你用是肯定有用」自而@1472.17起；前段有用嗎已結束",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1489.31、clip=1487.36、start=1487.16、lead=+0.200。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1518.56、clip=1517.26、start=1517.06、lead=+0.200。附近實停會切詞或吞鄰段，保留低信心接觸型並列耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1543.45、clip=1542.53、start=1541.656、lead=+0.874。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1544.53、clip=1543.29、start=1543.21、lead=+0.080。本段是汝（ASR水乳）自水@1543.29起；不得切在水乳之間，前段往下看語氣詞後接觸",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1549.75、clip=1548.73、start=1548.418、lead=+0.312。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1583.76、clip=1580.44、start=1580.144、lead=+0.296。切片直接開口回答末答@1579.46，本段阿難白佛自阿@1580.44起，實停完整分開",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1593.53、clip=1592.43、start=1590.907、lead=+1.523。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1627.52、clip=1626.29、start=1626.09、lead=+0.200。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1665.53、clip=1663.48、start=1662.891、lead=+0.589。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1715.15、clip=1713.62、start=1713.016、lead=+0.604。內容轉場由soft實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1729.26、clip=1726.91、start=1726.017、lead=+0.893。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1730.5、clip=1727.95、start=1727.75、lead=+0.200。附近實停會切詞或吞鄰段，保留低信心接觸型並列耳核。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1736.92、clip=1734.28、start=1733.429、lead=+0.851。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1769.71、clip=1768.21、start=1767.945、lead=+0.265。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1798.37、clip=1796.51、start=1795.442、lead=+1.068。內容轉場由strict實停支持，無吞本段完整首詞。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

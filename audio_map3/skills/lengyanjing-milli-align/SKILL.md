@@ -1,21 +1,22 @@
 ---
 name: lengyanjing-milli-align
 description: >-
-  《楞嚴經》專用「段落↔音檔」毫秒級對齊 skill。依 L1–L3 全講人工 confirmed
-  golden 校准：逐一重查原音與字級流，先合併近鄰實體停頓，再判內容轉場；
-  後半段強制比較較早／現選完整段頭，禁止 contact 一律落到前段末字 END、
+  《楞嚴經》專用「段落↔音檔」毫秒級對齊 skill。依 L1–L4 全講人工 confirmed
+  golden 校准：逐一重查原音與字級流，全講分段驗 ASR 時基，先合併近鄰實體停頓，
+  再判內容轉場；後半段強制比較較早／現選完整段頭，禁止 contact 一律落到前段末字 END、
   長洞或印字詞組硬否決、短收尾一概歸下段，以及整批固定減秒。
   用於 audio_map3/lengyanjing.json 的段落校時、zero/READ 覆核與後續講次對齊。
 ---
 
 # 楞嚴經專用毫秒級段落對齊
 
-本 skill 優先於 `../milli-align/SKILL.md` 的通用 contact／最後停頓規則；通用工具、ASR 洞與保護流程仍適用。人工差異數據與案例見 [`GOLDEN_ANALYSIS.md`](GOLDEN_ANALYSIS.md)，可重算明細見 `tool/jiangjing_para_map/reports/lengyanjing_golden_review_analysis_20261211.json`，跨 session 與逐段 checkpoint 見 `../audio-boundary-review/SKILL.md`。
+本 skill 優先於 `../milli-align/SKILL.md` 的通用 contact／最後停頓規則；通用工具、ASR 洞與保護流程仍適用。L1–L3 人工差異見 [`GOLDEN_ANALYSIS.md`](GOLDEN_ANALYSIS.md)，**L4 全講人工 diff、局部 ASR 時基漂移與切片複驗見 [`GOLDEN_L4_ANALYSIS.md`](GOLDEN_L4_ANALYSIS.md)**；機器明細見 `tool/jiangjing_para_map/reports/lengyanjing_L4_golden_diff_20261212.json`，跨 session 與逐段 checkpoint 見 `../audio-boundary-review/SKILL.md`。
 
 ## 1. 人工 golden 與施工範圍
 
 1. 開始前 `git fetch origin main`，核對本地／遠端與工作樹；不得以舊裁決表覆蓋較新人工版。先快照 SoT 並記 SHA-256。
 2. 2026-12-11 對帳基準：SoT SHA-256 `1dd7dde5ea06d9bfa2010e1b9b1c43d9f07f8e31f71e907364809f8fdfc3ffea`；**L1 99/99、L2 80/80、L3 101/101 confirmed 且 reviewed=true**。這些段的 `pid/text/start/end/conf/method/confirmed/zero` 及講層 `reviewed` 全凍結。舊基準 `237c244` 的「L3 僅[0]–[50]人工」已被完整人工版取代；之後若有新版，以新版為準。
+   - **2026-12-12 新增 L4 人工基準**：commit `0eb01ea`，**L4 105/105 confirmed、reviewed=false**；人工 diff 為 `b20b957^` 的 r3 → 最新 SoT。L4 全部 confirmed 內容同樣凍結，reviewed 不得代勾。詳見 §4B。
 3. **confirmed 段尾也是鐵錨**：調整下一個未確認段 start 會改前一 confirmed 段 end 時，該邊界不可動。此段仍可核 own_first、zero 與右邊界，note 明記左邊界受保護。
 4. 只動指定的未確認段；其他講次與非目標段 canonical JSON byte-identical。agent 永不代勾 `confirmed`／`reviewed`。
 5. `method=ngram` 可能只是 UI 存回格式，不能据它推斷證據或演算法。
@@ -78,6 +79,18 @@ description: >-
 4. **無近鄰實停也不自動等於 contact**：L3 後半人工有 12/50 無近鄰 strict 停；[100] 人工 1919.574 不是 r3 的前段末字 END 1920.730。先核完整首詞、語義轉場及可聽預留，證據不足才退 contact，並降 conf／列耳核。
 5. **confirmed 左界只保護當次施工**：L3[51] r3 因人工[50]段尾而保留 1009.330，完整人工版後為 1008.347。agent 當下絕不可改 confirmed；但不得把保護值當成永久真值或用舊表覆蓋後續人工版。
 6. **補強表也逐段 checkpoint**：記 `i/pid/start/earlier_complete_head/current_complete_head/decision/verdict/new_start/raw_context_rechecked`；replace 先寫補強工作表，全部後半掃完才合併正式表、重跑 sandbox。原 review 不改寫，另記 `post_validation_amendments` 與 `pre_apply_old_start`。
+
+## 4B. L4 全講人工校准：全講時基分段驗（L5 起強制）
+
+L4 人工共改 94/102 個 start；後半 52/52 全改，[88]–[101] delta 中位數 −6.632s，但尾段又出現後移。原音切片證明這是**局部、非等比的主 dump 晚漂**：例如 [88] 主 dump「我們」1576.900，實際切片 1568.990，人工 1568.601 落在 strict 1567.839–1569.136；[89] 主 dump 1579.600，切片 1571.100，人工 1570.480。詳細數據與反例見 [`GOLDEN_L4_ANALYSIS.md`](GOLDEN_L4_ANALYSIS.md)。
+
+1. **不得只驗講首／尾或單一窗**：用 40s 窗、30s step 重疊掃全講，保存原輸出；以 `scripts/windowed_clip_stream.py` 保留距窗中心最近的字並產生重疊時基報告。重疊無共同文字或時基互斥的區域不得灌高 conf。
+2. **內容錨點與時基分開**：沿用舊表已核過的 own_first 所有權，將其映射到切片字流；不可因重新全文匹配而跳到前段同字、第二遍重引或另一段短導言。切片合併檔的合成 END 不是 contact 真值。
+3. **時基衝突時，實體停頓優先於主 dump contact END**：L4 人工有實體停頓支持 88/102，agent 僅 48/102；其中 44 段由「agent 無停頓」改成人工有停頓。主 dump 的前段末字 END 在漂移區不可再用來否決實停。
+4. **仍不得機械取最後停頓**：L4 回測「切片 own_first 前最後實停」只命中 43/78 個人工停頓。必須逐段比較前段主尾／短收尾、較早完整段頭、現選完整段頭、SUTRA 首次宣讀與 COMM 白話；短導言與後段經文不可共用同一停頓。
+5. **用共享內容錨點驗晚切**：L4 可比 81 段的 `own_first−start` 由 agent 中位 −1.499s、64 段 <−0.3s，改善為人工中位 +0.360s、僅 6 段 <−0.3s。L5 起每段記 main/clip own_first、lead 與負值裁定；不可把此處統計變成固定 +0.36s offset。
+6. **無實停／無映射是獨立類別**：L4 人工仍有 14 段無近鄰實停、4 段後移，且 zero 無翻轉。不可為全綠假造停頓、整批減秒或強翻 zero；估計接觸型降 conf、列 earcheck。
+7. **每段 note 追加時基證據**：`main_own_first／clip_own_first／mapping(exact/local-estimate/none)／selected_pause／old_contact_rejected／lead／limitation`。後半全量三欄稽核仍須執行，時基檢查不是替代品。
 
 ## 5. 自我覆核與隔離驗收
 

@@ -4,10 +4,11 @@
 > [`skills/milli-align/SKILL.md`](skills/milli-align/SKILL.md)。
 > **通用「全邊界重裁 → 高風險獨立覆核 → 隔離驗收 → 保護式套用」流程** →
 > [`skills/audio-boundary-review/SKILL.md`](skills/audio-boundary-review/SKILL.md)。
-> **《楞嚴經》專用規則（L1–L3 全講人工 golden 校准＋後半全量補強稽核）** →
-> [`skills/lengyanjing-milli-align/SKILL.md`](skills/lengyanjing-milli-align/SKILL.md)；差異實證見
-> [`GOLDEN_ANALYSIS.md`](skills/lengyanjing-milli-align/GOLDEN_ANALYSIS.md) 與
-> `tool/jiangjing_para_map/reports/lengyanjing_golden_review_analysis_20261211.json`。
+> **《楞嚴經》專用規則（L1–L4 全講人工 golden 校准＋後半全量補強稽核＋全講時基分段驗）** →
+> [`skills/lengyanjing-milli-align/SKILL.md`](skills/lengyanjing-milli-align/SKILL.md)；L1–L3 差異見
+> [`GOLDEN_ANALYSIS.md`](skills/lengyanjing-milli-align/GOLDEN_ANALYSIS.md)，L4 人工 diff 與局部 ASR 時基漂移見
+> [`GOLDEN_L4_ANALYSIS.md`](skills/lengyanjing-milli-align/GOLDEN_L4_ANALYSIS.md) 與
+> `tool/jiangjing_para_map/reports/lengyanjing_L4_golden_diff_20261212.json`。
 > **《六祖壇經》專用規則（L2–L11 全講＋L17 前70段人工 golden 校准）** →
 > [`skills/liuzutanjing-milli-align/SKILL.md`](skills/liuzutanjing-milli-align/SKILL.md)；
 > L2/L3 差異見 [`GOLDEN_ANALYSIS.md`](skills/liuzutanjing-milli-align/GOLDEN_ANALYSIS.md)，

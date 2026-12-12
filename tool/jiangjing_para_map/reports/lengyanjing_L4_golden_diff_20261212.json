@@ -1,0 +1,2512 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 4,
+  "analysis_date": "2026-12-12",
+  "agent_baseline": {
+    "commit": "b20b957^",
+    "resolved_commit": "fcafbe5802173f79c6a3a0d30ed40eed66de27d0",
+    "description": "L4 adjudication_r3 applied; three chapter-opening confirmed zeros"
+  },
+  "human_golden": {
+    "commit": "0eb01ea6b8b4a9081a6354438c33a444a4f377e1",
+    "paragraphs": 105,
+    "confirmed": 105,
+    "reviewed": false,
+    "current_SoT_sha256": "6bd43c7437b36c375b1c38fb4487167e7162d317be9b461cc6e625829aedc941"
+  },
+  "geometry": {
+    "all": {
+      "rows": 102,
+      "changed": 94,
+      "forward": 90,
+      "backward": 4,
+      "median_delta": -1.759,
+      "median_abs_delta": 1.759,
+      "min_delta": -8.66,
+      "max_delta": 0.3
+    },
+    "first_3_52": {
+      "rows": 50,
+      "changed": 42,
+      "forward": 40,
+      "backward": 2,
+      "median_delta": -0.55,
+      "median_abs_delta": 0.55,
+      "min_delta": -4.715,
+      "max_delta": 0.3
+    },
+    "second_53_104": {
+      "rows": 52,
+      "changed": 52,
+      "forward": 50,
+      "backward": 2,
+      "median_delta": -2.4335,
+      "median_abs_delta": 2.4335,
+      "min_delta": -8.66,
+      "max_delta": 0.2
+    },
+    "drift_88_101": {
+      "rows": 14,
+      "changed": 14,
+      "forward": 14,
+      "backward": 0,
+      "median_delta": -6.632,
+      "median_abs_delta": 6.632,
+      "min_delta": -8.66,
+      "max_delta": -4.414
+    },
+    "tail_102_104": {
+      "rows": 3,
+      "changed": 3,
+      "forward": 1,
+      "backward": 2,
+      "median_delta": 0.163,
+      "median_abs_delta": 0.2,
+      "min_delta": -0.3,
+      "max_delta": 0.2
+    },
+    "zero_transitions": []
+  },
+  "physical_pause_method": {
+    "strict": "-28dB/0.30s",
+    "soft": "-22dB/0.20s",
+    "same_threshold_fragment_merge_gap": 0.1,
+    "boundary_tolerance": 0.12,
+    "agent_supported": 48,
+    "human_supported": 88,
+    "categories": {
+      "same_pause_repositioned": 16,
+      "unchanged_supported": 7,
+      "agent_no_pause_human_pause": 44,
+      "human_no_nearby_pause": 14,
+      "different_pause": 21
+    }
+  },
+  "clip_timebase_proof": {
+    "source": "/tmp/lengyanjing_L4_golden_timebase_clips.txt",
+    "windows": [
+      "720-755",
+      "1560-1595",
+      "1770-1805"
+    ],
+    "rows": [
+      {
+        "i": 33,
+        "main_dump_own_first": 738.12,
+        "clip_own_first": 736.9,
+        "clip_minus_dump": -1.22,
+        "human_start": 736.217,
+        "human_pause": [
+          734.258,
+          736.385
+        ]
+      },
+      {
+        "i": 88,
+        "main_dump_own_first": 1576.9,
+        "clip_own_first": 1568.99,
+        "clip_minus_dump": -7.91,
+        "human_start": 1568.601,
+        "human_pause": [
+          1567.839,
+          1569.136
+        ]
+      },
+      {
+        "i": 89,
+        "main_dump_own_first": 1579.6,
+        "clip_own_first": 1571.1,
+        "clip_minus_dump": -8.5,
+        "human_start": 1570.48,
+        "human_pause": [
+          1570.506,
+          1571.035
+        ]
+      },
+      {
+        "i": 90,
+        "main_dump_own_first": 1587.3,
+        "clip_own_first": 1581.17,
+        "clip_minus_dump": -6.13,
+        "human_start": 1580.715,
+        "human_pause": [
+          1580.652,
+          1581.203
+        ]
+      },
+      {
+        "i": 98,
+        "main_dump_own_first": 1784.28,
+        "clip_own_first": 1778.79,
+        "clip_minus_dump": -5.49,
+        "human_start": 1778.405,
+        "human_pause": [
+          1778.0,
+          1778.939
+        ]
+      }
+    ],
+    "conclusion": "Main-dump timestamps have local, non-constant late drift; human starts follow physical pauses near clip-verified content. Do not transfer a constant offset."
+  },
+  "rules_for_L5": [
+    "Rebuild local clip timebases across the whole lecture, not only the tail.",
+    "Separate content ownership from timestamp choice; match own_first in local clips, then select a physical transition pause.",
+    "Never prefer main-dump contact END over a supported physical pause when the two timebases conflict.",
+    "Short transitions and SUTRA/COMM neighbours need separate starts; never share one earlier pause mechanically.",
+    "Keep unsupported/no-pause cases explicit with lower confidence and earcheck; do not manufacture a pause or shift by the L4 median.",
+    "Preserve all confirmed paragraphs and reviewed flags; agent does not mark L5 confirmed/reviewed."
+  ],
+  "rows": [
+    {
+      "i": 3,
+      "pid": "p-s7fcf7fe3",
+      "agent_start": 0.77,
+      "human_start": 0.67,
+      "delta": -0.1,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 0.434937,
+          "end": 0.873437,
+          "duration": 0.4385
+        }
+      ]
+    },
+    {
+      "i": 4,
+      "pid": "p-s8079e6df",
+      "agent_start": 7.133,
+      "human_start": 7.133,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "unchanged_supported",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 5.940958,
+          "end": 7.469667,
+          "duration": 1.528708
+        },
+        {
+          "kind": "soft",
+          "start": 5.9355,
+          "end": 7.477292,
+          "duration": 1.541792
+        }
+      ]
+    },
+    {
+      "i": 5,
+      "pid": "p-sf995d654",
+      "agent_start": 16.034,
+      "human_start": 16.034,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "unchanged_supported",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 15.769229,
+          "end": 16.303083,
+          "duration": 0.533854
+        },
+        {
+          "kind": "soft",
+          "start": 15.764437,
+          "end": 16.303292,
+          "duration": 0.538854
+        }
+      ]
+    },
+    {
+      "i": 6,
+      "pid": "p-sa15299f6",
+      "agent_start": 47.622,
+      "human_start": 47.622,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "unchanged_supported",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 46.125979,
+          "end": 48.043813,
+          "duration": 1.917833
+        },
+        {
+          "kind": "soft",
+          "start": 46.119229,
+          "end": 48.051771,
+          "duration": 1.932542
+        }
+      ]
+    },
+    {
+      "i": 7,
+      "pid": "p-s817843ab",
+      "agent_start": 62.36,
+      "human_start": 62.36,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "unchanged_supported",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 62.076292,
+          "end": 62.649667,
+          "duration": 0.573375
+        },
+        {
+          "kind": "soft",
+          "start": 62.065708,
+          "end": 62.651146,
+          "duration": 0.585437
+        }
+      ]
+    },
+    {
+      "i": 8,
+      "pid": "p-s79007a78",
+      "agent_start": 88.547,
+      "human_start": 88.547,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "unchanged_supported",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 88.358125,
+          "end": 88.740271,
+          "duration": 0.382146
+        },
+        {
+          "kind": "soft",
+          "start": 88.347146,
+          "end": 89.016604,
+          "duration": 0.669458
+        }
+      ]
+    },
+    {
+      "i": 9,
+      "pid": "p-s04ec8304",
+      "agent_start": 114.899,
+      "human_start": 114.799,
+      "delta": -0.1,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 114.665458,
+          "end": 115.149271,
+          "duration": 0.483812
+        },
+        {
+          "kind": "soft",
+          "start": 114.655354,
+          "end": 115.159021,
+          "duration": 0.503667
+        }
+      ]
+    },
+    {
+      "i": 10,
+      "pid": "p-s0b3a9fbe",
+      "agent_start": 134.935,
+      "human_start": 134.935,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "unchanged_supported",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 133.621437,
+          "end": 135.305521,
+          "duration": 1.6840840000000128
+        },
+        {
+          "kind": "soft",
+          "start": 133.187333,
+          "end": 135.30625,
+          "duration": 2.1189170000000104
+        }
+      ]
+    },
+    {
+      "i": 11,
+      "pid": "p-sd1195b2c",
+      "agent_start": 153.786,
+      "human_start": 153.686,
+      "delta": -0.1,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 153.620729,
+          "end": 153.964229,
+          "duration": 0.3435
+        },
+        {
+          "kind": "soft",
+          "start": 153.609146,
+          "end": 153.973833,
+          "duration": 0.364687
+        }
+      ]
+    },
+    {
+      "i": 12,
+      "pid": "p-s473a0541",
+      "agent_start": 210.974,
+      "human_start": 210.774,
+      "delta": -0.2,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 210.823917,
+          "end": 211.127813,
+          "duration": 0.303896
+        }
+      ]
+    },
+    {
+      "i": 13,
+      "pid": "p-s47d266d8",
+      "agent_start": 240.31,
+      "human_start": 239.65,
+      "delta": -0.66,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 239.535083,
+          "end": 240.091833,
+          "duration": 0.55675
+        },
+        {
+          "kind": "soft",
+          "start": 239.5275,
+          "end": 240.097375,
+          "duration": 0.569875
+        }
+      ]
+    },
+    {
+      "i": 14,
+      "pid": "p-s00b0b885",
+      "agent_start": 274.36,
+      "human_start": 273.672,
+      "delta": -0.688,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 273.682125,
+          "end": 274.048687,
+          "duration": 0.366563
+        },
+        {
+          "kind": "soft",
+          "start": 273.670563,
+          "end": 274.053437,
+          "duration": 0.382875
+        }
+      ]
+    },
+    {
+      "i": 15,
+      "pid": "p-s574da6b9",
+      "agent_start": 294.72,
+      "human_start": 293.685,
+      "delta": -1.035,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 293.449896,
+          "end": 293.831083,
+          "duration": 0.381188
+        },
+        {
+          "kind": "soft",
+          "start": 293.44925,
+          "end": 293.834542,
+          "duration": 0.385292
+        }
+      ]
+    },
+    {
+      "i": 16,
+      "pid": "p-sfc4e4d68",
+      "agent_start": 314.51,
+      "human_start": 313.751,
+      "delta": -0.759,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 313.448125,
+          "end": 314.303812,
+          "duration": 0.855687
+        },
+        {
+          "kind": "soft",
+          "start": 313.145854,
+          "end": 314.308562,
+          "duration": 1.162708
+        }
+      ]
+    },
+    {
+      "i": 17,
+      "pid": "p-s58cbb216",
+      "agent_start": 336.414,
+      "human_start": 336.214,
+      "delta": -0.2,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 336.193104,
+          "end": 336.637729,
+          "duration": 0.444625
+        },
+        {
+          "kind": "soft",
+          "start": 336.174604,
+          "end": 336.639167,
+          "duration": 0.464562
+        }
+      ]
+    },
+    {
+      "i": 18,
+      "pid": "p-s715a938c",
+      "agent_start": 337.8,
+      "human_start": 337.309,
+      "delta": -0.491,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 19,
+      "pid": "p-s8bee340d",
+      "agent_start": 341.04,
+      "human_start": 340.74,
+      "delta": -0.3,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 339.951333,
+          "end": 340.960229,
+          "duration": 1.008896
+        },
+        {
+          "kind": "soft",
+          "start": 339.945083,
+          "end": 340.960625,
+          "duration": 1.015542
+        }
+      ]
+    },
+    {
+      "i": 20,
+      "pid": "p-sb2ba5760",
+      "agent_start": 385.585,
+      "human_start": 385.385,
+      "delta": -0.2,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 385.314021,
+          "end": 385.857438,
+          "duration": 0.543417
+        }
+      ]
+    },
+    {
+      "i": 21,
+      "pid": "p-s7179e76a",
+      "agent_start": 389.36,
+      "human_start": 388.96,
+      "delta": -0.4,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 388.905167,
+          "end": 389.305521,
+          "duration": 0.400354
+        },
+        {
+          "kind": "soft",
+          "start": 388.892896,
+          "end": 389.306312,
+          "duration": 0.413417
+        }
+      ]
+    },
+    {
+      "i": 22,
+      "pid": "p-sa3074096",
+      "agent_start": 425.04,
+      "human_start": 424.64,
+      "delta": -0.4,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 23,
+      "pid": "p-s1534f1bd",
+      "agent_start": 449.9,
+      "human_start": 449.5,
+      "delta": -0.4,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 24,
+      "pid": "p-s2905e383",
+      "agent_start": 468.29,
+      "human_start": 467.69,
+      "delta": -0.6,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 466.365604,
+          "end": 468.129333,
+          "duration": 1.7637289999999552
+        },
+        {
+          "kind": "soft",
+          "start": 466.360104,
+          "end": 468.13675,
+          "duration": 1.776646000000028
+        }
+      ]
+    },
+    {
+      "i": 25,
+      "pid": "p-scee6c9fb",
+      "agent_start": 471.266,
+      "human_start": 470.056,
+      "delta": -1.21,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 26,
+      "pid": "p-s9e96a464",
+      "agent_start": 490.65,
+      "human_start": 490.15,
+      "delta": -0.5,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 489.715854,
+          "end": 490.039042,
+          "duration": 0.323188
+        }
+      ]
+    },
+    {
+      "i": 27,
+      "pid": "p-s301c9893",
+      "agent_start": 536.15,
+      "human_start": 535.95,
+      "delta": -0.2,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 536.005292,
+          "end": 536.315438,
+          "duration": 0.310146
+        },
+        {
+          "kind": "soft",
+          "start": 535.967167,
+          "end": 536.426479,
+          "duration": 0.459312
+        }
+      ]
+    },
+    {
+      "i": 28,
+      "pid": "p-sd81e426b",
+      "agent_start": 586.85,
+      "human_start": 586.171,
+      "delta": -0.679,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 583.345833,
+          "end": 586.227521,
+          "duration": 2.8816880000000538
+        },
+        {
+          "kind": "soft",
+          "start": 583.333917,
+          "end": 586.745167,
+          "duration": 3.4112499999999955
+        }
+      ]
+    },
+    {
+      "i": 29,
+      "pid": "p-s0f67dc0c",
+      "agent_start": 607.03,
+      "human_start": 605.88,
+      "delta": -1.15,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 603.294437,
+          "end": 606.215167,
+          "duration": 2.920729999999935
+        },
+        {
+          "kind": "soft",
+          "start": 603.282396,
+          "end": 606.216542,
+          "duration": 2.934146000000055
+        }
+      ]
+    },
+    {
+      "i": 30,
+      "pid": "p-sf7177f79",
+      "agent_start": 653.904,
+      "human_start": 653.704,
+      "delta": -0.2,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 652.852979,
+          "end": 654.20025,
+          "duration": 1.347271
+        },
+        {
+          "kind": "soft",
+          "start": 652.840104,
+          "end": 654.203875,
+          "duration": 1.363771
+        }
+      ]
+    },
+    {
+      "i": 31,
+      "pid": "p-s90b4305c",
+      "agent_start": 702.531,
+      "human_start": 702.231,
+      "delta": -0.3,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 701.363104,
+          "end": 702.860875,
+          "duration": 1.497771
+        },
+        {
+          "kind": "soft",
+          "start": 701.356896,
+          "end": 702.862229,
+          "duration": 1.505333
+        }
+      ]
+    },
+    {
+      "i": 32,
+      "pid": "p-s7875ee54",
+      "agent_start": 716.291,
+      "human_start": 714.529,
+      "delta": -1.762,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 713.154646,
+          "end": 715.137313,
+          "duration": 1.982667
+        },
+        {
+          "kind": "soft",
+          "start": 713.15375,
+          "end": 715.137708,
+          "duration": 1.983958
+        }
+      ]
+    },
+    {
+      "i": 33,
+      "pid": "p-sd0602f08",
+      "agent_start": 735.917,
+      "human_start": 736.217,
+      "delta": 0.3,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 734.258458,
+          "end": 736.384729,
+          "duration": 2.1262709999999743
+        },
+        {
+          "kind": "soft",
+          "start": 733.957896,
+          "end": 736.390937,
+          "duration": 2.433042
+        }
+      ]
+    },
+    {
+      "i": 34,
+      "pid": "p-s92e1b734",
+      "agent_start": 740.44,
+      "human_start": 738.995,
+      "delta": -1.445,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 738.905312,
+          "end": 739.134521,
+          "duration": 0.229208
+        }
+      ]
+    },
+    {
+      "i": 35,
+      "pid": "p-s9b216bb6",
+      "agent_start": 754.2,
+      "human_start": 752.716,
+      "delta": -1.484,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 752.312063,
+          "end": 752.618062,
+          "duration": 0.306
+        }
+      ]
+    },
+    {
+      "i": 36,
+      "pid": "p-sdc36e228",
+      "agent_start": 755.84,
+      "human_start": 754.432,
+      "delta": -1.408,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 754.180208,
+          "end": 754.482937,
+          "duration": 0.302729
+        }
+      ]
+    },
+    {
+      "i": 37,
+      "pid": "p-s7337ce0d",
+      "agent_start": 780.454,
+      "human_start": 777.331,
+      "delta": -3.123,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 777.041042,
+          "end": 777.401604,
+          "duration": 0.360563
+        },
+        {
+          "kind": "soft",
+          "start": 777.033083,
+          "end": 777.789208,
+          "duration": 0.7561249999999973
+        }
+      ]
+    },
+    {
+      "i": 38,
+      "pid": "p-s097499ae",
+      "agent_start": 781.49,
+      "human_start": 780.342,
+      "delta": -1.148,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 779.393292,
+          "end": 780.752604,
+          "duration": 1.359312
+        },
+        {
+          "kind": "soft",
+          "start": 779.374604,
+          "end": 780.754625,
+          "duration": 1.380021
+        }
+      ]
+    },
+    {
+      "i": 39,
+      "pid": "p-s92620f64",
+      "agent_start": 789.41,
+      "human_start": 788.233,
+      "delta": -1.177,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 788.078667,
+          "end": 788.306,
+          "duration": 0.227333
+        }
+      ]
+    },
+    {
+      "i": 40,
+      "pid": "p-sbf1520b1",
+      "agent_start": 791.99,
+      "human_start": 789.282,
+      "delta": -2.708,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 789.383979,
+          "end": 789.594187,
+          "duration": 0.210208
+        }
+      ]
+    },
+    {
+      "i": 41,
+      "pid": "p-sfe9bf045",
+      "agent_start": 794.886,
+      "human_start": 794.886,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "unchanged_supported",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 794.539917,
+          "end": 795.163333,
+          "duration": 0.623417
+        },
+        {
+          "kind": "soft",
+          "start": 794.526729,
+          "end": 795.168271,
+          "duration": 0.641542
+        }
+      ]
+    },
+    {
+      "i": 42,
+      "pid": "p-s7248e145",
+      "agent_start": 795.91,
+      "human_start": 795.91,
+      "delta": 0.0,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 43,
+      "pid": "p-sdb598c03",
+      "agent_start": 826.465,
+      "human_start": 823.383,
+      "delta": -3.082,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 823.310625,
+          "end": 823.665208,
+          "duration": 0.354583
+        },
+        {
+          "kind": "soft",
+          "start": 822.683812,
+          "end": 823.666125,
+          "duration": 0.9823129999999765
+        }
+      ]
+    },
+    {
+      "i": 44,
+      "pid": "p-s5e94947c",
+      "agent_start": 828.62,
+      "human_start": 824.067,
+      "delta": -4.553,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 45,
+      "pid": "p-s2960c7a7",
+      "agent_start": 829.922,
+      "human_start": 825.207,
+      "delta": -4.715,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 46,
+      "pid": "p-sa209bda4",
+      "agent_start": 835.14,
+      "human_start": 833.602,
+      "delta": -1.538,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 833.615521,
+          "end": 833.837937,
+          "duration": 0.222417
+        }
+      ]
+    },
+    {
+      "i": 47,
+      "pid": "p-s2ff5c105",
+      "agent_start": 840.38,
+      "human_start": 839.129,
+      "delta": -1.251,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 838.73475,
+          "end": 839.558896,
+          "duration": 0.824146
+        },
+        {
+          "kind": "soft",
+          "start": 838.650958,
+          "end": 839.562083,
+          "duration": 0.911125
+        }
+      ]
+    },
+    {
+      "i": 48,
+      "pid": "p-s739ca159",
+      "agent_start": 851.5,
+      "human_start": 849.813,
+      "delta": -1.687,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 849.515042,
+          "end": 849.922208,
+          "duration": 0.407167
+        },
+        {
+          "kind": "soft",
+          "start": 849.514021,
+          "end": 849.933437,
+          "duration": 0.419417
+        }
+      ]
+    },
+    {
+      "i": 49,
+      "pid": "p-s604833d1",
+      "agent_start": 892.221,
+      "human_start": 892.321,
+      "delta": 0.1,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 890.422937,
+          "end": 892.728458,
+          "duration": 2.305521
+        },
+        {
+          "kind": "soft",
+          "start": 890.404646,
+          "end": 892.728708,
+          "duration": 2.324063
+        }
+      ]
+    },
+    {
+      "i": 50,
+      "pid": "p-s954f6bc6",
+      "agent_start": 899.539,
+      "human_start": 897.607,
+      "delta": -1.932,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 51,
+      "pid": "p-s668d9422",
+      "agent_start": 906.276,
+      "human_start": 904.689,
+      "delta": -1.587,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 904.658792,
+          "end": 905.18175,
+          "duration": 0.522958
+        },
+        {
+          "kind": "soft",
+          "start": 904.656396,
+          "end": 905.182021,
+          "duration": 0.525625
+        }
+      ]
+    },
+    {
+      "i": 52,
+      "pid": "p-s4f709da4",
+      "agent_start": 954.16,
+      "human_start": 952.404,
+      "delta": -1.756,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 949.357813,
+          "end": 952.543771,
+          "duration": 3.185958
+        },
+        {
+          "kind": "soft",
+          "start": 949.342417,
+          "end": 952.545229,
+          "duration": 3.202812
+        }
+      ]
+    },
+    {
+      "i": 53,
+      "pid": "p-s8cb0ccd3",
+      "agent_start": 994.2,
+      "human_start": 993.078,
+      "delta": -1.122,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 993.149896,
+          "end": 993.357771,
+          "duration": 0.207875
+        }
+      ]
+    },
+    {
+      "i": 54,
+      "pid": "p-s679d8e17",
+      "agent_start": 1005.59,
+      "human_start": 1003.474,
+      "delta": -2.116,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1003.060604,
+          "end": 1004.078125,
+          "duration": 1.017521
+        },
+        {
+          "kind": "soft",
+          "start": 1003.049021,
+          "end": 1004.078208,
+          "duration": 1.029187
+        }
+      ]
+    },
+    {
+      "i": 55,
+      "pid": "p-s361a1efd",
+      "agent_start": 1007.13,
+      "human_start": 1004.696,
+      "delta": -2.434,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1004.532354,
+          "end": 1005.035917,
+          "duration": 0.503563
+        },
+        {
+          "kind": "soft",
+          "start": 1004.526375,
+          "end": 1005.037083,
+          "duration": 0.510708
+        }
+      ]
+    },
+    {
+      "i": 56,
+      "pid": "p-s67d0359c",
+      "agent_start": 1009.13,
+      "human_start": 1006.96,
+      "delta": -2.17,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 57,
+      "pid": "p-scc9301bd",
+      "agent_start": 1016.54,
+      "human_start": 1014.25,
+      "delta": -2.29,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1013.050896,
+          "end": 1014.77575,
+          "duration": 1.724854
+        },
+        {
+          "kind": "soft",
+          "start": 1013.041958,
+          "end": 1014.775979,
+          "duration": 1.734021
+        }
+      ]
+    },
+    {
+      "i": 58,
+      "pid": "p-s2cfeda72",
+      "agent_start": 1058.303,
+      "human_start": 1055.652,
+      "delta": -2.651,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1054.511313,
+          "end": 1056.17275,
+          "duration": 1.661436999999978
+        },
+        {
+          "kind": "soft",
+          "start": 1054.505021,
+          "end": 1056.175146,
+          "duration": 1.6701250000000982
+        }
+      ]
+    },
+    {
+      "i": 59,
+      "pid": "p-s80341cae",
+      "agent_start": 1060.395,
+      "human_start": 1058.14,
+      "delta": -2.255,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1057.813604,
+          "end": 1058.687896,
+          "duration": 0.874292
+        },
+        {
+          "kind": "soft",
+          "start": 1057.808125,
+          "end": 1058.716,
+          "duration": 0.907875
+        }
+      ]
+    },
+    {
+      "i": 60,
+      "pid": "p-s541d13e5",
+      "agent_start": 1064.91,
+      "human_start": 1062.773,
+      "delta": -2.137,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1062.093917,
+          "end": 1063.054938,
+          "duration": 0.9610210000000734
+        },
+        {
+          "kind": "soft",
+          "start": 1062.084979,
+          "end": 1063.055083,
+          "duration": 0.970104
+        }
+      ]
+    },
+    {
+      "i": 61,
+      "pid": "p-se242f706",
+      "agent_start": 1075.63,
+      "human_start": 1073.461,
+      "delta": -2.169,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1072.9515,
+          "end": 1073.780292,
+          "duration": 0.8287920000000213
+        },
+        {
+          "kind": "soft",
+          "start": 1072.946062,
+          "end": 1073.784417,
+          "duration": 0.838354
+        }
+      ]
+    },
+    {
+      "i": 62,
+      "pid": "p-se06e7d47",
+      "agent_start": 1098.14,
+      "human_start": 1095.296,
+      "delta": -2.844,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1095.340812,
+          "end": 1095.730833,
+          "duration": 0.390021
+        },
+        {
+          "kind": "soft",
+          "start": 1095.338979,
+          "end": 1095.731979,
+          "duration": 0.393
+        }
+      ]
+    },
+    {
+      "i": 63,
+      "pid": "p-sfa8b5da2",
+      "agent_start": 1101.04,
+      "human_start": 1099.792,
+      "delta": -1.248,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 64,
+      "pid": "p-se04c51a3",
+      "agent_start": 1108.04,
+      "human_start": 1105.706,
+      "delta": -2.334,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1104.853396,
+          "end": 1105.763833,
+          "duration": 0.910438
+        },
+        {
+          "kind": "soft",
+          "start": 1104.839812,
+          "end": 1106.078417,
+          "duration": 1.2386050000000068
+        }
+      ]
+    },
+    {
+      "i": 65,
+      "pid": "p-s6e7ad96c",
+      "agent_start": 1118.85,
+      "human_start": 1116.154,
+      "delta": -2.696,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1115.039,
+          "end": 1116.801438,
+          "duration": 1.7624379999999746
+        },
+        {
+          "kind": "soft",
+          "start": 1115.012646,
+          "end": 1116.801708,
+          "duration": 1.789062000000058
+        }
+      ]
+    },
+    {
+      "i": 66,
+      "pid": "p-sd855849e",
+      "agent_start": 1149.522,
+      "human_start": 1146.285,
+      "delta": -3.237,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1146.217542,
+          "end": 1146.787687,
+          "duration": 0.570146
+        },
+        {
+          "kind": "soft",
+          "start": 1146.211104,
+          "end": 1146.790292,
+          "duration": 0.579187
+        }
+      ]
+    },
+    {
+      "i": 67,
+      "pid": "p-sbea2f98f",
+      "agent_start": 1171.55,
+      "human_start": 1169.85,
+      "delta": -1.7,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 68,
+      "pid": "p-s59063663",
+      "agent_start": 1204.037,
+      "human_start": 1201.878,
+      "delta": -2.159,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1200.626438,
+          "end": 1202.317646,
+          "duration": 1.6912079999999605
+        },
+        {
+          "kind": "soft",
+          "start": 1200.622042,
+          "end": 1202.320604,
+          "duration": 1.698562000000038
+        }
+      ]
+    },
+    {
+      "i": 69,
+      "pid": "p-sac86c431",
+      "agent_start": 1230.626,
+      "human_start": 1228.317,
+      "delta": -2.309,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1228.288812,
+          "end": 1228.630167,
+          "duration": 0.341354
+        },
+        {
+          "kind": "soft",
+          "start": 1228.075896,
+          "end": 1228.718187,
+          "duration": 0.642292
+        }
+      ]
+    },
+    {
+      "i": 70,
+      "pid": "p-sa8022b93",
+      "agent_start": 1252.48,
+      "human_start": 1246.966,
+      "delta": -5.514,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1246.908521,
+          "end": 1247.413979,
+          "duration": 0.505458
+        }
+      ]
+    },
+    {
+      "i": 71,
+      "pid": "p-s6727393e",
+      "agent_start": 1268.38,
+      "human_start": 1266.206,
+      "delta": -2.174,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1266.036875,
+          "end": 1266.6075,
+          "duration": 0.570625
+        },
+        {
+          "kind": "soft",
+          "start": 1266.033437,
+          "end": 1266.611625,
+          "duration": 0.578187
+        }
+      ]
+    },
+    {
+      "i": 72,
+      "pid": "p-s7ef92fcb",
+      "agent_start": 1293.19,
+      "human_start": 1291.113,
+      "delta": -2.077,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1291.230104,
+          "end": 1291.645396,
+          "duration": 0.415292
+        }
+      ]
+    },
+    {
+      "i": 73,
+      "pid": "p-sd54e64c3",
+      "agent_start": 1323.486,
+      "human_start": 1321.216,
+      "delta": -2.27,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1320.360875,
+          "end": 1321.436104,
+          "duration": 1.075229
+        },
+        {
+          "kind": "soft",
+          "start": 1320.348313,
+          "end": 1321.731375,
+          "duration": 1.383062000000109
+        }
+      ]
+    },
+    {
+      "i": 74,
+      "pid": "p-s341d97b4",
+      "agent_start": 1326.315,
+      "human_start": 1323.186,
+      "delta": -3.129,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1323.249333,
+          "end": 1323.67125,
+          "duration": 0.421917
+        }
+      ]
+    },
+    {
+      "i": 75,
+      "pid": "p-sc317412e",
+      "agent_start": 1334.83,
+      "human_start": 1331.665,
+      "delta": -3.165,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1331.360229,
+          "end": 1332.21625,
+          "duration": 0.8560210000000552
+        },
+        {
+          "kind": "soft",
+          "start": 1331.309562,
+          "end": 1332.216396,
+          "duration": 0.9068340000001172
+        }
+      ]
+    },
+    {
+      "i": 76,
+      "pid": "p-sa3c48536",
+      "agent_start": 1360.62,
+      "human_start": 1356.524,
+      "delta": -4.096,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1355.232354,
+          "end": 1356.851062,
+          "duration": 1.618708
+        },
+        {
+          "kind": "soft",
+          "start": 1355.231042,
+          "end": 1357.124021,
+          "duration": 1.892979
+        }
+      ]
+    },
+    {
+      "i": 77,
+      "pid": "p-sf34fe4cb",
+      "agent_start": 1360.97,
+      "human_start": 1357.915,
+      "delta": -3.055,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1357.891562,
+          "end": 1358.387979,
+          "duration": 0.496417
+        },
+        {
+          "kind": "soft",
+          "start": 1357.891417,
+          "end": 1358.390771,
+          "duration": 0.499354
+        }
+      ]
+    },
+    {
+      "i": 78,
+      "pid": "p-s5d7fa817",
+      "agent_start": 1366.01,
+      "human_start": 1363.661,
+      "delta": -2.349,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1363.461479,
+          "end": 1364.224021,
+          "duration": 0.762542
+        },
+        {
+          "kind": "soft",
+          "start": 1363.309729,
+          "end": 1364.230458,
+          "duration": 0.920729
+        }
+      ]
+    },
+    {
+      "i": 79,
+      "pid": "p-sdc257f44",
+      "agent_start": 1393.62,
+      "human_start": 1391.514,
+      "delta": -2.106,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1391.472062,
+          "end": 1392.036646,
+          "duration": 0.564583999999968
+        }
+      ]
+    },
+    {
+      "i": 80,
+      "pid": "p-s2e604432",
+      "agent_start": 1400.705,
+      "human_start": 1397.775,
+      "delta": -2.93,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1397.817063,
+          "end": 1398.124375,
+          "duration": 0.307312
+        },
+        {
+          "kind": "soft",
+          "start": 1397.794896,
+          "end": 1398.13,
+          "duration": 0.335104
+        }
+      ]
+    },
+    {
+      "i": 81,
+      "pid": "p-s395854d8",
+      "agent_start": 1414.61,
+      "human_start": 1412.909,
+      "delta": -1.701,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1411.476833,
+          "end": 1412.840271,
+          "duration": 1.363437
+        },
+        {
+          "kind": "soft",
+          "start": 1411.46675,
+          "end": 1412.840896,
+          "duration": 1.374146
+        }
+      ]
+    },
+    {
+      "i": 82,
+      "pid": "p-sd148281b",
+      "agent_start": 1443.52,
+      "human_start": 1441.087,
+      "delta": -2.433,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1440.399167,
+          "end": 1441.155917,
+          "duration": 0.75675
+        },
+        {
+          "kind": "soft",
+          "start": 1440.339833,
+          "end": 1441.201,
+          "duration": 0.861167
+        }
+      ]
+    },
+    {
+      "i": 83,
+      "pid": "p-s9099d74d",
+      "agent_start": 1474.08,
+      "human_start": 1472.141,
+      "delta": -1.939,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 84,
+      "pid": "p-sb40f7861",
+      "agent_start": 1485.23,
+      "human_start": 1483.652,
+      "delta": -1.578,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1483.534729,
+          "end": 1483.835063,
+          "duration": 0.300333
+        }
+      ]
+    },
+    {
+      "i": 85,
+      "pid": "p-sbcec8675",
+      "agent_start": 1499.52,
+      "human_start": 1497.384,
+      "delta": -2.136,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1496.472458,
+          "end": 1497.648479,
+          "duration": 1.176021
+        },
+        {
+          "kind": "soft",
+          "start": 1496.459083,
+          "end": 1497.951542,
+          "duration": 1.492458
+        }
+      ]
+    },
+    {
+      "i": 86,
+      "pid": "p-s3c849494",
+      "agent_start": 1526.572,
+      "human_start": 1524.177,
+      "delta": -2.395,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1523.82125,
+          "end": 1524.463833,
+          "duration": 0.642583
+        }
+      ]
+    },
+    {
+      "i": 87,
+      "pid": "p-scca5b1a0",
+      "agent_start": 1555.4,
+      "human_start": 1548.858,
+      "delta": -6.542,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1548.635812,
+          "end": 1548.883229,
+          "duration": 0.247417
+        }
+      ]
+    },
+    {
+      "i": 88,
+      "pid": "p-s2a24247f",
+      "agent_start": 1577.14,
+      "human_start": 1568.601,
+      "delta": -8.539,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1567.838875,
+          "end": 1569.135708,
+          "duration": 1.296833
+        },
+        {
+          "kind": "soft",
+          "start": 1567.829292,
+          "end": 1569.137167,
+          "duration": 1.307875
+        }
+      ]
+    },
+    {
+      "i": 89,
+      "pid": "p-s3db043e4",
+      "agent_start": 1579.14,
+      "human_start": 1570.48,
+      "delta": -8.66,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1570.505562,
+          "end": 1571.035437,
+          "duration": 0.529875
+        },
+        {
+          "kind": "soft",
+          "start": 1570.499833,
+          "end": 1571.038188,
+          "duration": 0.538354
+        }
+      ]
+    },
+    {
+      "i": 90,
+      "pid": "p-sfd34a6ed",
+      "agent_start": 1587.22,
+      "human_start": 1580.715,
+      "delta": -6.505,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1580.651792,
+          "end": 1581.202875,
+          "duration": 0.551083
+        },
+        {
+          "kind": "soft",
+          "start": 1580.641521,
+          "end": 1581.205521,
+          "duration": 0.564
+        }
+      ]
+    },
+    {
+      "i": 91,
+      "pid": "p-s3b34ff55",
+      "agent_start": 1600.95,
+      "human_start": 1595.224,
+      "delta": -5.726,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1594.571729,
+          "end": 1595.765937,
+          "duration": 1.194208
+        },
+        {
+          "kind": "soft",
+          "start": 1594.558625,
+          "end": 1595.767312,
+          "duration": 1.208687
+        }
+      ]
+    },
+    {
+      "i": 92,
+      "pid": "p-s1742c057",
+      "agent_start": 1635.679,
+      "human_start": 1628.92,
+      "delta": -6.759,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1628.460812,
+          "end": 1629.016646,
+          "duration": 0.555833
+        },
+        {
+          "kind": "soft",
+          "start": 1628.433521,
+          "end": 1629.017896,
+          "duration": 0.584375
+        }
+      ]
+    },
+    {
+      "i": 93,
+      "pid": "p-sf52f7bcd",
+      "agent_start": 1669.41,
+      "human_start": 1663.202,
+      "delta": -6.208,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1662.870083,
+          "end": 1663.237979,
+          "duration": 0.367896
+        },
+        {
+          "kind": "soft",
+          "start": 1662.835646,
+          "end": 1663.247167,
+          "duration": 0.411521
+        }
+      ]
+    },
+    {
+      "i": 94,
+      "pid": "p-s7a397fd6",
+      "agent_start": 1687.58,
+      "human_start": 1680.738,
+      "delta": -6.842,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1680.293604,
+          "end": 1680.879729,
+          "duration": 0.586125
+        },
+        {
+          "kind": "soft",
+          "start": 1680.287187,
+          "end": 1680.884229,
+          "duration": 0.597042
+        }
+      ]
+    },
+    {
+      "i": 95,
+      "pid": "p-s0f05f9b5",
+      "agent_start": 1700.51,
+      "human_start": 1696.096,
+      "delta": -4.414,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1694.65475,
+          "end": 1696.162167,
+          "duration": 1.5074170000000322
+        },
+        {
+          "kind": "soft",
+          "start": 1694.647708,
+          "end": 1696.162604,
+          "duration": 1.5148960000001352
+        }
+      ]
+    },
+    {
+      "i": 96,
+      "pid": "p-s7297805f",
+      "agent_start": 1733.319,
+      "human_start": 1728.263,
+      "delta": -5.056,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "different_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1728.200229,
+          "end": 1728.758625,
+          "duration": 0.558396
+        },
+        {
+          "kind": "soft",
+          "start": 1728.176563,
+          "end": 1728.758729,
+          "duration": 0.582167
+        }
+      ]
+    },
+    {
+      "i": 97,
+      "pid": "p-s248d1505",
+      "agent_start": 1768.41,
+      "human_start": 1761.32,
+      "delta": -7.09,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1761.349792,
+          "end": 1761.709,
+          "duration": 0.359208
+        }
+      ]
+    },
+    {
+      "i": 98,
+      "pid": "p-s76977c97",
+      "agent_start": 1784.28,
+      "human_start": 1778.405,
+      "delta": -5.875,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1777.999812,
+          "end": 1778.938729,
+          "duration": 0.938917
+        },
+        {
+          "kind": "soft",
+          "start": 1777.984542,
+          "end": 1778.938875,
+          "duration": 0.954333
+        }
+      ]
+    },
+    {
+      "i": 99,
+      "pid": "p-s50948257",
+      "agent_start": 1803.192,
+      "human_start": 1795.315,
+      "delta": -7.877,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 100,
+      "pid": "p-s6004fc3d",
+      "agent_start": 1836.34,
+      "human_start": 1828.727,
+      "delta": -7.613,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1828.669146,
+          "end": 1829.184729,
+          "duration": 0.515583
+        },
+        {
+          "kind": "soft",
+          "start": 1828.646708,
+          "end": 1829.188708,
+          "duration": 0.542
+        }
+      ]
+    },
+    {
+      "i": 101,
+      "pid": "p-s1b1b502f",
+      "agent_start": 1867.43,
+      "human_start": 1861.556,
+      "delta": -5.874,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": true,
+      "category": "agent_no_pause_human_pause",
+      "human_pauses": [
+        {
+          "kind": "soft",
+          "start": 1861.577354,
+          "end": 1861.873542,
+          "duration": 0.296187
+        }
+      ]
+    },
+    {
+      "i": 102,
+      "pid": "p-s6ef5e104",
+      "agent_start": 1888.93,
+      "human_start": 1889.093,
+      "delta": 0.163,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": false,
+      "human_pause_supported": false,
+      "category": "human_no_nearby_pause",
+      "human_pauses": []
+    },
+    {
+      "i": 103,
+      "pid": "p-sb9e65a89",
+      "agent_start": 1899.88,
+      "human_start": 1899.58,
+      "delta": -0.3,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1899.696729,
+          "end": 1900.061563,
+          "duration": 0.364833
+        },
+        {
+          "kind": "soft",
+          "start": 1899.690292,
+          "end": 1900.063708,
+          "duration": 0.373417
+        }
+      ]
+    },
+    {
+      "i": 104,
+      "pid": "p-s76df92f1",
+      "agent_start": 1918.724,
+      "human_start": 1918.924,
+      "delta": 0.2,
+      "agent_zero": false,
+      "human_zero": false,
+      "agent_pause_supported": true,
+      "human_pause_supported": true,
+      "category": "same_pause_repositioned",
+      "human_pauses": [
+        {
+          "kind": "strict",
+          "start": 1917.957146,
+          "end": 1919.51725,
+          "duration": 1.560104
+        },
+        {
+          "kind": "soft",
+          "start": 1917.952479,
+          "end": 1919.519792,
+          "duration": 1.567312
+        }
+      ]
+    }
+  ]
+}

@@ -3548,27 +3548,24 @@
           "text": "《楞严经》第五期，到上一期为止是序分，从这里开始算是正文了。那么我们看第一句。",
           "start": 0.84,
           "end": 12.345,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s99d2fa6e",
           "text": "尔时，世尊在大众中，舒金色臂摩阿难顶，",
           "start": 12.345,
-          "end": 18.444,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 17.375,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s05e99fbe",
           "text": "先是“摩”了一下阿难。在这里先说金色臂，佛有金色臂，根据佛的三十二相这一条中，这三十二相当中有一条，第十四条是“金色光其相微妙”，说是佛的皮肤、手足、身体都是金黄色，且有微妙光泽。但是一般其他一些个小乘的书里说是释迦牟尼佛应该是黄种人，所以皮肤是黄白色，然后比喻成金色、金黄色。",
-          "start": 18.444,
+          "start": 17.375,
           "end": 59.288,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdf201d92",
@@ -3576,17 +3573,15 @@
           "start": 59.288,
           "end": 98.209,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3dc2cad0",
           "text": "然后“舒金色臂摩阿难顶”，我们看原文，“摩阿难顶”，“摩”是一种慈悲、关爱的表示，而且从我们业的角度来看的话，摩是直接有了身体接触，这个业应该是最深的，除了之外比这个之外就互动更长的。我们一般在路上看到一个人，只是看一眼就走了，通常这种业缘，这个业也算是业，哪怕是你现在听我的声音来听法，那也算结缘，就结法缘，但是身体接触，这应该是结缘当中有，业的程度应该是已经到了更深层次了，再往上相互之间有互相互动，有什么伤害什么帮助等等，让你情绪直接产生变化的。",
           "start": 98.209,
           "end": 153.159,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-sfd4a1909",
@@ -3594,17 +3589,15 @@
           "start": 153.159,
           "end": 169.974,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s91da7499",
           "text": "那么对于我们后世的人虽然已经没有这样的机会，但是佛的法身遍虚空，你看宣化上人写的这本书里，他也直接说了：“佛虽然已入涅槃，但佛的法身是遍满十方世界。我们行住坐卧、吃饭、穿衣都在佛之法身里，只是肉眼看不见而已。不过假如能诚心祈求，佛亦会来摩我们的顶。”",
           "start": 169.974,
           "end": 200.537,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5883f616",
@@ -3612,17 +3605,15 @@
           "start": 200.537,
           "end": 226.485,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd019b51b",
           "text": "接着看下一句，",
           "start": 226.485,
           "end": 228.31,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-sc20e31a1",
@@ -3630,26 +3621,23 @@
           "start": 228.31,
           "end": 239.668,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s043f8aff",
           "text": "佛说，佛告诉阿难及大众——当时在场的所有听众，说有一种修法叫三摩提，这是个法门，三摩提不是三摩钵底。三摩提这个法门叫“大佛顶首楞严王”，翻译过来就是“一切事究竟坚固”。这个法门“具足万行”，是具备了所有其他法门的功用，应该是这个意思。不是可以说完全包含了，做一件事，就是包含了所有法门同时一起做，不是这个意思，“具足万行”，是它这一个法门可以具备所有其他法门的功用。",
           "start": 239.668,
-          "end": 279.333,
+          "end": 278.74,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sde83c0d6",
           "text": "“十方如来一门超出，妙庄严路”，十方如来，所有已经成佛的这些如来，都是靠这个法门最后达到成佛的境界的。",
-          "start": 279.333,
+          "start": 278.74,
           "end": 289.674,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s016033c9",
@@ -3657,8 +3645,7 @@
           "start": 289.674,
           "end": 292.624,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s82817247",
@@ -3666,8 +3653,7 @@
           "start": 292.624,
           "end": 312.612,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se589f9d3",
@@ -3675,8 +3661,7 @@
           "start": 312.612,
           "end": 338.441,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sba4915f0",
@@ -3684,17 +3669,15 @@
           "start": 338.441,
           "end": 367.327,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s0bd1d979",
           "text": "下一句，",
           "start": 367.327,
           "end": 368.8,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s92c15877",
@@ -3702,8 +3685,7 @@
           "start": 368.8,
           "end": 378.576,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf496fbb3",
@@ -3711,17 +3693,15 @@
           "start": 378.576,
           "end": 406.777,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s38d8d44a",
           "text": "“情均天伦”，“天伦之乐”这个说法都听说过，就是一个家庭内部，享受这种家庭带来的快乐。天伦叫天然的轮场，就是天合之轮，父母、我、兄弟、子女、祖孙这样相互之间一起住在一个家庭里，互相扶持，互相帮助，上下辈之间往下有关爱、往上有孝敬，这样就有一种其乐融融的感觉，这个叫天伦之乐。",
           "start": 406.777,
           "end": 440.272,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s87e7b4a2",
@@ -3729,8 +3709,7 @@
           "start": 440.272,
           "end": 470.344,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb6e9a24b",
@@ -3738,8 +3717,7 @@
           "start": 470.344,
           "end": 478.026,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "interp"
         },
         {
           "pid": "p-sc9d43d52",
@@ -3747,8 +3725,7 @@
           "start": 478.026,
           "end": 479.948,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sef42478f",
@@ -3756,26 +3733,23 @@
           "start": 479.948,
           "end": 488.702,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sa7f30a85",
           "text": "阿难，阿难说他见到了如来的三十二相，这个是“胜妙殊绝”的相。同时“形体映彻”，身体透明，身体透明像玻璃一样，光辉皎洁，“犹如琉璃”，内隐外彻这样，犹如琉璃——像个琉璃像玻璃球一样。",
           "start": 488.702,
           "end": 511.57,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s30dc20c1",
           "text": "人长的像玻璃球这个是不可能的，但是佛有能力他可以给不同的人看到不同的相。他不是一直保持那个相，所有人看着都一样，不像我们现在这样，他可以给特定的人看到特殊的相，所以有些人看到佛的相之后，他本来就可以靠这种外相来吸引，那就会很容易被摄服住。",
           "start": 511.57,
           "end": 534.824,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-sf1bad81f",
@@ -3783,17 +3757,15 @@
           "start": 534.824,
           "end": 536.6,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb6fa150a",
           "text": "常自思惟，此相非是欲爱所生。",
           "start": 536.6,
           "end": 540.055,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc00db7a3",
@@ -3801,8 +3773,7 @@
           "start": 540.055,
           "end": 555.256,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s904fd962",
@@ -3810,8 +3781,7 @@
           "start": 555.256,
           "end": 565.309,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s948bd5a6",
@@ -3819,8 +3789,7 @@
           "start": 565.309,
           "end": 614.46,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s48c0a190",
@@ -3828,8 +3797,7 @@
           "start": 614.46,
           "end": 642.663,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9b1fd9fb",
@@ -3837,8 +3805,7 @@
           "start": 642.663,
           "end": 682.811,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s018020ce",
@@ -3846,53 +3813,47 @@
           "start": 682.811,
           "end": 725.746,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5be0f6b0",
           "text": "然后我们接着看下一段。",
           "start": 725.746,
           "end": 728.03,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s21ba25b3",
           "text": "佛言：“善哉！阿难，汝等当知，一切众生从无始来，生死相续，皆由不知常住真心，性净明体，用诸妄想。此想不真，故有轮转。",
           "start": 728.03,
           "end": 740.736,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-sc9ed0b49",
           "text": "佛说，“善哉！阿难”，就是很好，非常好，你应当知道，“一切众生从无始来，生死相续”，所有的众生从无始以来生死相续，在生死当中轮回。在这里“无始”，在上一次讲经的时候应该是解释过了，从逻辑上看，从我们的凡夫的逻辑去看，我们的生死轮转都看不到最初的起始的地方的，哪怕是阿罗汉的神通，他也只能往前看到五百世，所以我们不知道我们从什么时候开始就这样已经开始轮转了，所以在这里就讲无始。",
           "start": 740.736,
           "end": 782.883,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-sd3c90347",
           "text": "然后“生死相续”肯定是轮回、生死轮回，这因为都是“皆由不知常住真心，性净明体”，就是说不知道我们这有自性——常住真心，性净明体。不同的书对自性，它用不同的词来描述，在这里就用“常住真心，性净明体”来表述自性，我们之所以轮回是因为不知道我们有一个不生不灭的自性，也就是三个初始定律中的第一个——自性恒常。",
           "start": 782.883,
-          "end": 814.118,
+          "end": 813.7,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s438c352f",
           "text": "“用诸妄想。此想不真，故有轮转”，我们都是一直在用六识分别心、六识执着心、七识分别心来看待这个世界，理解这个世界的，所以这说是“用诸妄想”，而我们七识和六识都不是真实的，所以才会有轮转。",
-          "start": 814.118,
+          "start": 813.7,
           "end": 834.048,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s5ceb817a",
@@ -3900,8 +3861,7 @@
           "start": 834.048,
           "end": 870.295,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6918d0f3",
@@ -3909,8 +3869,7 @@
           "start": 870.295,
           "end": 882.87,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s817a4c05",
@@ -3918,8 +3877,7 @@
           "start": 882.87,
           "end": 908.404,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-scf331aaa",
@@ -3927,8 +3885,7 @@
           "start": 908.404,
           "end": 909.08,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s02057827",
@@ -3936,35 +3893,31 @@
           "start": 909.08,
           "end": 914.143,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5298322d",
           "text": "你现在要研究无上菩提，“真发明性”是真实开发，明悟清净明性，清净自性这样，“明”是没有妄想状态，这个是说过很多次了，就是要回到佛的状态，“欲研无上菩提，真发明性”，这一句简单翻译来说就是你想成佛的话。",
           "start": 914.143,
-          "end": 935.556,
+          "end": 934.032,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc1a795f0",
           "text": "应当直心酬我所问。",
-          "start": 935.556,
+          "start": 934.032,
           "end": 937.485,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s16c6ae3c",
           "text": "你应该“应当直心酬我所问”，用直心来回答我的问题。“直心”是什么？当对方提出问题之后，你不加思索直接蹦出来的话，你脑子里第一显现出来的那个答案，那就是正确的答案，至少你的心里是认为正确答案，你应该这样回答。",
           "start": 937.485,
           "end": 955.475,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s36fe6459",
@@ -3972,8 +3925,7 @@
           "start": 955.475,
           "end": 956.83,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc3895d12",
@@ -3981,17 +3933,15 @@
           "start": 956.83,
           "end": 961.143,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sffe3e9d4",
           "text": "十方如来，所有的如来“同一道故，出离生死”，靠修行来解脱生死，都是靠直心，“皆以直心”，都是要用直心来修道，学佛修道都是靠直心来修的，在这里没有谄曲之心或者弯曲心。",
           "start": 961.143,
           "end": 979.771,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se65300fd",
@@ -3999,8 +3949,7 @@
           "start": 979.771,
           "end": 1015.614,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sad9df4ed",
@@ -4008,8 +3957,7 @@
           "start": 1015.614,
           "end": 1039.325,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s69e16585",
@@ -4017,26 +3965,23 @@
           "start": 1039.325,
           "end": 1058.774,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s3bf0767a",
           "text": "但是我们这些愚痴凡夫，就得靠逻辑来推理，还有功利心来去推理，功利心来去思维。功利心什么？就从自己的利益角度去思考，这样我会我这样回答对我有利还是不利，这些因素都得考虑进去，这样想出来的答案那肯定是弯曲心，它不是已经是第一心了，所以有悖于我们修行的，对修行的态度。",
           "start": 1058.774,
-          "end": 1088.042,
+          "end": 1085.557,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1a95065a",
           "text": "所以以前在寺院修行的时候也是师父问你的问题，师父说你就不用思索，不要思索，你想到啥马上就回答，你不知道就直接说不知道就可以了。但是有些人他一般都是习惯于思索，所以师父问出什么问题来，他得思考个几秒，然后就说出答案就还得去想一想，以前看的佛经什么的。这样的师父就说，你肯定是还没有完全理解我问这个问题的答案。",
-          "start": 1088.042,
+          "start": 1085.557,
           "end": 1119.303,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "conf": 0.85,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s80bf806a",
@@ -4044,332 +3989,295 @@
           "start": 1119.303,
           "end": 1147.22,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd8976aea",
           "text": "所以我们看在韩国有一个和尚叫法轮，他的法号叫法轮，他有在YouTube上应该有很多直问直答的那些个解惑的问题，所以说一般出来讲法的人他敢做直问直答的，当下就回答，这样的讲法方式至少在修为上有一定程度的。",
           "start": 1147.22,
-          "end": 1180.35,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "end": 1179.078,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-se1b4a482",
           "text": "我们继续往下看，“皆以直心”，",
-          "start": 1180.35,
-          "end": 1185.57,
+          "start": 1179.078,
+          "end": 1183.94,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9b6f7dad",
           "text": "心言直故，",
-          "start": 1185.57,
-          "end": 1186.69,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1183.94,
+          "end": 1185.12,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s9aff6d53",
           "text": "心和语言都是直的，说出来的话也是直的，没有什么靠逻辑来思维的，或者是有什么隐需要想要隐藏的那种内容。",
-          "start": 1186.69,
-          "end": 1196.44,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1185.12,
+          "end": 1194.63,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s3644b182",
           "text": "如是乃至终始地位，中间永无诸委曲相。",
-          "start": 1196.44,
-          "end": 1200.16,
+          "start": 1194.63,
+          "end": 1198.34,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s60178cc3",
           "text": "“如是乃至终始地位”，“终始地位”，“终”是最初地，初发心，学佛开始到“始”是最后的成佛。终始应该是翻过来的，终是最后的结果，始是最初的发心，初发心的地。也就是从凡夫这里开始发心学佛到最终成佛为止，在这个过程当中“中间永无诸委曲相”，在这过程当中没有任何委曲之相，就是都是直言面对一切问题、直心面对，然后说出来的话也是直言，并不是那种我们所认为的谄曲之言。",
-          "start": 1200.16,
-          "end": 1242.02,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1198.34,
+          "end": 1240.084,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s4c776824",
           "text": "下一句，",
-          "start": 1242.02,
-          "end": 1243.698,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1240.084,
+          "end": 1241.789,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sd71ce6d4",
           "text": "阿难，我今问汝，当汝发心，缘于如来三十二相，将何所见？谁为爱乐？”",
-          "start": 1243.698,
-          "end": 1250.42,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1241.789,
+          "end": 1248.949,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s9bfd3473",
           "text": "佛先叫他用直心回答问题之后，开始问他问题，就是要求阿难以这个标准来回答，你不要去思维、思考，你就问，你想到啥直接回答，然后就问。我现在问你，“当汝发心，缘于如来三十二相”，你说你的发心是缘自于看到如来三十二相的殊妙的形象，那么“将何所见”，你是怎么看见的？怎么见到的？“谁为爱乐？”，是谁在爱、喜欢这个相。",
-          "start": 1250.42,
-          "end": 1284.85,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1248.949,
+          "end": 1283.038,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sb88ece93",
           "text": "阿难白佛言：“世尊，如是爱乐，用我心目。由目观见如来胜相，心生爱乐，故我发心，愿舍生死。”",
-          "start": 1284.85,
-          "end": 1296.06,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1283.038,
+          "end": 1294.35,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5588dd0e",
           "text": "阿难说：世尊，这样的爱乐之心是用我的心和目，用我的心和眼睛来实现的。“由目观见如来胜相”，用眼睛看到了如来的胜相，然后“心生爱乐”，心里生起了对胜相的贪爱之心吧，然后“故我发心，愿舍生死”，然后我发愿开始学佛修道，“愿舍生死”是想成阿罗汉，断生死出轮回。",
-          "start": 1296.06,
-          "end": 1328.96,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1294.35,
+          "end": 1326.703,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s5e5f81c4",
           "text": "下一句，",
-          "start": 1328.96,
-          "end": 1329.9,
+          "start": 1326.703,
+          "end": 1328.39,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s4a4e7002",
           "text": "佛告阿难：“如汝所说，真所爱乐，因于心目。若不识知心目所在，则不能得降伏尘劳。",
-          "start": 1329.9,
-          "end": 1340.69,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1328.39,
+          "end": 1339.475,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-se204fba8",
           "text": "佛说就像你说的一样，“真所爱乐，因于心目”，你的爱乐之心，因为心目而存在，因为心目而产生，那么“若不识知心目所在”，如果你不知道心和目在哪里，则不能 “得降伏尘劳”，你就不能降伏尘劳了。尘劳，“尘”是染污心性，“劳”是扰乱心神，所以尘劳就是烦恼，可以这么理解吧。你就不能降服烦恼，或者说你就不能成为阿罗汉。",
-          "start": 1340.69,
-          "end": 1372.42,
+          "start": 1339.475,
+          "end": 1370.74,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s592fceb9",
           "text": "在凡夫的境界里，六识境界里，六识产生的、形成的世界和我们的妄想都可以称之为“尘劳”，所以断除了尘劳、降服尘劳就可以看作是成为阿罗汉了。",
-          "start": 1372.42,
-          "end": 1388.17,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1370.74,
+          "end": 1386.576,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-sa4ddde03",
           "text": "然后下一句，",
-          "start": 1388.17,
-          "end": 1389.29,
+          "start": 1386.576,
+          "end": 1388.0,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1fa803f5",
           "text": "譬如国王为贼所侵，发兵讨除，是兵要当知贼所在。",
-          "start": 1389.29,
-          "end": 1395.97,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1388.0,
+          "end": 1394.84,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-se49e1a43",
           "text": "这个是一种比喻，就像一个国王，他要去讨伐贼，那你得首先要知道这个贼到底在哪里呢。同样道理，我们要修心，我们既然要修心，那至少也得要知道我们心在哪里，还有我们的眼根、六根，这些都是怎么作用的，它们在哪里怎么作用，这些你得至少也得知道吧。",
-          "start": 1395.97,
-          "end": 1423.897,
+          "start": 1394.84,
+          "end": 1421.561,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sf34eb413",
           "text": "就像我说情绪从膻中这里升起，我们的意识的中心在膻中。脑袋是注意力形成的，脑袋都是由注意力和文字妄想形成的。但是很多人哪怕出家修行的人，直接告诉你这个真相的人应该很少，我估计你都是从我这里听来的。",
-          "start": 1423.897,
-          "end": 1443.34,
+          "start": 1421.561,
+          "end": 1442.4,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-se722a924",
           "text": "如果你不知道情绪从哪里升起，你怎么灭情绪呢，是不是？所以很多人在山上修行没有遇到外境，他觉得心很平静，心很静，等他下来下山之后行走，发现他的情绪都在，一遇到境界情绪都会起来，在那里没有遇到外境，你就不知道情绪会升起，但是一旦现实里遇到各种人，遇到各种事，情绪都会起来，前面修行几十年，它是有用的吗？",
-          "start": 1443.34,
-          "end": 1473.49,
+          "start": 1442.4,
+          "end": 1472.103,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sdc050b0c",
           "text": "用是肯定有用，但是至少没有修对，你不知道情绪从哪里升起，而且也没有用特定的方法把情绪勾出来，一点一点灭掉，肯定是灭不掉，所以很多人修行只能说是一种盲目的修法，因此说先遇到正法，遇到正法是极其重要的。",
-          "start": 1473.49,
-          "end": 1488.53,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1472.103,
+          "end": 1487.16,
+          "conf": 0.8,
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6493f4dc",
           "text": "然后所以要遇到正法呢，在《圆觉经》里说了，你得先有求善知识的心、求正法的心，这样你才可能遇到善知识，或者说佛引导你去看一些佛经。没有这个初发心就不行，你看了一本佛经，觉得靠自己的理解来想一想，然后觉得佛经这么说的我都懂了，然后自以为了不得，然后就开始到处讲经。",
-          "start": 1488.53,
-          "end": 1518.4,
+          "start": 1487.16,
+          "end": 1517.06,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sfb3073dc",
           "text": "这个都是按照我们真正已经解脱的人角度来看，这都是不可取的，你传播的都是你的妄想而已，你的错解而已。虽然有些人是适合学你这个法，当下是适合的，他的根器是适合的，但是你真正传播的并不是解脱之法，所以只有帮助人结佛缘的功德，并没有传法度人的功德。",
-          "start": 1518.4,
-          "end": 1543.45,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1517.06,
+          "end": 1541.656,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s10c69d1a",
           "text": "往下看，",
-          "start": 1543.45,
-          "end": 1544.49,
+          "start": 1541.656,
+          "end": 1543.21,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s6e97ed1d",
           "text": "汝流转，心目为咎。吾今问汝：唯心与目，今何所在？",
-          "start": 1544.49,
-          "end": 1549.67,
-          "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1543.21,
+          "end": 1548.418,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-s4b8f0fea",
           "text": "从这里开始算是进入了第一篇的七处征心的第一征了。佛说让你流转，让你在生死中流转的，其根本原因是“心目为咎”，心目，就是你的心和目。“吾今问汝”，我现在问你，“唯心与目，今何所在”，心和目到底在哪里？然后阿难开始回答，佛已经告诉他让他直心回答，所以阿难应该是不加思索，直接开口回答。",
-          "start": 1549.67,
-          "end": 1583.76,
+          "start": 1548.418,
+          "end": 1580.144,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s924ed14a",
           "text": "阿难白佛言世尊：“一切世间十种异生，同将识心居在身内。纵观如来，青莲花眼，亦在佛面。",
-          "start": 1583.76,
-          "end": 1593.29,
+          "start": 1580.144,
+          "end": 1590.907,
           "conf": 0.8,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sca1e5a68",
           "text": "阿难白佛言说，阿难回答说，“一切世间十种异生”， 十种异生在这里，本来异生，生物种类是有十二种，十二类众生，但是在这里除去了无色界，无色还有无想这两种。无色的生命和无想的生命，这两种之后就剩下十种了。因为无色和无想这两类众生是没有心目的，故说是十类。在书的后面会讲到，众生种类。",
-          "start": 1593.29,
-          "end": 1627.28,
+          "start": 1590.907,
+          "end": 1626.09,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sad8b8b96",
           "text": "他们都将识心，“同将识心居在身内”，认为这个都在身体内。在这里说识心，按照我们的理解，识心应该是执着心形成的心，再往上算是分别心吧，但是，普通没有学法的众生都简单的认为是意识，所以这个识心应该指的是意识，没有学法的人是不知道什么是分别心，什么是执着心的，这应该，大家都应该理解的吧，所以我们大部分没有学法的人都认为自己的意识就藏在身体内。",
-          "start": 1627.28,
-          "end": 1665.33,
+          "start": 1626.09,
+          "end": 1662.891,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc25026ed",
           "text": "还有在这里是，阿难回答说，“一切世间十种异生”。佛问你认为你的心和目在哪里，他不说我的心和目在哪里，这样回答的话应该是真的直接回答的，但是他还在这里说十种异生，众生的一切世间的十种异生，也就是别的众生们都这么认为，这也是应该当过学生，在职场里工作的人会有那种狡辩技巧，比如说是老师问你你怎么这么做了，你怎么作业没做作业，学生说别的学生也没做了，我们也说，我们也做过这种事，这也是一种谄曲之心，已经是弯曲心了，已经是经过了一番思考之后，短暂的思考之后，开始找借口了。",
-          "start": 1665.33,
-          "end": 1714.92,
+          "start": 1662.891,
+          "end": 1713.016,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s1558c4ea",
           "text": "那么下一句，“纵观如来，青莲花眼，亦在佛面”，我看到如来的眼睛，青莲花眼是一种比喻吧，如来的眼睛，你的眼就在就长在你的脸面上。",
-          "start": 1714.92,
-          "end": 1728.73,
+          "start": 1713.016,
+          "end": 1726.017,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s91c04028",
           "text": "下一句，",
-          "start": 1728.73,
-          "end": 1729.91,
+          "start": 1726.017,
+          "end": 1727.75,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-sc42c8c37",
           "text": "我今观此，浮根四尘，秪在我面。如是识心，实居身内。”",
-          "start": 1729.91,
-          "end": 1736.75,
-          "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "start": 1727.75,
+          "end": 1733.429,
+          "conf": 0.8,
+          "method": "interp"
         },
         {
           "pid": "p-sfc9d4371",
           "text": "在这里“观此，浮根四尘”，我觉得这个“浮根四尘”是拼错了的，应该是“浮尘四根”，因为他说的是眼睛嘛，你的眼睛在哪里？那么眼睛是四根，所以应该把“根”字放在后面。“浮尘四根”，四尘应该是用头上的四个器官来看到的，所以叫四尘——眼睛看到的色尘、耳朵听到的声尘、鼻子闻到的香尘、舌头能感知到的味尘，这个叫四尘。",
-          "start": 1736.75,
-          "end": 1769.72,
+          "start": 1733.429,
+          "end": 1767.945,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s684f5f49",
           "text": "因为这些都是在头上的，身根能感知到的六尘当中，“触”感知到的不能算是头上的，所以这四根就在头上，所以叫浮根四尘，浮尘四根。这些“只在我面”，都在我的头上，我的脸上。“如是识心，实居身内”，还有我们的意识就生在身体内，住在身体内。",
-          "start": 1769.72,
-          "end": 1798.18,
+          "start": 1767.945,
+          "end": 1795.442,
           "conf": 0.9,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         },
         {
           "pid": "p-s69d60f95",
           "text": "好了，这一期就讲到这里，本来想把七处征心的第一征讲完，但是感觉后面要还是讲的时间比较长，就不拖时间了，下期再讲好了，到这里吧。",
-          "start": 1798.18,
+          "start": 1795.442,
           "end": 1809.777,
           "conf": 0.85,
-          "method": "ngram",
-          "confirmed": false
+          "method": "dtw-evid"
         }
       ]
     },
