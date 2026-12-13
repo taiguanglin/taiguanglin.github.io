@@ -1,0 +1,119 @@
+[
+ {
+  "i": 27,
+  "cls": "COMM",
+  "pid": "p-s6f39f124",
+  "start": 505.074,
+  "end": 506.542,
+  "conf": 0.667,
+  "zero": false,
+  "text": "下一句。",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.04
+ },
+ {
+  "i": 35,
+  "cls": "COMM",
+  "pid": "p-s3e2fe9b8",
+  "start": 606.231,
+  "end": 606.267,
+  "conf": 0.0,
+  "zero": false,
+  "text": "佛说这些都是，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 12.0
+ },
+ {
+  "i": 38,
+  "cls": "COMM",
+  "pid": "p-s6497c2ea",
+  "start": 626.85,
+  "end": 627.769,
+  "conf": 1.0,
+  "zero": false,
+  "text": "再往下看，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 4.35
+ },
+ {
+  "i": 41,
+  "cls": "COMM",
+  "pid": "p-s9dbc4809",
+  "start": 643.135,
+  "end": 657.29,
+  "conf": 0.0,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "fat? 語速 0.21193924408336318 字/s（可能吞鄰段）"
+  ],
+  "fix": null,
+  "rate": 0.21,
+  "fuzzy": {
+   "score": 0.0,
+   "t": 643.41
+  }
+ },
+ {
+  "i": 82,
+  "cls": "SUTRA",
+  "pid": "p-s0fed20a1",
+  "start": 1328.44,
+  "end": 1347.656,
+  "conf": 0.0,
+  "zero": false,
+  "text": "则汝与我并诸世间，不成安立。",
+  "d": [
+   "引文瘦? 0.6244796003330593 字/s"
+  ],
+  "fix": null,
+  "rate": 0.62,
+  "fuzzy": {
+   "score": 0.317,
+   "t": 1328.94
+  }
+ },
+ {
+  "i": 96,
+  "cls": "COMM",
+  "pid": "p-sb59d3990",
+  "start": 1566.18,
+  "end": 1595.728,
+  "conf": 0.0,
+  "zero": false,
+  "text": "阿难说，“世尊，若此见性必我非余”我的见性肯定是我的，不是别人的，也不是物。那么",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.61
+ },
+ {
+  "i": 97,
+  "cls": "COMM",
+  "pid": "p-sa35d99b2",
+  "start": 1595.728,
+  "end": 1615.874,
+  "conf": 0.0,
+  "zero": false,
+  "text": "“此见周圆遍娑婆国”整个娑婆世界都可以囊括。我们见性的是这样，周遍法界的。至少在",
+  "d": [
+   "fuzzy-early? -5.99s"
+  ],
+  "fix": null,
+  "rate": 6.65,
+  "fuzzy": {
+   "score": 0.143,
+   "t": 1601.72
+  }
+ }
+]

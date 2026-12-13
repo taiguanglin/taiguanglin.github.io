@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 7,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "3c846d240bb2556dd05ac08d518b0eb5559fb7a8bc2eff5020a887ecef4451d8",
+  "sandbox_sha256": "c92b26b474037024f2c5366fbdc25c05fb52b626f18e6ce28aac0717aea6ab88",
+  "actual_SoT_sha256": "c92b26b474037024f2c5366fbdc25c05fb52b626f18e6ce28aac0717aea6ab88",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    115,
+    0,
+    0
+  ],
+  "structural_sha256": "956cac342f80fcdfe39fc88a35353816346b5d7b84ab47549b963a49ff6d734d",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "short_fat_disposition": {
+    "i": 24,
+    "reason": "SUTRA/COMM interleaving; first words and ownership verified, not a chain defect"
+  },
+  "review": {
+    "initial_rows": 115,
+    "root_review_rows": 115,
+    "verdicts": {
+      "accept": 115,
+      "replace": 0,
+      "note_fix": 0
+    },
+    "second_half_rows": 58
+  },
+  "change_summary": {
+    "rows": 115,
+    "start_changed": 4,
+    "metadata_rows_applied": 115,
+    "old_lead_median": 0.339,
+    "new_lead_median": 0.339,
+    "old_late_lt_minus_0_3": 4,
+    "new_late_lt_minus_0_3": 0,
+    "old_pause_supported": 104,
+    "new_pause_supported": 102,
+    "methods": {
+      "dtw-evid": 84,
+      "interp": 31
+    },
+    "mapping": {
+      "local_offset_estimate": 29,
+      "exact_char": 82,
+      "manual_clip_context": 4
+    },
+    "low_confidence_indices": [
+      6,
+      13,
+      16,
+      18,
+      21,
+      24,
+      25,
+      26,
+      29,
+      33,
+      35,
+      36,
+      37,
+      41,
+      43,
+      45,
+      49,
+      60,
+      61,
+      65,
+      80,
+      83,
+      84,
+      87,
+      88,
+      95,
+      100,
+      105,
+      107,
+      112,
+      117
+    ],
+    "negative_lead_indices": [
+      {
+        "i": 19,
+        "lead": -0.023
+      },
+      {
+        "i": 89,
+        "lead": -0.12
+      }
+    ]
+  },
+  "metric": {
+    "late": 0,
+    "pin_bleed": 0,
+    "disposition": "i45/i60 intentionally leave unsupported contact because old pauses swallow own first"
+  },
+  "span": {
+    "span_ok": 109,
+    "skip_ok": 3,
+    "span_bad": 1,
+    "unknown": 5,
+    "residuals": "i4 and five unknown explained in earcheck; no auto-fix"
+  },
+  "pin": {
+    "verbatim_verifiable": 28,
+    "pinned": 1,
+    "lead_in": 27,
+    "bleed": 0
+  },
+  "batch_and_milli": {
+    "chain_breaks": 0,
+    "read_no_evidence_indices": [
+      59,
+      62
+    ],
+    "disposition": "short transitions proven READ; i94 slow SUTRA is not misalignment"
+  },
+  "limitations": [
+    "Agent candidate only; user has not confirmed/reviewed L7",
+    "29 local-offset rows plus two contact estimates need earcheck",
+    "17 overlap pairs have individual timestamp outliers >0.3s; synthetic END never used as contact golden",
+    "Pause support 104→102 is intentional: old pauses at i45/i60 swallow own first"
+  ]
+}

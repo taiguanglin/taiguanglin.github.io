@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 15,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "50ec7293c88f90107feb8ec7c77e33bef1f857f34f31242816c70d912929bb94",
+  "sandbox_sha256": "77b553c47acf8d66aaa0cc287f6ded51bb4cc486f515a191222955e03a9e6430",
+  "actual_SoT_sha256": "77b553c47acf8d66aaa0cc287f6ded51bb4cc486f515a191222955e03a9e6430",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    99,
+    0,
+    0
+  ],
+  "structural_sha256": "ccee1904357030529b2139c16db042f2727e2052b9237af439bca5ec62e5241b",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "initial_rows": 99,
+    "root_review_rows": 99,
+    "verdicts": {
+      "accept": 99,
+      "replace": 0,
+      "note_fix": 0
+    },
+    "second_half_rows": 50
+  },
+  "change_summary": {
+    "rows": 99,
+    "start_changed": 29,
+    "metadata_rows_applied": 99,
+    "old_lead_median": 0.0,
+    "new_lead_median": 0.056,
+    "old_late_lt_minus_0_3": 27,
+    "new_late_lt_minus_0_3": 0,
+    "old_pause_supported": 56,
+    "new_pause_supported": 72,
+    "methods": {
+      "dtw-evid": 63,
+      "interp": 36
+    },
+    "mapping": {
+      "local_offset_estimate": 7,
+      "exact_char": 60,
+      "manual_clip_context": 3,
+      "manual_text_only": 25,
+      "clip_direct_head": 4
+    },
+    "low_confidence_indices": [
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      18,
+      19,
+      20,
+      22,
+      23,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      35,
+      37,
+      39,
+      41,
+      42,
+      46,
+      47,
+      48,
+      49,
+      51,
+      52,
+      60,
+      67,
+      70,
+      71,
+      72,
+      75,
+      77,
+      78,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      89,
+      91,
+      95,
+      96,
+      97,
+      98,
+      100,
+      103
+    ],
+    "negative_lead_indices": [
+      {
+        "i": 16,
+        "lead": -0.05
+      },
+      {
+        "i": 38,
+        "lead": -0.29
+      },
+      {
+        "i": 43,
+        "lead": -0.26
+      },
+      {
+        "i": 45,
+        "lead": -0.29
+      },
+      {
+        "i": 56,
+        "lead": -0.22
+      },
+      {
+        "i": 59,
+        "lead": -0.12
+      },
+      {
+        "i": 66,
+        "lead": -0.19
+      },
+      {
+        "i": 69,
+        "lead": -0.21
+      },
+      {
+        "i": 72,
+        "lead": -0.19
+      },
+      {
+        "i": 74,
+        "lead": -0.28
+      },
+      {
+        "i": 76,
+        "lead": -0.28
+      },
+      {
+        "i": 79,
+        "lead": -0.25
+      },
+      {
+        "i": 81,
+        "lead": -0.09
+      },
+      {
+        "i": 92,
+        "lead": -0.18
+      },
+      {
+        "i": 101,
+        "lead": -0.15
+      },
+      {
+        "i": 102,
+        "lead": -0.28
+      }
+    ]
+  },
+  "metric": {
+    "late_disposition": "i58 clip lead +0.2; i71 corrected to 1161.532 not 1144.958",
+    "pause_support": "56→72"
+  },
+  "span": {
+    "span_ok": 90,
+    "skip_ok": 5,
+    "span_bad": 1,
+    "unknown": 8,
+    "residuals": "i96 later/requoted text; eight unknown adjudicated"
+  },
+  "pin": {
+    "verbatim_verifiable": 33,
+    "pinned": 10,
+    "lead_in": 23,
+    "bleed": 0
+  },
+  "batch_and_milli": {
+    "chain_breaks": 0,
+    "batch_i97": "fuzzy-early rejected; clip lead=0"
+  },
+  "limitations": [
+    "Agent candidate only; user has not confirmed/reviewed L15",
+    "36 interp rows including 25 text-only rows need earcheck",
+    "2 overlap pairs lack >=4 identical chars; 17 have individual timestamp outliers; synthetic END never used"
+  ]
+}

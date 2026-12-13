@@ -1,0 +1,93 @@
+[
+ {
+  "i": 20,
+  "cls": "COMM",
+  "pid": "p-s973535b8",
+  "start": 228.066,
+  "end": 228.92,
+  "conf": 1.0,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 3.51
+ },
+ {
+  "i": 24,
+  "cls": "COMM",
+  "pid": "p-sa42608fa",
+  "start": 278.65,
+  "end": 310.007,
+  "conf": 0.0,
+  "zero": false,
+  "text": "但是在这里，这个是大众们的疑惑点，这和我们当下的逻辑是不一样的，我们是已经知道这",
+  "d": [
+   "fuzzy-early? -21.93s"
+  ],
+  "fix": null,
+  "rate": 4.4,
+  "fuzzy": {
+   "score": 0.343,
+   "t": 300.58
+  }
+ },
+ {
+  "i": 48,
+  "cls": "SUTRA",
+  "pid": "p-s88af2f29",
+  "start": 674.74,
+  "end": 679.434,
+  "conf": 1.0,
+  "zero": false,
+  "text": "然我今日非无文殊，于中实无是非二相，佛言，此见妙明，与诸空尘，亦复如是，本是妙明",
+  "d": [
+   "impossible rate 21.30379207498953 字/s"
+  ],
+  "fix": null,
+  "rate": 21.3,
+  "fuzzy": {
+   "score": 0.986,
+   "t": 674.8
+  }
+ },
+ {
+  "i": 51,
+  "cls": "COMM",
+  "pid": "p-sb4ed9069",
+  "start": 744.438,
+  "end": 773.528,
+  "conf": 0.0,
+  "zero": false,
+  "text": "下一句，前面一句，“妙明无上菩提净圆真心”，咱们就用自性来代替。本来就是一个什么",
+  "d": [
+   "fuzzy-early? -5.17s"
+  ],
+  "fix": null,
+  "rate": 3.44,
+  "fuzzy": {
+   "score": 0.786,
+   "t": 749.61
+  }
+ },
+ {
+  "i": 89,
+  "cls": "COMM",
+  "pid": "p-s4e985d10",
+  "start": 1371.994,
+  "end": 1411.6,
+  "conf": 0.0,
+  "zero": false,
+  "text": "通常那个时代的自然说是地、水、火、风这个四大元素说法，这个世界本质存在，它再拆解",
+  "d": [
+   "fuzzy-early? -8.93s"
+  ],
+  "fix": null,
+  "rate": 3.64,
+  "fuzzy": {
+   "score": 0.857,
+   "t": 1380.92
+  }
+ }
+]

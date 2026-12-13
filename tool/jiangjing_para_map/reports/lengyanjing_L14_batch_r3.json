@@ -1,0 +1,217 @@
+[
+ {
+  "i": 18,
+  "cls": "SUTRA",
+  "pid": "p-s5eefd210",
+  "start": 269.79,
+  "end": 270.34,
+  "conf": 0.0,
+  "zero": false,
+  "text": "徒获此心，未敢认为本元心地，愿佛哀愍，宣示圆音，拔我疑根，归无上道。”",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 50.91
+ },
+ {
+  "i": 30,
+  "cls": "COMM",
+  "pid": "p-s250fc5aa",
+  "start": 498.887,
+  "end": 500.0,
+  "conf": 0.0,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.7
+ },
+ {
+  "i": 66,
+  "cls": "COMM",
+  "pid": "p-sb95b32c9",
+  "start": 1100.046,
+  "end": 1112.2,
+  "conf": 0.0,
+  "zero": false,
+  "text": "佛说，“且汝见我”，你见到了我，“见精明元”指的是用眼睛看到的世界，那么眼睛看到",
+  "d": [
+   "fuzzy-early? -7.79s"
+  ],
+  "fix": null,
+  "rate": 10.2,
+  "fuzzy": {
+   "score": 0.236,
+   "t": 1107.84
+  }
+ },
+ {
+  "i": 77,
+  "cls": "SUTRA",
+  "pid": "p-sf2097cec",
+  "start": 1326.795,
+  "end": 1329.42,
+  "conf": 0.0,
+  "zero": false,
+  "text": "郁",
+  "d": [
+   "fat? 語速 0.38095238095238093 字/s（可能吞鄰段）"
+  ],
+  "fix": null,
+  "rate": 0.38,
+  "fuzzy": {
+   "score": 0.0,
+   "t": 1327.8
+  }
+ },
+ {
+  "i": 78,
+  "cls": "SUTRA",
+  "pid": "p-s35da7c9a",
+  "start": 1329.42,
+  "end": 1330.256,
+  "conf": 0.0,
+  "zero": false,
+  "text": "之象，则纡昏尘；澄霁敛氛，又观清净。",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 16.75
+ },
+ {
+  "i": 91,
+  "cls": "COMM",
+  "pid": "p-s0c05d89c",
+  "start": 1533.14,
+  "end": 1533.82,
+  "conf": 1.0,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 4.41
+ },
+ {
+  "i": 94,
+  "cls": "SUTRA",
+  "pid": "p-saf1a5cd4",
+  "start": 1566.157,
+  "end": 1567.608,
+  "conf": 0.85,
+  "zero": false,
+  "text": "暗还黑月",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.76
+ },
+ {
+  "i": 96,
+  "cls": "SUTRA",
+  "pid": "p-s063d8101",
+  "start": 1573.08,
+  "end": 1573.42,
+  "conf": 0.5,
+  "zero": false,
+  "text": "通还户牖，壅还墙宇。",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 16.0
+ },
+ {
+  "i": 100,
+  "cls": "SUTRA",
+  "pid": "p-s10fc951a",
+  "start": 1606.446,
+  "end": 1622.59,
+  "conf": 0.667,
+  "zero": false,
+  "text": "还尘，清明还霁，则诸世间一切所有不出斯类",
+  "d": [
+   "引文瘦? 1.114965312190287 字/s"
+  ],
+  "fix": null,
+  "rate": 1.11,
+  "fuzzy": {
+   "score": 0.693,
+   "t": 1608.01
+  }
+ },
+ {
+  "i": 101,
+  "cls": "COMM",
+  "pid": "p-s026235cc",
+  "start": 1622.59,
+  "end": 1622.77,
+  "conf": 0.0,
+  "zero": false,
+  "text": "郁",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.0
+ },
+ {
+  "i": 102,
+  "cls": "COMM",
+  "pid": "p-sd88ce478",
+  "start": 1622.77,
+  "end": 1627.183,
+  "conf": 0.0,
+  "zero": false,
+  "text": "就是尘土飞扬的状态就还给尘。“清明还霁”，清凉的状态就还给霁，霁就是明朗，清朗。",
+  "d": [
+   "impossible rate 14.049399501472886 字/s"
+  ],
+  "fix": null,
+  "rate": 14.05,
+  "fuzzy": {
+   "score": 0.171,
+   "t": 1622.53
+  }
+ },
+ {
+  "i": 109,
+  "cls": "COMM",
+  "pid": "p-s1c8847c5",
+  "start": 1700.274,
+  "end": 1701.792,
+  "conf": 1.0,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.98
+ },
+ {
+  "i": 113,
+  "cls": "COMM",
+  "pid": "p-s0687a7bc",
+  "start": 1748.77,
+  "end": 1776.5,
+  "conf": 0.667,
+  "zero": false,
+  "text": "这个不可还者，“不汝还者”，还不去的就是你的分别心。分别心一直存在的，至少在我们",
+  "d": [
+   "fuzzy-early? -13.88s"
+  ],
+  "fix": null,
+  "rate": 4.94,
+  "fuzzy": {
+   "score": 0.307,
+   "t": 1762.65
+  }
+ }
+]

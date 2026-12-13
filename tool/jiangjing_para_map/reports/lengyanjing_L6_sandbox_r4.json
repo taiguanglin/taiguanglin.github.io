@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 6,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "aeec2d7c690d19b55a82a5d6ce9995a72bca3c6fcddb964e0568a87ead047978",
+  "sandbox_sha256": "3c846d240bb2556dd05ac08d518b0eb5559fb7a8bc2eff5020a887ecef4451d8",
+  "actual_SoT_sha256": "3c846d240bb2556dd05ac08d518b0eb5559fb7a8bc2eff5020a887ecef4451d8",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    124,
+    0,
+    0
+  ],
+  "structural_sha256": "6c30831f144eb035450ce940d6b90bfab79c5820cc532e267a62e988e5ef5bab",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "initial_rows": 124,
+    "root_review_rows": 124,
+    "verdicts": {
+      "accept": 124,
+      "replace": 0,
+      "note_fix": 0
+    },
+    "second_half_rows": 62
+  },
+  "change_summary": {
+    "rows": 124,
+    "start_changed": 1,
+    "metadata_rows_applied": 124,
+    "old_lead_median": 0.4075,
+    "new_lead_median": 0.4075,
+    "old_late_lt_minus_0_3": 1,
+    "new_late_lt_minus_0_3": 0,
+    "old_pause_supported": 108,
+    "new_pause_supported": 107,
+    "methods": {
+      "interp": 33,
+      "dtw-evid": 91
+    },
+    "mapping": {
+      "local_offset_estimate": 32,
+      "exact_char": 91,
+      "manual_clip_context": 1
+    },
+    "low_confidence_indices": [
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      23,
+      24,
+      25,
+      27,
+      32,
+      39,
+      41,
+      44,
+      45,
+      46,
+      47,
+      48,
+      51,
+      53,
+      55,
+      56,
+      58,
+      62,
+      67,
+      70,
+      72,
+      76,
+      80,
+      82,
+      83,
+      88,
+      89,
+      91,
+      93,
+      100,
+      101,
+      105,
+      112,
+      113,
+      121
+    ],
+    "negative_lead_indices": [
+      {
+        "i": 54,
+        "lead": -0.11
+      },
+      {
+        "i": 72,
+        "lead": -0.039
+      },
+      {
+        "i": 88,
+        "lead": -0.01
+      }
+    ]
+  },
+  "metric": {
+    "late_disposition": "Only i67 corrected; metric outliers i72/i102/i109 disproved by clip leads -0.039/0/+0.243",
+    "batch_i89": "auto-fix 1225.6 rejected; clips support original 1225.76"
+  },
+  "span": {
+    "span_ok": 114,
+    "skip_ok": 6,
+    "span_bad": 2,
+    "unknown": 8,
+    "residuals": "i14/i53 and eight unknown explained in earcheck using local clips; no auto-fix"
+  },
+  "pin": {
+    "verbatim_verifiable": 34,
+    "pinned": 2,
+    "lead_in": 31,
+    "bleed": 1,
+    "bleed_disposition": "i89 main-dump false positive; same as rejected batch auto-fix"
+  },
+  "batch_and_milli": {
+    "chain_breaks": 0,
+    "read_no_evidence_indices": [
+      14,
+      17,
+      24,
+      58,
+      62
+    ],
+    "disposition": "short transitions proven READ by clips"
+  },
+  "limitations": [
+    "Agent candidate only; user has not confirmed/reviewed L6",
+    "32 local-offset rows and i67 contact estimate need earcheck",
+    "19 overlap pairs have individual timestamp outliers >0.3s; synthetic END never used as contact golden",
+    "Pause support 108→107 is intentional: i67 old pause swallowed own first"
+  ]
+}

@@ -1,0 +1,821 @@
+[
+  {
+    "i": 1,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1.13、clip=1.09、start=0.92、lead=+0.170。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 2,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=42.12、clip=42.02、start=41.444、lead=+0.576。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 3,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=48.3、clip=48.19、start=48.13、lead=+0.060。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 4,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=57.88、clip=57.91、start=57.687、lead=+0.223。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 5,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=91.77、clip=93.58、start=92.721、lead=+0.859。自動旗標誤取前段「了一下」的下@91.82；本段「下一段」自第二個下@93.58起，現值92.721在strict 92.285833–92.740917內且早於段頭",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 6,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=94.58、clip=94.59、start=94.416、lead=+0.174。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 7,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=103.02、clip=103.02、start=102.772、lead=+0.248。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 8,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=142.16、clip=142.07、start=141.931、lead=+0.139。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 9,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=149.05、clip=148.93、start=148.408、lead=+0.522。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 10,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=171.44、clip=171.39、start=171.305、lead=+0.085。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 11,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=212.14、clip=212.19、start=211.81、lead=+0.380。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 12,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=242.91、clip=242.9、start=242.738、lead=+0.162。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 13,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=273.66、clip=273.66、start=273.481、lead=+0.179。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 14,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=294.4、clip=295.18、start=294.22、lead=+0.960。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 15,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=326.13、clip=326.25、start=325.599、lead=+0.651。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 16,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=345.5、clip=345.48、start=345.68、lead=-0.200。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 17,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=370.95、clip=370.95、start=370.877、lead=+0.073。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 18,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=415.47、clip=415.52、start=414.635、lead=+0.885。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 19,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=429.38、clip=429.31、start=428.794、lead=+0.516。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 20,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=459.73、clip=459.52、start=459.111、lead=+0.409。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 21,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=477.29、clip=477.74、start=476.89、lead=+0.850。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 22,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=496.93、clip=496.86、start=496.435、lead=+0.425。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 23,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=515.92、clip=515.95、start=515.283、lead=+0.667。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 24,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=530.34、clip=530.38、start=529.65、lead=+0.730。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 25,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=557.92、clip=557.8、start=557.365、lead=+0.435。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 26,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=572.88、clip=572.74、start=572.631、lead=+0.109。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 27,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=575.67、clip=575.65、start=575.264、lead=+0.386。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 28,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=582.06、clip=581.98、start=581.073、lead=+0.907。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 29,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=603.76、clip=603.92、start=603.326、lead=+0.594。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 30,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=633.27、clip=633.285、start=632.036、lead=+1.249。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 31,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=636.31、clip=636.29、start=635.198、lead=+1.092。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 32,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=640.07、clip=640.07、start=639.508、lead=+0.562。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 33,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=650.77、clip=650.78、start=650.176、lead=+0.604。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 34,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=651.79、clip=651.82、start=651.31、lead=+0.510。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 35,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=661.3、clip=661.3、start=660.851、lead=+0.449。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 36,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=685.53、clip=686.27、start=686.26、lead=+0.010。自動旗標誤取前段「叫解本際」的結@685.43；本段重引自第二個結@686.27起，現值686.26貼近段頭",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 37,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=724.64、clip=724.62、start=723.617、lead=+1.003。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 38,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=725.96、clip=725.945、start=725.38、lead=+0.565。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 39,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=737.3、clip=737.34、start=737.045、lead=+0.295。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 40,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=768.41、clip=768.42、start=768.334、lead=+0.086。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 41,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=773.97、clip=773.99、start=773.361、lead=+0.629。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 42,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=776.59、clip=776.61、start=776.41、lead=+0.200。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 43,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=778.53、clip=778.51、start=777.852、lead=+0.658。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 44,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=803.91、clip=803.87、start=803.13、lead=+0.740。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 45,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=804.97、clip=804.97、start=804.65、lead=+0.320。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 46,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=812.21、clip=814.3、start=814.094、lead=+0.206。自動旗標誤取前段「虛空寂然」的既@812.28；本段霽（ASR季）@814.30，現值814.094早於段頭",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 47,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=861.0、clip=861.05、start=860.54、lead=+0.510。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 48,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=868.53、clip=868.53、start=867.491、lead=+1.039。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 49,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=899.35、clip=899.25、start=898.399、lead=+0.851。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 50,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=934.49、clip=934.5、start=934.099、lead=+0.401。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 51,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=976.74、clip=976.64、start=975.937、lead=+0.703。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 52,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=978.32、clip=978.26、start=977.58、lead=+0.680。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 53,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=993.09、clip=993.08、start=992.7、lead=+0.380。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 54,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1026.2、clip=1026.13、start=1025.199、lead=+0.931。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 55,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1027.99、clip=1027.98、start=1027.772、lead=+0.208。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 56,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1036.43、clip=1036.43、start=1035.338、lead=+1.092。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 57,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1048.8、clip=1048.82、start=1048.385、lead=+0.435。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 58,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1050.42、clip=1050.34、start=1050.197、lead=+0.143。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 59,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1051.93、clip=1051.86、start=1051.26、lead=+0.600。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 60,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1054.35、clip=1054.26、start=1054.208、lead=+0.052。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 61,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1057.56、clip=1057.54、start=1057.199、lead=+0.341。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 62,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1061.8、clip=1063.04、start=1062.593、lead=+0.447。自動旗標誤取前段「反復開合」的复@1061.80；本段佛告自佛@1063.04起，現值1062.593早於段頭",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 63,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1070.74、clip=1070.74、start=1070.311、lead=+0.429。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 64,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1083.13、clip=1083.12、start=1082.246、lead=+0.874。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 65,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1091.94、clip=1091.98、start=1091.6、lead=+0.380。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 66,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1104.11、clip=1104.07、start=1103.582、lead=+0.488。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 67,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1104.89、clip=1104.87、start=1104.81、lead=+0.060。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 68,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1106.25、clip=1106.23、start=1105.75、lead=+0.480。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 69,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1109.66、clip=1109.64、start=1109.493、lead=+0.147。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 70,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1118.07、clip=1118.03、start=1113.988、lead=+4.042。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 71,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1149.13、clip=1149.16、start=1148.89、lead=+0.270。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 72,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1168.22、clip=1168.22、start=1167.9、lead=+0.320。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 73,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1201.7、clip=1201.68、start=1201.542、lead=+0.138。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 74,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1224.58、clip=1224.61、start=1223.283、lead=+1.327。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 75,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1225.94、clip=1225.99、start=1225.32、lead=+0.670。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 76,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1235.62、clip=1235.67、start=1235.26、lead=+0.410。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 77,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1247.14、clip=1247.08、start=1246.945、lead=+0.135。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 78,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1267.92、clip=1267.89、start=1267.527、lead=+0.363。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 79,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1268.79、clip=1268.81、start=1268.626、lead=+0.184。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 80,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1271.95、clip=1271.97、start=1271.785、lead=+0.185。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 81,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1272.51、clip=1275.42、start=1275.2、lead=+0.220。自動旗標誤取前段「佛問阿難」的阿@1272.54；本段阿難言自第二個阿@1275.42起，現值1275.20早於段頭",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 82,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1282.65、clip=1282.55、start=1282.258、lead=+0.292。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 83,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1291.82、clip=1291.8、start=1291.166、lead=+0.634。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 84,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1292.46、clip=1292.445、start=1292.28、lead=+0.165。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 85,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1298.14、clip=1298.16、start=1297.87、lead=+0.290。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 86,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1309.6、clip=1309.62、start=1309.436、lead=+0.184。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 87,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1310.4、clip=1310.41、start=1310.34、lead=+0.070。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 88,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1315.46、clip=1315.39、start=1315.249、lead=+0.141。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 89,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1329.53、clip=1329.595、start=1328.417、lead=+1.178。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 90,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1330.45、clip=1330.515、start=1330.29、lead=+0.225。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 91,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1353.45、clip=1353.41、start=1353.123、lead=+0.287。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 92,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1384.26、clip=1384.16、start=1383.538、lead=+0.622。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 93,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1398.6、clip=1398.51、start=1397.641、lead=+0.869。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 94,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1399.58、clip=1399.58、start=1399.12、lead=+0.460。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 95,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1408.67、clip=1408.56、start=1408.485、lead=+0.075。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 96,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1425.36、clip=1425.33、start=1425.208、lead=+0.122。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 97,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1427.81、clip=1427.77、start=1427.573、lead=+0.197。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 98,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1450.54、clip=1450.54、start=1449.76、lead=+0.780。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 99,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1477.92、clip=1477.83、start=1477.764、lead=+0.066。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 100,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1478.7、clip=1478.72、start=1478.48、lead=+0.240。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 101,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1488.53、clip=1488.55、start=1487.442、lead=+1.108。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 102,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1523.98、clip=1523.91、start=1520.458、lead=+3.452。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 103,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1523.62、clip=1523.57、start=1522.886、lead=+0.684。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 104,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1539.51、clip=1539.51、start=1536.329、lead=+3.181。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 105,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1539.51、clip=1539.51、start=1538.97、lead=+0.540。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 106,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1555.99、clip=1555.93、start=1555.863、lead=+0.067。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 107,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1556.25、clip=1556.25、start=1556.25、lead=+0.000。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 108,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1558.14、clip=1558.05、start=1557.93、lead=+0.120。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 109,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1568.69、clip=1568.61、start=1568.305、lead=+0.305。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 110,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1595.2、clip=1595.05、start=1594.223、lead=+0.827。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 112,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1599.96、clip=1600.06、start=1599.56、lead=+0.500。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 113,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1604.3、clip=1604.3、start=1603.92、lead=+0.380。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 115,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1620.42、clip=1620.42、start=1619.723、lead=+0.697。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 116,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1625.0、clip=1625.01、start=1624.63、lead=+0.380。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 117,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1644.96、clip=1645.45、start=1644.912、lead=+0.538。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 118,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1651.83、clip=1651.74、start=1651.13、lead=+0.610。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  },
+  {
+    "i": 119,
+    "verdict": "accept",
+    "reason": "重看全講重疊切片字流、strict/soft與前/本/後段；main=1673.69、clip=1673.89、start=1673.47、lead=+0.420。未見新的zero/READ、首次/重引或晚切反證；保留原邊界。",
+    "raw_context_rechecked": true,
+    "mode": "root_only_recheck_not_independent_reviewer"
+  }
+]

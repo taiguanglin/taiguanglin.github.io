@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 18,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "dd594c25b1654c6196465dd3f2a303e451faf17cd5c87b68fa4e2ed9a6d48ee7",
+  "sandbox_sha256": "50145c459551b21d09faab3ca65681099da1a604d09aff4ee5106138479ed126",
+  "actual_SoT_sha256": "50145c459551b21d09faab3ca65681099da1a604d09aff4ee5106138479ed126",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    114,
+    0,
+    0
+  ],
+  "structural_sha256": "29cb4876df504a2d8213b63a80a026451c259464bea6c773b03046ee995fa3cb",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "initial_rows": 114,
+    "root_review_rows": 114,
+    "verdicts": {
+      "accept": 114,
+      "replace": 0,
+      "note_fix": 0
+    },
+    "second_half_rows": 57
+  },
+  "change_summary": {
+    "rows": 114,
+    "start_changed": 49,
+    "metadata_rows_applied": 114,
+    "old_lead_median": -0.01,
+    "new_lead_median": 0.2,
+    "old_late_lt_minus_0_3": 44,
+    "new_late_lt_minus_0_3": 0,
+    "old_pause_supported": 30,
+    "new_pause_supported": 59,
+    "methods": {
+      "interp": 40,
+      "dtw-evid": 74
+    },
+    "mapping": {
+      "manual_clip_context": 12,
+      "clip_direct_head": 4,
+      "manual_text_only": 19,
+      "exact_char": 70,
+      "local_offset_estimate": 9
+    },
+    "low_confidence_indices": [
+      8,
+      11,
+      12,
+      14,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      34,
+      35,
+      37,
+      39,
+      41,
+      43,
+      45,
+      57,
+      58,
+      59,
+      61,
+      63,
+      65,
+      67,
+      70,
+      71,
+      75,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      89,
+      93,
+      96,
+      97,
+      98,
+      103,
+      104,
+      105,
+      106,
+      111,
+      114,
+      115,
+      119
+    ],
+    "negative_lead_indices": [
+      {
+        "i": 16,
+        "lead": -0.12
+      },
+      {
+        "i": 17,
+        "lead": -0.02
+      },
+      {
+        "i": 22,
+        "lead": -0.13
+      },
+      {
+        "i": 44,
+        "lead": -0.05
+      },
+      {
+        "i": 45,
+        "lead": -0.1
+      },
+      {
+        "i": 46,
+        "lead": -0.03
+      },
+      {
+        "i": 49,
+        "lead": -0.24
+      },
+      {
+        "i": 50,
+        "lead": -0.22
+      },
+      {
+        "i": 54,
+        "lead": -0.09
+      },
+      {
+        "i": 57,
+        "lead": -0.03
+      },
+      {
+        "i": 60,
+        "lead": -0.23
+      },
+      {
+        "i": 67,
+        "lead": -0.06
+      },
+      {
+        "i": 69,
+        "lead": -0.16
+      }
+    ]
+  },
+  "limitations": [
+    "Agent candidate only; user has not confirmed/reviewed this lecture",
+    "local/text-only/contact estimates need earcheck",
+    "synthetic END never used as contact golden",
+    "49 start changes including five joint boundary groups and two hidden late cuts",
+    "i85/i86 short interleaving spans adjudicated",
+    "Pause support 30→59"
+  ],
+  "metric": {
+    "late_disposition": "i25 +0.548; i46 -0.03; i121 closing echo rejected",
+    "pause_support": "30→59"
+  },
+  "span": {
+    "span_ok": 96,
+    "skip_ok": 8,
+    "span_bad": 3,
+    "unknown": 15,
+    "residuals": "i45/i87/i119 previous/requoted text; 15 unknown adjudicated"
+  },
+  "pin": {
+    "verbatim_verifiable": 32,
+    "pinned": 1,
+    "lead_in": 31,
+    "bleed": 0
+  },
+  "batch_and_milli": {
+    "chain_breaks": 0,
+    "batch_early_disposition": "i106 +0.13; i121 closing echo; no auto-fix"
+  }
+}

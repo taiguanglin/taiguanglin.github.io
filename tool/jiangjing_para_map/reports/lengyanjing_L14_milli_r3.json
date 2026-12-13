@@ -1,0 +1,1958 @@
+[
+ {
+  "i": 0,
+  "cls": "SUTRA",
+  "pid": "p-sa02950a2",
+  "start": 0,
+  "end": 0,
+  "conf": 0.9,
+  "zero": true,
+  "d": [
+   "zero"
+  ]
+ },
+ {
+  "i": 1,
+  "cls": "SUTRA",
+  "pid": "p-s2d672b9a",
+  "start": 0,
+  "end": 0,
+  "conf": 0.9,
+  "zero": true,
+  "d": [
+   "zero"
+  ]
+ },
+ {
+  "i": 2,
+  "cls": "SUTRA",
+  "pid": "p-sad94772c",
+  "start": 0,
+  "end": 0,
+  "conf": 0.9,
+  "zero": true,
+  "d": [
+   "zero"
+  ]
+ },
+ {
+  "i": 3,
+  "cls": "SUTRA",
+  "pid": "p-sb86a6e5c",
+  "start": 0,
+  "end": 0,
+  "conf": 0.9,
+  "zero": true,
+  "d": [
+   "zero"
+  ]
+ },
+ {
+  "i": 4,
+  "cls": "SUTRA",
+  "pid": "p-s24c28a80",
+  "start": 0,
+  "end": 0,
+  "conf": 0.9,
+  "zero": true,
+  "d": [
+   "zero"
+  ]
+ },
+ {
+  "i": 5,
+  "cls": "SUTRA",
+  "pid": "p-s5db6608c",
+  "start": 0,
+  "end": 0,
+  "conf": 0.9,
+  "zero": true,
+  "d": [
+   "zero"
+  ]
+ },
+ {
+  "i": 6,
+  "cls": "COMM",
+  "pid": "p-s7dda9f93",
+  "start": 0.86,
+  "end": 19.127,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.9,
+   "t": 1.06,
+   "off": -0.2
+  },
+  "rate": 3.12
+ },
+ {
+  "i": 7,
+  "cls": "COMM",
+  "pid": "p-s6cf0577e",
+  "start": 19.127,
+  "end": 31.488,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 14,
+   "t": 19.66,
+   "off": -0.53
+  },
+  "fuzzy": {
+   "score": 1.0,
+   "t": 19.66,
+   "off": -0.53
+  },
+  "rate": 3.4
+ },
+ {
+  "i": 8,
+  "cls": "COMM",
+  "pid": "p-scdc2ee4a",
+  "start": 31.488,
+  "end": 65.378,
+  "conf": 0.833,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.85,
+   "t": 31.73,
+   "off": -0.24
+  },
+  "rate": 3.78
+ },
+ {
+  "i": 9,
+  "cls": "COMM",
+  "pid": "p-s096c65cb",
+  "start": 65.378,
+  "end": 89.125,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.85,
+   "t": 65.52,
+   "off": -0.14
+  },
+  "rate": 4.67
+ },
+ {
+  "i": 10,
+  "cls": "COMM",
+  "pid": "p-sa725de3f",
+  "start": 89.125,
+  "end": 126.452,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 17,
+   "t": 89.39,
+   "off": -0.27
+  },
+  "fuzzy": {
+   "score": 1.0,
+   "t": 89.39,
+   "off": -0.27
+  },
+  "rate": 4.13
+ },
+ {
+  "i": 11,
+  "cls": "COMM",
+  "pid": "p-s188f9497",
+  "start": 126.452,
+  "end": 156.359,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.857,
+   "t": 126.8,
+   "off": -0.35
+  },
+  "rate": 3.98
+ },
+ {
+  "i": 12,
+  "cls": "COMM",
+  "pid": "p-s87b50181",
+  "start": 156.359,
+  "end": 181.87,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.893,
+   "t": 157.15,
+   "off": -0.79
+  },
+  "rate": 3.92
+ },
+ {
+  "i": 13,
+  "cls": "SUTRA",
+  "pid": "p-s0196403a",
+  "start": 181.87,
+  "end": 188.25,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.721,
+   "t": 182.59,
+   "off": -0.72
+  },
+  "rate": 5.64
+ },
+ {
+  "i": 14,
+  "cls": "COMM",
+  "pid": "p-s7cef750b",
+  "start": 188.25,
+  "end": 223.79,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.821,
+   "t": 188.73,
+   "off": -0.48
+  },
+  "rate": 2.67
+ },
+ {
+  "i": 15,
+  "cls": "SUTRA",
+  "pid": "p-s7db64670",
+  "start": 223.79,
+  "end": 228.92,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.907,
+   "t": 224.34,
+   "off": -0.55
+  },
+  "rate": 3.12
+ },
+ {
+  "i": 16,
+  "cls": "COMM",
+  "pid": "p-sc01e7e60",
+  "start": 228.92,
+  "end": 254.05,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.807,
+   "t": 228.92,
+   "off": 0.0
+  },
+  "rate": 3.14
+ },
+ {
+  "i": 17,
+  "cls": "COMM",
+  "pid": "p-sd23a2d93",
+  "start": 254.05,
+  "end": 269.79,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.6,
+   "t": 254.41,
+   "off": -0.36
+  },
+  "rate": 4.07
+ },
+ {
+  "i": 18,
+  "cls": "SUTRA",
+  "pid": "p-s5eefd210",
+  "start": 269.79,
+  "end": 270.34,
+  "conf": 0.0,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "rate": 50.91
+ },
+ {
+  "i": 19,
+  "cls": "COMM",
+  "pid": "p-s53fe90da",
+  "start": 270.34,
+  "end": 330.55,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.914,
+   "t": 270.54,
+   "off": -0.2
+  },
+  "rate": 3.31
+ },
+ {
+  "i": 20,
+  "cls": "COMM",
+  "pid": "p-s44351737",
+  "start": 330.55,
+  "end": 333.9,
+  "conf": 0.833,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.833,
+   "t": 330.6,
+   "off": -0.05
+  },
+  "rate": 1.79
+ },
+ {
+  "i": 21,
+  "cls": "SUTRA",
+  "pid": "p-s41bcfeec",
+  "start": 333.9,
+  "end": 339.826,
+  "conf": 0.833,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.821,
+   "t": 334.58,
+   "off": -0.68
+  },
+  "rate": 3.37
+ },
+ {
+  "i": 22,
+  "cls": "COMM",
+  "pid": "p-sc81a68e0",
+  "start": 339.826,
+  "end": 352.811,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.821,
+   "t": 340.3,
+   "off": -0.47
+  },
+  "rate": 4.16
+ },
+ {
+  "i": 23,
+  "cls": "COMM",
+  "pid": "p-sea3d9996",
+  "start": 352.811,
+  "end": 376.43,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.921,
+   "t": 353.2,
+   "off": -0.39
+  },
+  "rate": 4.02
+ },
+ {
+  "i": 24,
+  "cls": "COMM",
+  "pid": "p-sd1f01014",
+  "start": 376.43,
+  "end": 407.61,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.929,
+   "t": 377.03,
+   "off": -0.6
+  },
+  "rate": 4.55
+ },
+ {
+  "i": 25,
+  "cls": "COMM",
+  "pid": "p-s5cd78a0a",
+  "start": 407.61,
+  "end": 430.491,
+  "conf": 0.8,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.964,
+   "t": 407.66,
+   "off": -0.05
+  },
+  "rate": 3.45
+ },
+ {
+  "i": 26,
+  "cls": "COMM",
+  "pid": "p-s9fe64c60",
+  "start": 430.491,
+  "end": 433.03,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.667,
+   "t": 431.13,
+   "off": -0.64
+  },
+  "rate": 2.36
+ },
+ {
+  "i": 27,
+  "cls": "SUTRA",
+  "pid": "p-s7be3e2a8",
+  "start": 433.03,
+  "end": 444.96,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.729,
+   "t": 433.08,
+   "off": -0.05
+  },
+  "rate": 3.02
+ },
+ {
+  "i": 28,
+  "cls": "COMM",
+  "pid": "p-sd404cca7",
+  "start": 444.96,
+  "end": 483.982,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 6,
+   "t": 446.06,
+   "off": -1.1
+  },
+  "fuzzy": {
+   "score": 0.9,
+   "t": 446.06,
+   "off": -1.1
+  },
+  "rate": 3.31
+ },
+ {
+  "i": 29,
+  "cls": "COMM",
+  "pid": "p-scb5bb863",
+  "start": 483.982,
+  "end": 498.887,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 9,
+   "t": 485.74,
+   "off": -1.76
+  },
+  "fuzzy": {
+   "score": 0.993,
+   "t": 485.48,
+   "off": -1.5
+  },
+  "rate": 4.7
+ },
+ {
+  "i": 30,
+  "cls": "COMM",
+  "pid": "p-s250fc5aa",
+  "start": 498.887,
+  "end": 500.0,
+  "conf": 0.0,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "rate": 2.7
+ },
+ {
+  "i": 31,
+  "cls": "SUTRA",
+  "pid": "p-sa0f694b3",
+  "start": 500.0,
+  "end": 503.006,
+  "conf": 0.8,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 11,
+   "t": 501.68,
+   "off": -1.68
+  },
+  "fuzzy": {
+   "score": 0.291,
+   "t": 501.68,
+   "off": -1.68
+  },
+  "rate": 3.66
+ },
+ {
+  "i": 32,
+  "cls": "COMM",
+  "pid": "p-s4d9fc513",
+  "start": 503.006,
+  "end": 511.641,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.886,
+   "t": 503.98,
+   "off": -0.97
+  },
+  "rate": 4.28
+ },
+ {
+  "i": 33,
+  "cls": "COMM",
+  "pid": "p-s35412cf3",
+  "start": 511.641,
+  "end": 512.624,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.0,
+   "t": 511.77,
+   "off": -0.13
+  },
+  "rate": 3.05
+ },
+ {
+  "i": 34,
+  "cls": "SUTRA",
+  "pid": "p-sd857b0ec",
+  "start": 512.624,
+  "end": 516.615,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.25,
+   "t": 514.67,
+   "off": -2.05
+  },
+  "rate": 3.01
+ },
+ {
+  "i": 35,
+  "cls": "COMM",
+  "pid": "p-s0e19a5b1",
+  "start": 516.615,
+  "end": 525.378,
+  "conf": 0.8,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.95,
+   "t": 518.61,
+   "off": -2.0
+  },
+  "rate": 2.97
+ },
+ {
+  "i": 36,
+  "cls": "SUTRA",
+  "pid": "p-s60d2aafb",
+  "start": 525.378,
+  "end": 533.79,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.893,
+   "t": 528.11,
+   "off": -2.73
+  },
+  "rate": 2.73
+ },
+ {
+  "i": 37,
+  "cls": "COMM",
+  "pid": "p-s463e7f67",
+  "start": 533.79,
+  "end": 556.921,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.943,
+   "t": 535.63,
+   "off": -1.84
+  },
+  "rate": 3.85
+ },
+ {
+  "i": 38,
+  "cls": "COMM",
+  "pid": "p-s599d0585",
+  "start": 556.921,
+  "end": 575.36,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.843,
+   "t": 557.08,
+   "off": -0.16
+  },
+  "rate": 4.34
+ },
+ {
+  "i": 39,
+  "cls": "COMM",
+  "pid": "p-s971182b0",
+  "start": 575.36,
+  "end": 626.437,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.964,
+   "t": 577.54,
+   "off": -2.18
+  },
+  "rate": 3.97
+ },
+ {
+  "i": 40,
+  "cls": "COMM",
+  "pid": "p-s04ceaf64",
+  "start": 626.437,
+  "end": 654.34,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.843,
+   "t": 629.95,
+   "off": -3.51
+  },
+  "rate": 3.94
+ },
+ {
+  "i": 41,
+  "cls": "COMM",
+  "pid": "p-sf25f36be",
+  "start": 654.34,
+  "end": 694.6,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.821,
+   "t": 654.39,
+   "off": -0.05
+  },
+  "rate": 3.97
+ },
+ {
+  "i": 42,
+  "cls": "COMM",
+  "pid": "p-sc6a298e6",
+  "start": 694.6,
+  "end": 697.89,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.78,
+   "t": 694.5,
+   "off": 0.1
+  },
+  "rate": 3.04
+ },
+ {
+  "i": 43,
+  "cls": "SUTRA",
+  "pid": "p-s0cceb01e",
+  "start": 697.89,
+  "end": 699.27,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.114,
+   "t": 697.67,
+   "off": 0.22
+  },
+  "rate": 17.39
+ },
+ {
+  "i": 44,
+  "cls": "COMM",
+  "pid": "p-sfbe4782e",
+  "start": 699.27,
+  "end": 751.738,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 7,
+   "t": 701.27,
+   "off": -2.0
+  },
+  "fuzzy": {
+   "score": 0.95,
+   "t": 699.98,
+   "off": -0.71
+  },
+  "rate": 3.49
+ },
+ {
+  "i": 45,
+  "cls": "COMM",
+  "pid": "p-s8515481d",
+  "start": 751.738,
+  "end": 754.6,
+  "conf": 0.85,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.643,
+   "t": 753.02,
+   "off": -1.28
+  },
+  "rate": 5.24
+ },
+ {
+  "i": 46,
+  "cls": "SUTRA",
+  "pid": "p-s5c233c33",
+  "start": 754.6,
+  "end": 762.706,
+  "conf": 0.8,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.907,
+   "t": 756.81,
+   "off": -2.21
+  },
+  "rate": 3.45
+ },
+ {
+  "i": 47,
+  "cls": "COMM",
+  "pid": "p-s4a30c9e8",
+  "start": 762.706,
+  "end": 784.013,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.886,
+   "t": 763.66,
+   "off": -0.95
+  },
+  "rate": 4.46
+ },
+ {
+  "i": 48,
+  "cls": "SUTRA",
+  "pid": "p-s83c30aa6",
+  "start": 784.013,
+  "end": 792.4,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.771,
+   "t": 786.64,
+   "off": -2.63
+  },
+  "rate": 2.38
+ },
+ {
+  "i": 49,
+  "cls": "COMM",
+  "pid": "p-s07703b2d",
+  "start": 792.4,
+  "end": 808.747,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.664,
+   "t": 792.16,
+   "off": 0.24
+  },
+  "rate": 4.59
+ },
+ {
+  "i": 50,
+  "cls": "COMM",
+  "pid": "p-s86df7639",
+  "start": 808.747,
+  "end": 844.88,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.793,
+   "t": 811.23,
+   "off": -2.48
+  },
+  "rate": 4.29
+ },
+ {
+  "i": 51,
+  "cls": "SUTRA",
+  "pid": "p-sec77b4e8",
+  "start": 844.88,
+  "end": 850.241,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.743,
+   "t": 846.97,
+   "off": -2.09
+  },
+  "rate": 3.73
+ },
+ {
+  "i": 52,
+  "cls": "COMM",
+  "pid": "p-s00facba0",
+  "start": 850.241,
+  "end": 878.15,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.971,
+   "t": 851.91,
+   "off": -1.67
+  },
+  "rate": 3.26
+ },
+ {
+  "i": 53,
+  "cls": "SUTRA",
+  "pid": "p-sdf77187c",
+  "start": 878.15,
+  "end": 880.036,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.267,
+   "t": 878.68,
+   "off": -0.53
+  },
+  "rate": 6.36
+ },
+ {
+  "i": 54,
+  "cls": "COMM",
+  "pid": "p-sd2bd23b2",
+  "start": 880.036,
+  "end": 885.94,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.679,
+   "t": 882.04,
+   "off": -2.0
+  },
+  "rate": 3.05
+ },
+ {
+  "i": 55,
+  "cls": "SUTRA",
+  "pid": "p-s01e1cf87",
+  "start": 885.94,
+  "end": 890.1,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.45,
+   "t": 886.22,
+   "off": -0.28
+  },
+  "rate": 3.85
+ },
+ {
+  "i": 56,
+  "cls": "COMM",
+  "pid": "p-sd4d4fc01",
+  "start": 890.1,
+  "end": 922.33,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.721,
+   "t": 892.06,
+   "off": -1.96
+  },
+  "rate": 3.66
+ },
+ {
+  "i": 57,
+  "cls": "COMM",
+  "pid": "p-sf1fe5e0e",
+  "start": 922.33,
+  "end": 978.354,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 8,
+   "t": 923.44,
+   "off": -1.11
+  },
+  "fuzzy": {
+   "score": 0.971,
+   "t": 922.72,
+   "off": -0.39
+  },
+  "rate": 4.19
+ },
+ {
+  "i": 58,
+  "cls": "COMM",
+  "pid": "p-s957ea362",
+  "start": 978.354,
+  "end": 1001.522,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 7,
+   "t": 980.26,
+   "off": -1.91
+  },
+  "fuzzy": {
+   "score": 0.9,
+   "t": 980.26,
+   "off": -1.91
+  },
+  "rate": 4.1
+ },
+ {
+  "i": 59,
+  "cls": "COMM",
+  "pid": "p-sf9a03ab1",
+  "start": 1001.522,
+  "end": 1005.73,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 6,
+   "t": 1003.63,
+   "off": -2.11
+  },
+  "fuzzy": {
+   "score": 1.0,
+   "t": 1002.89,
+   "off": -1.37
+  },
+  "rate": 1.43
+ },
+ {
+  "i": 60,
+  "cls": "SUTRA",
+  "pid": "p-s3a199806",
+  "start": 1005.73,
+  "end": 1007.54,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.292,
+   "t": 1006.07,
+   "off": -0.34
+  },
+  "rate": 6.63
+ },
+ {
+  "i": 61,
+  "cls": "COMM",
+  "pid": "p-s604fbaca",
+  "start": 1007.54,
+  "end": 1041.79,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 12,
+   "t": 1008.71,
+   "off": -1.17
+  },
+  "fuzzy": {
+   "score": 0.993,
+   "t": 1008.71,
+   "off": -1.17
+  },
+  "rate": 3.27
+ },
+ {
+  "i": 62,
+  "cls": "SUTRA",
+  "pid": "p-s92e63359",
+  "start": 1041.79,
+  "end": 1053.02,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.914,
+   "t": 1041.53,
+   "off": 0.26
+  },
+  "rate": 2.76
+ },
+ {
+  "i": 63,
+  "cls": "COMM",
+  "pid": "p-sb945fa28",
+  "start": 1053.02,
+  "end": 1084.823,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.821,
+   "t": 1052.75,
+   "off": 0.27
+  },
+  "rate": 4.21
+ },
+ {
+  "i": 64,
+  "cls": "COMM",
+  "pid": "p-sd565ab4f",
+  "start": 1084.823,
+  "end": 1090.14,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.5,
+   "t": 1087.54,
+   "off": -2.72
+  },
+  "rate": 0.75
+ },
+ {
+  "i": 65,
+  "cls": "SUTRA",
+  "pid": "p-se5454775",
+  "start": 1090.14,
+  "end": 1100.046,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.743,
+   "t": 1089.94,
+   "off": 0.2
+  },
+  "rate": 2.83
+ },
+ {
+  "i": 66,
+  "cls": "COMM",
+  "pid": "p-sb95b32c9",
+  "start": 1100.046,
+  "end": 1112.2,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.236,
+   "t": 1107.84,
+   "off": -7.79
+  },
+  "rate": 10.2
+ },
+ {
+  "i": 67,
+  "cls": "COMM",
+  "pid": "p-sb9e1b407",
+  "start": 1112.2,
+  "end": 1190.17,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.729,
+   "t": 1114.13,
+   "off": -1.93
+  },
+  "rate": 2.41
+ },
+ {
+  "i": 68,
+  "cls": "SUTRA",
+  "pid": "p-s8a557813",
+  "start": 1190.17,
+  "end": 1191.46,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.167,
+   "t": 1190.37,
+   "off": -0.2
+  },
+  "rate": 9.3
+ },
+ {
+  "i": 69,
+  "cls": "COMM",
+  "pid": "p-sf211f488",
+  "start": 1191.46,
+  "end": 1224.063,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.979,
+   "t": 1192.93,
+   "off": -1.47
+  },
+  "rate": 3.8
+ },
+ {
+  "i": 70,
+  "cls": "SUTRA",
+  "pid": "p-s3961fff3",
+  "start": 1224.063,
+  "end": 1227.025,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.0,
+   "t": 1224.07,
+   "off": -0.01
+  },
+  "rate": 10.13
+ },
+ {
+  "i": 71,
+  "cls": "COMM",
+  "pid": "p-sfb746480",
+  "start": 1227.025,
+  "end": 1263.436,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.693,
+   "t": 1227.28,
+   "off": -0.25
+  },
+  "rate": 2.61
+ },
+ {
+  "i": 72,
+  "cls": "COMM",
+  "pid": "p-s1c73d263",
+  "start": 1263.436,
+  "end": 1267.24,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 6,
+   "t": 1265.45,
+   "off": -2.01
+  },
+  "fuzzy": {
+   "score": 1.0,
+   "t": 1264.64,
+   "off": -1.2
+  },
+  "rate": 1.58
+ },
+ {
+  "i": 73,
+  "cls": "SUTRA",
+  "pid": "p-sfbe735d6",
+  "start": 1267.24,
+  "end": 1271.164,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.793,
+   "t": 1267.27,
+   "off": -0.03
+  },
+  "rate": 4.08
+ },
+ {
+  "i": 74,
+  "cls": "COMM",
+  "pid": "p-s92bfd28e",
+  "start": 1271.164,
+  "end": 1286.624,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.671,
+   "t": 1271.36,
+   "off": -0.2
+  },
+  "rate": 3.82
+ },
+ {
+  "i": 75,
+  "cls": "SUTRA",
+  "pid": "p-s797bf7aa",
+  "start": 1286.624,
+  "end": 1291.919,
+  "conf": 0.833,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.564,
+   "t": 1288.35,
+   "off": -1.73
+  },
+  "rate": 3.02
+ },
+ {
+  "i": 76,
+  "cls": "COMM",
+  "pid": "p-s049f76f0",
+  "start": 1291.919,
+  "end": 1326.795,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.771,
+   "t": 1294.65,
+   "off": -2.73
+  },
+  "rate": 3.47
+ },
+ {
+  "i": 77,
+  "cls": "SUTRA",
+  "pid": "p-sf2097cec",
+  "start": 1326.795,
+  "end": 1329.42,
+  "conf": 0.0,
+  "zero": false,
+  "d": [
+   "fat? 語速 0.38095238095238093 字/s（可能吞鄰段）"
+  ],
+  "fuzzy": {
+   "score": 0.0,
+   "t": 1327.8,
+   "off": -1.0
+  },
+  "rate": 0.38
+ },
+ {
+  "i": 78,
+  "cls": "SUTRA",
+  "pid": "p-s35da7c9a",
+  "start": 1329.42,
+  "end": 1330.256,
+  "conf": 0.0,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "rate": 16.75
+ },
+ {
+  "i": 79,
+  "cls": "COMM",
+  "pid": "p-s1a1039d8",
+  "start": 1330.256,
+  "end": 1338.1,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 6,
+   "t": 1332.51,
+   "off": -2.25
+  },
+  "fuzzy": {
+   "score": 0.914,
+   "t": 1332.51,
+   "off": -2.25
+  },
+  "rate": 2.93
+ },
+ {
+  "i": 80,
+  "cls": "COMM",
+  "pid": "p-s532362a7",
+  "start": 1338.1,
+  "end": 1368.39,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.907,
+   "t": 1338.0,
+   "off": 0.1
+  },
+  "rate": 3.53
+ },
+ {
+  "i": 81,
+  "cls": "COMM",
+  "pid": "p-s66b12e58",
+  "start": 1368.39,
+  "end": 1381.44,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.921,
+   "t": 1370.65,
+   "off": -2.26
+  },
+  "rate": 2.99
+ },
+ {
+  "i": 82,
+  "cls": "COMM",
+  "pid": "p-sf95cfae6",
+  "start": 1381.44,
+  "end": 1390.81,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.793,
+   "t": 1383.5,
+   "off": -2.06
+  },
+  "rate": 1.92
+ },
+ {
+  "i": 83,
+  "cls": "COMM",
+  "pid": "p-s665a76d7",
+  "start": 1390.81,
+  "end": 1413.523,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.743,
+   "t": 1390.55,
+   "off": 0.26
+  },
+  "rate": 3.83
+ },
+ {
+  "i": 84,
+  "cls": "COMM",
+  "pid": "p-s7ceb2915",
+  "start": 1413.523,
+  "end": 1423.547,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.9,
+   "t": 1414.87,
+   "off": -1.35
+  },
+  "rate": 3.89
+ },
+ {
+  "i": 85,
+  "cls": "COMM",
+  "pid": "p-secd67b7d",
+  "start": 1423.547,
+  "end": 1454.54,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 6,
+   "t": 1425.54,
+   "off": -1.99
+  },
+  "fuzzy": {
+   "score": 0.879,
+   "t": 1424.44,
+   "off": -0.89
+  },
+  "rate": 2.97
+ },
+ {
+  "i": 86,
+  "cls": "COMM",
+  "pid": "p-s44c77da9",
+  "start": 1454.54,
+  "end": 1487.04,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 6,
+   "t": 1456.15,
+   "off": -1.61
+  },
+  "fuzzy": {
+   "score": 0.986,
+   "t": 1455.75,
+   "off": -1.21
+  },
+  "rate": 3.42
+ },
+ {
+  "i": 87,
+  "cls": "COMM",
+  "pid": "p-sdc514ae3",
+  "start": 1487.04,
+  "end": 1505.118,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.907,
+   "t": 1486.9,
+   "off": 0.14
+  },
+  "rate": 4.43
+ },
+ {
+  "i": 88,
+  "cls": "COMM",
+  "pid": "p-seafafd63",
+  "start": 1505.118,
+  "end": 1513.7,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.533,
+   "t": 1507.69,
+   "off": -2.57
+  },
+  "rate": 1.05
+ },
+ {
+  "i": 89,
+  "cls": "SUTRA",
+  "pid": "p-sd9d1845c",
+  "start": 1513.7,
+  "end": 1516.071,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.457,
+   "t": 1513.49,
+   "off": 0.21
+  },
+  "rate": 7.59
+ },
+ {
+  "i": 90,
+  "cls": "COMM",
+  "pid": "p-sf0369c4d",
+  "start": 1516.071,
+  "end": 1533.14,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 7,
+   "t": 1517.74,
+   "off": -1.67
+  },
+  "fuzzy": {
+   "score": 0.986,
+   "t": 1517.74,
+   "off": -1.67
+  },
+  "rate": 4.45
+ },
+ {
+  "i": 91,
+  "cls": "COMM",
+  "pid": "p-s0c05d89c",
+  "start": 1533.14,
+  "end": 1533.82,
+  "conf": 1.0,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "rate": 4.41
+ },
+ {
+  "i": 92,
+  "cls": "SUTRA",
+  "pid": "p-s168521d4",
+  "start": 1533.82,
+  "end": 1543.206,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.629,
+   "t": 1535.94,
+   "off": -2.12
+  },
+  "rate": 3.09
+ },
+ {
+  "i": 93,
+  "cls": "COMM",
+  "pid": "p-s0813168c",
+  "start": 1543.206,
+  "end": 1566.157,
+  "conf": 0.833,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.843,
+   "t": 1544.97,
+   "off": -1.76
+  },
+  "rate": 3.14
+ },
+ {
+  "i": 94,
+  "cls": "SUTRA",
+  "pid": "p-saf1a5cd4",
+  "start": 1566.157,
+  "end": 1567.608,
+  "conf": 0.85,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "rate": 2.76
+ },
+ {
+  "i": 95,
+  "cls": "COMM",
+  "pid": "p-s4a6e1e4e",
+  "start": 1567.608,
+  "end": 1573.08,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.883,
+   "t": 1568.96,
+   "off": -1.35
+  },
+  "rate": 2.19
+ },
+ {
+  "i": 96,
+  "cls": "SUTRA",
+  "pid": "p-s063d8101",
+  "start": 1573.08,
+  "end": 1573.42,
+  "conf": 0.5,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "rate": 16.0
+ },
+ {
+  "i": 97,
+  "cls": "COMM",
+  "pid": "p-saf3d4266",
+  "start": 1573.42,
+  "end": 1585.53,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 1.0,
+   "t": 1575.22,
+   "off": -1.8
+  },
+  "rate": 2.64
+ },
+ {
+  "i": 98,
+  "cls": "SUTRA",
+  "pid": "p-s7050c0a1",
+  "start": 1585.53,
+  "end": 1587.78,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": -0.067,
+   "t": 1585.36,
+   "off": 0.17
+  },
+  "rate": 4.0
+ },
+ {
+  "i": 99,
+  "cls": "COMM",
+  "pid": "p-s8adf7a0f",
+  "start": 1587.78,
+  "end": 1606.446,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.764,
+   "t": 1587.56,
+   "off": 0.22
+  },
+  "rate": 3.54
+ },
+ {
+  "i": 100,
+  "cls": "SUTRA",
+  "pid": "p-s10fc951a",
+  "start": 1606.446,
+  "end": 1622.59,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.693,
+   "t": 1608.01,
+   "off": -1.56
+  },
+  "rate": 1.11
+ },
+ {
+  "i": 101,
+  "cls": "COMM",
+  "pid": "p-s026235cc",
+  "start": 1622.59,
+  "end": 1622.77,
+  "conf": 0.0,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）",
+   "COMM 零寬/近零寬"
+  ],
+  "rate": 2.0
+ },
+ {
+  "i": 102,
+  "cls": "COMM",
+  "pid": "p-sd88ce478",
+  "start": 1622.77,
+  "end": 1627.183,
+  "conf": 0.0,
+  "zero": false,
+  "d": [
+   "impossible rate 14.049399501472886 字/s"
+  ],
+  "fuzzy": {
+   "score": 0.171,
+   "t": 1622.53,
+   "off": 0.24
+  },
+  "rate": 14.05
+ },
+ {
+  "i": 103,
+  "cls": "SUTRA",
+  "pid": "p-s627d6af2",
+  "start": 1627.183,
+  "end": 1630.823,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.233,
+   "t": 1628.94,
+   "off": -1.76
+  },
+  "rate": 3.3
+ },
+ {
+  "i": 104,
+  "cls": "COMM",
+  "pid": "p-s25413493",
+  "start": 1630.823,
+  "end": 1638.558,
+  "conf": 0.85,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.736,
+   "t": 1632.23,
+   "off": -1.41
+  },
+  "rate": 3.49
+ },
+ {
+  "i": 105,
+  "cls": "SUTRA",
+  "pid": "p-sccfa044c",
+  "start": 1638.558,
+  "end": 1643.45,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.45,
+   "t": 1640.46,
+   "off": -1.9
+  },
+  "rate": 3.07
+ },
+ {
+  "i": 106,
+  "cls": "COMM",
+  "pid": "p-s30649a33",
+  "start": 1643.45,
+  "end": 1677.25,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.771,
+   "t": 1644.7,
+   "off": -1.25
+  },
+  "rate": 3.96
+ },
+ {
+  "i": 107,
+  "cls": "SUTRA",
+  "pid": "p-s6cc893d0",
+  "start": 1677.25,
+  "end": 1680.57,
+  "conf": 0.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.375,
+   "t": 1678.94,
+   "off": -1.69
+  },
+  "rate": 3.61
+ },
+ {
+  "i": 108,
+  "cls": "COMM",
+  "pid": "p-s16e5f924",
+  "start": 1680.57,
+  "end": 1700.274,
+  "conf": 0.833,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.836,
+   "t": 1681.92,
+   "off": -1.35
+  },
+  "rate": 4.06
+ },
+ {
+  "i": 109,
+  "cls": "COMM",
+  "pid": "p-s1c8847c5",
+  "start": 1700.274,
+  "end": 1701.792,
+  "conf": 1.0,
+  "zero": false,
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "rate": 1.98
+ },
+ {
+  "i": 110,
+  "cls": "SUTRA",
+  "pid": "p-s8f6d4c67",
+  "start": 1701.792,
+  "end": 1707.268,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 7,
+   "t": 1703.59,
+   "off": -1.8
+  },
+  "fuzzy": {
+   "score": 0.693,
+   "t": 1703.11,
+   "off": -1.32
+  },
+  "rate": 2.92
+ },
+ {
+  "i": 111,
+  "cls": "COMM",
+  "pid": "p-s5fade788",
+  "start": 1707.268,
+  "end": 1722.19,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.879,
+   "t": 1709.05,
+   "off": -1.78
+  },
+  "rate": 4.42
+ },
+ {
+  "i": 112,
+  "cls": "COMM",
+  "pid": "p-s2e3a0790",
+  "start": 1722.19,
+  "end": 1748.77,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 14,
+   "t": 1723.62,
+   "off": -1.43
+  },
+  "fuzzy": {
+   "score": 1.0,
+   "t": 1723.38,
+   "off": -1.19
+  },
+  "rate": 3.88
+ },
+ {
+  "i": 113,
+  "cls": "COMM",
+  "pid": "p-s0687a7bc",
+  "start": 1748.77,
+  "end": 1776.5,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.307,
+   "t": 1762.65,
+   "off": -13.88
+  },
+  "rate": 4.94
+ },
+ {
+  "i": 114,
+  "cls": "SUTRA",
+  "pid": "p-s0852f7ac",
+  "start": 1776.5,
+  "end": 1786.52,
+  "conf": 0.667,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.814,
+   "t": 1778.11,
+   "off": -1.61
+  },
+  "rate": 3.19
+ },
+ {
+  "i": 115,
+  "cls": "COMM",
+  "pid": "p-se1cf998a",
+  "start": 1786.52,
+  "end": 1815.2,
+  "conf": 1.0,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.95,
+   "t": 1788.13,
+   "off": -1.61
+  },
+  "rate": 4.43
+ },
+ {
+  "i": 116,
+  "cls": "COMM",
+  "pid": "p-sce99c49a",
+  "start": 1815.2,
+  "end": 1848.53,
+  "conf": 0.833,
+  "zero": false,
+  "d": [],
+  "fuzzy": {
+   "score": 0.707,
+   "t": 1816.22,
+   "off": -1.02
+  },
+  "rate": 3.81
+ },
+ {
+  "i": 117,
+  "cls": "COMM",
+  "pid": "p-s8c1e1aa9",
+  "start": 1848.53,
+  "end": 1875.66,
+  "conf": 0.8,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 13,
+   "t": 1850.09,
+   "off": -1.56
+  },
+  "fuzzy": {
+   "score": 0.929,
+   "t": 1850.09,
+   "off": -1.56
+  },
+  "rate": 4.42
+ },
+ {
+  "i": 118,
+  "cls": "COMM",
+  "pid": "p-se3c871e1",
+  "start": 1875.66,
+  "end": 1878.385,
+  "conf": 0.5,
+  "zero": false,
+  "d": [],
+  "verb": {
+   "m": 9,
+   "t": 1877.37,
+   "off": -1.71
+  },
+  "fuzzy": {
+   "score": 0.133,
+   "t": 1875.97,
+   "off": -0.31
+  },
+  "rate": 3.3
+ }
+]

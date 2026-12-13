@@ -1,0 +1,104 @@
+[
+ {
+  "i": 3,
+  "cls": "SUTRA",
+  "pid": "p-sef6e4cfc",
+  "start": 12.809,
+  "end": 17.931,
+  "conf": 0.85,
+  "zero": false,
+  "text": "阿难闻已，重复悲泪，五体投地，长跪合掌，而白佛言：“自我从佛发心出家，恃佛威神，",
+  "d": [
+   "impossible rate 13.276064037485353 字/s"
+  ],
+  "fix": null,
+  "rate": 13.28,
+  "fuzzy": {
+   "score": 0.779,
+   "t": 12.94
+  }
+ },
+ {
+  "i": 44,
+  "cls": "COMM",
+  "pid": "p-s31fddb77",
+  "start": 790.304,
+  "end": 792.27,
+  "conf": 0.85,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.53
+ },
+ {
+  "i": 55,
+  "cls": "SUTRA",
+  "pid": "p-s9221d23d",
+  "start": 986.513,
+  "end": 987.41,
+  "conf": 0.85,
+  "zero": false,
+  "text": "我实眼观，五轮指端，屈握示人，“故有拳相",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 17.84
+ },
+ {
+  "i": 56,
+  "cls": "COMM",
+  "pid": "p-s99f64de0",
+  "start": 987.41,
+  "end": 1005.96,
+  "conf": 0.85,
+  "zero": false,
+  "text": "我是用眼睛看到的。五轮指，佛的叫五轮指。手指屈握，变成拳，然后示给人看。”所以它",
+  "d": [
+   "late 0.22s → run-onset 987.19"
+  ],
+  "fix": {
+   "start": 987.19
+  },
+  "rate": 2.1,
+  "verb": {
+   "m": 8,
+   "t": 987.19,
+   "off": 0.22,
+   "n_occ": 1
+  }
+ },
+ {
+  "i": 77,
+  "cls": "SUTRA",
+  "pid": "p-s23220784",
+  "start": 1193.19,
+  "end": 1193.97,
+  "conf": 0.8,
+  "zero": false,
+  "text": "见何亏损”？",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 5.13
+ },
+ {
+  "i": 88,
+  "cls": "COMM",
+  "pid": "p-sc97da801",
+  "start": 1292.639,
+  "end": 1293.42,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 3.84
+ }
+]

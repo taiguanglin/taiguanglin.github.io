@@ -1,0 +1,130 @@
+[
+ {
+  "i": 37,
+  "cls": "COMM",
+  "pid": "p-s0b479ca5",
+  "start": 559.76,
+  "end": 600.996,
+  "conf": 0.0,
+  "zero": false,
+  "text": "那么到这里是十番显见中的第七个——见性无碍。下面是开始讲第八个——见性不分。那么",
+  "d": [
+   "fuzzy-early? -10.92s"
+  ],
+  "fix": null,
+  "rate": 3.71,
+  "fuzzy": {
+   "score": 0.393,
+   "t": 570.68
+  }
+ },
+ {
+  "i": 53,
+  "cls": "COMM",
+  "pid": "p-se8eac071",
+  "start": 909.242,
+  "end": 910.56,
+  "conf": 0.0,
+  "zero": false,
+  "text": "接着说，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.28
+ },
+ {
+  "i": 67,
+  "cls": "COMM",
+  "pid": "p-s3fa3464b",
+  "start": 1043.181,
+  "end": 1044.2,
+  "conf": 0.0,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.94
+ },
+ {
+  "i": 90,
+  "cls": "COMM",
+  "pid": "p-s23475566",
+  "start": 1352.443,
+  "end": 1353.602,
+  "conf": 0.0,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.59
+ },
+ {
+  "i": 118,
+  "cls": "SUTRA",
+  "pid": "p-sddc75cdb",
+  "start": 1746.38,
+  "end": 1748.418,
+  "conf": 0.0,
+  "zero": false,
+  "text": "安慰阿难及诸大众",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 3.93
+ },
+ {
+  "i": 119,
+  "cls": "COMM",
+  "pid": "p-scd815a8d",
+  "start": 1748.418,
+  "end": 1750.46,
+  "conf": 0.0,
+  "zero": false,
+  "text": "，安慰他们说，阿难和大众们说。",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 5.88
+ },
+ {
+  "i": 120,
+  "cls": "SUTRA",
+  "pid": "p-sa0fc3924",
+  "start": 1750.46,
+  "end": 1757.631,
+  "conf": 0.0,
+  "zero": false,
+  "text": "诸善男子，无上法王是真实语，如所如说，不诳不妄，非末伽梨四种不死矫乱论议。汝谛思",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 5.58
+ },
+ {
+  "i": 121,
+  "cls": "COMM",
+  "pid": "p-sb8f09751",
+  "start": 1757.631,
+  "end": 1808.27,
+  "conf": 0.0,
+  "zero": false,
+  "text": "善男子们，“无上法王”，这是在指自己，佛在指自己，是真实语，说的是真话。“如所如",
+  "d": [
+   "fuzzy-early? -43.07s"
+  ],
+  "fix": null,
+  "rate": 3.16,
+  "fuzzy": {
+   "score": 0.207,
+   "t": 1800.7
+  }
+ }
+]

@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 12,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "d6f95308777b88c04854fca6faa6b1ab99d1d48838e73d12664dc96f0c9843e7",
+  "sandbox_sha256": "384ae955a31e6a5535d42af332b1c285913682010616402606e9e9ba6f0c9148",
+  "actual_SoT_sha256": "384ae955a31e6a5535d42af332b1c285913682010616402606e9e9ba6f0c9148",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    103,
+    0,
+    0
+  ],
+  "structural_sha256": "470384e28a70184e67d20128cd6203a7f74b42b6c9543084b60b492c655dbffe",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "short_fat_disposition": {
+    "i": 96,
+    "reason": "SUTRA/COMM interleaving; not a chain defect"
+  },
+  "review": {
+    "initial_rows": 103,
+    "root_review_rows": 103,
+    "verdicts": {
+      "accept": 103,
+      "replace": 0,
+      "note_fix": 0
+    },
+    "second_half_rows": 52
+  },
+  "change_summary": {
+    "rows": 103,
+    "start_changed": 0,
+    "metadata_rows_applied": 103,
+    "old_lead_median": 0.228,
+    "new_lead_median": 0.292,
+    "old_late_lt_minus_0_3": 0,
+    "new_late_lt_minus_0_3": 0,
+    "old_pause_supported": 84,
+    "new_pause_supported": 84,
+    "methods": {
+      "dtw-evid": 69,
+      "interp": 34
+    },
+    "mapping": {
+      "clip_direct_head": 11,
+      "manual_text_only": 3,
+      "exact_char": 69,
+      "local_offset_estimate": 20
+    },
+    "low_confidence_indices": [
+      8,
+      9,
+      12,
+      13,
+      15,
+      16,
+      21,
+      27,
+      28,
+      29,
+      32,
+      40,
+      41,
+      44,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      57,
+      58,
+      62,
+      63,
+      65,
+      66,
+      67,
+      74,
+      75,
+      77,
+      78,
+      81,
+      83,
+      84,
+      89,
+      90,
+      94,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "negative_lead_indices": [
+      {
+        "i": 52,
+        "lead": -0.04
+      },
+      {
+        "i": 53,
+        "lead": -0.185
+      },
+      {
+        "i": 63,
+        "lead": -0.16
+      },
+      {
+        "i": 66,
+        "lead": -0.03
+      },
+      {
+        "i": 88,
+        "lead": -0.13
+      },
+      {
+        "i": 98,
+        "lead": -0.01
+      },
+      {
+        "i": 100,
+        "lead": -0.02
+      }
+    ]
+  },
+  "metric": {
+    "late_disposition": "i9/i27 false positives; clip leads 0/+0.162",
+    "pause_support": "84→84 unchanged"
+  },
+  "span": {
+    "span_ok": 84,
+    "skip_ok": 2,
+    "span_bad": 3,
+    "unknown": 16,
+    "residuals": "i79/i88/i90 previous/requoted text; 16 unknown adjudicated"
+  },
+  "pin": {
+    "verbatim_verifiable": 20,
+    "pinned": 2,
+    "lead_in": 18,
+    "bleed": 0
+  },
+  "batch_and_milli": {
+    "chain_breaks": 0,
+    "read_no_evidence": 0
+  },
+  "limitations": [
+    "Agent candidate only; user has not confirmed/reviewed L12",
+    "34 interp rows including 12 unparsed-note rows and 3 text-only rows need earcheck",
+    "3 overlap pairs lack >=4 identical chars; 20 have individual timestamp outliers; synthetic END never used"
+  ]
+}

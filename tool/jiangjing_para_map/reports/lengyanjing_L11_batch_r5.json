@@ -1,0 +1,136 @@
+[
+ {
+  "i": 30,
+  "cls": "COMM",
+  "pid": "p-s504eb8f0",
+  "start": 632.036,
+  "end": 635.198,
+  "conf": 0.8,
+  "zero": false,
+  "text": "然后往下看，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.58
+ },
+ {
+  "i": 33,
+  "cls": "COMM",
+  "pid": "p-s3c4be9bd",
+  "start": 650.176,
+  "end": 651.31,
+  "conf": 0.85,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.65
+ },
+ {
+  "i": 44,
+  "cls": "COMM",
+  "pid": "p-s3a1781e8",
+  "start": 803.13,
+  "end": 804.65,
+  "conf": 0.85,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.97
+ },
+ {
+  "i": 51,
+  "cls": "SUTRA",
+  "pid": "p-sab25fef8",
+  "start": 975.937,
+  "end": 977.58,
+  "conf": 0.85,
+  "zero": false,
+  "text": "佛言：“如是。”",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.43
+ },
+ {
+  "i": 58,
+  "cls": "SUTRA",
+  "pid": "p-s0ac94397",
+  "start": 1050.197,
+  "end": 1051.26,
+  "conf": 0.85,
+  "zero": false,
+  "text": "“汝今何见？”",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 3.76
+ },
+ {
+  "i": 83,
+  "cls": "COMM",
+  "pid": "p-seeb1cdca",
+  "start": 1291.166,
+  "end": 1292.28,
+  "conf": 0.85,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.69
+ },
+ {
+  "i": 93,
+  "cls": "COMM",
+  "pid": "p-sb30a1f8d",
+  "start": 1397.641,
+  "end": 1399.12,
+  "conf": 0.85,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.03
+ },
+ {
+  "i": 106,
+  "cls": "COMM",
+  "pid": "p-s5f932f2b",
+  "start": 1555.863,
+  "end": 1556.25,
+  "conf": 0.85,
+  "zero": false,
+  "text": "然后，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 4.0
+ },
+ {
+  "i": 114,
+  "cls": "COMM",
+  "pid": "p-s561247b0",
+  "start": 1619.723,
+  "end": 1619.723,
+  "conf": 0.85,
+  "zero": true,
+  "text": "然后，",
+  "d": [
+   "COMM 零寬（永不 zero：需重錨或人工確認）"
+  ],
+  "fix": null
+ }
+]

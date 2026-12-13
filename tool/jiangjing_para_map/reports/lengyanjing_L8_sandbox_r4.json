@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 8,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "c92b26b474037024f2c5366fbdc25c05fb52b626f18e6ce28aac0717aea6ab88",
+  "sandbox_sha256": "5460d206ade667ce50003015fc66b612c9b7f0a7b39b7fdf1a690ef289c190c1",
+  "actual_SoT_sha256": "5460d206ade667ce50003015fc66b612c9b7f0a7b39b7fdf1a690ef289c190c1",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    95,
+    0,
+    0
+  ],
+  "structural_sha256": "392503514f9dba96e471a36fe67b1340fa7eb862666da0ea87c5ee01e85f61d7",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "initial_rows": 95,
+    "root_review_rows": 95,
+    "verdicts": {
+      "accept": 95,
+      "replace": 0,
+      "note_fix": 0
+    },
+    "second_half_rows": 48
+  },
+  "change_summary": {
+    "rows": 95,
+    "start_changed": 4,
+    "metadata_rows_applied": 95,
+    "old_lead_median": 0.33,
+    "new_lead_median": 0.37,
+    "old_late_lt_minus_0_3": 5,
+    "new_late_lt_minus_0_3": 0,
+    "old_pause_supported": 79,
+    "new_pause_supported": 77,
+    "methods": {
+      "dtw-evid": 75,
+      "interp": 20
+    },
+    "mapping": {
+      "local_offset_estimate": 17,
+      "manual_clip_context": 5,
+      "exact_char": 73
+    },
+    "low_confidence_indices": [
+      6,
+      11,
+      12,
+      15,
+      18,
+      20,
+      27,
+      33,
+      34,
+      39,
+      41,
+      42,
+      52,
+      55,
+      58,
+      63,
+      73,
+      84,
+      85,
+      89,
+      92,
+      103
+    ],
+    "negative_lead_indices": [
+      {
+        "i": 83,
+        "lead": -0.025
+      }
+    ]
+  },
+  "limitations": [
+    "Agent candidate only; user has not confirmed/reviewed this lecture",
+    "local-offset/contact estimates need earcheck",
+    "synthetic END never used as contact golden",
+    "Pause support 79→77 intentional: old pauses swallow own first; i62 selects earlier strict",
+    "i104 confirmed zero unchanged",
+    "metric late i9/i33/i35/i56 disproved by positive clip leads"
+  ],
+  "metric": {
+    "late_disposition": "i9/i33/i35/i56 all false positives by clip lead"
+  },
+  "span": {
+    "span_ok": 90,
+    "skip_ok": 9,
+    "span_bad": 2,
+    "unknown": 4
+  },
+  "pin": {
+    "verbatim_verifiable": 28,
+    "pinned": 1,
+    "lead_in": 27,
+    "bleed": 0
+  },
+  "batch_and_milli": {
+    "chain_breaks": 0,
+    "confirmed_zero_i104": true
+  }
+}

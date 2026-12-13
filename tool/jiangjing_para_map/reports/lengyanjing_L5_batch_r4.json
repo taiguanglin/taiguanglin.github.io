@@ -1,0 +1,160 @@
+[
+ {
+  "i": 19,
+  "cls": "COMM",
+  "pid": "p-s0bd1d979",
+  "start": 367.327,
+  "end": 368.8,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.04
+ },
+ {
+  "i": 25,
+  "cls": "COMM",
+  "pid": "p-sc9d43d52",
+  "start": 478.026,
+  "end": 479.948,
+  "conf": 0.9,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.56
+ },
+ {
+  "i": 29,
+  "cls": "COMM",
+  "pid": "p-sf1bad81f",
+  "start": 534.824,
+  "end": 536.6,
+  "conf": 0.9,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.69
+ },
+ {
+  "i": 39,
+  "cls": "COMM",
+  "pid": "p-sc9ed0b49",
+  "start": 740.736,
+  "end": 782.883,
+  "conf": 0.8,
+  "zero": false,
+  "text": "佛说，“善哉！阿难”，就是很好，非常好，你应当知道，“一切众生从无始来，生死相续",
+  "d": [
+   "fuzzy-early? -20.05s"
+  ],
+  "fix": null,
+  "rate": 3.87,
+  "fuzzy": {
+   "score": 0.229,
+   "t": 760.79
+  }
+ },
+ {
+  "i": 45,
+  "cls": "COMM",
+  "pid": "p-scf331aaa",
+  "start": 908.404,
+  "end": 909.08,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 4.44
+ },
+ {
+  "i": 50,
+  "cls": "COMM",
+  "pid": "p-s36fe6459",
+  "start": 955.475,
+  "end": 956.83,
+  "conf": 0.9,
+  "zero": false,
+  "text": "然后后面说，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 3.69
+ },
+ {
+  "i": 65,
+  "cls": "COMM",
+  "pid": "p-s4c776824",
+  "start": 1240.084,
+  "end": 1241.789,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.76
+ },
+ {
+  "i": 70,
+  "cls": "COMM",
+  "pid": "p-s5e5f81c4",
+  "start": 1326.703,
+  "end": 1328.39,
+  "conf": 0.9,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.78
+ },
+ {
+  "i": 80,
+  "cls": "COMM",
+  "pid": "p-s6493f4dc",
+  "start": 1487.16,
+  "end": 1517.06,
+  "conf": 0.9,
+  "zero": false,
+  "text": "然后所以要遇到正法呢，在《圆觉经》里说了，你得先有求善知识的心、求正法的心，这样",
+  "d": [
+   "fuzzy-early? -5.53s"
+  ],
+  "fix": null,
+  "rate": 3.88,
+  "fuzzy": {
+   "score": 0.636,
+   "t": 1492.69
+  }
+ },
+ {
+  "i": 85,
+  "cls": "SUTRA",
+  "pid": "p-s924ed14a",
+  "start": 1580.144,
+  "end": 1590.907,
+  "conf": 0.8,
+  "zero": false,
+  "text": "阿难白佛言世尊：“一切世间十种异生，同将识心居在身内。纵观如来，青莲花眼，亦在佛",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 3.25
+ }
+]

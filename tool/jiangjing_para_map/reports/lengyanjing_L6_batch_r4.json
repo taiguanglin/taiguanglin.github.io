@@ -1,0 +1,100 @@
+[
+ {
+  "i": 14,
+  "cls": "COMM",
+  "pid": "p-sd6c40e6a",
+  "start": 86.905,
+  "end": 88.944,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.47
+ },
+ {
+  "i": 17,
+  "cls": "COMM",
+  "pid": "p-sb2e628bc",
+  "start": 113.417,
+  "end": 114.562,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.62
+ },
+ {
+  "i": 24,
+  "cls": "COMM",
+  "pid": "p-s6042bb62",
+  "start": 169.462,
+  "end": 171.051,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.89
+ },
+ {
+  "i": 58,
+  "cls": "COMM",
+  "pid": "p-s3a485d78",
+  "start": 659.178,
+  "end": 660.712,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一段，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.96
+ },
+ {
+  "i": 62,
+  "cls": "COMM",
+  "pid": "p-s3c04761b",
+  "start": 720.046,
+  "end": 721.45,
+  "conf": 0.8,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 2.14
+ },
+ {
+  "i": 89,
+  "cls": "COMM",
+  "pid": "p-se4e0d48b",
+  "start": 1225.76,
+  "end": 1274.859,
+  "conf": 0.8,
+  "zero": false,
+  "text": "我现在又有这样的想法了。我们众生的身体，“腑脏在中”，内脏在身体里边，“窍穴之外",
+  "d": [
+   "late 0.16s → run-onset 1225.6"
+  ],
+  "fix": {
+   "start": 1225.6
+  },
+  "rate": 2.65,
+  "verb": {
+   "m": 11,
+   "t": 1225.6,
+   "off": 0.16,
+   "n_occ": 1
+  }
+ }
+]

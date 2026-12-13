@@ -1,0 +1,26 @@
+[
+  {
+    "i": 66,
+    "start": 1025.6,
+    "own": 1025.87,
+    "method": "dtw-evid",
+    "conf": 0.85,
+    "selected_pause": {
+      "kind": "strict",
+      "start": 1025.410229,
+      "end": 1025.750292
+    },
+    "reason": "舊note漏配：阿難繼續問自阿@1025.87起，strict 1025.410229–1025.750292貼近段頭",
+    "old_start": 1026.44
+  },
+  {
+    "i": 90,
+    "start": 1411.6,
+    "own": 1411.9,
+    "method": "interp",
+    "conf": 0.8,
+    "selected_pause": null,
+    "reason": "舊note漏配：所以接著說自所@1411.90起，前段哈@1411.26後contact",
+    "old_start": 1414.103
+  }
+]

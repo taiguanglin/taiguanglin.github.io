@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "series": "lengyanjing",
+  "lecture": 11,
+  "passed": true,
+  "review_mode": "root_only_recheck_not_independent_reviewer",
+  "baseline_sha256": "0e46bce6701ac8dd1b54506dc0fcf699b1a766952ec1d88a9533cbdb6f63292c",
+  "sandbox_sha256": "d6f95308777b88c04854fca6faa6b1ab99d1d48838e73d12664dc96f0c9843e7",
+  "actual_SoT_sha256": "d6f95308777b88c04854fca6faa6b1ab99d1d48838e73d12664dc96f0c9843e7",
+  "actual_matches_sandbox": true,
+  "apply_changes": [
+    117,
+    0,
+    0
+  ],
+  "structural_sha256": "78ba2028b86c4f5e82f8300815a2cba8a8b1a03f3b43945748284d35ce24d6d8",
+  "structural_checks": {
+    "table_exact_unconfirmed_coverage": true,
+    "non_target_canonical_identical": true,
+    "pid_text_unchanged": true,
+    "reviewed_unchanged": true,
+    "confirmed_byte_identical": true,
+    "no_confirmed_added": true,
+    "all_numbers_finite": true,
+    "no_new_start_inversions": true,
+    "no_negative_spans": true,
+    "zero_consistent": true,
+    "read_chain_linked": true,
+    "last_read_end_duration": true,
+    "table_values_match": true,
+    "confirmed_left_boundary_unchanged": true
+  },
+  "review": {
+    "initial_rows": 117,
+    "root_review_rows": 117,
+    "verdicts": {
+      "accept": 117,
+      "replace": 0,
+      "note_fix": 0
+    },
+    "second_half_rows": 59
+  },
+  "change_summary": {
+    "rows": 117,
+    "start_changed": 0,
+    "metadata_rows_applied": 117,
+    "old_lead_median": 0.409,
+    "new_lead_median": 0.42,
+    "old_late_lt_minus_0_3": 5,
+    "new_late_lt_minus_0_3": 0,
+    "old_pause_supported": 95,
+    "new_pause_supported": 95,
+    "methods": {
+      "interp": 29,
+      "dtw-evid": 88
+    },
+    "mapping": {
+      "manual_clip_context": 5,
+      "local_offset_estimate": 29,
+      "exact_char": 83
+    },
+    "low_confidence_indices": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      11,
+      16,
+      17,
+      21,
+      30,
+      31,
+      35,
+      38,
+      39,
+      52,
+      55,
+      61,
+      63,
+      64,
+      69,
+      71,
+      75,
+      79,
+      80,
+      81,
+      84,
+      85,
+      86,
+      89,
+      90,
+      94,
+      96,
+      97,
+      100,
+      101,
+      107,
+      116,
+      118
+    ],
+    "negative_lead_indices": [
+      {
+        "i": 16,
+        "lead": -0.2
+      }
+    ]
+  },
+  "metric": {
+    "late_disposition": "All five automated late flags disproved by manual own_first review; metric late i2/i36/i43/i46/i62 also positive clip leads",
+    "pause_support": "95→95 unchanged"
+  },
+  "span": {
+    "span_ok": 110,
+    "skip_ok": 2,
+    "tiny": 2,
+    "span_bad": 1,
+    "unknown": 5,
+    "residuals": "i96 previous repeated text; five unknown adjudicated"
+  },
+  "pin": {
+    "verbatim_verifiable": 26,
+    "pinned": 0,
+    "lead_in": 26,
+    "bleed": 0
+  },
+  "batch_and_milli": {
+    "chain_breaks": 0,
+    "short_read_i106": true,
+    "confirmed_zero_i114": true
+  },
+  "limitations": [
+    "Agent candidate only; user has not confirmed/reviewed L11",
+    "29 local-offset rows need earcheck",
+    "20 overlap pairs have individual timestamp outliers >0.3s; synthetic END never used as contact golden"
+  ]
+}

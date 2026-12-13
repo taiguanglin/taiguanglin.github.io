@@ -1,0 +1,51 @@
+[
+ {
+  "i": 59,
+  "cls": "COMM",
+  "pid": "p-sdf1b72c7",
+  "start": 951.978,
+  "end": 952.65,
+  "conf": 0.9,
+  "zero": false,
+  "text": "如果说多体的话，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 10.42
+ },
+ {
+  "i": 62,
+  "cls": "COMM",
+  "pid": "p-s9691fd7d",
+  "start": 985.824,
+  "end": 987.35,
+  "conf": 0.9,
+  "zero": false,
+  "text": "下一句，",
+  "d": [
+   "no-evidence（頭部逐字/拼音皆無窗內命中）"
+  ],
+  "fix": null,
+  "rate": 1.97
+ },
+ {
+  "i": 94,
+  "cls": "SUTRA",
+  "pid": "p-sae9f0157",
+  "start": 1616.45,
+  "end": 1639.156,
+  "conf": 0.9,
+  "zero": false,
+  "text": "何以故？如人以表，表为中时，东看则西，南观成北。表体既混，心应杂乱。",
+  "d": [
+   "引文瘦? 1.1891130097771565 字/s"
+  ],
+  "fix": null,
+  "rate": 1.19,
+  "fuzzy": {
+   "score": 0.907,
+   "t": 1618.21
+  }
+ }
+]
