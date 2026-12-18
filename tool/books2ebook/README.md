@@ -164,6 +164,32 @@ tool/word_audio_map2/.venv/bin/python tool/books2ebook/fix_lengyan_dropped_glyph
 → `gen_all.py` → `tool/daily_quotes/` 三支管線（`refresh_sample.py` →
 `select_1095.py --repair-urls` → `audit_quotes.py`）。
 
+### 全書「圖形字」掃描（`check_dropped_glyphs.py`）
+
+上述掉字是**點陣影像**；同類缺陷也可能是**向量路徑**（字被轉成圖形）。
+`check_dropped_glyphs.py` 會掃 `books/` 底下**所有** PDF，找出「字看得見、
+文字層卻沒有」的疑似字：
+
+```bash
+tool/word_audio_map2/.venv/bin/python tool/books2ebook/check_dropped_glyphs.py
+```
+
+- 判準：頁面上有一張小圖（≤60pt）或一塊形狀複雜的填色路徑（≥20 控制點、
+  4–30pt），落在文字行的高度帶內，且**左右最近的中文字**都是中文、間距
+  ≤30pt → 疑似圖形字（exit 1，印出頁碼與上下文）。
+- 刻意**不算**：整頁照片、頁邊固定位置的裝飾（《坐禪之問答錄》左右側長條、
+  《次世代版終極佛法》右邊章戳）、Word 修訂標記的高亮矩形、圖表的虛線。
+- ⚠️ 判定「左右」時要看**同一水平帶上的所有文字行**、且取**最近**的一個字：
+  掉字的影像常落在「前一個字」（自成一行）與「後文」兩行之間，只看第一行
+  會漏報（2026-12 實測漏報过一次，修過）。
+- 現況（2026-12-18）：**10 本全掃 → 0 命中**；修前的楞嚴經（陽性對照）→
+  精確抓到 11 處。
+- 守門：`tests/test_dropped_glyphs_scan.py`（合成 PDF 的陽性對照 ＋ 全書 0 命中）。
+
+⚠️ **測試不可用「檔案不存在就 return」**：守門測試曾因 `ROOT` 少算一層
+（tests→books2ebook→tool，應再到 repo 根）而**整個靜默跳過**——看起來有
+守門，其實沒有。找不到原檔＝失敗，必須讓它跳出來。
+
 ### 測試（段落跟播的建置契約）
 
 `tests/` 直接讀**版控中的建置產物**（`audio_map3/*.json` ＋ `ebook/*.html`）做端到端斷言，

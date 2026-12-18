@@ -19,14 +19,16 @@ import os
 
 import pymupdf
 
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
-    os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__)))))
 PDF = os.path.join(ROOT, "books", "09 Tai师父讲《楞严经》(未完).pdf")
 
 
 def _pdf_text():
-    if not os.path.exists(PDF):
-        return None
+    # ⚠️ **不可用「檔案不存在就 return」**：本測試曾因 ROOT 少算一層
+    # （tests→books2ebook→tool，應再到 repo 根）而**整個靜默跳過**，
+    # 等於沒有守門。找不到原檔＝失敗，必須讓它跳出來。
+    assert os.path.exists(PDF), "找不到原檔 PDF：%s" % PDF
     doc = pymupdf.open(PDF)
     try:
         return "".join(page.get_text() for page in doc)
@@ -37,8 +39,6 @@ def _pdf_text():
 def test_lengyanjing_pdf_text_layer_has_the_dropped_glyphs():
     """文字層必須有「孛 ×10、憫 ×1」——原本只有點陣影像，抽不出來。"""
     text = _pdf_text()
-    if text is None:
-        return
     assert text.count("孛") == 10, "「孛」應有 10 處，實得 %d" % text.count("孛")
     assert text.count("憫") == 1, "「憫」應有 1 處，實得 %d" % text.count("憫")
     for phrase in ("郁孛之象", "郁孛还尘", "犹恃憫怜"):
@@ -47,8 +47,7 @@ def test_lengyanjing_pdf_text_layer_has_the_dropped_glyphs():
 
 def test_lengyanjing_pdf_has_no_rasterised_dropped_glyph():
     """全書不得再有「圖片化的掉字」（修補工具跑 --check 應顯示無須修正）。"""
-    if not os.path.exists(PDF):
-        return
+    assert os.path.exists(PDF), "找不到原檔 PDF：%s" % PDF
     import fix_lengyan_dropped_glyphs as fixer
     doc = pymupdf.open(PDF)
     try:
