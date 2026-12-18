@@ -86,13 +86,44 @@
 
 **pid 是段落文字雜湊（`p-` + `md5(文字 + 段序)`）**——改動段落文字的正規化（空白掃描、
 標點、繁簡）就會換 pid，已校對的 `start/end` 會靜默失去跟播（注入器查不到元素、不報錯）。
-`2251ec4` 曾讓四十二章 10 個 confirmed 段失效。修正用 `sync_para_pids.py`（只改
-`pid`／`text`，時間與 `confirmed`／`zero` 不動），之後重建 `ebook/`：
+`2251ec4` 曾讓四十二章 10 個 confirmed 段失效。修正用 `sync_para_pids.py`，之後重建 `ebook/`：
 
 ```bash
 tool/word_audio_map2/.venv/bin/python tool/books2ebook/sync_para_pids.py           # 先檢查
 tool/word_audio_map2/.venv/bin/python tool/books2ebook/sync_para_pids.py --apply  # 再套用
 ```
+
+`sync_para_pids.py` 先按**文件順序**對齊 JSON 與電子書的段落（文字比對只在區段內
+做字元層比對，故同一段文字出現多次也不會歧義），再分三種情形處理：
+
+1. **一對一**（文字相同）→ 只換 `pid`／`text`，`start`／`end`／`conf`／`method`／
+   `confirmed`／`zero` 一律不動。
+2. **多對一（合併）**→ 舊的數段併成新的一段：文字取電子書的文字，時間取各舊段的
+   **聯集**（零寬段不參與聯集——它的 `start` 只是錨點），`conf` 取最小值；
+   `confirmed` 只有在**所有**舊段都 confirmed 時才保留。
+3. **其他形狀**（拆分／新增／刪除）→ 不自動處理，印出交人判；舊段被拆開而多出的
+   新段落以零寬佔位（`start=end=0`、`zero=true`），等人工複核。
+
+⚠️ **段落結構有變動的講次會被標回 `reviewed=false`**（結構變了＝人工校對過的時間
+對位不再可靠；`reviewed` 是跟播的唯一開關，不能留著舊的「已校對」假象），
+須重新人工複核後再勾回。
+
+### PDF 抽取層的視覺行接回（2026-12）
+
+docx→PDF 轉檔偶爾把**同一個視覺行**拆成兩個文字物件、中間留一截空白
+（《楞嚴經》docx 的 Word 修訂標記＝斜體的新增字，例：經文「**郁**之象，则纡昏尘」
+的「郁」被排在前面一格）。解析器以「x0 是否縮排」判斷新段落，續行因 x0 較大而被
+誤判成新段落開頭 → 產生**只剩一個字的段落**（`audio_map3/lengyanjing.json` 第 14 期
+第 78 段的「郁」即此例，全書共 9 處）。
+
+處置在**抽取層**（`extract._merge_baseline_fragments`）：同一個 block 內、同一基線
+（誤差 ≤1.5pt）、水平間隙 ≤1.8 倍字級的片段接回同一行；文字與順序完全不變。
+跨欄／頁眉／表格的片段分屬不同 block、間隙也遠大於門檻，不會被誤併。
+守門：`tests/test_pdf_baseline_merge.py`（單元測試＋「楞嚴經不得有單字段落」）。
+
+⚠️ **原檔 PDF 的文字內容本身是正確的**（與 CBETA 一致：「顽虚还空，郁还尘，
+清明还霁」），缺陷只在抽取層，故**不改原檔 PDF**；PDF 仍保留師父 Word 的修訂標記
+原貌。
 
 ### 測試（段落跟播的建置契約）
 

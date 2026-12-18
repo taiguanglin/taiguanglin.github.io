@@ -47,6 +47,43 @@ class Line:
         return "Line(p%d %.1f %s %r)" % (self.page, self.size, self.font, self.text[:30])
 
 
+# 「同一視覺行被拆成兩段文字物件」的合併門檻：
+#   基線誤差（pt）：同一行的字元 origin y 應相同（docx→PDF 偶爾差 0.1–3pt）
+#   水平間隙（倍字級）：允許併接的最大空白（實測被併者為 1.2–1.7 倍字級
+#     ＝docx 的一個全形空白／定位停頓；跨欄、頁眉、表格的間隙遠大於此）
+_BASELINE_TOL = 1.5
+_BASELINE_GAP_FACTOR = 1.8
+
+
+def _merge_baseline_fragments(frags):
+    """把同一個 block 內「同基線、水平相鄰」的文字片段接回同一行。
+
+    docx→PDF 轉檔偶爾把一行拆成兩個文字物件，中間留一截空白。解析器以
+    「x0 是否縮排」判斷新段落，續行因 x0 較大而被誤判成新段落開頭，於是
+    出現只剩一個字的段落（《楞嚴經》第 14 期「郁」即此例）。這裡先把
+    同一視覺行接回來，文字與順序完全不變。
+
+    只在同一個 block 內合併：跨 block 的片段多半是不同欄位／頁眉／表格，
+    不可併。間隙上限 1.8 倍字級：跨欄與頁眉的間隙遠大於此，不會被誤併。
+    """
+    merged = []
+    for f in frags:
+        if merged:
+            prev = merged[-1]
+            gap = f["x0"] - prev["x1"]
+            if (abs(prev["baseline"] - f["baseline"]) <= _BASELINE_TOL
+                    and f["x0"] >= prev["x1"] - 1.0
+                    and gap <= _BASELINE_GAP_FACTOR * max(prev["size"], f["size"])):
+                prev["text"] += f["text"]
+                prev["x1"] = max(prev["x1"], f["x1"])
+                prev["size"] = max(prev["size"], f["size"])
+                prev["fonts"] = tuple(dict.fromkeys(prev["fonts"] + f["fonts"]))
+                prev["span_info"] = prev["span_info"] + f["span_info"]
+                continue
+        merged.append(f)
+    return merged
+
+
 def extract_lines(pdf_path, skip_pages=0):
     """回傳 (lines_by_page, images_by_page)。
 
@@ -65,6 +102,12 @@ def extract_lines(pdf_path, skip_pages=0):
         for b_idx, block in enumerate(raw["blocks"]):
             if block.get("type") != 0:
                 continue
+            # docx→PDF 轉檔偶爾把「同一個視覺行」拆成兩段文字物件，中間
+            # 留一截空白（楞嚴經 L14「郁」被拆成單字一塊即是此例）。若不
+            # 先接回，解析器會把續行當成「縮排新段落」，產生只剩一個字
+            # 的段落（音校 JSON 第 78 段 =「郁」）。故在同一個 block 內，
+            # 把「同基線、水平相鄰、間隙小於 1.8 倍字級」的片段接回一行。
+            frags = []
             for ln in block["lines"]:
                 spans = [s for s in ln["spans"] if s["text"].strip()]
                 if not spans:
@@ -79,7 +122,15 @@ def extract_lines(pdf_path, skip_pages=0):
                 span_info = tuple(
                     (s["text"], s["font"].split("--")[0], round(s["size"], 1))
                     for s in spans)
-                line = Line(text, size, font, pno, x0, y0, b_idx, fonts, span_info)
+                frags.append({
+                    "text": text, "size": size, "font": font, "fonts": fonts,
+                    "x0": x0, "x1": max(s["bbox"][2] for s in spans),
+                    "y0": y0, "baseline": max(s["origin"][1] for s in spans),
+                    "span_info": span_info,
+                })
+            for f in _merge_baseline_fragments(frags):
+                line = Line(f["text"], f["size"], f["font"], pno, f["x0"],
+                            f["y0"], b_idx, f["fonts"], f["span_info"])
                 if line.is_page_number:
                     continue
                 page_lines.append(line)
