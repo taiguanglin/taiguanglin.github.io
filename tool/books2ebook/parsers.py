@@ -594,10 +594,17 @@ _META_RE = re.compile(r"^(时间[：:]|完整.频请关注)")
 _REVISION_BALLOON_MAX_SIZE = 9
 
 # 各書楷體（原經文）字型集合
-_SUTRA_FONTS_STD = {"KaiTi", "HYKaiTiKW", "PingFangSC-Semibold", "STKaiti"}
+# 「STKaitiSC-Regular」＝《楞嚴經》docx→PDF 轉檔時被圖片化的字補回後所用的
+# macOS 華文楷體（fix_lengyan_dropped_glyphs.py 內嵌），與 Windows「STKaiti」
+# 同源，故同歸經文。
+_SUTRA_FONTS_STD = {"KaiTi", "HYKaiTiKW", "PingFangSC-Semibold", "STKaiti",
+                    "STKaitiSC-Regular"}
 # 正文（解說）字型集合
+# 「HeitiSC-Medium」＝同上，講解處補字用的 macOS 黑體（資源名沿用
+# MicrosoftYaHei，內嵌字型的實名則為 Heiti SC Medium）。
 _BODY_FONTS_STD = {"MicrosoftYaHei", "HYQiHei-EES", "HYQiHeiKW-EES",
-                   "HYQiHeiKW-HES", "PingFangSC-Regular", "DengXian-Regular"}
+                   "HYQiHeiKW-HES", "PingFangSC-Regular", "DengXian-Regular",
+                   "HeitiSC-Medium"}
 # 中性字型（數字/西文/標點，不算楷也不算黑）：只認 Times*/Helvetica/Arial 等，
 # 用於行內拆分的「空」字型，不觸發楷↔黑切分。
 _NEUTRAL_FONTS = {"TimesNewRomanPSMT", "TimesNewRomanPS-BoldMT",

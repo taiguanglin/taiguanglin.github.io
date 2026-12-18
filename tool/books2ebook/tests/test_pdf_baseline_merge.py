@@ -84,12 +84,18 @@ def test_lengyanjing_has_no_one_character_paragraph(ebook_dir):
 
 
 def test_lengyanjing_sutra_quote_is_one_paragraph(ebook_dir):
-    """第 14 期重引的經文必須是完整一段：「郁之象，则纡昏尘；澄霁敛氛，又观清净。」"""
+    """第 14 期重引的經文必須是完整一段：「郁孛之象，则纡昏尘；澄霁敛氛，又观清净。」
+
+    「郁孛」的正典用字（2026-12 修：原 PDF 轉檔把「孛」點陣化，文字層少字，
+    電子書成了「郁之象」；修法見 tool/books2ebook/fix_lengyan_dropped_glyphs.py）。
+    """
     html = _book_text(ebook_dir, "10")
     if html is None:
         return
-    assert "郁之象，则纡昏尘；澄霁敛氛，又观清净。" in html
+    assert "郁孛之象，则纡昏尘；澄霁敛氛，又观清净。" in html
     assert ">郁</div>" not in html
+    # 舊的缺字版不得再出現
+    assert "郁之象" not in html
 
 
 def test_audio_map_has_no_one_character_lengyanjing_paragraph(audio_map3_dir):

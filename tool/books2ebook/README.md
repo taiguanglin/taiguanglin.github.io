@@ -121,9 +121,48 @@ docx→PDF 轉檔偶爾把**同一個視覺行**拆成兩個文字物件、中�
 跨欄／頁眉／表格的片段分屬不同 block、間隙也遠大於門檻，不會被誤併。
 守門：`tests/test_pdf_baseline_merge.py`（單元測試＋「楞嚴經不得有單字段落」）。
 
-⚠️ **原檔 PDF 的文字內容本身是正確的**（與 CBETA 一致：「顽虚还空，郁还尘，
-清明还霁」），缺陷只在抽取層，故**不改原檔 PDF**；PDF 仍保留師父 Word 的修訂標記
-原貌。
+### 原檔 PDF 的「點陣掉字」修補（2026-12）
+
+⚠️ **上一版結論「原檔 PDF 的文字內容本身是正確的、只改抽取層即可」已被證偽。**
+《楞嚴經》的 docx→PDF 轉檔把 Word「修訂標記（新增文字）」排成**點陣影像**
+（35×33 px）放進修訂框 → PDF「看得到」字，**文字層卻沒有它**（抽取時整個字
+消失）。全書 11 處：
+
+| 頁 | 缺字 | 上下文 |
+|----|------|--------|
+| p194／p195／p204×4／p205×2／p206×2 | **孛** | 正典「郁**孛**之象」「郁**孛**还尘」（10 處） |
+| p106 | **憫** | 「猶恃**憫**憐」（師父版排作「愍憐」，影像為「憫」） |
+
+故電子書少字（「郁之象」「犹恃怜」）→ 該段 pid 跟著換、搜尋找不到「郁孛」、
+每日精選候選池的文字也少一個字。
+
+修法：`fix_lengyan_dropped_glyphs.py`（一次性修原檔，保留在 repo）——
+
+```bash
+tool/word_audio_map2/.venv/bin/python tool/books2ebook/fix_lengyan_dropged_glyphs.py --check   # 只報告
+tool/word_audio_map2/.venv/bin/python tool/books2ebook/fix_lengyan_dropped_glyphs.py          # 實際修
+```
+
+- 把每個點陣影像換成**真正的文字**：同一字型、同一字級、同一位置（實測補字
+  bbox 與原影像 bbox 差 < 1.5pt）。經文（KaiTi）用 macOS 華文楷體 STKaiti、
+  講解（MicrosoftYaHei）用 **STHeiti Medium**（STHeiti 的 `#1`＝Heiti SC
+  Medium）；⚠️ **不可用 Hiragino Sans GB**——它是 CFF 字型，fontTools 裁子集後
+  PyMuPDF 內嵌會「有字碼無字形」（文字層抽得到字、畫面上卻是空白）。
+  PDF 資源名沿用 `STKaiti`／`MicrosoftYaHei`，但內嵌字型的**實名**是
+  `STKaitiSC-Regular`／`HeitiSC-Medium` → 這兩個名稱已加入
+  `parsers._SUTRA_FONTS_STD`／`_BODY_FONTS_STD`（否則經文判定會失準）。
+- 文字 op 必須**插在原字（郁／恃）所在的文字區塊之後**：影像 op 集中在
+  content stream 尾端，若照原位插入，MuPDF 會把補字算成最後一個 block →
+  抽出來的文字順序錯、也接不回同一行。
+- 系統字型是 TTC（數 MB），內嵌前先用 fontTools（`tool/fonts/.pylibs`）裁成
+  只剩用到的字形，否則 PDF 會從 7.6MB 暴增到 30MB 以上。
+- 工具**冪等**：修完再跑會顯示「無須修正」。
+- 守門：`tests/test_lengyanjing_dropped_glyphs.py`（文字層有「孛×10、憫×1」＋
+  全書不再有圖片化的掉字）。
+
+⚠️ 改完原檔 PDF 一定要跟著跑：`sync_para_pids.py --series lengyanjing --apply`
+→ `gen_all.py` → `tool/daily_quotes/` 三支管線（`refresh_sample.py` →
+`select_1095.py --repair-urls` → `audit_quotes.py`）。
 
 ### 測試（段落跟播的建置契約）
 
