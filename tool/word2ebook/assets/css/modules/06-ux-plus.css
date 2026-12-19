@@ -444,5 +444,7 @@ body.dark-mode.dark-neutral .qa-play--disabled { background: #333; color: var(--
 body.dark-mode.dark-neutral .qa-opening { background: var(--color-neutral-surface); color: var(--color-neutral-text); }
 body.dark-mode.dark-neutral .qa-player-progress { background: rgba(70, 70, 70, 0.6); }
 body.dark-mode.dark-neutral .qa-player-range { color: var(--color-neutral-accent-2); }
+body.dark-mode.dark-neutral .qa-player-jump { color: var(--color-neutral-accent); }
+body.dark-mode.dark-neutral .qa-player-jump:hover { background: rgba(217, 168, 108, 0.15); color: var(--color-neutral-accent-2); }
 body.dark-mode.dark-neutral .qa-player-close:hover { background: rgba(217, 168, 108, 0.15); }
 body.dark-mode.dark-neutral .qa-player-volume-btn:hover { background: rgba(217, 168, 108, 0.15); }

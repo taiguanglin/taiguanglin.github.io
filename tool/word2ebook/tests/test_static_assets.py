@@ -310,6 +310,8 @@ class TestStaticAssetsManagerRealModules:
         assert ".qa-player" in css
         assert ".qa-player-skip" in css
         assert ".qa-player-progress-thumb" in css
+        assert ".qa-player-range-row" in css
+        assert ".qa-player-jump" in css
         assert ".qa-play.loading" in css
         assert "qa-play-icon--spinner" in css
         assert ".qa-player.is-loading" in css
@@ -318,6 +320,8 @@ class TestStaticAssetsManagerRealModules:
         assert "body.dark-mode .qa-player-toggle.is-loading" in css
         assert "body.dark-mode .qa-player.is-loading .qa-player-range" in css
         assert "body.dark-mode .qa-player-progress.is-indeterminate" in css
+        assert "body.dark-mode .qa-player-jump" in css
+        assert "body.dark-mode.dark-neutral .qa-player-jump" in css
 
     def test_real_js_has_qa_audio_module(self):
         js = StaticAssetsManager().get_full_js_content()
@@ -325,6 +329,10 @@ class TestStaticAssetsManagerRealModules:
         assert "qa-play" in js
         assert "qa-player" in js
         assert "qa-player-skip" in js
+        assert "qa-player-jump" in js
+        assert "resolveSegmentTarget" in js
+        assert "qaAudio.jumpToSegment" in js
+        assert "settleInPageAnchor" in js
         assert "seekFromClientX" in js
         assert "decodeURIComponent" in js
         assert "beginLoading" in js
@@ -736,6 +744,16 @@ def test_real_js_bundle_contains_ux_modules():
 # ---------------------------------------------------------------------------
 
 _JS_MODULES = Path(__file__).resolve().parents[1] / "assets" / "js" / "modules"
+
+
+def test_qa_player_jump_tooltip_has_both_language_variants():
+    """時間列「回到播放中的答疑段落」按鈕的 hover 說明須繁／簡各一份。"""
+    text = (_JS_MODULES.parent / "i18n-text.js").read_text(encoding="utf-8")
+    start = text.index("jumpToSegment:")
+    block = text[start:text.index("}", start)]
+    assert "simplified:" in block and "traditional:" in block
+    assert "回到当前播放的答疑段落" in block
+    assert "回到目前播放的答疑段落" in block
 
 
 def test_qa_actions_overlay_is_lazy():

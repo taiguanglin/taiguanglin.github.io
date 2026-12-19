@@ -4607,6 +4607,8 @@ function addHomepageBookmarkEventListeners() {
   // （頂部 0–100 數字 + 已達到的音量以主色填滿軌道），移走即收起；
   // 點一下喇叭鈕靜音、再點一下取消靜音（取消時還原靜音前音量）。
   // 音量值存於 localStorage 以便跨頁保留。
+  // 時間列右端另有「回到播放中的答疑段落」按鈕（title 依繁／簡頁給對應說明），
+  // 方便使用者捲到別處後一鍵捲回目前播放的段落。
   //
   // 首次載入（或跳到尚未緩衝的時間點）時，播放鈕與迷你播放器會顯示載入中
   // 狀態與緩衝進度，避免使用者以為沒反應。
@@ -4649,7 +4651,14 @@ function addHomepageBookmarkEventListeners() {
       '<button class="qa-player-toggle" type="button" aria-label="播放/暫停">▶</button>' +
       '<div class="qa-player-info">' +
         '<div class="qa-player-file"></div>' +
-        '<div class="qa-player-range"></div>' +
+        '<div class="qa-player-range-row">' +
+          '<div class="qa-player-range"></div>' +
+          '<button class="qa-player-jump" type="button">' +
+            '<svg class="qa-player-jump-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+              '<path fill="currentColor" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8.94 3A8.99 8.99 0 0 0 13 3.06V1h-2v2.06A8.99 8.99 0 0 0 3.06 11H1v2h2.06A8.99 8.99 0 0 0 11 20.94V23h2v-2.06A8.99 8.99 0 0 0 20.94 13H23v-2h-2.06zM12 19a7 7 0 1 1 0-14 7 7 0 0 1 0 14z"/>' +
+            '</svg>' +
+          '</button>' +
+        '</div>' +
         '<div class="qa-player-seek-row">' +
           '<button class="qa-player-skip qa-player-skip--back" type="button" aria-label="後退 5 秒">−5s</button>' +
           '<div class="qa-player-progress" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">' +
@@ -4692,6 +4701,7 @@ function addHomepageBookmarkEventListeners() {
     var volumeValue = bar.querySelector('.qa-player-volume-value');
     var volumeInput = bar.querySelector('.qa-player-volume');
     var closeBtn = bar.querySelector('.qa-player-close');
+    var jumpBtn = bar.querySelector('.qa-player-jump');
 
     function isTrad() {
       return typeof isTraditionalChinesePage === 'function' && isTraditionalChinesePage();
@@ -4703,6 +4713,14 @@ function addHomepageBookmarkEventListeners() {
       }
       return fallback;
     }
+
+    // 「回到播放中的答疑段落」按鈕：滑鼠移上以 title 顯示對應語系說明
+    var jumpLabel = qaText(
+      'qaAudio.jumpToSegment',
+      isTrad() ? '回到目前播放的答疑段落' : '回到当前播放的答疑段落'
+    );
+    jumpBtn.setAttribute('title', jumpLabel);
+    jumpBtn.setAttribute('aria-label', jumpLabel);
 
     function decodeName(url) {
       var base = (url || '').split('/').pop();
@@ -5210,6 +5228,41 @@ function addHomepageBookmarkEventListeners() {
       } else if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
         toggleBtn.click();
+      }
+    });
+
+    // ---- 「回到播放中的答疑段落」 -------------------------------------
+    // 從目前播放按鈕找回它所在的問答／段落容器：答疑段落（.qa-pair）、
+    // 講經段落（.para-block）、開場／收場播放列（.qa-meta-bar）各有不同結構。
+    function resolveSegmentTarget(btn) {
+      if (!btn) return null;
+      var para = btn.closest('.para-block');
+      if (para) return para;
+      var pair = btn.closest('article.qa-pair') || btn.closest('.qa-pair');
+      if (pair) return pair;
+      var meta = btn.closest('.qa-meta-bar');
+      if (meta) {
+        // 開場播放列在章節標題之後：捲回該章節標題比停在播放列本身有用
+        if (meta.classList.contains('qa-meta-bar--opening')) {
+          var prev = meta.previousElementSibling;
+          while (prev && !/^H[1-6]$/.test(prev.tagName)) {
+            prev = prev.previousElementSibling;
+          }
+          if (prev) return prev;
+        }
+        return meta;
+      }
+      return btn.closest('.answer') || btn.closest('.question') || null;
+    }
+
+    jumpBtn.addEventListener('click', function () {
+      var target = resolveSegmentTarget(activeButton);
+      if (!target) return;
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // 遠跳時 content-visibility 的估算高度會在捲動途中換成真實高度，
+      // 一次性捲動必然落偏——共用 05 的收斂迴圈（本模組是隔離 IIFE，經 W2E 呼叫）
+      if (window.W2E && typeof window.W2E.settleInPageAnchor === 'function') {
+        window.W2E.settleInPageAnchor(target);
       }
     });
 

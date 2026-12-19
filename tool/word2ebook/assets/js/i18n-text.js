@@ -343,6 +343,10 @@ window.I18N_TEXT = {
     volume: {
       simplified: '音量',
       traditional: '音量'
+    },
+    jumpToSegment: {
+      simplified: '回到当前播放的答疑段落',
+      traditional: '回到目前播放的答疑段落'
     }
   },
 

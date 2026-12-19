@@ -563,10 +563,47 @@ body.sutra-pin-suppress .sutra-pin-host {
     overflow: hidden;
     text-overflow: ellipsis;
 }
+.qa-player-range-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
 .qa-player-range {
+    flex: 1 1 auto;
+    min-width: 0;
     font-size: 0.78em;
     color: #888;
     font-variant-numeric: tabular-nums;
+}
+/* 時間列右端的「回到播放中的答疑段落」按鈕 */
+.qa-player-jump {
+    flex: 0 0 auto;
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: var(--color-primary);
+    border-radius: 50%;
+    cursor: pointer;
+    line-height: 1;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+.qa-player-jump:hover {
+    background: rgba(248, 200, 220, 0.45);
+    color: var(--color-primary-deep);
+}
+.qa-player-jump:focus-visible {
+    outline: 2px solid var(--color-primary-light);
+    outline-offset: 2px;
+}
+.qa-player-jump-icon {
+    width: 15px;
+    height: 15px;
+    display: block;
 }
 .qa-player-seek-row {
     display: flex;
@@ -704,6 +741,8 @@ body.dark-mode .qa-player {
 }
 body.dark-mode .qa-player-file { color: #ff91af; }
 body.dark-mode .qa-player-range { color: #c79bac; }
+body.dark-mode .qa-player-jump { color: #ff91af; }
+body.dark-mode .qa-player-jump:hover { background: rgba(90, 45, 73, 0.6); color: #ffb3c6; }
 body.dark-mode .qa-player.is-loading .qa-player-range {
     color: #ffb3c6;
 }
