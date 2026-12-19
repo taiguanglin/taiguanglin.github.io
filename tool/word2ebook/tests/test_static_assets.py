@@ -327,6 +327,7 @@ class TestStaticAssetsManagerRealModules:
         assert "qa-player" in js
         assert "qa-player-skip" in js
         assert "resolveSegmentTarget" in js
+        assert "hasTextSelectionInBar" in js
         assert "e.target.closest('button, input, .qa-player-progress, .qa-player-volume-group')" in js
         assert "settleInPageAnchor" in js
         assert "seekFromClientX" in js

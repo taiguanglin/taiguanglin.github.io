@@ -640,12 +640,28 @@
       return btn.closest('.answer') || btn.closest('.question') || null;
     }
 
+    // 選取播放框內文字（檔名、時間）時放開滑鼠也會觸發 click：不可誤跳回段落
+    function hasTextSelectionInBar() {
+      if (!window.getSelection) return false;
+      var sel = window.getSelection();
+      if (!sel || sel.isCollapsed || sel.rangeCount === 0) return false;
+      if (!String(sel.toString() || '').trim()) return false;
+      if (typeof sel.containsNode === 'function' && sel.containsNode(bar, true)) {
+        return true;
+      }
+      var node = sel.anchorNode;
+      if (!node) return false;
+      var el = node.nodeType === 1 ? node : node.parentNode;
+      return !!(el && bar.contains(el));
+    }
+
     // 點播放框本體（不含進度條與任何按鈕／音量滑桿）→ 捲回播放中的段落。
     bar.addEventListener('click', function (e) {
       if (e.target.closest &&
           e.target.closest('button, input, .qa-player-progress, .qa-player-volume-group')) {
         return;
       }
+      if (hasTextSelectionInBar()) return;
       var target = resolveSegmentTarget(activeButton);
       if (!target) return;
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
