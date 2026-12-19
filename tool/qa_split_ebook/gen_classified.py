@@ -50,6 +50,8 @@ CHAPTERS = list(range(1, 13))
 
 sys.path.insert(0, str(W2E))
 
+from core.audio_map_guard import validate_pdf_records  # noqa: E402
+
 # ── 樹 ──
 NAME_TO_PATH = {}
 PATH_TO_NAME = {}
@@ -174,12 +176,20 @@ def _fmt_tc(sec):
     return f"{h:02d}:{m:02d}:{s:06.3f}"
 
 def load_audio_map_for_play():
-    """讀 audio_map/*.json → {question_id: {file, start, end}}。"""
+    """讀 audio_map/*.json → {question_id: {file, start, end}}。
+
+    平台與 stage 2 共用同一道守門：重複 question_id 直接失敗，不再讓後段
+    靜默覆蓋前段（會使同 base 的 ``-2`` 卡失去播放鈕，或讓 base 卡播到
+    第二段）。合法的兩段式播放（``parts``）在同一個 segment 上，不涉及
+    重複 qid。
+    """
     mapping = {}
-    dups = set()
     if not _AUDIO_MAP_DIR.exists():
         return mapping
     import urllib.parse
+
+    records = []
+    parsed = []
     for f in sorted(_AUDIO_MAP_DIR.glob("*.json")):
         if "qid_to_sep" in f.name:
             continue
@@ -189,37 +199,43 @@ def load_audio_map_for_play():
             continue
         for sess in d.get("sessions", []):
             audio = sess.get("audio_file", "")
-            if not audio:
-                continue
-            # URL encode 音頻路徑（與 word2ebook 的注入器一致）
-            encoded = urllib.parse.quote(f"../audio/{audio}")
             for seg in sess.get("segments", []):
                 qid = seg.get("question_id", "")
-                start = seg.get("start")
-                end = seg.get("end")
-                # 「零長度／師父未念」(zero: true) 沒有可播的聲音 → 不給播放鈕
-                if seg.get("zero") is True:
+                if not qid:
                     continue
-                if qid and start is not None and end is not None and end > start:
-                    entry = {
-                        "audio": encoded,
-                        "start": start,
-                        "end": end,
-                    }
-                    # 「兩段式播放」：師父交錯作答時，一張卡的音檔切成
-                    # 兩個不連續視窗（parts），播放鈕帶 data-segments 連播。
-                    parts = seg.get("parts")
-                    if isinstance(parts, list) and len(parts) >= 2:
-                        entry["parts"] = parts
-                    if qid in mapping:
-                        dups.add(qid)
-                    mapping[qid] = entry
-    if dups:
-        # 同 qid 多段＝映射與底稿 id 脫鉤（例：頁面上是 base 與 base-2 兩張卡，
-        # 映射卻把兩段都掛 base）→ 後段覆蓋前段，base-2 卡會靜默缺播放鈕。
-        print(f"[gen_classified] ⚠ audio_map 重複 question_id {len(dups)} 條"
-              f"（後段覆蓋前段，同 base 的 -2 卡可能缺播放鈕）："
-              f"{sorted(dups)[:6]}")
+                loc = (
+                    f'{f.name} '
+                    f'{sess.get("date") or sess.get("session_id") or ""}'
+                    f'#{seg.get("index", "?")}'
+                )
+                records.append((qid, loc))
+                parsed.append((audio, seg))
+    validate_pdf_records(records)
+
+    for audio, seg in parsed:
+        if not audio:
+            continue
+        qid = seg.get("question_id", "")
+        start = seg.get("start")
+        end = seg.get("end")
+        # 「零長度／師父未念」(zero: true) 沒有可播的聲音 → 不給播放鈕
+        if seg.get("zero") is True:
+            continue
+        if not (start is not None and end is not None and end > start):
+            continue
+        # URL encode 音頻路徑（與 word2ebook 的注入器一致）
+        encoded = urllib.parse.quote(f"../audio/{audio}")
+        entry = {
+            "audio": encoded,
+            "start": start,
+            "end": end,
+        }
+        # 「兩段式播放」：師父交錯作答時，一張卡的音檔切成
+        # 兩個不連續視窗（parts），播放鈕帶 data-segments 連播。
+        parts = seg.get("parts")
+        if isinstance(parts, list) and len(parts) >= 2:
+            entry["parts"] = parts
+        mapping[qid] = entry
     return mapping
 
 def inject_play_button(a_html: str, qid: str, audio_map: dict) -> str:

@@ -37,6 +37,21 @@
 唯一例外：`zero: true`（無音訊）段即使無 `lastPlayed`／`lastEdited` 也一律視為已確認。
 align 器產出的 `status`（`manual/reviewed/auto/missing`）**不再是注入閘門**。
 
+## ID 衝突守門（2026-12-19）
+
+`audio_map2/*.json` 的 `chapter_question_ids` / `chapter_answer_ids` 必須能唯一對到電子書的
+HTML 區塊。載入器（`tool/word2ebook/core/audio_map_guard.py`，stage 1 注入與測試共用）現在
+**fail closed**：未消歧義的重複 qid/aid 會直接中止重建，不再默默取第一段或後一段。
+
+合法例外只有兩種：
+
+- 同一 `two_part_group`（兩段式播放，兩段的 qid/aid 本來就相同）；
+- 同一 qid 由**不同且非空**的 `chapter_answer_ids` 區分（同一題跨章拆分）。
+
+同一題若在電子書是 base 與 base-2 兩張卡，第二段必須改掛實際發出的 `-2` qid，且
+`chapter_answer_ids` 也要換成該卡自己的 answer id（2026-12-19 已修正 2024-02 的 4 組與
+2024-04 的跨日重複掛接）。不要只改 qid 或只手改產物。
+
 ## 使用
 
 本機需走 http server（fetch 相對路徑）：

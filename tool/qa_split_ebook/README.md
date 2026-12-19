@@ -36,6 +36,12 @@ flows」）；音檔映射讀 `audio_map/`（站台根目錄單一 SoT）。
 > 舊的步驟 0 `sync_audio_map.py`（把 `tool/word2ebook/data/audio_map/` 抄到
 > `audio_map/`）已隨該副本一併移除。
 
+> **音頻 ID 守門（2026-12-19）**：PDF 的 `audio_map/*.json` 重複 `question_id` 會直接
+> 讓 stage 2／stage 3 失敗（不再只印警告，也不互相 first-wins／last-wins）；stage 2
+> `audio_for()` 只做精確匹配，不把 `-N` 後綴回退到母條目。`audio_map2` 由共用守門
+> `tool/word2ebook/core/audio_map_guard.py` 驗證（合法例外：同 `two_part_group`，或同
+> qid 由不同 `chapter_answer_ids` 區分）。後綴卡的音檔必須在地圖有自己精確的鍵。
+
 | 步 | 指令 | 說明 |
 |---|---|---|
 | 1 | `venv/bin/python extract.py` | 解析 `wenda2_ebook/13–21.html`（stage 1 底稿） → `build/items.jsonl`（含音檔對位；多段 answer-text、`-N` 後綴 id 都處理） |

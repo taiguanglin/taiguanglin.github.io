@@ -564,8 +564,10 @@ def main():
     for it in items:
         if not it.get("time"):
             qid = it.get("qid", "")
-            # 拆分子題的母 qid（剝 -N 後綴）也能找到補充日期
-            base_qid = qid.rsplit("-", 1)[0] if qid.rsplit("-", 1)[-1].isdigit() else qid
+            # 拆分子題的母 qid（剝 -N 後綴）也能找到補充日期；
+            # 全數字 hash 不可誤剝（只在 question-/answer- 後接本體再接 -N 時才算後綴）。
+            m = re.match(r"^((?:question|answer)-.+)-\d+$", qid)
+            base_qid = m.group(1) if m else qid
             date = _ds.get(qid, "") or _ds.get(base_qid, "")
             if date:
                 it["time"] = date

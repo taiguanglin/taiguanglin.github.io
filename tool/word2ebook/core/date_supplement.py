@@ -9,6 +9,8 @@ import json
 from functools import lru_cache
 from pathlib import Path
 
+from core.audio_map_guard import base_stable_id
+
 _SUPPLEMENT_FILE = Path(__file__).resolve().parents[1] / "data" / "audio_dates_supplement.json"
 
 
@@ -32,10 +34,11 @@ def lookup_date(question_id: str) -> str:
     date = dates.get(question_id, "")
     if date:
         return date
-    # 剝 -N 後綴查母條目（如 question-xxx-2 → question-xxx）
-    parts = question_id.rsplit("-", 1)
-    if len(parts) == 2 and parts[1].isdigit():
-        return dates.get(parts[0], "")
+    # 剝 -N 後綴查母條目（如 question-xxx-2 → question-xxx）；
+    # 全數字 12 位 hash（question-917197977776）不是後綴，不可誤剝。
+    base = base_stable_id(question_id)
+    if base != question_id:
+        return dates.get(base, "")
     return ""
 
 

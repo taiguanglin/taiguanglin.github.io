@@ -5682,10 +5682,10 @@
           "end_label": "00:29:53.950",
           "confidence": 0.85,
           "status": "manual",
-          "notes": "；錨 1760.0s | html-resplit: 修正章節對應（依 wenda2_ebook block），待人工確認 | html-resplit: 答案尾過渡語移至下段問題，待人工確認 | reordered:整場依整場轉錄內容探針定位結果重排（依音訊序） | anchor:字級 manual | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | 2026-11-28 qa-fix: 依 wenda2_ebook 問答邊界將問題／答案文字歸位，待人工確認 | 2026-11-30 golden-calib: 1759.920→1759.790（manual-set；onset 人工判讀；lead≤0.15s）",
+          "notes": "；錨 1760.0s | html-resplit: 修正章節對應（依 wenda2_ebook block），待人工確認 | html-resplit: 答案尾過渡語移至下段問題，待人工確認 | reordered:整場依整場轉錄內容探針定位結果重排（依音訊序） | anchor:字級 manual | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | 2026-11-28 qa-fix: 依 wenda2_ebook 問答邊界將問題／答案文字歸位，待人工確認 | 2026-11-30 golden-calib: 1759.920→1759.790（manual-set；onset 人工判讀；lead≤0.15s） | qidfix-20261219:dup-qid→-2(第二張卡)",
           "srt_preview": "提了清静啊，带着你的孩子一起念地藏经吧。这个是如果这个怕冷超过了普通人的极限，大概率都是身上有东西，只要有这个阴阴气重的鬼魂的话，就轨道众声进入体内的话，他他都肯定会怕冷，而且瞌睡，还有这各各种小毛病不断啊，经常感冒，经常磕磕碰碰的。嗯，你…",
           "chapter_question_ids": [
-            "question-a62175a00bf3"
+            "question-a62175a00bf3-2"
           ],
           "chapter_indexes": [
             2
@@ -5696,7 +5696,7 @@
           "q_preview": "顶礼师父！弟子打坐腿很热，爬山腿也不疼，就是一直单盘，这次会练习双盘，我一定好好修行一定去极乐世界。\n师父想问您一个问题，孩子以前学习很好，现在总怕冷，肚子痛，嗜睡，我怎么可以帮助她？\n还是不管了，不…",
           "answer_preview": "极乐清净，带着你的孩子一起念地藏经吧。如果这个怕冷超过了普通人的极限，大概率都是身上有东西。只要有阴气重的鬼魂的话，鬼道众生进入体内的话，他都肯定会怕冷，而且瞌睡，还有各种小毛病不断，经常感冒，经常磕磕碰碰的。你带着孩子一起念地藏经，然后做功德回向，就按前面讲过的，冤亲债主的四步走啊。",
           "chapter_answer_ids": [
-            "answer-7f1a714ae0e4"
+            "answer-1f8e8f54ae3c"
           ],
           "html_verbatim": false,
           "meta": {
@@ -9287,10 +9287,10 @@
           "end_label": "00:24:10.440",
           "confidence": 0.92,
           "status": "manual",
-          "notes": "；主題錨點 cov=0.69；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 1397.260→1391.970（manual-set；onset 人工判讀；lead≤0.15s）",
+          "notes": "；主題錨點 cov=0.69；尾＝下段起點（鏈補合） | anchor:字級 manual | 2026-11-30 golden-calib: 1397.260→1391.970（manual-set；onset 人工判讀；lead≤0.15s） | qidfix-20261219:dup-qid→-2(第二張卡)",
           "srt_preview": "诸葛无涯没有大愿因为是没有大院所以开始懈怠没有愿望就是你没有一个目标明确的目标所以开始懈怠啊你得先立个呃起个大院你要你要得你要做什么你要成佛还是什么你要普度众生啊还是怎么样处理啊你你得有个目标那这个目标怎么来的呢就是一个我把这个世界给给你画…",
           "chapter_question_ids": [
-            "question-e0e6dbbb1889"
+            "question-e0e6dbbb1889-2"
           ],
           "chapter_indexes": [
             12
@@ -17737,10 +17737,10 @@
           "end_label": "00:25:36.870",
           "confidence": 0.85,
           "status": "manual",
-          "notes": "首字錨定:「已经讲过了」＝「青鸾鲲（名）」後答 onset 1495.37（FunASR 已@1495.37；原 1521.21 早 25.84s）；尾＝#30 起點 1537.05（原值 ✓）；verified | html-resplit: 修正章節對應（依 wenda2_ebook block），待人工確認 | anchor:字級 manual | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | 2026-11-30 golden-calib: 1494.170→1494.310（agree/head8；opus/mp3 1494.48/1494.46；lead≤0.15s）",
+          "notes": "首字錨定:「已经讲过了」＝「青鸾鲲（名）」後答 onset 1495.37（FunASR 已@1495.37；原 1521.21 早 25.84s）；尾＝#30 起點 1537.05（原值 ✓）；verified | html-resplit: 修正章節對應（依 wenda2_ebook block），待人工確認 | anchor:字級 manual | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | 2026-11-30 golden-calib: 1494.170→1494.310（agree/head8；opus/mp3 1494.48/1494.46；lead≤0.15s） | qidfix-20261219:dup-qid→-2(第二張卡)",
           "srt_preview": "在梭婆世界内的小世界就有十一个每个世界里边都有众生但里边的那个众生里没有你啊没有你但你是走一个独立的个体你不可能分身到别的世界啊这样理解就行",
           "chapter_question_ids": [
-            "question-0f5e7dc35062"
+            "question-0f5e7dc35062-2"
           ],
           "chapter_indexes": [
             4
@@ -17751,7 +17751,7 @@
           "q_preview": "师父，请问您看过瞬息全宇宙电影吗？里面有个平行宇宙的概念，还有回旋宇宙1这本书里也提到平行宇宙的内容，每个人每个不同的选择就会产生一个实体宇宙，也提到让我们专注于这一生，不要管其他的平行宇宙的我，\n请…",
           "answer_preview": "青鸾鲲，已经讲过了，每一个个体都是独立的个体，它不可能分出多个分身到不同的宇宙，所以说平行世界只能算是一个不同的小世界。就像咱们的单元楼一样，房子里边都是一样的构造，但住着不同的人，只能这么说。\n\n咱们这样的小世界，在娑婆世界内就有10亿个，每个世界里面都有众生，但里边的众生没有你，你是一个独立的个体，你不可能分身到别…",
           "chapter_answer_ids": [
-            "answer-faaa8963c7a8"
+            "answer-207ffcda281a"
           ],
           "meta": {
             "lastPlayed": "2026-12-06 18:53",
@@ -17802,10 +17802,10 @@
           "end_label": "00:26:33.580",
           "confidence": 0.92,
           "status": "manual",
-          "notes": "answer_opening | html-resplit: 修正章節對應（依 wenda2_ebook block），待人工確認 | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | anchor:字級 opus/mp3 1559.98/1559.94 | anchor:字級 opus/mp3 1559.99/1559.93 | anchor:字級 manual | 2026-11-30 golden-calib: 1559.900→1559.850（agree/head8；opus/mp3 1559.94/1559.92；lead≤0.15s）",
+          "notes": "answer_opening | html-resplit: 修正章節對應（依 wenda2_ebook block），待人工確認 | 時間已驗證（opus+mp3 雙解碼器 12s 短窗字級 onset ＋ 整場轉錄內容定位） | anchor:字級 opus/mp3 1559.98/1559.94 | anchor:字級 opus/mp3 1559.99/1559.93 | anchor:字級 manual | 2026-11-30 golden-calib: 1559.900→1559.850（agree/head8；opus/mp3 1559.94/1559.92；lead≤0.15s） | qidfix-20261219:dup-qid→-2(第二張卡)",
           "srt_preview": "所以菩萨为因嗯凡复未果这句话什么意思就是菩萨看到当有人要行恶的时候菩菩萨的视角是没有时间的所以当他说他看到行恶的过程一下他就能看到这个事情翻翻转过后又会出现什么样的果报他是同时能看到的哎呦时间本来是就是一个人的观念而已脑子里产生了分别心之后",
           "chapter_question_ids": [
-            "question-f1d99ca0f31f"
+            "question-f1d99ca0f31f-2"
           ],
           "chapter_indexes": [
             1
@@ -17816,7 +17816,7 @@
           "q_preview": "3、有说法，过去现在未来同时存在，请问师父时间是同时存在吗？",
           "answer_preview": "“菩萨畏因，凡夫畏果”，这句话什么意思？就是菩萨看到，当有人要行恶的时候，菩萨的视角是没有时间的，所以当他看到行恶的过程，当下他就能看到这个事情翻转之后，又会出现什么样的果报，他是同时能看到的。\n\n时间本来是一个人的观念而已，脑子里产生了分别心之后才有了时间这个观念而已，所以时间本来是不存在的。",
           "chapter_answer_ids": [
-            "answer-7fe3fc304312"
+            "answer-71324a89f47d"
           ],
           "meta": {
             "lastPlayed": "2026-12-06 18:54",

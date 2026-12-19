@@ -35,6 +35,11 @@ def date_supplement_lookup(qid: str) -> str:
     return _DATE_SUPPLEMENT.get(qid, "")
 
 ROOT = Path(__file__).resolve().parents[2]
+WORD2E_DIR = ROOT / "tool" / "word2ebook"
+if str(WORD2E_DIR) not in sys.path:
+    sys.path.insert(0, str(WORD2E_DIR))
+from core.audio_map_guard import validate_pdf_records  # noqa: E402
+
 # 就地流程（2026-10-26 起）：13–21 章是 stage 1（tool/word2ebook/gen_all.py）
 # 寫進 wenda2_ebook/ 的時間序底稿，stage 3 會把它們換成跳轉頁。
 SRC = ROOT / "wenda2_ebook"
@@ -109,11 +114,15 @@ def plain_text(el) -> str:
 
 
 def load_audio_map():
-    """audio_map/*.json → {question_id: {file,start,end,sl,el}}。"""
-    qmap = {}
-    dups = set()
+    """audio_map/*.json → {question_id: {file,start,end,sl,el}}。
+
+    重複 question_id 直接中止（不再只印警告／默默取第一段）：PDF 映射只有
+    qid 一個鍵，兩段共用同一 qid 會讓其中一張卡拿到別的段落或沒有按鈕。
+    """
     if not AUDIO_DIR.exists():
         sys.exit(f"[extract] 找不到 {AUDIO_DIR}（單一 SoT；由 tool/pdf_audio_map/ 產生）")
+    records = []
+    parsed = []
     for f in sorted(AUDIO_DIR.glob("*.json")):
         data = json.loads(f.read_text(encoding="utf-8"))
         for sess in data.get("sessions", []):
@@ -122,33 +131,37 @@ def load_audio_map():
                 qid = seg.get("question_id")
                 if not qid:
                     continue
-                if qid in qmap:
-                    dups.add(qid)
-                    continue
-                if seg.get("start") is None or seg.get("end") is None:
-                    continue  # 未對位段（無時間）不建按鈕
-                qmap[qid] = {
-                    "file": audio_file,
-                    "start": seg.get("start"),
-                    "end": seg.get("end"),
-                    "sl": seg.get("start_label"),
-                    "el": seg.get("end_label"),
-                }
-    if dups:
-        # 同 qid 多段＝映射與底稿 id 脫鉤（頁面上是 base／base-2 兩張卡時，
-        # 映射兩段都掛 base → 这里只收第一段，base-2 條目拿到的時間是錯的）。
-        print(f"[extract] ⚠ audio_map 重複 question_id {len(dups)} 條"
-              f"（只收第一段；請把第二段改成底稿發出的 -2 id）："
-              f"{sorted(dups)[:6]}")
+                loc = (
+                    f'{f.name} '
+                    f'{sess.get("date") or sess.get("session_id") or ""}'
+                    f'#{seg.get("index", "?")}'
+                )
+                records.append((qid, loc))
+                parsed.append((qid, audio_file, seg))
+    validate_pdf_records(records)
+
+    qmap = {}
+    for qid, audio_file, seg in parsed:
+        if seg.get("start") is None or seg.get("end") is None:
+            continue  # 未對位段（無時間）不建按鈕
+        qmap[qid] = {
+            "file": audio_file,
+            "start": seg.get("start"),
+            "end": seg.get("end"),
+            "sl": seg.get("start_label"),
+            "el": seg.get("end_label"),
+        }
     return qmap
 
 
 def audio_for(qid: str, qmap: dict):
-    """先精確匹配；再剝 '-N' 後綴找母條目段（與線上注入器同邏輯）。"""
-    if qid in qmap:
-        return qmap[qid]
-    base = re.sub(r"-\d+$", "", qid)
-    return qmap.get(base)
+    """精確匹配（不剝 ``-N`` 後綴回退母條目）。
+
+    後綴卡（拆分子題／去重卡）在 audio_map 有自己的區段；回退母條目會把
+    其他卡片的音檔靜默掛上來。舊地圖若尚未補後綴鍵，應先修資料（守門
+    ``validate_pdf_records`` 會擋下重複母鍵），而不是猜測。
+    """
+    return qmap.get(qid)
 
 
 def extract_chapter(ch: int, qmap: dict, stats: dict):

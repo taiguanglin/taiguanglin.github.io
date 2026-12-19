@@ -13,6 +13,11 @@ import re
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
+from core.audio_map_guard import (
+    base_stable_id,
+    validate_audio_map2_records,
+    validate_pdf_records,
+)
 from core.qa_play_markup import (
     audio_url,
     render_closing_meta_bar,
@@ -48,10 +53,12 @@ def _base_id(qid: Optional[str]) -> Optional[str]:
     生成器对重复出现的同基底 id 追加 ``-{n}`` 后缀；音档映射（audio_map /
     audio_map2 的 ``question_id`` / ``chapter_question_ids`` /
     ``chapter_answer_ids``）冻结的仍是基底 id，查找未中时以基底重试。
+    只剥真正的后缀——不能把全数字 12 位 hash（``question-917197977776``）
+    误当成 ``question`` 的數字後綴。
     """
     if not qid:
         return qid
-    return re.sub(r"-\d+$", "", qid)
+    return base_stable_id(qid)
 
 
 def _has_been_listened(item: Optional[dict]) -> bool:
@@ -143,10 +150,17 @@ def _range_tuple(item: Optional[dict]) -> Optional[Tuple[float, float, str]]:
 
 
 def load_maps(map_dir: Path = DEFAULT_MAP_DIR) -> Dict[str, dict]:
-    """Load all month maps keyed by ``section_id`` → session dict."""
+    """Load all month maps keyed by ``section_id`` → session dict.
+
+    Duplicate PDF ``question_id`` keys are rejected before injection: one id
+    can only point at one HTML card, otherwise first-wins vs last-wins loaders
+    disagree and a ``-2`` card silently loses its button or plays the wrong
+    segment.
+    """
     by_section: Dict[str, dict] = {}
     if not map_dir.is_dir():
         return by_section
+    records = []
     for path in sorted(map_dir.glob("*.json")):
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
@@ -156,6 +170,16 @@ def load_maps(map_dir: Path = DEFAULT_MAP_DIR) -> Dict[str, dict]:
             sid = session.get("section_id")
             if sid:
                 by_section[sid] = session
+            for seg in session.get("segments") or []:
+                qid = seg.get("question_id")
+                if qid:
+                    loc = (
+                        f'{path.name} '
+                        f'{session.get("date") or session.get("session_id") or ""}'
+                        f'#{seg.get("index", "?")}'
+                    )
+                    records.append((qid, loc))
+    validate_pdf_records(records)
     return by_section
 
 
@@ -322,7 +346,7 @@ def inject_chapters(chapters: List[Chapter], map_dir: Optional[Path] = None) -> 
 
 
 def _iter_am2_segments(map_dir: Path):
-    """Yield ``(session, segment)`` pairs from every month JSON in ``map_dir``."""
+    """Yield ``(path, session, segment)`` triples from every month JSON."""
     if not map_dir.is_dir():
         return
     for path in sorted(map_dir.glob("*.json")):
@@ -332,7 +356,7 @@ def _iter_am2_segments(map_dir: Path):
             continue
         for session in data.get("sessions") or []:
             for seg in session.get("segments") or []:
-                yield session, seg
+                yield path, session, seg
 
 
 def _load_word_maps(
@@ -359,11 +383,18 @@ def _load_word_maps(
     by_qid: Dict[str, dict] = {}
     by_answer: Dict[str, dict] = {}
     two_part_groups: Dict[str, List[dict]] = {}
-    for session, seg in _iter_am2_segments(map_dir):
+    link_records = []
+    for path, session, seg in _iter_am2_segments(map_dir):
         qids = seg.get("chapter_question_ids") or []
         aids = seg.get("chapter_answer_ids") or []
         if not qids and not aids:
             continue
+        loc = (
+            f'{path.name} '
+            f'{session.get("date") or session.get("session_id") or ""}'
+            f'#{seg.get("index", "?")}'
+        )
+        link_records.append((loc, seg))
         audio_file = session.get("audio_file") or ""
         media_parts = session.get("media_parts") or []
         if not audio_file and media_parts:
@@ -378,6 +409,9 @@ def _load_word_maps(
         for aid in aids:
             # First occurrence wins (mirrors by_qid).
             by_answer.setdefault(aid, resolved)
+    # Reject ambiguous duplicate links before they can silently pick the wrong
+    # segment (first/last-wins differences used to starve suffixed cards).
+    validate_audio_map2_records(link_records)
     # Re-join two-part ranges onto the "start" segment (it wins in the maps
     # via first occurrence).
     for group, members in two_part_groups.items():
