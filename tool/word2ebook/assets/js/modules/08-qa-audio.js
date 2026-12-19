@@ -655,13 +655,71 @@
       return !!(el && bar.contains(el));
     }
 
+    // 點擊前在播放框內拖曳（選取檔名、時間等文字）→ 放開滑鼠的 click 不可跳轉。
+    // 時間文字每秒被 timeupdate 改寫，選取可能在 click 前就失效，故以拖曳距離把關。
+    var pressOrigin = null;
+    var lastPressWasDrag = false;
+    function onPressDown(e) {
+      pressOrigin = (typeof e.clientX === 'number')
+        ? { x: e.clientX, y: e.clientY } : null;
+      lastPressWasDrag = false;
+    }
+    function onPressUp(e) {
+      if (!pressOrigin) return;
+      lastPressWasDrag =
+        Math.abs(e.clientX - pressOrigin.x) > 4 ||
+        Math.abs(e.clientY - pressOrigin.y) > 4;
+      pressOrigin = null;
+    }
+    bar.addEventListener('pointerdown', onPressDown, true);
+    bar.addEventListener('mousedown', onPressDown, true);
+    bar.addEventListener('pointerup', onPressUp, true);
+    bar.addEventListener('mouseup', onPressUp, true);
+    bar.addEventListener('pointercancel', function () { pressOrigin = null; }, true);
+
+    // 段落是否仍在視野內（問題或答案任一可見即算仍在）：長問答本來就需要
+    // 捲動閱讀，若使用者正在看該問答就不要把畫面拉走。
+    function isElementInViewport(el) {
+      if (!el) return false;
+      var r = el.getBoundingClientRect();
+      if (r.width === 0 && r.height === 0) return false;
+      var vh = window.innerHeight || document.documentElement.clientHeight;
+      var vw = window.innerWidth || document.documentElement.clientWidth;
+      return r.bottom > 0 && r.top < vh && r.right > 0 && r.left < vw;
+    }
+
+    function isSegmentInViewport(btn) {
+      if (!btn) return false;
+      var pair = btn.closest('article.qa-pair') || btn.closest('.qa-pair');
+      if (pair) {
+        var q = pair.querySelector('.question');
+        var a = pair.querySelector('.answer');
+        if (q || a) {
+          return (q && isElementInViewport(q)) || (a && isElementInViewport(a));
+        }
+        return isElementInViewport(pair);
+      }
+      var para = btn.closest('.para-block');
+      if (para) return isElementInViewport(para);
+      var meta = btn.closest('.qa-meta-bar');
+      if (meta) return isElementInViewport(meta);
+      var ans = btn.closest('.answer');
+      if (ans) return isElementInViewport(ans);
+      return false;
+    }
+
     // 點播放框本體（不含進度條與任何按鈕／音量滑桿）→ 捲回播放中的段落。
     bar.addEventListener('click', function (e) {
       if (e.target.closest &&
           e.target.closest('button, input, .qa-player-progress, .qa-player-volume-group')) {
         return;
       }
+      if (lastPressWasDrag) {
+        lastPressWasDrag = false;
+        return;
+      }
       if (hasTextSelectionInBar()) return;
+      if (isSegmentInViewport(activeButton)) return;
       var target = resolveSegmentTarget(activeButton);
       if (!target) return;
       target.scrollIntoView({ behavior: 'smooth', block: 'start' });
