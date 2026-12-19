@@ -176,6 +176,7 @@ def _fmt_tc(sec):
 def load_audio_map_for_play():
     """讀 audio_map/*.json → {question_id: {file, start, end}}。"""
     mapping = {}
+    dups = set()
     if not _AUDIO_MAP_DIR.exists():
         return mapping
     import urllib.parse
@@ -210,7 +211,15 @@ def load_audio_map_for_play():
                     parts = seg.get("parts")
                     if isinstance(parts, list) and len(parts) >= 2:
                         entry["parts"] = parts
+                    if qid in mapping:
+                        dups.add(qid)
                     mapping[qid] = entry
+    if dups:
+        # 同 qid 多段＝映射與底稿 id 脫鉤（例：頁面上是 base 與 base-2 兩張卡，
+        # 映射卻把兩段都掛 base）→ 後段覆蓋前段，base-2 卡會靜默缺播放鈕。
+        print(f"[gen_classified] ⚠ audio_map 重複 question_id {len(dups)} 條"
+              f"（後段覆蓋前段，同 base 的 -2 卡可能缺播放鈕）："
+              f"{sorted(dups)[:6]}")
     return mapping
 
 def inject_play_button(a_html: str, qid: str, audio_map: dict) -> str:

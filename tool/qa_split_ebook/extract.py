@@ -111,6 +111,7 @@ def plain_text(el) -> str:
 def load_audio_map():
     """audio_map/*.json → {question_id: {file,start,end,sl,el}}。"""
     qmap = {}
+    dups = set()
     if not AUDIO_DIR.exists():
         sys.exit(f"[extract] 找不到 {AUDIO_DIR}（單一 SoT；由 tool/pdf_audio_map/ 產生）")
     for f in sorted(AUDIO_DIR.glob("*.json")):
@@ -119,7 +120,10 @@ def load_audio_map():
             audio_file = sess.get("audio_file") or ""
             for seg in sess.get("segments", []):
                 qid = seg.get("question_id")
-                if not qid or qid in qmap:
+                if not qid:
+                    continue
+                if qid in qmap:
+                    dups.add(qid)
                     continue
                 if seg.get("start") is None or seg.get("end") is None:
                     continue  # 未對位段（無時間）不建按鈕
@@ -130,6 +134,12 @@ def load_audio_map():
                     "sl": seg.get("start_label"),
                     "el": seg.get("end_label"),
                 }
+    if dups:
+        # 同 qid 多段＝映射與底稿 id 脫鉤（頁面上是 base／base-2 兩張卡時，
+        # 映射兩段都掛 base → 这里只收第一段，base-2 條目拿到的時間是錯的）。
+        print(f"[extract] ⚠ audio_map 重複 question_id {len(dups)} 條"
+              f"（只收第一段；請把第二段改成底稿發出的 -2 id）："
+              f"{sorted(dups)[:6]}")
     return qmap
 
 
