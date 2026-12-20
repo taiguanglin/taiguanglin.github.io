@@ -1,7 +1,7 @@
 {
   "series": "lengyanjing",
   "book_number": 10,
-  "generated_at": "2026-12-20T10:21:22.921Z",
+  "generated_at": "2026-12-20T11:29:04.946Z",
   "lectures": {
     "1": {
       "audio": "2025年12月11日Tai师父讲经·楞严经(1).opus",
@@ -16728,7 +16728,7 @@
       "audio": "2026年3月4日Tai师父讲经·楞严经(18).opus",
       "title": "楞严经（18）",
       "duration": 1836.169,
-      "reviewed": false,
+      "reviewed": true,
       "paragraphs": [
         {
           "pid": "p-s878a697b",
@@ -16813,29 +16813,29 @@
         {
           "pid": "p-s006e6bf8",
           "text": "《楞严经》第十八期，这本书的从八十四页开始。前面已经讲到“见性非见”的一部分，佛说见性非因非缘，亦非自然。在这里指的是精觉妙明。",
-          "start": 0.23,
+          "start": 0.03,
           "end": 21.228,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9c20ea26",
           "text": "那么为什么非因呢？因是前面有一个可以导致后面的结果。那么这个见性，精觉妙明，本来是不存在的，但是前面有一个因导致了精觉妙明的存在，这叫因。所以这个说法是否定的，非因。",
           "start": 21.228,
-          "end": 40.32,
+          "end": 40.22,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s51196300",
           "text": "那么缘是互动，缘指的是互动，那么这个时候精觉妙明它本来是存在的，是经过和外界的互动来激活它，这种状态叫缘，所以他说精觉妙明非因非缘，它不是靠因缘而有。",
-          "start": 40.32,
+          "start": 40.22,
           "end": 57.319,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s03ca8490",
@@ -16844,7 +16844,7 @@
           "end": 96.693,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2a56d929",
@@ -16853,232 +16853,232 @@
           "end": 110.939,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s63f801e0",
           "text": "这时候阿难又问：世尊，既然妙觉性，“必妙觉性”，还是指前面的“精觉妙明”佛说的，也就是见性；“非因非缘”，既然不是因缘而有，那么“世尊云何常与比丘宣说见性具四种缘？”，那么为什么以前跟比丘们经常宣说见性具备四种缘才行；“所谓因空、因明、因心、因眼”，就是空、明、心、眼，具备这四个条件才能激发见性。",
           "start": 110.939,
-          "end": 145.03,
+          "end": 144.83,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6bc1d0db",
           "text": "在这里我们看它出现了一个眼，这就说明这是凡夫阶段的见性。眼是因为注意力产生的，那么注意力阶段的这个见性，肯定是要具备条件的。那么在这里空和明是外部条件，心和眼是内部条件。这个眼是比较好理解的，在第一本书里已经解释过眼是怎么产生的。眼根是因为注意力也专注到一点，然后选择了一个方向，那就放弃了其他方向，这就形成了我们的肉眼。",
-          "start": 145.03,
+          "start": 144.83,
           "end": 177.3,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0b7d42b3",
           "text": "在天人阶段里，二禅世界里，也是天人产生了这种注意力的时候就开始称之为眼睛。虽然那个时代二禅天的天人，他的身体和我们身体不一样，人家应该是更接近于液态那样的身体，像比较浓稠的空气那样的身体。但是他把注意力放到一处的时候，就等于是放弃了其他方位，这样就形成了眼睛的焦点，这就是眼根的产生过程。",
           "start": 177.3,
-          "end": 206.63,
+          "end": 206.43,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s72dc050a",
           "text": "所以首先你得有眼根，而且眼根还得健康，你得能看得见，要不是眼根坏掉了，那只能是看见一片黑暗，但是它还是有见。",
-          "start": 206.63,
-          "end": 220.22,
+          "start": 206.43,
+          "end": 219.82,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s15847628",
           "text": "其次是心识，也就是六识当中的针对眼根的识在里边，它也得存在。所以前面佛前面解题例子的时候，如果一个死人，他眼睛还能看得见的话，那是不是就不能称之为死人了？因为他已经心识离开了。所以就心识是反映眼根的，就是眼根看到了外部的色尘反应到眼识里，然后在意识里再进行思维，这个都得存在，所以得需要有眼。",
-          "start": 220.22,
-          "end": 251.276,
+          "start": 219.82,
+          "end": 251.076,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7d1554f5",
           "text": "心和眼是内部条件，而外部条件是空和明。空和明，空相对的是阻塞，塞，前面讲四相的时候，明、暗、空、塞四相。那么空，与空相对的是塞，我们用眼皮遮挡一下，那就是变成塞了，那就什么都看不见。",
-          "start": 251.276,
-          "end": 270.111,
+          "start": 251.076,
+          "end": 270.011,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3f318195",
           "text": "所以外表条件一个是空，然后其次还有一个是明，就是得有照明，有明亮的光亮的时候你才能看见，要不然一片黑暗你也看不见。那四个条件具足，这是凡夫阶段的见 。",
-          "start": 270.111,
-          "end": 283.941,
+          "start": 270.011,
+          "end": 284.141,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s632948c8",
           "text": "那么一共有几种见？按境界差别应该有佛、菩萨、罗汉、凡夫这四种见。在这里佛的见，是用自性本身来直接觉照的，所以全知的状态，自性是全知的状态。",
-          "start": 283.941,
-          "end": 299.359,
+          "start": 284.141,
+          "end": 299.459,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s043b3b71",
           "text": "还有菩萨的见，菩萨是用妄想来认知世界的，所以这个境界越高他可以同时认知更多的世界，观察到认知世界。在境界低的时候只能观察到和自己有缘众生所处在的那些个世界。但是他毕竟是用妄想直接观察的，所以称用觉来表示，又称之为觉。",
-          "start": 299.359,
-          "end": 322.2,
+          "start": 299.459,
+          "end": 322,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd2245400",
           "text": "到了阿罗汉境界，有了分别心，只能开始归属观察自己的归属世界了。但是因为没有执着，他可以同时观察，同时观察意识覆盖内的世界，所以叫照。",
-          "start": 322.2,
-          "end": 336.941,
+          "start": 322,
+          "end": 336.841,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd10fc005",
           "text": "到了凡夫这里，凡夫，特别尤其是有了眼睛的时候，就有了注意力。注意力只能观察一个方位，觉知它有了方向性，也就舍弃了其他方位，这就叫观，这是凡夫境界的。",
-          "start": 336.941,
-          "end": 351.91,
+          "start": 336.841,
+          "end": 351.86,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc53d7b51",
           "text": "凡夫再往上，到阿罗汉之间还有一个声闻，就是从四禅开始，四禅到无色界定这个阶段是声闻，那这个时候的意识是成为阳神状态，开始覆盖周围的虚空，这个时候他是他的观察还是接近用一个照来表明才对的，因为他已经没有注意力了。但他还是凡夫，他还不能跳脱自己所属的小世界。成了阿罗汉的时候，断生死了，那就可以跳脱自己的小世界，可以覆盖这一个大世界，一个法界。",
-          "start": 351.91,
-          "end": 386.302,
+          "start": 351.86,
+          "end": 386.502,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9ea294d2",
           "text": "那么我们了解了这个见的四个境界，那么就知道这一下，在这里佛主要讲的是凡夫阶段的见。那么我们看原文，",
-          "start": 386.302,
-          "end": 397.14,
+          "start": 386.502,
+          "end": 397.04,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s177eb200",
           "text": "佛言：“阿难，我说世间诸因缘相非第一义。",
-          "start": 397.14,
-          "end": 401.82,
+          "start": 397.04,
+          "end": 401.77,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa0d74dae",
           "text": "佛说这个世间的因缘相“非第一义”，不是最核心的最根本的原因，或者说根本的真相、义理，核心义理，第一义是最底层的真相，以前讲过的。那么因缘相，这是佛所说的因缘说，这个是对于早期的刚入门的人讲的，所以它不是第一义谛，不是最真实的真相。接着往下看，",
-          "start": 401.82,
+          "start": 401.77,
           "end": 425.72,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s701978e4",
           "text": "阿难，吾复问汝，诸世间人说我能见，云何名见？云何不见？",
           "start": 425.72,
-          "end": 432.11,
+          "end": 431.91,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7309a73e",
           "text": "佛问阿难，世间的人，这个世界的凡夫们，他们说我能见，我能看见，这个时候什么是“名见”，“云何不见”，什么是见，什么是看不见。",
-          "start": 432.11,
-          "end": 444.28,
+          "start": 431.91,
+          "end": 443.98,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd34d29f9",
           "text": "阿难言，世人因于日、月、灯光见种种相，名之为见。若复无此三种光明，则不能见。",
-          "start": 444.28,
-          "end": 452.07,
+          "start": 443.98,
+          "end": 451.67,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sdedeeaff",
           "text": "这个世间的人，他们都是日、月、灯光为条件来看到种种的相的，“名之为见”，这就叫见。“若复无此三种光明”，如果这没有这个光明，没有外边的这个光亮的话，就要看不见，“则不能见”。那下一句，",
-          "start": 452.07,
-          "end": 469.257,
+          "start": 451.67,
+          "end": 469.157,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1c999e37",
           "text": "阿难，若无明时名不见者，应不见暗。若必见暗，此但无明，云何无见？",
-          "start": 469.257,
-          "end": 477.48,
+          "start": 469.157,
+          "end": 477.08,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-scef7e726",
           "text": "佛说，“若无明时名不见者”，如果外面没有了光亮，你就称之为不见，那么你就应该看不见暗，既然不见了，那暗也看不见才对。",
-          "start": 477.48,
-          "end": 488.442,
+          "start": 477.08,
+          "end": 488.242,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd46737d8",
           "text": "“若必见暗，此但无明，云何不见？”，如果你能见到暗，那只是当下见到暗的状态是无明的状态而已，无明指的是外面没有光亮的状态，那怎么能称之为无见呢？下一句，",
-          "start": 488.442,
-          "end": 506.748,
+          "start": 488.242,
+          "end": 506.548,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc4664f80",
           "text": "阿难，若在暗时不见明故名为不见，今在明时不见暗相，还名不见。",
-          "start": 506.748,
-          "end": 510.55,
+          "start": 506.548,
+          "end": 510.25,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1607e3e9",
           "text": "如果在黑暗的时候因为看不见明亮，所以称之为不见。那么，那么，今现在在明亮的时候，因为看不见暗相，我们还应该叫它不见。",
-          "start": 510.55,
-          "end": 525.93,
+          "start": 510.25,
+          "end": 525.33,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sda323a7b",
           "text": "如是二相，俱名不见。",
-          "start": 525.93,
+          "start": 525.33,
           "end": 527.72,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7bd39e43",
@@ -17087,376 +17087,376 @@
           "end": 536.013,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1f2248e0",
           "text": "若复二相自相陵夺，非汝见性于中暂无。",
           "start": 536.013,
-          "end": 540.86,
+          "end": 540.56,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb04f1d86",
           "text": "如果两种相，“自相陵夺”，就是明来暗去，暗来明灭，这两者相互之间交替出现。那么在这里“非汝见性于中暂无”，并不是你的见性暂时消失了，见性一直存在，你只是看见，看见不同的相而已，看见了明相或者看见了暗相而已。下一句，",
-          "start": 540.86,
-          "end": 560.97,
+          "start": 540.56,
+          "end": 560.87,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s574636ca",
           "text": "如是则知，二俱名见，云何不见？",
-          "start": 560.97,
-          "end": 564.13,
+          "start": 560.87,
+          "end": 563.93,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s297c4a1a",
           "text": "所以你应该知道，这都是这两种状态都称之为见，怎么能称之为不见呢？下一句，",
-          "start": 564.13,
-          "end": 572.45,
+          "start": 563.93,
+          "end": 572.35,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s80803dd3",
           "text": "“是故，阿难，汝今当知，见明之时，见非是明；见暗之时，见非是暗；",
-          "start": 572.45,
-          "end": 574.65,
+          "start": 572.35,
+          "end": 574.35,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s75600654",
           "text": "所以阿难你应该知道，你现在应该知道。看到明相的时候，这个见性并不是那个明相。看到暗相的时候，这个见也不是暗相。",
-          "start": 574.65,
-          "end": 589.62,
+          "start": 574.35,
+          "end": 589.02,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd8ac8870",
           "text": "见空之时，见非是空；见塞之时，见非是塞。四义成就，汝复应知。",
-          "start": 589.62,
-          "end": 591.62,
+          "start": 589.02,
+          "end": 591.32,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s42cf8b48",
           "text": "见到空相的时候，这个见也不是那个空相。见到塞相的时候，这个见也不是那个塞相。四义，就是前面所说的，刚才见到明的时候这个见性并不是明等等四种结论。这个四种结论成立了，那么你就应该从这里知道。",
-          "start": 591.62,
-          "end": 616.948,
+          "start": 591.32,
+          "end": 616.748,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4f44a384",
           "text": "见见之时，见非是见，见犹离见，见不能及。",
-          "start": 616.948,
-          "end": 621.86,
+          "start": 616.748,
+          "end": 621.66,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc5786144",
           "text": "这个就比较绕口了。“见见之时”，那么在这里第二个“见”，“见见之时”的第二个见是凡夫阶段的用注意力看到的见，那么前面是比注意力更高层次的见。",
-          "start": 621.86,
-          "end": 634.99,
+          "start": 621.66,
+          "end": 634.49,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa13f124b",
           "text": "在凡夫阶段我们能所能知道的，所能感知的，就是用分别心来观察，分别心来同时观察我们身体的所有感觉，和六根带来的所有感觉，包括我们心理活动，这个是用分别心来观察的。",
-          "start": 634.99,
-          "end": 648.92,
+          "start": 634.49,
+          "end": 648.57,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-seb79e856",
           "text": "那么在这里佛应该指的是，从我们凡夫境界能感知到分别心，而不是直接最底层的自性，因为普通人是感知不到自性存在的。这样直接跳过去，理论上是可行，但是讲解的时候对阿难来说应该是更难理解，所以在这里第一个见应该是用分别心来观察的那个“照”。",
-          "start": 648.92,
-          "end": 674.666,
+          "start": 648.57,
+          "end": 674.466,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s17d9aca6",
           "text": "那么用分别心来观察我们第六识，注意力的层面上的“见”的时候，就会知道，注意力层面上的见非是见，第二句“见非是见”，那么第一个见肯定是注意力层面上的见，它不是分别心层面上的见。",
-          "start": 674.666,
-          "end": 690.76,
+          "start": 674.466,
+          "end": 691.16,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa711aabf",
           "text": "“见犹离见”，那么在这里前面的见又是分别心层面上的见，离开了注意力层面上的见。",
-          "start": 690.76,
-          "end": 700.99,
+          "start": 691.16,
+          "end": 700.499,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbd418e70",
           "text": "最后一句，“见不能及”，注意力层面上的见是达不到分别心层面上的见的。",
-          "start": 700.99,
-          "end": 709.27,
+          "start": 700.499,
+          "end": 709.07,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s55e7868b",
           "text": "那么我们把这句重新梳理一下。用分别心的“照见”，观察注意力的“观见”的时候，你会发现，注意力的“观见”不是真正的见，分别心的“照见”会离开注意力的“观见”，注意力的“观见”是不能企及到分别心的“照见”的。下一句，",
-          "start": 709.27,
-          "end": 733.18,
+          "start": 709.07,
+          "end": 733.03,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd07afa5d",
           "text": "云何复说因缘、自然及和合相？",
-          "start": 733.18,
-          "end": 736.26,
+          "start": 733.03,
+          "end": 735.96,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd5614322",
           "text": "为什么还要说因缘说、还有自然说以及它们的和合相，就是因缘说和自然说拼在一起的那种混杂的相，混杂的理论。我们接着看下一句，",
-          "start": 736.26,
-          "end": 748.7,
+          "start": 735.96,
+          "end": 748.6,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sdc5295d5",
           "text": "汝等声闻狭劣无识，不能通达清净实相。",
-          "start": 748.7,
-          "end": 753.38,
+          "start": 748.6,
+          "end": 753.18,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s762c942a",
           "text": "你们这些声闻众，“狭劣无识”，狭是心胸狭隘的狭，劣是根器低劣的劣，无识就是没有知识，不知道真相，你们这些人狭劣无识。“不能通达清净实相”，对清净的实相不能通达，无法了达清净实相的义理。",
-          "start": 753.38,
-          "end": 771.499,
+          "start": 753.18,
+          "end": 771.399,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf4124d84",
           "text": "吾今诲汝，当善思惟，无得疲怠妙菩提路。",
-          "start": 771.499,
-          "end": 773.42,
+          "start": 771.399,
+          "end": 772.92,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s45ccaa83",
           "text": "我今天教诲你们。你们应该好好思惟。不能在修行路上懈怠，你们要精进修行，应该是这个意思。那么我们接着看。",
-          "start": 773.42,
-          "end": 787.877,
+          "start": 772.92,
+          "end": 787.577,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s99467cbc",
           "text": "阿难白佛言：“世尊，如佛世尊为我等辈宣说因缘及与自然、诸和合相与不和合。心犹未开。而今更闻见见非见，重增迷闷。",
-          "start": 787.877,
+          "start": 787.577,
           "end": 797.58,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5ff269a7",
           "text": "佛向我们已经宣说了因缘说，还有其自然说，还有它们的诸和合相与不和合。我们本来心未开悟，听了这么多理论，一个是因缘说，一个是自然说，还有它们的和合说，或者说不和合说，我们自己还是心未开悟的，不能明确的知道真实的义理。“而今更闻见见非见，重增迷闷”，今天又听到新的理论叫“见见非见”，在这里说的是，前面见是肯定是分别心层面上见，用分别心的“照见”观察到注意力的“观见”的时候，发现注意力的“观见”不是真正的见。听了这个理论之后，我们“重增迷闷”，我们变得更加迷惑了。阿难接着说，",
           "start": 797.58,
-          "end": 853.83,
+          "end": 853.63,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s52e51c78",
           "text": "伏愿弘慈，施大慧目，开示我等觉心明净。",
-          "start": 853.83,
-          "end": 857.819,
+          "start": 853.63,
+          "end": 858.019,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s64cef11b",
           "text": "希望佛以发大慈悲心，施是给我们，赐给我们，大慧目，给我们真正的智慧之眼。“开示我等觉心明净”，给我们开示一下，什么是真正的“觉心明净”。",
-          "start": 857.819,
-          "end": 872.999,
+          "start": 858.019,
+          "end": 872.899,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb346fe58",
           "text": "作是语已，悲泪顶礼，承受圣旨。",
-          "start": 872.999,
-          "end": 877.2,
+          "start": 872.899,
+          "end": 876.9,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9cf80c5e",
           "text": "说完就哭着顶礼，希望佛继续讲法。在这里“觉心明净”，“觉心”，觉悟的心，“明净”，明是没有妄想状态，有妄想状态称之为无明，净肯定是没有妄想的状态，也就是给我们开示一下什么是真正没有妄想的状态。然后接着看佛说的。",
-          "start": 877.2,
-          "end": 900.26,
+          "start": 876.9,
+          "end": 900.01,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa65c780f",
           "text": "尔时，世尊怜愍阿难及诸大众，将欲敷演大陀罗尼诸三摩提妙修行路。",
-          "start": 900.26,
+          "start": 900.01,
           "end": 908.371,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s525f62ee",
           "text": "这个时候世尊因为怜悯阿难和大众们，准备宣讲大陀罗尼、诸三摩提妙修行路。在这里大陀罗尼翻译过来就是大总持的意思，陀罗尼有时候指法门、有时候指某个咒，在这里应该是指法门的意思吧。后面又讲了楞严咒，那个时候又指咒。不管法门也好、咒语也好，都是修行的法门，这个是肯定的。",
           "start": 908.371,
-          "end": 938.31,
+          "end": 938.01,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf50e0539",
           "text": "那么下一句，“诸三摩提妙修行路”。三摩提——三昧，三摩提和三摩钵提不一样，已经前面讲过了。三摩提是三昧，也是禅定的一种修法；后面又讲到奢摩他，也是禅定的一种修法，这个是菩萨境界里讲的灭自己妄想的修法。对我们凡夫而言，不管是三昧也好，奢摩他也好，都指的就是坐在那里灭自己的妄想，这样理解就对了。",
-          "start": 938.31,
-          "end": 968.365,
+          "start": 938.01,
+          "end": 968.465,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6f534f94",
           "text": "告阿难言：“汝虽强记，但益多闻。于奢摩他微密观照心犹未了。",
-          "start": 968.365,
-          "end": 975.296,
+          "start": 968.465,
+          "end": 975.696,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9aa249c7",
           "text": "佛说你阿难虽然强记，记忆力很好，“但益多闻”，但只是多闻强记而已，听了很多理论。“于奢摩他微密观照”，至于灭自己妄想的微密观照的法门上，“心犹未了”，并不是很通透，很理解。",
-          "start": 975.296,
-          "end": 994.25,
+          "start": 975.696,
+          "end": 994.35,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s11c9db03",
           "text": "汝今谛听，吾今为汝分别开示，亦令将来诸有漏者获菩提果。",
-          "start": 994.25,
-          "end": 996.91,
+          "start": 994.35,
+          "end": 996.99,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd23e08c3",
           "text": "你现在认真听，我给你好好讲一讲。也是为未来的那些修行者们，尤其是有漏者，未来的有漏者，就是凡夫们，让他们能获得菩提果，就是证果。",
-          "start": 996.91,
+          "start": 996.99,
           "end": 1012.185,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9047265e",
           "text": "那么从八十七页前面开始，“阿难白佛言：世尊，……”，我们从这里开始，可以分类到“二见破妄”的部分，科判里写的“二见破妄”。那么前面已经把“见性非见”这里都讲完了，那么我们接着往下看，到八十八页。",
           "start": 1012.185,
-          "end": 1033.27,
+          "end": 1030.87,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6dfba112",
           "text": "“阿难，一切众生轮回世间，由二颠倒分别见妄，当处发生，当业轮转。",
-          "start": 1033.27,
+          "start": 1030.87,
           "end": 1037.46,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf4b87e09",
           "text": "那么这个世界的所有众生之所以轮转，无法跳出轮回，都是因为“二种颠倒分别妄见”。当这种错误的颠倒妄想生起的时候，就会造业，造了业就只能继续在轮回内轮转。下一句，",
           "start": 1037.46,
-          "end": 1054.534,
+          "end": 1055.034,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa7fd7814",
           "text": "云何二见？一者众生别业妄见，二者众生同分妄见。",
-          "start": 1054.534,
-          "end": 1061.16,
+          "start": 1055.034,
+          "end": 1061.26,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb4c52008",
           "text": "什么是这两种见？一个是“众生别业妄见”，一个是“众生同分妄见”，后面开始解释。下一句，",
-          "start": 1061.16,
-          "end": 1068.085,
+          "start": 1061.26,
+          "end": 1068.285,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5efee693",
           "text": "云何名为别业妄见？阿难，如世间人目有赤眚，夜见灯光，别有圆影，五色重叠。",
-          "start": 1068.085,
+          "start": 1068.285,
           "end": 1071.285,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se51d00e7",
@@ -17465,106 +17465,106 @@
           "end": 1092.32,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se0787a2d",
           "text": "那么我们看别业妄见和同分妄见之前简单理解一下。别业妄见，如果去掉这个“妄”的话就是别业见，简单理解为就是我们个人的不同的业导致的看到的不同境界。那么同分见，同分妄见去掉“妄”的话，那就是同分见，就是一群人共同的业导致的共同的境界，比如大家一起遭遇战争，遭遇天灾等等，这个是同分见的。",
           "start": 1092.32,
-          "end": 1125.06,
+          "end": 1122.064,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc492870e",
           "text": "那么在这里他要主要解释的这个是“妄”，如果你单说别业见和同分见，这个都是好理解的，一个是个人的业，一个是共同的业。但是佛要解释别业见和同分见它都是“妄”，它都是虚妄的，所以才把它拆解开来就变成了这么复杂的话。我们往下继续看，",
-          "start": 1125.06,
-          "end": 1169.91,
+          "start": 1122.064,
+          "end": 1145.485,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3df93416",
           "text": "于意云何？此夜灯明所现圆光，为是灯色，为当见色？",
-          "start": 1169.91,
-          "end": 1172.57,
+          "start": 1145.485,
+          "end": 1151.34,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s529ca0f2",
           "text": "那么灯旁边出现的圆光圆影，它到底是灯导致的呢，还是“见”——我们的见性导致的呢？他这么一问。",
-          "start": 1172.57,
-          "end": 1174.63,
+          "start": 1151.34,
+          "end": 1162.386,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4c51f83c",
           "text": "阿难，此若灯色，则非眚人何不同见？",
-          "start": 1174.63,
-          "end": 1174.68,
+          "start": 1162.386,
+          "end": 1167.083,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-seacc73d7",
           "text": "如果这个是灯导致的，灯旁边的圆影是灯导致的，那么为什么非眚人，就是眼睛正常的人们，他不能一起看见呢？",
-          "start": 1174.68,
+          "start": 1167.083,
           "end": 1178.4,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s64979a3e",
           "text": "而此圆影唯眚之观。若是见色，见已成色，则彼眚人见圆影者，名为何等？",
           "start": 1178.4,
-          "end": 1180.8,
+          "end": 1180.9,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s92ea3f56",
           "text": "这个圆影只有眼睛生病的人才能看见。如果是这个见性导致的色，圆影，用见，因为我们有见性，能见之性，才导致了圆影的话，“则彼眚人见圆影者，名为何等？”，为什么只有眼睛生病的人才能看见。和上面的一样的，如果是见性，所有人都有见性，那么应该所有人都能同时看见才对。但是还不是，只有这个病人才能看见。如果是灯导致的这个圆影，那同样是所有人都得能看见，但是唯有这个病人才能看见。下一句，",
-          "start": 1180.8,
-          "end": 1223.69,
+          "start": 1180.9,
+          "end": 1223.59,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s57589031",
           "text": "复次，阿难，若此圆影离灯别有，则合傍观屏帐、几筵有圆影出，离见别有，应非眼瞩，云何眚人目见圆影？",
-          "start": 1223.69,
+          "start": 1223.59,
           "end": 1231.191,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s393a2a9e",
           "text": "如果说圆影它离开了灯，它独立存在的，那么观察其他的什么屏帐、几筵这些其他事物的时候，这个圆影也应该出现。这应该是否定的说法。如果离开了“见”，它还是存在，那么它就不是眼见了，它不是用眼睛看到的。那么“云何眚人目见圆影？”，为什么眚人，眼睛生病的人“目见圆影”，重点是目，用眼睛才能看见呢？下一句，",
           "start": 1231.191,
-          "end": 1264.522,
+          "end": 1265.322,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa77d3bc1",
           "text": "是故当知，色实在灯，见病为影。影见俱眚，见眚非病，终不应言是灯是见，于是中，有非灯非见。",
-          "start": 1264.522,
+          "start": 1265.322,
           "end": 1276.91,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb0fe73a3",
@@ -17573,7 +17573,7 @@
           "end": 1308.003,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbbd0a750",
@@ -17582,160 +17582,160 @@
           "end": 1343.048,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s60f1d743",
           "text": "下面最后一句，“于是中，有非灯非见”，这个时候非灯指的是前面上一句“圆影离灯别有”这个时候的是非灯，还有非见是“离见别有”，这个“圆影离见别有”，这两种状态。",
           "start": 1343.048,
-          "end": 1359.337,
+          "end": 1359.637,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1cc27461",
           "text": "也就是说你不能把它当做是个灯色，也不能当做是个见色，也更不能在这里再生出新的分别来说它是非灯非见。下一句，",
-          "start": 1359.337,
-          "end": 1371.36,
+          "start": 1359.637,
+          "end": 1371.26,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s15efaf72",
           "text": "如第二月非体非影。",
-          "start": 1371.36,
+          "start": 1371.26,
           "end": 1373.92,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc5f3e680",
           "text": "第二月指的是用自己捏眼睛或者揉眼睛看到的假象、幻觉。“非体非影”，这种第二月的假象肯定是不是本体，也不是月影。",
           "start": 1373.92,
-          "end": 1389.092,
+          "end": 1388.892,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-scfe0f42f",
           "text": "何以故？第二之观捏所成故，诸有智者不应说言，此捏根元是形非形，离见非见。",
-          "start": 1389.092,
-          "end": 1392.068,
+          "start": 1388.892,
+          "end": 1389.672,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5b3b5903",
           "text": "为什么呢？“第二之观”，第二月，就是捏自己的眼睛所造成的。所以有智慧的人不应该说捏的根源，捏导致的第二月亮，它是月亮的形状，还是不是月亮的形状。还有它到底是离开了见而独有的呢，还是不能离开见独有的呢？等这样的说法它都不能说，因为它本身就是捏出来的，自己捏出来的假象而已。下面一句，",
-          "start": 1392.068,
-          "end": 1423.104,
+          "start": 1389.672,
+          "end": 1424.304,
           "conf": 0.85,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2ae6f65c",
           "text": "此亦如是，目眚所成，今欲名谁是灯是见，何况分别非灯非见？",
-          "start": 1423.104,
-          "end": 1431.915,
+          "start": 1424.304,
+          "end": 1432.015,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s782520b6",
           "text": "同样的道理，这个圆影，灯的圆影是“目眚所成”，因为你的眼睛生病了才造成的。“今欲名谁是灯是见”，到底是灯造成的还是见造成的，何况再去分别这个，不是灯或者不是见导致的，等等这样说法它都是错误的。",
-          "start": 1431.915,
-          "end": 1451.474,
+          "start": 1432.015,
+          "end": 1451.674,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se66a663c",
           "text": "那么在这里讲这么多，我们可以很简单的理解别业妄见就是我们各自的业造成的，目眚那就是个人的业，我们各自的业导致的。他之所以要分别讲这么多，就是让你知道别业的妄见，目眚导致的错误的见本身也是虚妄的，虚妄才是重点。下一句，",
-          "start": 1451.474,
-          "end": 1478.3,
+          "start": 1451.674,
+          "end": 1477.65,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s108dddfd",
           "text": "云何名为同分妄见？",
-          "start": 1478.3,
-          "end": 1479.92,
+          "start": 1477.65,
+          "end": 1479.82,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4124e323",
           "text": "从这里开始解释“同分妄见”，这个也好理解，同分见，我们共同的业导致看到了同样的景象，这叫同分见。而妄它为什么会是妄呢？因为在这里简单解释就是别的地方看不见，所以那就是你们的妄见。因为如果是真见，真实存在，那所有众生都一起看得见才对，但是只有一小部分人，这一国的人，他们才能看得见这个景象，说明这就是本身也是妄见。那么我们看原文，",
-          "start": 1479.92,
-          "end": 1515.1,
+          "start": 1479.82,
+          "end": 1515.2,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s07413c9c",
           "text": "云何名为同分妄见？阿难，此阎浮提，除大海水，中间平陆有三千洲，正中大洲东西括量，大国凡有二千三百，其余小洲在诸海中。",
-          "start": 1515.1,
-          "end": 1517.65,
+          "start": 1515.2,
+          "end": 1518.511,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc5089e30",
           "text": "阎浮提一般解释为南瞻部洲，须弥山的南面，四大部洲中的一个就叫南瞻部洲。阎浮提中间是个，中间大海水除去之后，在平陆上还有这么三千洲。中间这个大洲，三千洲当中的中间这个大洲，“东西括量”，东西南北都算上，“大国凡有二千三百”，有这么多的国家。其余小洲在诸海中，",
-          "start": 1517.65,
-          "end": 1557.852,
+          "start": 1518.511,
+          "end": 1557.952,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s29549593",
           "text": "其间或有三两百国，或一或二至于三十四十五十。",
-          "start": 1557.852,
-          "end": 1564.74,
+          "start": 1557.952,
+          "end": 1564.64,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa05c4e0e",
           "text": "其余小洲都分布在海上，“其间或有三两百国，或一或二至于三十四十五十”，每个小洲都有一些国家，有多有少。",
-          "start": 1564.74,
-          "end": 1578.365,
+          "start": 1564.64,
+          "end": 1578.265,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1fdf77cf",
           "text": "放到我们现实这个世界来看，南瞻部洲应该是银河系的四大旋臂，四个旋臂中的一条，我们在这一条悬臂当中的边缘处，所以从这里来说是应该是他们所说的国，在书上所说的一国，一小国或者什么大国，这个国应该是一个星球，我是这么理解的，不知道大家是怎么理解。",
-          "start": 1578.365,
-          "end": 1600.882,
+          "start": 1578.265,
+          "end": 1602.801,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3b96c24f",
           "text": "总之我们目前地球是南瞻部洲的边缘处一个很偏僻的地方，而且是看上去和其他的国，也就是其他的星球没有直接联系，就是独立的一个小星球。接着看啊，",
-          "start": 1600.882,
+          "start": 1602.801,
           "end": 1618.5,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-saebcd00e",
@@ -17744,25 +17744,25 @@
           "end": 1624.253,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se3e1f792",
           "text": "在一个小洲当中只有两个国家，只有一个国家的人，才同感恶缘，一起感觉感知到恶缘。在这个小洲中的众生们。看到了很多不祥境界。有可能看到两个太阳或者两个月亮，这都是不祥的景象。在这里所说的“晕蚀佩玦”，这是月亮的恶相；“彗勃飞流”，这是星星的恶相；“负耳虹蜺”是太阳的恶相，这都是合成了种种恶相。",
           "start": 1624.253,
-          "end": 1672.363,
+          "end": 1672.463,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9ca7a33c",
           "text": "关于天空的恶相，在中国古人是非常相信的。虽然现在看来，和我们天上的什么星辰变化和人间的事，用科学来把它联系起来有点难，但是在那个时代的人是容易相信的，所以说天无二日、民无二君有这样的说法。",
-          "start": 1672.363,
+          "start": 1672.463,
           "end": 1695.359,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sec744c2a",
@@ -17771,7 +17771,7 @@
           "end": 1708.01,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4e3d8d2c",
@@ -17780,7 +17780,7 @@
           "end": 1742.778,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd2ba0e60",
@@ -17789,7 +17789,7 @@
           "end": 1764.83,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s14453d22",
@@ -17798,43 +17798,43 @@
           "end": 1796.59,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s911f4c4f",
           "text": "那么咱们再看“负耳虹蜺”，恶飞在太阳之上叫做“负”，在旁边叫做“耳”，雨后对日有彩色的“虹蜺”，早上出现的叫“虹”，晚上出现的叫“蜺”，这是太阳的灾象。接着看最后一句，",
           "start": 1796.59,
-          "end": 1812.673,
+          "end": 1814.265,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbbd3d412",
           "text": "但此国见彼国众生，本所不见，亦复不闻。",
-          "start": 1812.673,
+          "start": 1814.265,
           "end": 1818.372,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf06f4e0a",
           "text": "只有这个国家的众生看得见，另一个国家的众生们他们都看不见，也听不到。",
           "start": 1818.372,
-          "end": 1823.973,
+          "end": 1825.507,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s25de9638",
           "text": "到这里算是解释完了“二见破妄”的部分了，后面下边开始属于“性相辨析”的部分，我们下一期接着讲吧。",
-          "start": 1823.973,
+          "start": 1825.507,
           "end": 1836.169,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         }
       ]
     },
