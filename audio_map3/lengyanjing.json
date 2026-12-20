@@ -1,7 +1,7 @@
 {
   "series": "lengyanjing",
   "book_number": 10,
-  "generated_at": "2026-12-19T10:34:29.751Z",
+  "generated_at": "2026-12-20T08:57:08.128Z",
   "lectures": {
     "1": {
       "audio": "2025年12月11日Tai师父讲经·楞严经(1).opus",
@@ -14501,7 +14501,7 @@
       "audio": "2026年3月2日Tai师父讲经·楞严经(16).opus",
       "title": "楞严经（16）",
       "duration": 1873.507,
-      "reviewed": false,
+      "reviewed": true,
       "paragraphs": [
         {
           "pid": "p-s9d8a91a0",
@@ -14576,47 +14576,47 @@
         {
           "pid": "p-s2c46e956",
           "text": "《楞严经》第十六期，这本书的七十一页。我们在上一期讲到了见性无外，第七，十番显见中的第七个叫见性无外，见性无外的问题部分。这个问题是阿难在问，问世尊，我们在外边的时候，见性周遍一界，可以看到很广泛的范围。然后走进房间里，“今在室中，唯满一室”，这个见性只能看到这个房间里的东西。那么为什么见性会缩大为小，遇到墙壁的话会被断绝，阿难问为什么会这样？",
-          "start": 0.39,
-          "end": 43.705,
+          "start": 0.19,
+          "end": 43.805,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s34bac72f",
           "text": "那么我们接着看七十一页的答案部分，原文，",
-          "start": 43.705,
-          "end": 47.876,
+          "start": 43.805,
+          "end": 47.776,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s36a5f1bf",
           "text": "佛告阿难：“一切世间大小、内外，诸所事业各属前尘，不应说言见有舒缩。",
-          "start": 47.876,
+          "start": 47.776,
           "end": 57.241,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s93ab2cb7",
           "text": "佛告诉阿难，世间大小内外，一切事物，所有视野，我们看到的世间一切，“各属前尘”，都属于前尘，就是四大和合而成的六尘景象。在这里我们不能说见有舒缩，舒是舒张开来变大，缩是缩小。",
           "start": 57.241,
-          "end": 78.554,
+          "end": 78.754,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0b8585d2",
           "text": "接着佛说，",
-          "start": 78.554,
+          "start": 78.754,
           "end": 79.92,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s683b8384",
@@ -14625,25 +14625,25 @@
           "end": 88.254,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa2414c62",
           "text": "就像方器，方形的器皿，容器，“中间方空”，方形的器皿里看到方形的虚空。“吾复问汝”，我问你，“此方器中所见方空”，在这方器中的方空是“为复定方，为不定方”？是个固定的方形还是不固定的方形？",
           "start": 88.254,
-          "end": 114.334,
+          "end": 114.634,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s79dce23a",
           "text": "接着看下一句，",
-          "start": 114.334,
+          "start": 114.634,
           "end": 115.9,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfe55bb50",
@@ -14652,286 +14652,286 @@
           "end": 124.508,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfa849455",
           "text": "如果说这个虚空是方的，方器里的虚空是方形的，那么换成圆器的话，圆形的器皿的话，空应不圆。它既然是定方的，那应该继续是定方，方形的，不应该变成圆形。“若不定者，在方器中，应无方空”，如果这个不是固定的方形，这个方器里的方空，这个虚空是不固定的方形，那么在方器中它应无方空。它就不应该是方形的虚空，如果你把它看作是不固定的，那么在方器里，它也不应该是方空，方形的虚空，而是有形态的，就其他形态的。",
           "start": 124.508,
-          "end": 171.85,
+          "end": 172.15,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s57024b97",
           "text": "汝言不知斯义所在，义性如是，云何为在？",
-          "start": 171.85,
-          "end": 176.579,
+          "start": 172.15,
+          "end": 176.679,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2082b9ce",
           "text": "你不知道义理的所在，义性如是，义理的性质，就像举的方器、圆器的例子一样的。最后一句，“云何为在？”云何为在指的是，阿难所说的见性有大有小那个说法。他反问你，你怎么能这么说，这个意思。",
-          "start": 176.579,
-          "end": 201.427,
+          "start": 176.679,
+          "end": 201.527,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-saf74dfd2",
           "text": "那么下一句，",
-          "start": 201.427,
-          "end": 202.532,
+          "start": 201.527,
+          "end": 202.432,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s05376682",
           "text": "阿难，若复欲令入无方圆，但除器方，空体无方。不应说言，更除虚空方相所在。",
-          "start": 202.532,
-          "end": 212.224,
+          "start": 202.432,
+          "end": 212.524,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s63de590b",
           "text": "那么你想让虚空入到无方圆的状态里，“但除器方”，你只要把这个器，方器拿去，拿开就可以了。这样的话，“空体无方”，虚空，它的本体，虚空的体是无方的，本来就没有方形的。不能说“更除虚空方相所在”，除了拿开方形的器皿之外，再除去一个方形方相的虚空，方形状的虚空，你不能说再拿去一个，再除去一个方相形状的虚空。也就是说虚空本身是没有形状的，我们放上什么形状，虚空就会显示出什么样的形状。只要把器皿拿开，它虚空又回到了没有形状的原来的状态里。",
-          "start": 212.224,
-          "end": 266.769,
+          "start": 212.524,
+          "end": 267.069,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa4f27dc3",
           "text": "好，我们再往下看。",
-          "start": 266.769,
-          "end": 268.971,
+          "start": 267.069,
+          "end": 268.771,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7fa2fdf0",
           "text": "若如汝问，入室之时，缩见令小，仰观日时，汝岂挽见，齐于日面？",
-          "start": 268.971,
-          "end": 279.813,
+          "start": 268.771,
+          "end": 279.913,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sddf6fa8c",
           "text": "就像你说的，你问的一样，进到房间里的时候，见性缩小。那么当你举头看见太阳的时候，那么你的见性就会拉长，直到贴到太阳的边缘吗，是这样的吗？这是反问。所以说这是否定的意思，见性不是你所说的那种又缩小又变大的。",
-          "start": 279.813,
-          "end": 304.743,
+          "start": 279.913,
+          "end": 304.843,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9e4c2cd4",
           "text": "接着又是一个否定，就是房子的问题。",
-          "start": 304.743,
-          "end": 308.935,
+          "start": 304.843,
+          "end": 308.835,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5fd2d7d3",
           "text": "若筑墙宇，能夹见断，穿为小窦，宁无窦迹？",
-          "start": 308.935,
-          "end": 314.17,
+          "start": 308.835,
+          "end": 314.27,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0edf8c47",
           "text": "如果说建了一个墙壁的话，就能把见性给隔断，那么在墙壁上再打一个小孔，那为什么就没有见性连续的、接续的痕迹？所以“是义不然”，所以说，你说的见性缩大缩小，或变大的说法是错误的。",
-          "start": 314.17,
-          "end": 337.374,
+          "start": 314.27,
+          "end": 337.474,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbca31319",
           "text": "然后接着佛说的是个真相，",
-          "start": 337.374,
-          "end": 341.353,
+          "start": 337.474,
+          "end": 341.253,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0ef5183c",
           "text": "一切众生从无始来，迷己为物，失于本心，为物所转，故于是中，观大观小。",
-          "start": 341.353,
+          "start": 341.253,
           "end": 348.558,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s530a831f",
           "text": "所有的众生从无始以来，没有开始的那个开始，那里开始。“迷己为物”，把自己当作物，迷失了，然后把自己当作物。也就是说把我们物的肉身当作自己，“失于本心”，因此失去了本心，就是忘记了我们本来有不生不灭的自性的核心义理，这个真相我们都忘记了。“为物所转”，因此会被物所转。我们把物当真的时候，佛的说法就是你被物所转了。“故于是中，观大观小”，所以在物的世界当中，我们观大观小，看到大和看到小的境界。",
           "start": 348.558,
-          "end": 388.866,
+          "end": 389.366,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4391c654",
           "text": "若能转物，则同如来，身心圆明，不动道场，于一毛端遍能含受十方国土。",
-          "start": 388.866,
-          "end": 396.673,
+          "start": 389.366,
+          "end": 396.573,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s89a52339",
           "text": "如果你能转物，就可以像如来一样身心圆明，你的身心圆明了，然后不动道场。在这个法界当中，也就是在自性当中创建道场。“于一毛端遍能含受十方国土”，在一毛端，一个很小的空间里也能含受，也能囊括十方国土，很广阔的世界，也能在一个很小的空间里显现出来。",
-          "start": 396.673,
-          "end": 422.837,
+          "start": 396.573,
+          "end": 422.937,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1088741e",
           "text": "那么我们看凡夫的唯物所转和如来的能转物，这两者。凡夫认为我们肉身是真实的，然后外部的看到的一切境界也是真实的，这样的话就被物所转，你就会被这个物质所控制，然后就在这个物质里追求境界。反过来说，如果你像如来一样认为知道这个世界的真相，包括一切事物，包括我们的肉身、虚空，还有外部的器世界，都是从我们心里产生的妄想。你知道这个真相之后，就可以改变世界。",
-          "start": 422.837,
+          "start": 422.937,
           "end": 462.572,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9536fb7b",
           "text": "就像我们做梦一样，做梦一样梦里有些人是会做一些可以控制的梦的。前提是你得先在梦里觉醒，这叫清明梦。你在梦里知道自己在做梦的时候，然后再进一步训练的话，有可能会在梦里可以改变，改变事物也行，在梦里飞来飞去，自由自在。有些人会很喜欢玩这种梦境，但是我们修行人是不建议执着于这种梦境。",
           "start": 462.572,
-          "end": 490.26,
+          "end": 490.21,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5feb2307",
           "text": "因为我们这个世界本来就是假的，你在假的梦境当中，又创造了一个自己的梦境，在里边玩耍。这本身就已经违背了修行的大方向，我们大方向是把这个梦境，真实的梦境，我们认为真实的梦境，现实世界给破掉，然后回到我们原来的境界里，那样的话就可以再往下转物。",
-          "start": 490.26,
-          "end": 511.65,
+          "start": 490.21,
+          "end": 511.55,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9daf4216",
           "text": "在佛的境界里看我们这个世界，那么八识转六识，可以在这个世界做出任何改变，显示出任何神通。我们所认为的物理定律，在佛的意识都可以改变出来。也就是说，我们认为什么万有引力，东西就从上面往下掉，但是佛可以显现出一个东西，可以飘起来的。他什么东西也都可以改变，我们所认为的物理定律，在佛的干预下是都可以改变的，这叫能转物，如来所说的能转物。那么在空间上也可以缩大缩小，佛的意识遍虚空，他可以创造出足够大的空间，也可以创造出一个小空间来，所以在一毛端里也能“遍能含受十方国土”。",
-          "start": 511.65,
+          "start": 511.55,
           "end": 559.76,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s72230b06",
           "text": "那么到这里是十番显见中的第七个——见性无碍。下面是开始讲第八个——见性不分。那么首先我们得明白这里的逻辑，它是和上面的第六个——见性不杂，相联系起来的。见性不杂说的什么？我们已经知道，见与不见都不是物，都是非物，见性不杂里得出的结论。还有见性与物不杂，还有见性与见性之间不杂。见性与见性之间不杂的在这里就没有提到，而是开始研究见性与物不杂的问题。",
           "start": 559.76,
-          "end": 600.996,
+          "end": 601.196,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb76c69f9",
           "text": "那么佛说的是，如果假设见性和物杂的话，那么我们看到物的时候，物也应该能看到我们。这样的结果就是，这个世界无法安立。也就是说物是没有见性的，物本身是没有见性的，这是在见性不杂这里得出的结论。那么回到我们第八个见性不分里，那么不分，既然是说是不分，那和什么不分呢？这里有个结论，首先是见性和物不分。见性、物是不分的，合在一起的。",
-          "start": 600.996,
-          "end": 641.571,
+          "start": 601.196,
+          "end": 641.771,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se7026be5",
           "text": "那么阿难在这里提的问题，这个逻辑是稍微有点难的。佛回答的逻辑反而不难，而是阿难提问题的逻辑是比较难的。",
-          "start": 641.571,
-          "end": 650.976,
+          "start": 641.771,
+          "end": 650.876,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1de17218",
           "text": "阿难首先提问题的时候是说，见性和物相分离，他是把它分离开来提问。所以有了“见性现在我前”的这样的说法。然后把见性当做“真我”来看的话，我们这个肉身就不是真我，肉身就变成了物。这个物，前面已经得出结论，物是没有见性的，在见性不杂里已经得出了结论，物没有见性。那么和我这个肉身——物，它还是有见性，我这个物还能看见，我这个肉身状态下，还能看见东西的现实，是不相符合的，有矛盾的。",
-          "start": 650.976,
+          "start": 650.876,
           "end": 691.115,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-scc489500",
           "text": "所以阿难从这里也提出问题，说佛驳斥我的时候，物能见我，真相就是物不能见我。佛驳斥我，“物能见我”这句话相矛盾，和我们现在要探讨的问题相矛盾，大概问题是这样的，那么逻辑是这样。我们就看这个原文吧。",
           "start": 691.115,
-          "end": 713.361,
+          "end": 713.261,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8c14fa85",
           "text": "阿难白佛言：“世尊，若此见精必我妙性，令此妙性现在我前，见必我真，我今身心，复是何物？",
-          "start": 713.361,
+          "start": 713.261,
           "end": 720.047,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1a7f91a4",
           "text": "阿难说，世尊，如果见精，见性那是我的妙性，是我的自性的妙用。“今此妙性现在我前”这个妙性现在我前，它出现在我的面前了，在这里他已经把见性放在了我之外的地方，就是说我和见性区别开来，区分的。所以从这里区分开始，佛最后给出的结论是见性和我们物是不分的。那么他现在把见性放到外边，和物区别开来，也是和我区别开来。",
           "start": 720.047,
-          "end": 754.539,
+          "end": 754.639,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s09139dc1",
           "text": "那么如果这个见性它是真实的的我，自性，这是真实的我的话，那么我今身心复是何物？我这个身心又是什么东西？",
-          "start": 754.539,
+          "start": 754.639,
           "end": 768.327,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4f2f06bf",
           "text": "而今身心分别有实，彼见无别分辨我身。",
           "start": 768.327,
-          "end": 772.01,
+          "end": 772.71,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6d1a0210",
           "text": "我这个身心“分别有实”，分别真实存在的，是实体。这个心也是真实存在的，虽然它摸不着，但它还是存在。毕竟我们在用心来思维和观察，所以它是真实存在的。身也是真实存在，真是实体，心不是实体，但存在。“彼见无别分辨我身”这个见，它没有分别，见性它无分别的如实观察。那么分辨我身，它还在分辨我的肉身。",
-          "start": 772.01,
+          "start": 772.71,
           "end": 803.33,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sec6dd86c",
@@ -14940,7 +14940,7 @@
           "end": 808.55,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s29906c20",
@@ -14949,70 +14949,70 @@
           "end": 840.559,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s87a4d111",
           "text": "这样的结果就是，这样想的结果就是，肉身它就变成了物，它就不能有见了。和前面讲见性不杂里的物“不能有见”这个结论是相违背的。所以他问，如来你说的，“如来先所难言”，为难我的时候，驳斥我的时候说，我说的“物能见我”是错误的，物不能见我。那么我的肉身它是个物，它还能见，那是不是有问题了，相互之间有矛盾了？“惟垂大慈，开发未悟。”所以请佛给讲讲义理，让我开发未悟，让我真正的悟到义理。",
           "start": 840.559,
-          "end": 890.48,
+          "end": 890.38,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sda88b4e4",
           "text": "那么下面看佛是怎么回答的，首先佛抓住阿难说的“见性现在我前”的这个点来开始说。",
-          "start": 890.48,
-          "end": 899.31,
+          "start": 890.38,
+          "end": 899.21,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6654d33c",
           "text": "佛告阿难：“今汝所言，见在汝前，是义非实。",
-          "start": 899.31,
-          "end": 903.596,
+          "start": 899.21,
+          "end": 903.496,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s53a2dde8",
           "text": "你说的这个“见在汝前”，见出现在我面前，这个是错误的。",
-          "start": 903.596,
-          "end": 909.242,
+          "start": 903.496,
+          "end": 909.542,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s23bc02d1",
           "text": "接着说，",
-          "start": 909.242,
-          "end": 910.56,
+          "start": 909.542,
+          "end": 910.51,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s28b9c967",
           "text": "若实，汝前汝实见者，则此见精既有方所，非无指示。",
-          "start": 910.56,
-          "end": 918.576,
+          "start": 910.51,
+          "end": 918.676,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-scc7ed7f9",
           "text": "如果说，见性真的出现在你的面前，是真实能见到的，“则此见精既有方所”，那么这个见精，它应该有个处所，方向和处所。“非无指示”，而不是完全指示不出来的状态。",
-          "start": 918.576,
+          "start": 918.676,
           "end": 936.532,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s59f070f2",
@@ -15021,7 +15021,7 @@
           "end": 937.33,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfaa3cb8a",
@@ -15030,25 +15030,25 @@
           "end": 944.128,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2b766d56",
           "text": "那么我和你坐在祇陀林，“遍观林渠”树林和渠沟也全部都能看见，还有殿堂，我正在讲法的殿堂，还有上至日月，上至太阳和月亮，还有前面的，前对恒河，地上的，前对恒河，这些都能看见。",
           "start": 944.128,
-          "end": 964.55,
+          "end": 964.65,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-se643e81d",
           "text": "下一句，",
-          "start": 964.55,
+          "start": 964.65,
           "end": 965.42,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sdb2003e9",
@@ -15057,34 +15057,34 @@
           "end": 969.668,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb63ca94f",
           "text": "，你在我的这个狮子座前举手，举起手来，指出来，“是种种相”每一种相，你都指出来。",
           "start": 969.668,
-          "end": 976.794,
+          "end": 976.594,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s861ceeee",
           "text": "阴者是林，明者是日，碍者是壁，通者是空。如是乃至草树纤毫，大小虽殊，但可有形，无不指著。",
-          "start": 976.794,
-          "end": 979.164,
+          "start": 976.594,
+          "end": 979.064,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s13974cea",
           "text": "“阴者是林”阴暗的是林。“明者是日”，光明的，能看得见的，明亮的那个是太阳。“碍者是壁”堵着的，阻塞的，叫墙壁。“通者是空”通的，那就是虚空了。“如是乃至草树纤毫”这样直到草树纤毫，任何细小的事物，“大小虽殊”不管大小，虽然大小是有疏别的，有差别的。但是，“但可有形，无不指著”，只要是有形的实物，都可以指出来的。佛在指，但凡能看得见的东西，真实存在的东西，都是可以指出来的，有它的方所，处所。",
-          "start": 979.164,
+          "start": 979.064,
           "end": 1024.773,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s65899357",
@@ -15093,187 +15093,187 @@
           "end": 1025.684,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-seb4eaa9c",
           "text": "若必其见现在汝前，汝应以手确实指陈何者是见。",
           "start": 1025.684,
-          "end": 1031.039,
+          "end": 1031.339,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sd241ea7b",
           "text": "佛说如果你把见，看作是现在你前的状态，那么你应该用手指出来，“确实指陈何者是见”，哪个是见，你得指出来。",
-          "start": 1031.039,
-          "end": 1043.181,
+          "start": 1031.339,
+          "end": 1043.481,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s9e5414f5",
           "text": "下一句，",
-          "start": 1043.181,
-          "end": 1044.2,
+          "start": 1043.481,
+          "end": 1044.15,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3a1a0b1d",
           "text": "阿难当知，若空是见，既已成见，何者是空？若物是见，既已是见，何者为物？",
-          "start": 1044.2,
-          "end": 1051.366,
+          "start": 1044.15,
+          "end": 1051.466,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa74343c0",
           "text": "这句是个逻辑上的问题。阿难你应该知道，佛说，如果“若空是见，既已成见”，如果你把虚空当作见的话，那么虚空已经变成了见，那么哪里还有虚空，还什么是空？如果“若物是见，既已是见，何者为物“。如果你把那个物，当作是见的话，那个物已经变成了见，那个物又是什么呢？那个物就已经应该不存在了。",
-          "start": 1051.366,
-          "end": 1078.813,
+          "start": 1051.466,
+          "end": 1079.013,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1356dfbd",
           "text": "接着看下一句，",
-          "start": 1078.813,
-          "end": 1080.21,
+          "start": 1079.013,
+          "end": 1080.31,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5f36d4c7",
           "text": "汝可微细披剥万象，析出精明净妙见元，指陈示我。同彼诸物，分明无惑。”",
-          "start": 1080.21,
-          "end": 1091.08,
+          "start": 1080.31,
+          "end": 1090.88,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sca798705",
           "text": "你可以仔细的研究，推想，分析，剖开万象，把万象全部细细的剥开来，研究清楚。再从这里边分析出哪个是见精，哪个是见精你再把它给指出来。这样和其他的物象，历历分明的区别开来，把它指出来，这样就没有疑惑了。这样指给我看，佛这么说的。",
-          "start": 1091.08,
-          "end": 1116.252,
+          "start": 1090.88,
+          "end": 1116.102,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sdc5649c6",
           "text": "然后阿难言，",
-          "start": 1116.252,
-          "end": 1117.372,
+          "start": 1116.102,
+          "end": 1117.272,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s465b3dab",
           "text": "阿难言：“我今于此重阁讲堂，远洎恒河，上观日月，举手所指，纵目所观，指皆是物，无是见者。",
-          "start": 1117.372,
-          "end": 1128.102,
+          "start": 1117.272,
+          "end": 1128.002,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s97977629",
           "text": "所以阿难说，我今天在讲堂里，远到山河，上到日月，上看日月，“举手所指”，然后举手所指的地方，“纵目所观”，眼睛所能看见的地方，“指皆是物”，直到指出来的都是物，“无是见者”，没有见精，我是没有办法用指的方式来指出哪个是见精。",
-          "start": 1128.102,
-          "end": 1150.78,
+          "start": 1128.002,
+          "end": 1151.18,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s46f8d90c",
           "text": "接着说，",
-          "start": 1150.78,
+          "start": 1151.18,
           "end": 1152.36,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sab120398",
           "text": "世尊，如佛所说，况我有漏初学声闻，乃至菩萨亦不能于万物象前剖出精见，离一切物别有自性。",
           "start": 1152.36,
-          "end": 1166.12,
+          "end": 1166.02,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sa4890b47",
           "text": "就像佛所说的一样，我这个有漏的初学声闻，就是凡夫境界，声闻境界，初学。“乃至菩萨”，乃至已经解脱生死，还有“没分别心的菩萨”，“亦不能于万物象前剖出精见”。从声闻到菩萨，所有的众生，都不能在万象当中，万物象前剖出精见，把见性给指出来，把它分析出来。“离一切物别有自性”能做到这个，离了一切物，还有另一个自性存在，我们没有办法这样指出来。",
-          "start": 1166.12,
-          "end": 1202.954,
+          "start": 1166.02,
+          "end": 1202.854,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s29f1c24f",
           "text": "佛言：“如是，如是。”",
-          "start": 1202.954,
+          "start": 1202.854,
           "end": 1204.2,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s2dec9e52",
           "text": "佛说你说的对，见性是不能离开万物，再直接把它指出来的。",
           "start": 1204.2,
-          "end": 1209.684,
+          "end": 1209.784,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s76698d5f",
           "text": "所以在这里，佛要证明的是见性不分。和什么不分？就是和物不分的。实际上我们看到所有事物，都是从我们的意识里产生的幻境而已。而这个见性，佛所说见性，就是我们自性本来的妙用。它可以观察一切妄想，就算哪怕到了凡夫境界里，用肉眼，眼睛，它想看还是能看到。只不过自己的习气，妄想，分别执着，加上业的限制，它只是看到的范围有限而已，它并不是不能看到，所以见性和物一直是合在一起的。",
-          "start": 1209.684,
-          "end": 1245.076,
+          "start": 1209.784,
+          "end": 1245.376,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1a3d30e3",
           "text": "那么我们看下一句，",
-          "start": 1245.076,
-          "end": 1246.72,
+          "start": 1245.376,
+          "end": 1246.92,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbed92700",
           "text": "佛复告阿难：“如汝所言，无有精见，离一切物别有自性。则汝所指，是物之中，无是见者。",
-          "start": 1246.72,
-          "end": 1257.353,
+          "start": 1246.92,
+          "end": 1257.753,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sfaee7279",
           "text": "佛告诉阿难，就像你说的一样，没有见精，“离一切物别有自性”。就是离开了这些物象之后，见性它没有独立的本体。在这里自性是本体，见精它是没有本体的，离开了这些物象之后，它没有独立的本体。“则汝所指，是物之中，无是见者。”所以就像你所指出来的一样，物中并没有称之为见性的本体的东西存在。在万物之中，没有一个能见的自性存在，或者说能看得见的形象，见性并没有这种形象，在万物当中。",
-          "start": 1257.353,
+          "start": 1257.753,
           "end": 1304.071,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s369c4f14",
@@ -15282,7 +15282,7 @@
           "end": 1305.568,
           "conf": 0.667,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s8155476c",
@@ -15291,97 +15291,97 @@
           "end": 1308.835,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s7ce4908b",
           "text": "我再告诉你，你和如来，和我一起坐在祇陀林。再看这些个林苑，堂外的祇陀林，还有乃至日月，天上的日月，“种种象殊”殊是不同的意思，这种种不同的象，物象，主要是指物象，“必无见精受汝所指”并没有这个见精可以让你指出来，这个已经是前面的结论了。",
           "start": 1308.835,
-          "end": 1341.023,
+          "end": 1341.123,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf02f6699",
           "text": "汝又发明此诸物中，何者非见？",
-          "start": 1341.023,
+          "start": 1341.123,
           "end": 1344.284,
           "conf": 0.8,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s401f4820",
           "text": "那么你再研究一下，发明是研究，此诸物中，这些物当中，什么是非见？",
           "start": 1344.284,
-          "end": 1352.443,
+          "end": 1352.643,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc4f3509a",
           "text": "下一句，",
-          "start": 1352.443,
-          "end": 1353.602,
+          "start": 1352.643,
+          "end": 1353.452,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s1497aaa9",
           "text": "阿难言：“我实遍见此祇陀林，不知是中何者非见。",
-          "start": 1353.602,
-          "end": 1358.634,
+          "start": 1353.452,
+          "end": 1358.534,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-secda5abc",
           "text": "阿难说，他确实观察到了所有的祇陀林当中，左右观察，都能看得到。但是，“不知是中何者非见”，不知道什么是非见。在这里非见是什么意思？他们这个时代的逻辑和我们不一样，我们已经知道了，“见”它不是物，在外边我们找不到它，所以它不是物。不是物的情况下，那见性只能是我们意识的某种作用。",
-          "start": 1358.634,
-          "end": 1386.175,
+          "start": 1358.534,
+          "end": 1386.075,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6aed1350",
           "text": "就是我们佛说的自性的妙用，这是意识它本来自带的一种功能。所以我们说修行的时候，一定不要落在无记空当中，一定要有觉知。那么佛的状态里，他可以知道所有的妄想，所有众生之妄想，这种觉知。",
-          "start": 1386.175,
+          "start": 1386.075,
           "end": 1402.274,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s206616a5",
           "text": "所以在这里，到了凡夫这里，见性它是一种觉知的降维的状态下，凡夫状态下的能力，但是它还是有看的能力的，不能说它局限到非常小，只不过是受我们的业和习气，妄想、分别、执着，还有业的影响而已，那么它还是可以观察得到的。",
           "start": 1402.274,
-          "end": 1425.762,
+          "end": 1426.062,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s914dfbe7",
           "text": "那么既然是见性是他意识的妙有，那么在这里非见是指什么呢？非见就是指——见性所不能覆盖的地方，应该称之为非见。但是他们的逻辑和我们还是有些混的，不太一样。所以在这里下一句，他开始说一些按照我们的逻辑说不通的话，不过没有关系，我们是知道真相的人。",
-          "start": 1425.762,
-          "end": 1451.23,
+          "start": 1426.062,
+          "end": 1451.13,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-seeb5705f",
           "text": "下一段，何以故？为什么呢？",
-          "start": 1451.23,
+          "start": 1451.13,
           "end": 1453.916,
           "conf": 0.833,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6b24dcab",
@@ -15390,250 +15390,250 @@
           "end": 1457.569,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s310bfab8",
           "text": "这个是符合逻辑的。如果这个树，不在见性的覆盖范围之内，那么我们怎么能看见树呢？这个是符合逻辑的。",
           "start": 1457.569,
-          "end": 1466.67,
+          "end": 1466.57,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-scba2fbc0",
           "text": "而下一句又是他们的逻辑，",
-          "start": 1466.67,
-          "end": 1467.51,
+          "start": 1466.57,
+          "end": 1468.965,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s668a0a0e",
           "text": "若树即见，复云何树？",
-          "start": 1467.51,
-          "end": 1474.35,
+          "start": 1468.965,
+          "end": 1474.25,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf3d47f9c",
           "text": "如果树变成了见，如果把树当作见的话，那么那个东西怎么能还称之为树呢？这是他们的逻辑。",
-          "start": 1474.35,
-          "end": 1482.028,
+          "start": 1474.25,
+          "end": 1482.328,
           "conf": 0.5,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sbe10b64a",
           "text": "再往下看下一句，",
-          "start": 1482.028,
-          "end": 1483.85,
+          "start": 1482.328,
+          "end": 1483.9,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s4a72fc00",
           "text": "如是乃至，若空非见，云何见空？",
-          "start": 1483.85,
+          "start": 1483.9,
           "end": 1488.963,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s743c6689",
           "text": "以下推理，如此推理，如果空不在见性的覆盖当中的时候，云何见空，那么我们怎么能看见空？因为空不在见性的覆盖范围之内，那肯定是看不见空了。",
           "start": 1488.963,
-          "end": 1506.03,
+          "end": 1506.13,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0bd4e864",
           "text": "若空即见，复云何空？",
-          "start": 1506.03,
-          "end": 1508.551,
+          "start": 1506.13,
+          "end": 1508.451,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s99a1bf04",
           "text": "如果空本身是我们的见性的话，那么我们为什么还要去叫它为空？这段还是他们的逻辑。我们是已经知道真相，那肯定是世间万物都是我们自性里产生出来的。所以我们的见性，作为自性的妙有，它肯定覆盖整个自性范围内的。就是我们创造的整个世界都是可以覆盖的，所以我们继续往下看下一句。",
-          "start": 1508.551,
-          "end": 1536.482,
+          "start": 1508.451,
+          "end": 1536.682,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s3d7dd2e7",
           "text": "我又思惟，是万象中，微细发明，无非见者。”",
-          "start": 1536.482,
+          "start": 1536.682,
           "end": 1542.939,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6f2e1abf",
           "text": "然后我再进行思维，继续思考。在万象当中，我们看得到的世间万物当中，微细发明仔细研究，微细的研究，那么“无非见者”，并没有见性所不能覆盖的东西，都是可以覆盖的。",
           "start": 1542.939,
-          "end": 1560.26,
+          "end": 1560.76,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s6d8273e1",
           "text": "佛言：“如是，如是。”",
-          "start": 1560.26,
+          "start": 1560.76,
           "end": 1562.58,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s317f2391",
           "text": "对的，你说的对，佛难得一次肯定了阿难说的话。那么到这里，佛把见性不分的道理都讲完了，但是大众听不明白。",
           "start": 1562.58,
-          "end": 1576.59,
+          "end": 1576.49,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0cceeca1",
           "text": "我们看下一句，",
-          "start": 1576.59,
+          "start": 1576.49,
           "end": 1577.821,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s0ba2d540",
           "text": "于是，大众非无学者闻佛此言，茫然不知是义终始，一时惶悚，失其所守。",
           "start": 1577.821,
-          "end": 1586.297,
+          "end": 1586.197,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sc8114383",
           "text": "这些大众，非无学者。无学一般来说是阿罗汉，菩萨，也有的说是指菩萨称之为无学。凡夫叫有学，那么“非无学者”，那就是有学了，应该是凡夫了。“闻佛此言，茫然不知是义终始“，听了佛的这段话之后，都不知道佛要讲的义理是什么。“一时惶悚，失其所守”，惶悚是惶恐的意思。一时之间，大家都惶恐，惊慌、恐惧，把以前的认知都失去了。佛的这段讲法，就把大家以前的对世界的认知给打破掉了，大家一时之间找不到哪个是正确答案。",
-          "start": 1586.297,
-          "end": 1636.94,
+          "start": 1586.197,
+          "end": 1636.84,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb80a8f73",
           "text": "那么他们为什么会惶悚呢？后边翻过来一页，文殊菩萨讲了。他说，“世尊！若此前缘色空等象，若是见者应有所指，若非见者应无所瞩。”他说，如果这个眼前的缘色空等象，这些万象，如果是见者，他属于见性，应有所指，他就能指出来。见性如果是在外边的某个物象的话，他应该能指出来。“若非见者应无所瞩”如果见性是非见，不是见性，那么应无所瞩，我们什么都看不见才对。在这里见性是覆盖的意思，见性能够覆盖了才能看见，那见性覆盖不了，他什么都看不见。那也就说明，我们能看见东西，说明这个见性的确在外边，延伸出去了，所以我们能看见，但是我们又指不出来。从我们的逻辑来看，这个还是很好理解的。就把见性当做我们意识的妙用，自性的妙用来理解就可以了，我们自性有觉的能力，觉知的能力，就是见性也是觉知的能力，这样理解就可以。但是在他们那个时代的逻辑可能和我们不一样，所以因此，人们就无法理解他到底在说什么，佛到底在说什么。所以后面有一句，“而今不知是义所归，故有惊怖”，所以不知道到底佛在说什么，大家都有了惊怖。",
-          "start": 1636.94,
-          "end": 1730.24,
+          "start": 1636.84,
+          "end": 1730.14,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sb73454fd",
           "text": "下一句，",
-          "start": 1730.24,
-          "end": 1731.39,
+          "start": 1730.14,
+          "end": 1731.29,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sac89795d",
           "text": "如来知其魂虑变慑，心生怜愍",
-          "start": 1731.39,
-          "end": 1737.03,
+          "start": 1731.29,
+          "end": 1736.83,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sf89f6260",
           "text": "，如来知道这些人都是魂虑变慑，神魂惊慌，恐惧而不安定，所以心生怜悯，对他们产生了怜悯之心。",
-          "start": 1737.03,
-          "end": 1746.38,
+          "start": 1736.83,
+          "end": 1746.28,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5dc0837a",
           "text": "安慰阿难及诸大众",
-          "start": 1746.38,
-          "end": 1748.418,
+          "start": 1746.28,
+          "end": 1748.318,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s5de61316",
           "text": "，安慰他们说，阿难和大众们说。",
-          "start": 1748.418,
+          "start": 1748.318,
           "end": 1750.46,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s967dff55",
           "text": "诸善男子，无上法王是真实语，如所如说，不诳不妄，非末伽梨四种不死矫乱论议。汝谛思惟，无忝哀慕。",
           "start": 1750.46,
-          "end": 1757.631,
+          "end": 1757.931,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-sdabb22f6",
           "text": "善男子们，“无上法王”，这是在指自己，佛在指自己，是真实语，说的是真话。“如所如说”就是按照真相来说的，“不诳不妄”不欺诳，不说妄语，也不骗大家，也不说妄言。“末伽梨”梵语译作“不见道”，六种外道之一，其母为“拘赊梨”。他所说的四种不死矫乱论议，第一个是亦变恒变，亦生亦灭，亦垢亦净，亦增亦减，这是他所说的，这个外道所说的“不死矫乱论议”。既是这样又是那样，既是这样又是那样，这种模棱两可的说法。",
-          "start": 1757.631,
-          "end": 1808.27,
+          "start": 1757.931,
+          "end": 1807.87,
           "conf": 0,
           "method": "miss",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s109101ab",
           "text": "佛法真相，这个世界的真相肯定是有一个固定的，它不可能随着你的说法来是胡乱变，它肯定是有一个固定的真相的，谁说的都一样。真相始终是真相，它肯定有一个完整的，不可变的真相存在。所以佛讲的就是第一义谛，第一义谛就是这个真相而已。但是有些个外道，他一会说那样的话，一会说这样的话，在第一义谛上来回混乱，这叫矫乱论议。",
-          "start": 1808.27,
-          "end": 1839.28,
+          "start": 1807.87,
+          "end": 1838.98,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s63cd88a3",
           "text": "那么下一句，“汝谛思惟，无忝哀慕”，大家都好好思维一下。无忝哀慕，忝是辜负的意思，哀是我的怜悯，我哀怜你等之心。慕是你们仰慕我之意，那么合起来就是，不要辜负我怜悯你们的心和你们对我的仰慕之意，应该是这样的。",
-          "start": 1839.28,
-          "end": 1865.55,
+          "start": 1838.98,
+          "end": 1865.25,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         },
         {
           "pid": "p-s21dbbfee",
           "text": "那么到这里讲完了十番显见中的第八个——见性不分，我们下一期继续讲吧。",
-          "start": 1865.55,
+          "start": 1865.25,
           "end": 1873.507,
           "conf": 1,
           "method": "ngram",
-          "confirmed": false
+          "confirmed": true
         }
       ]
     },
