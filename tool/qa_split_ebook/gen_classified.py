@@ -895,7 +895,8 @@ def main():
     probe = DST / "13.html"
     if probe.exists():
         probe_text = probe.read_text(encoding="utf-8")
-        if "此章節已重新分類" in probe_text:
+        # 跳轉頁橫幅繁/簡兩形都算「已是跳轉頁」（2026-12-22 起簡體頁改用簡體橫幅）。
+        if "此章節已重新分類" in probe_text or "此章节已重新分类" in probe_text:
             print("❌ wenda2_ebook/13.html 已是跳轉頁（分類完成的成品），"
                   "不是 stage 1 底稿。請先跑：")
             print("   cd tool/word2ebook && python3 gen_all.py   （stage 1）")
@@ -1051,10 +1052,10 @@ a:hover{{text-decoration:underline}}
 </head>
 <body>
 <div class="box">
-<h1>📌 此章節已重新分類</h1>
+<h1>{banner}</h1>
 <p>{body_text}</p>
-<p>將在 1 秒後自動跳轉到總目錄。</p>
-<p><a href="index{suffix}.html">👉 立即前往總目錄</a></p>
+<p>{jump_line}</p>
+<p><a href="index{suffix}.html">{jump_link}</a></p>
 </div>
 </body>
 </html>"""
@@ -1069,6 +1070,9 @@ a:hover{{text-decoration:underline}}
                     "本頁自動導向電子書總目錄。"
                 )
                 _body_text = f"第 {old_ch} 章的內容已按主題重新分類到第 01–12 章中。"
+                _banner = "📌 此章節已重新分類"
+                _jump_line = "將在 1 秒後自動跳轉到總目錄。"
+                _jump_link = "👉 立即前往總目錄"
             else:
                 _title = f"第 {old_ch} 章已重新分类｜《坐禅之问答录2》"
                 _description = (
@@ -1076,13 +1080,19 @@ a:hover{{text-decoration:underline}}
                     "本页自动导向电子书总目录。"
                 )
                 _body_text = f"第 {old_ch} 章的内容已按主题重新分类到第 01–12 章中。"
+                _banner = "📌 此章节已重新分类"
+                _jump_line = "将在 1 秒后自动跳转到总目录。"
+                _jump_link = "👉 立即前往总目录"
             page = _REDIRECT_TPL.format(
                 ch=old_ch,
                 suffix=suffix,
                 lang="zh-Hant" if is_trad else "zh-Hans",
                 title=_title,
                 description=_description,
+                banner=_banner,
                 body_text=_body_text,
+                jump_line=_jump_line,
+                jump_link=_jump_link,
                 canonical=f"{_SITE_BASE}/index{suffix}.html",
             )
             (DST / f"{old_ch:02d}{suffix}.html").write_text(page, encoding="utf-8")
@@ -1108,7 +1118,10 @@ a:hover{{text-decoration:underline}}
     for ch in range(13, 22):
         for suffix in ("", "_trad"):
             page = DST / f"{ch:02d}{suffix}.html"
-            if not page.exists() or "此章節已重新分類" not in page.read_text(encoding="utf-8"):
+            # 跳轉頁橫幅繁/簡兩形都算（2026-12-22 起簡體頁改用簡體橫幅）。
+            text = page.read_text(encoding="utf-8") if page.exists() else ""
+            if ("此章節已重新分類" not in text
+                    and "此章节已重新分类" not in text):
                 problems.append(f"{page.name} 不是跳轉頁")
     for idx_name in ("index.html", "index_trad.html"):
         idx = DST / idx_name

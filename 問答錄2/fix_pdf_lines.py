@@ -50,8 +50,46 @@ PDF_FIXES = {
         (1555, "速渡", "速度", r"文字妄想，速渡应该不重要"),
         (1582, "担误冶疗", "耽误治疗", r"导致成癌担误冶疗"),
         (1582, "担误", "耽误", r"还是被担误的病情"),
+        # ── 2026-12-22 深度錯字複查（第二輪）──
+        (111, "百汇穴这一段", "百会穴这一段", r"玉枕穴-百汇穴这一段"),
+        (111, "回到玉枕穴-百汇穴", "回到玉枕穴-百会穴", r"又回到玉枕穴-百汇穴"),
+        (112, "百汇玉枕", "百会玉枕", r"从百汇玉枕那来的气"),
+        (112, "百汇-玉枕", "百会-玉枕", r"头顶百汇-玉枕这一段"),
+        (1387, "饿殛", "饿死", r"直接主动饿殛，挂之前"),
+        (186, "做为", "作为", r"李四做为中间人"),
+        (247, "俢行", "修行", r"给某个俢行人提供"),
+        (281, "既使", "即使", r"既使新冠感染高烧"),
+        (542, "烦燥", "烦躁", r"升起一股烦燥导致"),
+        (543, "烦燥", "烦躁", r"升起一股烦燥导致"),
+        (606, "\x00\x00", "", r"靠自己改变"),
+        (628, "对像", "对象", r"报复对像存在于"),
+        (669, "二褝", "二禅", r"修到二褝三禅"),
+        (741, "自已", "自己", r"担心自已在人间"),
+        (893, "打座", "打坐", r"打座就异常的艰难"),
+        (954, "做为", "作为", r"你做为子女也可以"),
+        (1077, "做为", "作为", r"但做为妈妈"),
+        (1097, "自已", "自己", r"发心之人自已按"),
+        (1125, "畜牲", "畜生", r"维度的畜牲道的生物"),
+        (1235, "打座", "打坐", r"整体来说打座对你"),
+        (1248, "当缛子", "当褥子", r"把那狗的皮当缛子"),
+        (1267, "畜牲", "畜生", r"天人畜牲见到你"),
+        (1729, "这佧", "这个", r"再来人和这佧世界"),
+        (1785, "修练", "修炼", r"觉醒，修练，能量"),
     ],
 }
+PDF_FIXES[PDF_JUN.name].extend([
+    # ── 2026-12-22 深度錯字複查（第二輪）──
+    (501, "畜牲", "畜生", r"修罗，人，畜牲，鬼道"),
+    (501, "畜牲", "畜生", r"为何畜牲类会设置"),
+    (520, "既使", "即使", r"既使在荒郊野外"),
+    (590, "卤", "囟", r"攻击卤门及百"),
+    (590, "汇", "会", r"汇穴，百汇开"),
+    (590, "汇", "会", r"汇穴，百汇开"),
+    (624, "供俸", "供奉", r"还只供俸这位佛"),
+    (739, "松驰", "松弛", r"疏通松驰感"),
+    # p935「对像我这样的人」＝對＋像我這樣的人（非錯字），刻意不修。
+    (1075, "自已", "自己", r"自已也没那么心急"),
+])
 
 
 def flat(t: str) -> str:
@@ -81,6 +119,33 @@ def fix_page(pdf, pno, fixes, apply):
         m = re.search(ctx, flat(page.get_text()))
         if not m:
             print(f"  !! p{pno} context 未命中：{ctx}")
+            continue
+        if "\x00" in old:
+            # NUL／亂碼字：search_for 找不到，直接掃 rawdict 行
+            rd = page.get_text("rawdict")
+            hit_ln = None
+            for bl in rd["blocks"]:
+                for ln in bl.get("lines", []):
+                    t = "".join(ch["c"] for sp in ln["spans"] for ch in sp["chars"])
+                    if "\x00" in t:
+                        hit_ln = ln
+            if hit_ln is None:
+                print(f"  !! p{pno} 找不到含 NUL 的行")
+                continue
+            text = "".join(ch["c"] for sp in hit_ln["spans"] for ch in sp["chars"])
+            new_text = text.replace("\x00", "")
+            if new_text == text:
+                continue
+            size = max(sp["size"] for sp in hit_ln["spans"])
+            origin = fitz.Point(*hit_ln["spans"][0]["chars"][0]["origin"])
+            if apply:
+                page.add_redact_annot(fitz.Rect(hit_ln["bbox"]) + (-1, -1, 1, 1))
+                page.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE)
+                tw = fitz.TextWriter(page.rect, color=(0, 0, 0))
+                tw.append(origin, new_text, font=SHARED_FONT, fontsize=size)
+                tw.write_text(page)
+            done += 1
+            print(f"  {'APPLY' if apply else 'DRY  '} p{pno} NUL 清除：{text[:26]!r} -> {new_text[:26]!r}")
             continue
         rects = page.search_for(old)
         if not rects:

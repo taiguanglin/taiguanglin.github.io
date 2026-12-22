@@ -12,6 +12,56 @@ _DOT_LEADER_RE = re.compile(r"\.{5,}\s*\d{0,4}\s*$")
 # 頁碼行：純數字，通常用西文字型
 _PAGE_NUM_RE = re.compile(r"^\s*\d{1,4}\s*$")
 
+# ---------------------------------------------------------------------------
+# 來源 PDF 的「印刷錯字」建置期修正表（2026-12-22 深度錯字複查）。
+#
+# 背景：九本著作的成書 PDF 是排版的單一真相，但原書印刷即有錯字。成書 PDF 的
+# 文字層採「整頁 BT 區塊 + Td 相對定位 + TJ kerning 陣列」結構，無法像問答錄
+# 月度 PDF（fix_pdf_lines.py 整行重建）那樣安全地原位改字——逐字插入會讓正字
+# 自成一行、打亂段落順序（2026-12-21/22 兩次實測皆然）。因此本表的修正做在
+# 「抽取層」：行文字抽出具後、進解析器前套用，電子書（簡/繁、搜尋、每日精選）
+# 一律使用修正後的文字；PDF 原檔維持原樣（不動版面、不影響 check_dropped_glyphs
+# 掃描）。表內只收「詞義唯一、上下文可錨定」的高信心錯字；「對像我這樣的人」
+# （對＋像我這樣的人）、「不／少做為妙」（做＋為妙）等同形異義結構一律不收。
+# ---------------------------------------------------------------------------
+_TYPO_LINE_FIXES = [
+    ("自已", "自己", r"不能自[已已]"),   # 右腿自已掉下去→自己；不能自已（成語）不動
+    ("徜若", "倘若", None),             # 徜若衣食往行都想着
+    ("青跬趴", "青蛙趴", None),          # 晚上临睡前练青跬趴（同句有正字「青蛙趴」）
+    ("根椐", "根据", None),             # 知道应该根椐个人的情况
+    ("修练", "修炼", None),             # 修练贵在每天坚持
+    ("烦燥", "烦躁", None),             # 明显感到发慌和烦燥
+    ("对像", "对象", r"对像(?=我这样的人)"),  # 报复对像→对象；對＋像我這樣的人不動
+    ("威仪寂净", "威仪寂静", None),      # 金剛經三十二分第廿九分名（通行作「寂静」）
+    ("习氯", "习气", None),             # 楞伽「恶见分别习氯所熏」→习气（形近訛字）
+    ("靳陀含", "斯陀含", None),          # 楞伽「是名靳陀含」→斯陀含（同句前文有正字）
+    ("僧灿", "僧璨", None),             # 壇經祖名 三祖僧璨（語料他處作僧璨）
+    ("汇报了望您", "汇报了，望您", None),  # 「了」為句末助詞，非「瞭望」（2026-12-22 裁定）
+]
+
+
+def apply_typo_line_fixes(text):
+    """套用 ``_TYPO_LINE_FIXES``（含排除語境），回傳修正後的行文字。"""
+    for old, new, exc in _TYPO_LINE_FIXES:
+        if old not in text:
+            continue
+        if exc is None:
+            text = text.replace(old, new)
+            continue
+        out = []
+        last = 0
+        for m in re.finditer(old, text):
+            ctx = text[max(0, m.start() - 8):m.end() + 8]
+            if re.search(exc, ctx):
+                continue
+            out.append(text[last:m.start()])
+            out.append(new)
+            last = m.end()
+        out.append(text[last:])
+        text = "".join(out)
+    return text
+
+
 
 class Line:
     """PDF 上的一個視覺行。
@@ -129,6 +179,10 @@ def extract_lines(pdf_path, skip_pages=0):
                     "span_info": span_info,
                 })
             for f in _merge_baseline_fragments(frags):
+                f["text"] = apply_typo_line_fixes(f["text"])
+                f["span_info"] = tuple(
+                    (apply_typo_line_fixes(s[0]), s[1], s[2])
+                    for s in f["span_info"])
                 line = Line(f["text"], f["size"], f["font"], pno, f["x0"],
                             f["y0"], b_idx, f["fonts"], f["span_info"])
                 if line.is_page_number:

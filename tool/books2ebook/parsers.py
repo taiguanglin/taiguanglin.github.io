@@ -390,6 +390,15 @@ def parse_zuochan2(ctx):
                 if re.match(r"^第\d+\s*节", t):
                     flush()
                     ctx.heading("h3", t)
+                elif (s < 17 and re.fullmatch(r"[\u4e00-\u9fff]{2,6}", t)
+                      and line.y0 < 120):
+                    # 章名但漏排成 16pt（原書印刷樣式不一：其他章的隔頁章名
+                    # 是 18pt 且置於頁首，僅「意识」一章的隔頁章名誤用 16pt）
+                    # ——補回 h2，否則「第01节 妄想」等節會錯掛在上一章
+                    # 「真相」之下。限定：純漢字 2–6 字＋位於頁首（y<120），
+                    # 排除目錄尾頁的「总论 335」章名＋頁碼合併行。
+                    flush()
+                    ctx.heading("h2", t)
             elif f == "FZYANS_ZHONGJW" and 13.5 <= s <= 14.5:
                 flush()
                 ctx.heading("h4", t)

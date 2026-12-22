@@ -45,6 +45,8 @@ REPO_ROOT = TOOL_DIR.parent.parent
 QA_SPLIT_DIR = REPO_ROOT / "tool" / "qa_split_ebook"
 CLASSIFIED_STAGES = ("extract.py", "gen_classified.py")
 REDIRECT_MARKER = "此章節已重新分類"
+# 2026-12-22 起跳轉頁橫幅繁/簡各形（簡體頁改用簡體橫幅，gen_classified 已在地化）。
+REDIRECT_MARKERS = (REDIRECT_MARKER, "此章节已重新分类")
 
 DOCX_FILE = REPO_ROOT / "問答錄2" / "wenda2_250810_截止25年5月17日答疑_含图版.docx"
 PDF_FILE = REPO_ROOT / "問答錄2" / "2025年6月-9月答疑合并（未分类）.pdf"
@@ -129,7 +131,7 @@ def verify_published_output() -> bool:
             page = OUTPUT_FOLDER / f"{ch:02d}{suffix}.html"
             if not page.exists():
                 problems.append(f"缺少第 {ch:02d} 章跳轉頁{suffix}")
-            elif REDIRECT_MARKER not in page.read_text(encoding="utf-8"):
+            elif not any(m in page.read_text(encoding="utf-8") for m in REDIRECT_MARKERS):
                 problems.append(f"{page.name} 不是跳轉頁（仍是完整章節）")
     for idx_name in ("index.html", "index_trad.html"):
         index = OUTPUT_FOLDER / idx_name

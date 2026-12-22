@@ -184,12 +184,25 @@ class TestI18nProcessor:
         assert processor.to_traditional("软件和鼠标") == "軟件和滑鼠"
         assert processor.to_traditional("获取信息") == "獲取信息"
 
-    def test_to_traditional_keeps_dao_mei_spelling(self, processor):
-        # OpenCC 逐字映射會把「倒霉」寫成「倒黴」；固定詞應保留「倒霉」。
-        assert processor.to_traditional("倒霉") == "倒霉"
-        assert processor.to_traditional("倒霉蛋") == "倒霉蛋"
-        assert processor.to_traditional("倒大霉") == "倒大霉"
-        assert processor.to_traditional("一件倒霉事") == "一件倒霉事"
+    def test_to_traditional_dao_mei_moe_standard(self, processor):
+        # OpenCC 逐字映射會把「倒霉」寫成「倒黴」；台灣教育部標準作「倒楣」
+        # （2026-12-22 使用者裁定），同詞族一併收斂。
+        assert processor.to_traditional("倒霉") == "倒楣"
+        assert processor.to_traditional("倒霉蛋") == "倒楣蛋"
+        assert processor.to_traditional("倒大霉") == "倒大楣"
+        assert processor.to_traditional("一件倒霉事") == "一件倒楣事"
+        # 「發霉」依字義轉換，不受影響
+        assert "發黴" in processor.to_traditional("食物发霉了")
+
+    def test_to_traditional_gu_yong_moe_standard(self, processor):
+        # 台灣教育部作「僱傭」（2026-12-22 使用者裁定）；「傭人」不動
+        assert processor.to_traditional("雇佣") == "僱傭"
+        assert processor.to_traditional("雇傭居家的傭人") == "僱傭居家的傭人"
+
+    def test_to_traditional_yao_e_zi(self, processor):
+        # 「么蛾子」台灣作「幺蛾子」；其他「么」不受影響（簡體頁照舊）
+        assert processor.to_traditional("整么蛾子") == "整幺蛾子"
+        assert processor.to_traditional("造么蛾子") == "造幺蛾子"
 
     # ---- 乾 / 幹 (dry vs to-do) ----
 
@@ -823,3 +836,59 @@ class TestI18nProcessor:
         ) == "遍布、分布、公布、宣布、颁布、广布、流布、布满、布局、布置、布景、布道、开诚布公"
         evil_mind = processor.ensure_simplified("你念任何咒都不是以伤害其他众生的那种恶心来念")
         assert "恶心" in evil_mind and "噁心" not in evil_mind
+
+    # ---- 2026-12-22 深度錯字複查（第二輪）----
+
+    def test_zhuanyu_yu_fix(self, processor):
+        # OpenCC 片語層在「專注于」後保留簡體「于」；同句「專注於」混用
+        out = processor.to_traditional("平时就专注于思佛，专于一门")
+        assert "專注於" in out and "專注于" not in out
+
+    def test_ji_quantity_vs_ji_table(self, processor):
+        # 數量義「几」漏轉；「几筵」「茶几」本義不動
+        assert processor.to_traditional("可以再提高几个境界") == "可以再提高幾個境界"
+        assert processor.to_traditional("效率高几十倍") == "效率高幾十倍"
+        assert "几筵" in processor.to_traditional("屏帐、几筵有圆影出")
+        assert "茶几" in processor.to_traditional("穿白袍在茶几前喝茶")
+
+    def test_ji_shili_distance_reversed(self, processor):
+        # OpenCC 片語把「几十里」誤轉成「幾十裡」——距離義必須是「里」
+        assert processor.to_traditional("音爆能几十里，有可能上百里") == (
+            "音爆能幾十里，有可能上百里"
+        )
+
+    def test_yu_remainder_fix(self, processor):
+        assert processor.to_traditional("围困南汉山城40 余天") == "圍困南漢山城40 餘天"
+        assert processor.to_traditional("踏碓八了个余月") == "踏碓八了個餘月"
+
+    def test_li_inside_phrase_fixes(self, processor):
+        assert processor.to_traditional("《楞严经》里耳根圆通法门") == (
+            "《楞嚴經》裡耳根圓通法門"
+        )
+        assert "海裡" in processor.to_traditional("就像海里的一滴水")
+        assert "裡邊" in processor.to_traditional("体验一下里边的生活")
+        # 專名／距離／詞語保留
+        keep = processor.to_traditional(
+            "斯里兰卡、亚里士多德、昆达里尼、三百多卡路里、十里八乡、糊里糊涂"
+        )
+        for w in ("斯里蘭卡", "亞里士多德", "昆達里尼", "卡路里", "十里八鄉", "糊里糊塗"):
+            assert w in keep
+
+    def test_wei_to_wei_feed(self, processor):
+        assert processor.to_traditional("割肉喂鹰，喂流浪动物") == "割肉餵鷹，餵流浪動物"
+        # 簡體輸出不受 variant 正字化影響
+        assert processor.ensure_simplified("割肉喂鹰") == "割肉喂鹰"
+
+    def test_sengqiezha_roundtrip(self, processor):
+        # 《僧伽吒經》：t2s 把「吒」正規化成「咤」，簡體頁須保持正典「吒」
+        assert processor.ensure_simplified("读《僧伽吒经》，僧伽吒塔") == (
+            "读《僧伽吒经》，僧伽吒塔"
+        )
+        assert "僧伽吒" in processor.to_traditional("抄《僧伽吒经》")
+
+    def test_guanyu_post_t2s(self, processor):
+        # 來源混用「关於」（於 為 t2s 不轉的字）——簡體散文一律作「关于」
+        assert "关于" in processor.ensure_simplified("单盘，关於单盘就没有什么特别要求")
+        assert "关於" not in processor.ensure_simplified("单盘，关於单盘")
+        # 繁體版作「關於」
+        assert "關於" in processor.to_traditional("关於单盘")

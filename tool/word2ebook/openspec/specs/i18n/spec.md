@@ -680,3 +680,40 @@ simplified source phrases such as `复原不复原`, `每天复发`, `马上复�
 - Config-based strings: `utils/config_utils.py::ConfigManager.get_i18n_text`
 - Client-side strings: `assets/js/i18n-text.js`
 - OpenCC converters are lazy-loaded on first use to avoid startup overhead
+
+### Requirement: 2026-12 Second-Pass Contextual Conversion Fixes (深度錯字複查)
+The s2twp output SHALL additionally receive the following exact-phrase fixes
+(2026-12-22 full-corpus rescan; each anchored to a unique phrase so that
+`公里`／`千里`／`斯里蘭卡`／`亞里士多德`／`昆達里尼`／`卡路里`／`鄰里`／
+`几筵`／`茶几` and similar legitimate forms are untouched):
+
+- `專注于→專注於`（OpenCC 片語層在「專注于」後保留簡體「于」，同句混用）
+- `几個→幾個`、`几劫→幾劫`、`几十倍→幾十倍`（數量義漏轉）
+- `幾十裡→幾十里`（距離義反向：OpenCC 片語把「几十里」誤轉成「幾十裡」）
+- `0 余天→0 餘天`、`個余月→個餘月`（數詞後「餘」義漏轉）
+- `里` inside 義逐詞錨定：`楞嚴經》里`、`東西里`、`海里`、`碗里`、`福德里`、
+  `階段里`、`線路里`、`命運里`、`命數里`、`七七里`、`星球里`、`蓮華里`、
+  `環境里`、`大米里`、`信用卡里`、`嘴巴里`、`遊戲里`、`體系里`、`光子層里`、
+  `三禪里`、`疏里`、`境界里`、`佛法里`、`平臺里`、`坐禪一里`、`里邊`、`里面`
+  → 對應「裡」形
+- variant 標準化：`喂→餵`（台灣正體；`喂` 為異體）
+
+#### Scenario: mixed 專注於/專注于 in one sentence normalizes
+- GIVEN `平时就专注于思佛`（同一講次他處作「專注於」）
+- WHEN `to_traditional` is called
+- THEN the output SHALL contain `專注於`
+
+#### Scenario: distance reading of 几十里 is preserved
+- GIVEN `音爆能几十里，有可能上百里`
+- WHEN `to_traditional` is called
+- THEN the output SHALL contain `幾十里`（不得轉成 `幾十裡`）
+
+#### Scenario: Buddhist-quote 里 inside-forms convert but proper nouns keep 里
+- GIVEN `《楞严经》里耳根圆通法门`、`就像海里的一滴水`、`斯里兰卡`、`四十公里`
+- WHEN `to_traditional` is called
+- THEN the quotes SHALL use `裡` and the proper nouns SHALL keep `里`
+
+#### Scenario: 喂 normalizes to 餵
+- GIVEN `给流浪动物喂食`
+- WHEN `to_traditional` is called
+- THEN the output SHALL contain `餵`
