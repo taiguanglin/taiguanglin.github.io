@@ -650,3 +650,117 @@ class TestI18nProcessor:
         for i in range(60):
             assert chr(0xE000 + i) not in result
         assert result == "對象和程序還有高級支持，周圍都是循環"
+
+    # ---- 2026-12 佛學術語／一簡多繁高信心修正 ----
+
+    def test_to_traditional_foci_buddhist_term(self, processor):
+        # 「復次」（again, furthermore）不得寫成「複次」
+        result = processor.to_traditional("复次，大慧！云何复名？亦复名为大哀愍者。如来复说本来。")
+        assert "復次" in result and "複次" not in result
+        assert "云何復名" in result
+        assert "亦復名為" in result
+        assert "如來復說" in result
+        # 經文其餘「複」義（duplicate/compound）保留
+        result = processor.to_traditional("重复悲泪，虽复本来金；先复习一下，此观不得复习彼观。")
+        assert "重復悲淚" in result
+        assert "雖復本來金" in result
+        assert "先複習一下" in result
+        assert "復習彼觀" in result
+
+    def test_to_traditional_fu_compound_vs_reunite(self, processor):
+        assert "復合" in processor.to_traditional("一定要去和女朋友复合")
+        assert "執著復合" in processor.to_traditional("前夫一直很执著复合")
+        assert "神差復合" in processor.to_traditional("鬼使神差复合了")
+        # 複合（compound）保留
+        assert processor.to_traditional("高消化负担的复合因子") == "高消化負擔的複合因子"
+        assert "複雜" in processor.to_traditional("很复杂")
+        assert "復仇" in processor.to_traditional("债主来复仇")
+
+    def test_to_traditional_zhancha_bushi(self, processor):
+        assert processor.to_traditional("地藏占察经") == "地藏占察經"
+        assert processor.to_traditional("拜占察忏，用占察轮") == "拜占察懺，用占察輪"
+        assert "佔據" in processor.to_traditional("占据")  # 佔 other meanings kept
+        assert processor.to_traditional("行布施") == "行布施"
+        assert "佈施" not in processor.to_traditional("法布施、财布施、无畏布施")
+        # 非佛教用「佈」保留
+        assert "分佈" in processor.to_traditional("分布")
+
+    def test_to_traditional_lishi_licai_lijing(self, processor):
+        assert processor.to_traditional("西藏历史") == "西藏歷史"
+        assert processor.to_traditional("中国历代") == "中國歷代"
+        assert processor.to_traditional("佛历经恒沙劫") == "佛歷經恆沙劫"
+        # 真正的「曆」保留
+        assert processor.to_traditional("农历七月") == "農曆七月"
+        assert processor.to_traditional("藏历") == "藏曆"
+        assert processor.to_traditional("佛历") == "佛曆"
+
+    def test_to_traditional_heart_organ_xinzang(self, processor):
+        assert processor.to_traditional("向心脏下命令") == "向心臟下命令"
+        assert processor.to_traditional("当心脏挤压血液") == "當心臟擠壓血液"
+        assert processor.to_traditional("下坐后心脏发闷") == "下坐後心臟發悶"
+
+    def test_to_traditional_zhong_minutes(self, processor):
+        assert processor.to_traditional("敲一百下钟") == "敲一百下鐘"
+        assert processor.to_traditional("两个钟以内") == "兩個鐘以內"
+        # 鍾情／姓氏「鍾」保留
+        assert processor.to_traditional("一见钟情") == "一見鍾情"
+        assert processor.to_traditional("汉钟离") == "漢鍾離"
+        assert processor.to_traditional("钟茂森") == "鍾茂森"
+
+    def test_to_traditional_gancao_changshi(self, processor):
+        assert processor.to_traditional("如被干草") == "如被乾草"
+        result = processor.to_traditional("可以先尝试着磕头")
+        assert "嘗試" in result and "嚐試" not in result
+        # 品嚐義保留
+        assert "品嚐" in processor.to_traditional("品尝味道")
+
+    def test_to_traditional_fu_again_scripture(self, processor):
+        assert processor.to_traditional("空华若复灭") == "空華若復滅"
+        assert processor.to_traditional("则复灭除诸生死因") == "則復滅除諸生死因"
+        assert processor.to_traditional("为复在处") == "為復在處"
+        # 真正「覆滅」「覆一」保留
+        assert processor.to_traditional("孔雀王朝覆灭") == "孔雀王朝覆滅"
+        assert processor.to_traditional("之上复一初禅天") == "之上覆一初禪天"
+        # 復原／復發／復活，且反覆發願不得改成反復
+        assert processor.to_traditional("这个谈不上复原不复原") == "這個談不上復原不復原"
+        assert processor.to_traditional("每天复发") == "每天復發"
+        assert processor.to_traditional("马上复活") == "馬上復活"
+        assert processor.to_traditional("反复发愿") == "反覆發願"
+
+    def test_to_traditional_xian_all_vs_salty(self, processor):
+        assert processor.to_traditional("咸是妙明真心中物") == "咸是妙明真心中物"
+        assert processor.to_traditional("咸皆愿闻") == "咸皆願聞"
+        assert processor.to_traditional("若咸觉者") == "若咸覺者"
+        # 鹽味「鹹」保留
+        assert processor.to_traditional("做菜得尝试咸淡") == "做菜得嘗試鹹淡"
+        assert processor.to_traditional("咸菜和咸鱼，太咸了") == "鹹菜和鹹魚，太鹹了"
+
+    def test_to_traditional_evil_mind_vs_nausea(self, processor):
+        assert processor.to_traditional("云何恶心出佛身血") == "云何惡心出佛身血"
+        assert processor.to_traditional("以三解脱无漏恶心") == "以三解脫無漏惡心"
+        assert processor.to_traditional("这个无漏的恶心") == "這個無漏的惡心"
+        assert processor.to_traditional("“不善心”是恶心") == "“不善心”是惡心"
+        assert processor.to_traditional("生起一念恶心") == "生起一念惡心"
+        assert processor.to_traditional("我若向修罗，恶心自调伏") == "我若向修羅，惡心自調伏"
+        assert processor.to_traditional("咸起恶心") == "咸起惡心"
+        assert processor.to_traditional("都起了恶心") == "都起了惡心"
+        # 現代噁心（nausea/disgust）保留
+        assert processor.to_traditional("看到肉恶心") == "看到肉噁心"
+        assert processor.to_traditional("恶心、烧心") == "噁心、燒心"
+        assert processor.to_traditional("脸上长痘恶心的事") == "臉上長痘噁心的事"
+
+    # ---- ensure_simplified round-trip 不得污染簡體產物 ----
+
+    def test_ensure_simplified_roundtrip_corruption(self, processor):
+        # s2t 片語誤轉後 t2s 還不回來；ensure_simplified 必須保留原簡體
+        assert processor.ensure_simplified("这个谈不上复原不复原") == "这个谈不上复原不复原"
+        assert processor.ensure_simplified("可能每天复发一次") == "可能每天复发一次"
+        assert processor.ensure_simplified("马上复活") == "马上复活"
+        assert processor.ensure_simplified("复盘之后") == "复盘之后"
+        assert (
+            processor.ensure_simplified("空华若复灭，则复灭除，为复在处")
+            == "空华若复灭，则复灭除，为复在处"
+        )
+        # 反覆发愿 -> t2s 可能正規化為反复，但不得變成「覆發」錯形
+        assert processor.ensure_simplified("反复发愿") == "反复发愿"
+        assert "覆发" not in processor.ensure_simplified("可能每天复发一次")

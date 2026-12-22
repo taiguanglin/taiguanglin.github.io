@@ -525,6 +525,24 @@ generic rules cannot decide: `威音王后→威音王後` (威音王 is a Buddh
 威音王前/後 are Chan-school terms for before/after, not queen; the 后→後 rule
 is suppressed by the 皇/王 prefix) and `的頭發過去→的頭髮過去` (然燈佛 story
 「踩著自己的頭髮過去」 — OpenCC greedily mis-matches this one 头发 as 頭＋發).
+It SHALL also include the 2026-12 corpus-audited Buddhist/variant phrase
+corrections: `亦複名為→亦復名為`, `云何複名→云何復名`, `如來複說→如來復說`,
+`重複悲淚→重復悲淚`, `雖複本來金→雖復本來金`, `複習彼觀→復習彼觀` (圓覺經),
+relationship `女朋友/執著/神差複合→…復合` (while compound `複合因子` is kept),
+`空華若覆滅→空華若復滅`, `則覆滅除→則復滅除`, `為覆在處→為復在處`,
+`覆原不復原→復原不復原`, `每天覆發→每天復發`, `馬上覆活→馬上復活`,
+`敲一百下鍾→敲一百下鐘`, `兩個鍾以內→兩個鐘以內`, and Buddhist `惡心`
+(`鹹/咸起噁心`, `噁心出佛身血`, `無漏噁心`, `無漏的噁心`,
+`“不善心”是噁心`, `生起一念噁心`, `我若向修羅，噁心自調伏`, `都起了噁心`)
+while preserving modern nausea/disgust `噁心`.
+
+`variant_char_map` SHALL also normalise the high-confidence one-simplified-to-many
+traditional mis-conversions: `複次→復次`, `複仇→復仇`, `佔察→占察`,
+`佈施→布施`, `心髒→心臟`, `曆史→歷史`, `曆代→歷代`, `曆經→歷經`,
+`嚐試→嘗試`, `如被幹草→如被乾草`. `to_traditional` SHALL repair the classical
+「咸」（all）over-conversion by changing `鹹` to `咸` when followed by the
+classical follower set `是皆有言起哀作覺看物升勸所`, while leaving salt-taste
+words (`鹹味／鹹淡／鹹菜／太鹹…`) unchanged.
 
 #### Scenario: 威音王後
 - GIVEN `没有什么威音王前威音王后的`
@@ -536,6 +554,22 @@ is suppressed by the 皇/王 prefix) and `的頭發過去→的頭髮過去` (�
 - WHEN `to_traditional` is called
 - THEN the output SHALL be `然燈佛踩著自己的頭髮過去`, while `总是头发胀`
         (head + swollen) keeps `頭發脹`
+
+#### Scenario: Buddhist terms and variant corrections
+- GIVEN `复次，大慧` / `地藏占察经` / `行布施` / `西藏历史` / `向心脏下命令`
+- WHEN `to_traditional` is called
+- THEN the outputs SHALL be `復次，大慧` / `地藏占察經` / `行布施` / `西藏歷史` /
+  `向心臟下命令`, with `農曆` / `藏曆` / `佛曆` preserved
+
+#### Scenario: classical 咸 vs salt 鹹
+- GIVEN `咸是妙明` and `做菜得尝试咸淡`
+- WHEN `to_traditional` is called
+- THEN the outputs SHALL be `咸是妙明` and `做菜得嘗試鹹淡`
+
+#### Scenario: 惡心 vs 噁心
+- GIVEN `云何恶心出佛身血` and `看到肉恶心`
+- WHEN `to_traditional` is called
+- THEN the outputs SHALL be `云何惡心出佛身血` and `看到肉噁心`
 
 ### Requirement: Filename Conventions
 Traditional Chinese variants of HTML files SHALL use the `_trad.html` suffix.
@@ -595,6 +629,19 @@ regardless of the source document's original character set. To preserve the
 existing simplified edition's wording, `資訊` SHALL be normalized to `信息` only
 on the simplified-output path; this replacement SHALL NOT affect Taiwan
 traditional output.
+
+`ensure_simplified` SHALL NOT corrupt the simplified output through the
+`s2t → t2s` round-trip: the same context fixes used for traditional output
+SHALL be applied to the intermediate `s2t` result before `t2s`, so that
+simplified source phrases such as `复原不复原`, `每天复发`, `马上复活`,
+`空华若复灭`, `则复灭除`, `为复在处`, and `复盘之后` remain unchanged after
+`ensure_simplified`. (`覆盤之後→復盤之後` is applied only inside
+`ensure_simplified` because the traditional form is pending review.)
+
+#### Scenario: round-trip preserves simplified source
+- GIVEN `这个谈不上复原不复原`, `可能每天复发一次`, `马上复活`, `复盘之后`
+- WHEN `ensure_simplified` is called
+- THEN each result SHALL equal its input (no `覆原／覆发／覆活／覆盘`)
 
 ## Technical Notes
 

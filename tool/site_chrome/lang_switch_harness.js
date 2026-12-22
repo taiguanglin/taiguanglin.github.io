@@ -223,6 +223,59 @@ if (ganFn) {
     }
 }
 
+// 9b) 2026-12 佛學術語／一簡多繁高信心修正（與 i18n_utils 同步）
+var xianFn = langSrc.match(/var XIAN_ALL_FOLLOWER[\s\S]*?\n    function fixXian\(text\) \{[\s\S]*?\n    \}/);
+check('lang-switch.js 含 fixXian 修正函式', !!xianFn);
+if (xianFn) {
+    var fixXian = new Function(
+        'function _inSet(set, ch) { return !!ch && set.indexOf(ch) !== -1; }\n' +
+        xianFn[0] + '\nreturn fixXian;'
+    )();
+    var xianCases = [
+        ['咸是妙明真心中物', '咸是妙明真心中物'],
+        ['咸皆願聞', '咸皆願聞'],
+        ['若鹹覺者', '若咸覺者'],
+        ['做菜得嘗試鹹淡', '做菜得嘗試鹹淡'],
+        ['鹹菜和鹹魚，太鹹了', '鹹菜和鹹魚，太鹹了']
+    ];
+    for (var x = 0; x < xianCases.length; x++) {
+        var gotXian = fixXian(xianCases[x][0]);
+        check(
+            'fixXian：' + xianCases[x][0] + ' → ' + xianCases[x][1],
+            gotXian === xianCases[x][1],
+            'got: ' + gotXian
+        );
+    }
+}
+var phraseFn = langSrc.match(/var PHRASE_FIXES = \[[\s\S]*?\n    \];\n    function fixPhrases\(text\) \{[\s\S]*?\n    \}/);
+check('lang-switch.js 含 PHRASE_FIXES/fixPhrases', !!phraseFn);
+if (phraseFn) {
+    var fixPhrases = new Function(phraseFn[0] + '\nreturn fixPhrases;')();
+    var phraseCases = [
+        ['複次，大慧', '復次，大慧'],
+        ['佔察輪', '占察輪'],
+        ['法佈施', '法布施'],
+        ['心髒擠壓', '心臟擠壓'],
+        ['中國曆代', '中國歷代'],
+        ['云何複名', '云何復名'],
+        ['女朋友複合', '女朋友復合'],
+        ['空華若覆滅', '空華若復滅'],
+        ['覆原不復原', '復原不復原'],
+        ['每天覆發', '每天復發'],
+        ['敲一百下鍾', '敲一百下鐘'],
+        ['咸起噁心', '咸起惡心'],
+        ['看到肉噁心', '看到肉噁心']
+    ];
+    for (var p = 0; p < phraseCases.length; p++) {
+        var gotP = fixPhrases(phraseCases[p][0]);
+        check(
+            'fixPhrases：' + phraseCases[p][0] + ' → ' + phraseCases[p][1],
+            gotP === phraseCases[p][1],
+            'got: ' + gotP
+        );
+    }
+}
+
 console.log('');
 if (failures.length) {
     console.log('lang_switch_harness: ' + failures.length + ' 項失敗');

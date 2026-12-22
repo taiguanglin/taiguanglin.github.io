@@ -334,6 +334,48 @@ _CONTEXT_FIXES = {
     # OpenCC 片語貪婪匹配失準：「自己的头发过去」被轉成「頭發」（頭+發X
     # 規則誤判）——然燈佛故事「踩著自己的頭髮過去」是頭髮義。
     "的頭發過去": "的頭髮過去",
+    # ── 2026-12 佛學／語料高信心修正（複次→復次等由 variant_char_map 收尾）──
+    # 「複」作「再、又」義（復）的經文片語（「重複」＝duplicate 不動）。
+    "亦複名為": "亦復名為",
+    "云何複名": "云何復名",
+    "如來複說": "如來復說",
+    "重複悲淚": "重復悲淚",
+    "雖複本來金": "雖復本來金",
+    # 《圓覺經》「此觀不得，復習彼觀」＝再修習彼觀（CBETA 作「復習」），
+    # 非現代「複習」（review）；其餘「複習」保留。
+    "複習彼觀": "復習彼觀",
+    # 感情關係的「復合」（reunite）；「複合因子」「複雜」等不動。
+    "女朋友複合": "女朋友復合",
+    "執著複合": "執著復合",
+    "神差複合": "神差復合",
+    # 「覆」作「再、又」（復）義的經文片語；「覆滅（destroy）」「覆蓋」不動。
+    "空華若覆滅": "空華若復滅",
+    "則覆滅除": "則復滅除",
+    "為覆在處": "為復在處",
+    # s2t 貪婪片語「上復→上覆」與其他 round-trip 誤轉（復原／復發／復活）。
+    "覆原不復原": "復原不復原",
+    "每天覆發": "每天復發",
+    "馬上覆活": "馬上復活",
+    # 量詞／計時「鐘」誤轉成「鍾」（鍾 only for 鍾情／姓鍾）。
+    "敲一百下鍾": "敲一百下鐘",
+    "兩個鍾以內": "兩個鐘以內",
+    # 佛教「惡心」（evil mind）誤轉成「噁心」（nausea/disgust）。
+    # 只修經文與講解的高信心片語；現代噁心／嘔吐義一律保留。
+    "鹹起噁心": "咸起惡心",
+    "咸起噁心": "咸起惡心",
+    "噁心出佛身血": "惡心出佛身血",
+    "無漏噁心": "無漏惡心",
+    "無漏的噁心": "無漏的惡心",
+    "“不善心”是噁心": "“不善心”是惡心",
+    "生起一念噁心": "生起一念惡心",
+    "我若向修羅，噁心自調伏": "我若向修羅，惡心自調伏",
+    "都起了噁心": "都起了惡心",
+}
+
+# ensure_simplified() 專用：s2t 會把來源簡體詞映射成繁體錯形，且 t2s 還原不
+# 回原簡體。這裡只收「繁體版仍待人工確認、但簡體產物必須保持原樣」的個案。
+_ROUNDTRIP_ONLY_FIXES = {
+    "覆盤之後": "復盤之後",  # 來源簡體「复盘之后」；繁體寫法待確認
 }
 
 # ---------------------------------------------------------------------------
@@ -396,6 +438,17 @@ _GAN_DO_WORDS = (
     ("乾得很好", "幹得很好"),
 )
 # 「乾點」（乾點事＝幹點事）由 variant_char_map 收尾時修正（見下）
+
+# ---------------------------------------------------------------------------
+# 修正 s2t/s2twp 把文言「咸」（皆、都）過度轉成「鹹」（saltiness）的錯誤。
+# 簡體「咸」兼表「鹹」與文言「咸」；OpenCC 幾乎一律轉成「鹹」，例如
+# 「咸是妙明真心中物」→「鹹是妙明真心中物」、「咸皆願聞」→「鹹皆願聞」。
+# 判斷準則：文言「咸」後接副詞／動詞／繫詞（是、皆、有、言、起、哀、作、
+# 覺、看、物、升、勸、所…），真正的「鹹」後接味、淡、菜、魚、的、了等或
+# 位於句尾，兩組不重疊，故以「鹹＋後接字」判斷並保留鹽味用法。
+# ---------------------------------------------------------------------------
+_XIAN_ALL_FOLLOWER = "是皆有言起哀作覺看物升勸所"
+_XIAN_ALL_RE = re.compile(r"鹹(?=[" + _XIAN_ALL_FOLLOWER + r"])")
 
 # ---------------------------------------------------------------------------
 # 移除 OOXML（Word）控制字元轉義。
@@ -471,6 +524,17 @@ class I18nProcessor:
             "乾擾": "干擾",   # 干擾 誤寫成 乾擾（干 → 乾；「幹擾」已在上列）
             "盡量": "儘量",   # 儘量（as much as possible）；「会尽量」片語劫持後殘留 盡量
             "直麵人生": "直面人生",  # 「面人」片語劫持：直面人生（face life）
+            # 2026-12 一簡多繁／佛學語料高信心修正（OpenCC s2t/s2twp 誤轉）：
+            "複次": "復次",     # 佛經「復次」（again, furthermore）誤寫成「複次」
+            "複仇": "復仇",     # 復仇 誤寫成 複仇（複 only for duplicate/compound）
+            "佔察": "占察",     # 地藏占察經／占察輪／占察懺（占卜義，不從人旁）
+            "佈施": "布施",     # 佛學術語「布施」（六度之一）誤寫成「佈施」
+            "心髒": "心臟",     # 心臟（organ）誤寫成「心髒」（dirty）
+            "曆史": "歷史",     # 歷史 誤寫成 曆史
+            "曆代": "歷代",     # 歷代 誤寫成 曆代
+            "曆經": "歷經",     # 歷經 誤寫成 曆經（「佛曆經…」＝佛＋經歷）
+            "嚐試": "嘗試",     # 嘗試 誤寫成 嚐試（嚐 only for tasting）
+            "如被幹草": "如被乾草",  # 《四十二章經》「如被乾草，火來須避」
             # 「三幹大幹世界」必須排在「幹世界」之前（dict 依插入順序替換）。
             "三幹大幹世界": "三千大千世界",  # 來源 OCR 千→干
             "幹世界": "千世界",  # 小幹/中幹/大幹世界 → 小千/中千/大千世界
@@ -548,7 +612,7 @@ class I18nProcessor:
         2.6 收斂 OpenCC 片語字典覆蓋不全造成的同詞二形：
            唸→念（念佛／念經）、回向→迴向（大回向／回向給）。
         3. 修正 s2twp 對一簡多繁字的語境誤轉（OpenCC 既有缺陷，兩個套件皆然）：
-           只／隻、發／髮、後／后、裡／里、乾／幹（做義）。
+           只／隻、發／髮、後／后、裡／里、乾／幹（做義）、鹹／咸（皆義）。
         4. 套用個別情境的人工修正（禪宗「那個一」、睡意「睏」、威音王後…）。
         5. 最後套用異體字／字詞標準化表收尾（補 s2tw 未涵蓋的港式異體字與誤轉詞）。
         """
@@ -575,6 +639,7 @@ class I18nProcessor:
         traditional = self._fix_yun_say_overconversion(traditional)  # 雲（說）→ 云
         traditional = self._fix_mian_overconversion(traditional)   # 麵（臉）→ 面
         traditional = self._fix_gan_overconversion(traditional)    # 乾（做）→ 幹
+        traditional = self._fix_xian_overconversion(traditional)   # 鹹（all）→ 咸
         # 4. 個別需人工判斷的情境修正
         traditional = self._apply_context_fixes(traditional)
         # 5. 標準化異體字與誤轉字詞
@@ -747,6 +812,17 @@ class I18nProcessor:
 
         return _GAN_DO_RE.sub(_sub, text)
 
+    @staticmethod
+    def _fix_xian_overconversion(text: str) -> str:
+        """把被 s2t/s2twp 過度轉成「鹹」（saltiness）的文言「咸」（all）改回。
+
+        詳見模組頂端 `_XIAN_ALL_RE` 的說明：後接文言副詞／動詞者改「咸」，
+        「鹹味／鹹淡／鹹菜／太鹹…」等真正鹽味用法不受影響。
+        """
+        if "鹹" not in text:
+            return text
+        return _XIAN_ALL_RE.sub("咸", text)
+
     def to_simplified(self, text: str) -> str:
         """繁體轉簡體。"""
         if not text:
@@ -767,6 +843,11 @@ class I18nProcessor:
         # 無論輸入是什麼，都先轉成繁體再轉簡體，確保完全轉換。
         traditional = self.opencc_s2t.convert(text)
         standardized = self.standardize_variant_chars(traditional)
+        # s2t 的片語誤轉（覆原／覆發／覆活、空華若覆滅…）t2s 還不回來，
+        # 先套用與繁體版同源的情境修正，否則簡體產物會被反向污染。
+        standardized = self._apply_context_fixes(standardized)
+        for wrong, right in _ROUNDTRIP_ONLY_FIXES.items():
+            standardized = standardized.replace(wrong, right)
         for taiwan_word, mainland_word in _SIMPLIFIED_WORD_NORMALIZATION.items():
             standardized = standardized.replace(taiwan_word, mainland_word)
         return self.opencc_t2s.convert(standardized)
