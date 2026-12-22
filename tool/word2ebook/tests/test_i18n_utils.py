@@ -892,3 +892,44 @@ class TestI18nProcessor:
         assert "关於" not in processor.ensure_simplified("单盘，关於单盘")
         # 繁體版作「關於」
         assert "關於" in processor.to_traditional("关於单盘")
+
+    # ---- 2026-12-22 第三輪 MOE 標準用字 ----
+
+    def test_nian_sticky_char(self, processor):
+        # MOE 黏著義作「黏」；簡體來源粘／黏混用，簡體版如實保留
+        assert processor.to_traditional("血液越粘稠") == "血液越黏稠"
+        assert processor.to_traditional("吐白色的粘液") == "吐白色的黏液"
+        assert processor.to_traditional("複製粘貼") == "複製黏貼"
+        assert "黏膜" in processor.to_traditional("胃粘膜受損")
+        assert processor.ensure_simplified("血液越粘稠") == "血液越粘稠"
+        assert processor.ensure_simplified("胃黏膜受損") == "胃黏膜受损"
+
+    def test_zhan_occupy_vs_divination(self, processor):
+        # 「占」MOE 只用於占卜義；佔據／佔有義作「佔」
+        assert "佔據" in processor.to_traditional("占据了百分之八十的財富")
+        assert "佔主導" in processor.to_traditional("善念占主导地位")
+        assert "佔人錢財" in processor.to_traditional("幹占人錢財的事")
+        assert "占察" in processor.to_traditional("地藏占察經")
+        assert "占卜" in processor.to_traditional("抽籤占卜")
+
+    def test_zhou_weekend(self, processor):
+        assert processor.to_traditional("周末想玩") == "週末想玩"
+        assert "周邊" in processor.to_traditional("周邊的人")
+
+    def test_suan_body_soreness(self, processor):
+        # 痠 麻脹痛義收斂；心酸／胃酸／酸酸的 情緒義不動
+        assert "痠脹" in processor.to_traditional("眉心一直酸胀有些头疼")
+        assert processor.to_traditional("酸酸胀胀") == "痠痠脹脹"
+        assert "胃酸" in processor.to_traditional("胃酸酸度比較大")
+        assert "酸酸的" in processor.to_traditional("心裡酸酸的")
+
+    def test_tuo_jiang_zan_xiang_mi(self, processor):
+        assert "託付" in processor.to_traditional("以性命相托付")
+        assert "薑棗茶" in processor.to_traditional("喝姜棗茶")
+        assert "姜太公" in processor.to_traditional("姜太公釣魚")
+        assert "阿姜查" in processor.to_traditional("南傳大師阿姜查")
+        assert "點讚" in processor.to_traditional("三千個人看到點贊")
+        assert "香贊" in processor.to_traditional("早課內容一 香贊")
+        assert "嚮往" in processor.to_traditional("我們所向往的死亡方式")
+        assert "彌勒" in processor.to_traditional("彌勒菩薩")
+        assert "瀰漫" in processor.to_traditional("風沙弥漫")
