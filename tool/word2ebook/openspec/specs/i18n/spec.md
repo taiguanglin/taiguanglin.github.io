@@ -530,19 +530,39 @@ corrections: `亦複名為→亦復名為`, `云何複名→云何復名`, `如�
 `重複悲淚→重復悲淚`, `雖複本來金→雖復本來金`, `複習彼觀→復習彼觀` (圓覺經),
 relationship `女朋友/執著/神差複合→…復合` (while compound `複合因子` is kept),
 `空華若覆滅→空華若復滅`, `則覆滅除→則復滅除`, `為覆在處→為復在處`,
-`覆原不復原→復原不復原`, `每天覆發→每天復發`, `馬上覆活→馬上復活`,
+`生已而覆滅→生已而復滅` (楞伽經偈頌), `覆原不復原→復原不復原`, `每天覆發→每天復發`, `馬上覆活→馬上復活`,
 `敲一百下鍾→敲一百下鐘`, `兩個鍾以內→兩個鐘以內`, and Buddhist `惡心`
 (`鹹/咸起噁心`, `噁心出佛身血`, `無漏噁心`, `無漏的噁心`,
-`“不善心”是噁心`, `生起一念噁心`, `我若向修羅，噁心自調伏`, `都起了噁心`)
+`“不善心”是噁心`, `生起一念噁心`, `我若向修羅，噁心自調伏`, `都起了噁心`,
+`傷害其他眾生的那種噁心`, `不能帶著噁心想要驅趕他們`)
 while preserving modern nausea/disgust `噁心`.
 
 `variant_char_map` SHALL also normalise the high-confidence one-simplified-to-many
 traditional mis-conversions: `複次→復次`, `複仇→復仇`, `佔察→占察`,
-`佈施→布施`, `心髒→心臟`, `曆史→歷史`, `曆代→歷代`, `曆經→歷經`,
+`佈→布` (MOE standard 正體 uses 布; 佈 is treated as a variant, covering
+`佈施→布施`, `遍佈→遍布`, `分佈→分布`, `公佈→公布`, `宣佈→宣布`,
+`頒佈→頒布`, `廣佈→廣布`, `流佈→流布`, `佈滿→布滿`, `佈局→布局`,
+`佈置→布置`, `佈景→布景`, `佈道→布道`, `開誠佈公→開誠布公`),
+`心髒→心臟`, `曆史→歷史`, `曆代→歷代`, `曆經→歷經`,
 `嚐試→嘗試`, `如被幹草→如被乾草`. `to_traditional` SHALL repair the classical
 「咸」（all）over-conversion by changing `鹹` to `咸` when followed by the
 classical follower set `是皆有言起哀作覺看物升勸所`, while leaving salt-taste
 words (`鹹味／鹹淡／鹹菜／太鹹…`) unchanged.
+
+`to_traditional` SHALL also resolve residual simplified `舍` (房舍 vs 施捨):
+after s2twp conversion, `_fix_she_overconversion` SHALL change remaining verb
+sense `舍` to `捨` (e.g. `舍離→捨離`, `舍壽→捨壽`, `舍報→捨報`, `舍戒→捨戒`,
+`舍一得萬報→捨一得萬報`, `斷舍離→斷捨離`, `喜舍→喜捨`, `舍念清淨→捨念清淨`,
+`四舍置記→四捨置記`, `極舍滅→極捨滅`, `放舍→放捨`, `舍罪→捨罪`,
+`舍父逃逝→捨父逃逝`), while preserving house nouns, proper names and
+mantra syllables: `舍利` (舍利子／舍利弗), `精舍`, `舍衛`, `舍宅`, `奪舍`,
+`俱舍`, `拘舍離`, `盧舍那`, `毗缽舍那`, `毗婆舍那`, `舍摩他`, `耶舍`,
+`迦舍`, `婆舍斯多`, `王舍` (王舍城), `舍吾`, `毗舍`, `吠舍`, `鹿子母舍`,
+`無為舍`, `淫舍`, `宿舍`, `舍友`, `牛舍`, `貓舍`, `房舍`, `屋舍`, `校舍`,
+`農舍`, `茅舍`, `田舍`, `鄰舍`, `旅舍`, `客舍`, `館舍`, `舍監`, `舍弟`,
+`舍妹`, `舍親`, `寒舍`, `敝舍`, `魔在舍`, `魔王來住舍`, `從舍而出`,
+quoted `“舍”是房子` / `稱之為“舍”`, and mantra-form `舍` (`唵啊吽舍`,
+`六字大明咒加“舍”`, `加舍字`, `加個舍`, `心想舍就舍`, `舍的發音／正確讀音`).
 
 #### Scenario: 威音王後
 - GIVEN `没有什么威音王前威音王后的`
@@ -570,6 +590,17 @@ words (`鹹味／鹹淡／鹹菜／太鹹…`) unchanged.
 - GIVEN `云何恶心出佛身血` and `看到肉恶心`
 - WHEN `to_traditional` is called
 - THEN the outputs SHALL be `云何惡心出佛身血` and `看到肉噁心`
+
+#### Scenario: 舍 (abandon) vs 舍 (house/name/mantra)
+- GIVEN `舍离一切，舍寿往生` / `舍利弗在舍卫国精舍` / `六字真言加舍`
+- WHEN `to_traditional` is called
+- THEN the outputs SHALL be `捨離一切，捨壽往生` / `舍利弗在舍衛國精舍` /
+  `六字真言加舍`, while `孔雀王朝覆滅` keeps `覆滅`
+
+#### Scenario: MOE standard 布
+- GIVEN `分布、遍布、公布、颁布、法布施`
+- WHEN `to_traditional` is called
+- THEN the outputs SHALL be `分布、遍布、公布、頒布、法布施` with no `佈`
 
 ### Requirement: Filename Conventions
 Traditional Chinese variants of HTML files SHALL use the `_trad.html` suffix.

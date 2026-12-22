@@ -681,9 +681,12 @@ class TestI18nProcessor:
         assert processor.to_traditional("拜占察忏，用占察轮") == "拜占察懺，用占察輪"
         assert "佔據" in processor.to_traditional("占据")  # 佔 other meanings kept
         assert processor.to_traditional("行布施") == "行布施"
-        assert "佈施" not in processor.to_traditional("法布施、财布施、无畏布施")
-        # 非佛教用「佈」保留
-        assert "分佈" in processor.to_traditional("分布")
+        # MOE 標準正體一律作「布」（佈為異體字）：佛學術語與一般詞皆同
+        assert processor.to_traditional("法布施、财布施、无畏布施") == "法布施、財布施、無畏布施"
+        assert processor.to_traditional("分布") == "分布"
+        assert processor.to_traditional("遍布、分布、公布、宣布、颁布、广布、流布、布满、布局、布置、布景、布道、开诚布公") == (
+            "遍布、分布、公布、宣布、頒布、廣布、流布、布滿、布局、布置、布景、布道、開誠布公"
+        )
 
     def test_to_traditional_lishi_licai_lijing(self, processor):
         assert processor.to_traditional("西藏历史") == "西藏歷史"
@@ -718,6 +721,7 @@ class TestI18nProcessor:
         assert processor.to_traditional("空华若复灭") == "空華若復滅"
         assert processor.to_traditional("则复灭除诸生死因") == "則復滅除諸生死因"
         assert processor.to_traditional("为复在处") == "為復在處"
+        assert processor.to_traditional("本无而有生，生已而覆灭") == "本無而有生，生已而復滅"
         # 真正「覆滅」「覆一」保留
         assert processor.to_traditional("孔雀王朝覆灭") == "孔雀王朝覆滅"
         assert processor.to_traditional("之上复一初禅天") == "之上覆一初禪天"
@@ -744,10 +748,57 @@ class TestI18nProcessor:
         assert processor.to_traditional("我若向修罗，恶心自调伏") == "我若向修羅，惡心自調伏"
         assert processor.to_traditional("咸起恶心") == "咸起惡心"
         assert processor.to_traditional("都起了恶心") == "都起了惡心"
+        assert (
+            processor.to_traditional("你念任何咒都不是以伤害其他众生的那种恶心来念")
+            == "你念任何咒都不是以傷害其他眾生的那種惡心來念"
+        )
+        assert (
+            processor.to_traditional("但是你不能带着恶心想要驱赶他们")
+            == "但是你不能帶著惡心想要驅趕他們"
+        )
         # 現代噁心（nausea/disgust）保留
         assert processor.to_traditional("看到肉恶心") == "看到肉噁心"
         assert processor.to_traditional("恶心、烧心") == "噁心、燒心"
         assert processor.to_traditional("脸上长痘恶心的事") == "臉上長痘噁心的事"
+
+    def test_to_traditional_she_verb_vs_noun(self, processor):
+        # 動詞義「舍」→「捨」
+        assert processor.to_traditional("舍离一切，舍寿往生，舍一得万报，舍恶乐善") == (
+            "捨離一切，捨壽往生，捨一得萬報，捨惡樂善"
+        )
+        assert processor.to_traditional("断舍离，慈悲喜舍，舍念清净，四舍置记，极舍灭") == (
+            "斷捨離，慈悲喜捨，捨念清淨，四捨置記，極捨滅"
+        )
+        assert processor.to_traditional("心不放舍，穷子舍父逃逝，舍坚城而不攻") == (
+            "心不放捨，窮子捨父逃逝，捨堅城而不攻"
+        )
+        assert processor.to_traditional("舍报，舍戒，舍教入禅，舍罪") == "捨報，捨戒，捨教入禪，捨罪"
+        # 名相／專名保留「舍」
+        assert processor.to_traditional("舍利弗在舍卫国精舍") == "舍利弗在舍衛國精舍"
+        assert processor.to_traditional(
+            "舍利、舍宅、夺舍、俱舍论、拘舍离、卢舍那佛、毗钵舍那、"
+            "耶舍长者、迦舍、婆舍斯多、王舍城、舍吾、无为舍、吠舍、毗舍浮佛"
+        ) == (
+            "舍利、舍宅、奪舍、俱舍論、拘舍離、盧舍那佛、毗缽舍那、"
+            "耶舍長者、迦舍、婆舍斯多、王舍城、舍吾、無為舍、吠舍、毗舍浮佛"
+        )
+        assert processor.to_traditional("淫舍、宿舍、舍友、牛舍、猫舍、鹿子母舍") == (
+            "淫舍、宿舍、舍友、牛舍、貓舍、鹿子母舍"
+        )
+        assert processor.to_traditional(
+            "邪迷之时魔在舍，即是魔王来住舍；如人沐发著新衣服从舍而出；"
+            "称之为“舍”，“舍”是房子"
+        ) == (
+            "邪迷之時魔在舍，即是魔王來住舍；如人沐發著新衣服從舍而出；"
+            "稱之為“舍”，“舍”是房子"
+        )
+        # 咒音「舍」保留
+        assert processor.to_traditional(
+            "念六字大明咒加“舍”，唵啊吽舍，加舍字，加个舍"
+        ) == "念六字大明咒加“舍”，唵啊吽舍，加舍字，加個舍"
+        assert processor.to_traditional("心想舍就舍，但舍的发音，舍正确读音") == (
+            "心想舍就舍，但舍的發音，舍正確讀音"
+        )
 
     # ---- ensure_simplified round-trip 不得污染簡體產物 ----
 
@@ -764,3 +815,11 @@ class TestI18nProcessor:
         # 反覆发愿 -> t2s 可能正規化為反复，但不得變成「覆發」錯形
         assert processor.ensure_simplified("反复发愿") == "反复发愿"
         assert "覆发" not in processor.ensure_simplified("可能每天复发一次")
+        # 2026-12 新規則不得污染簡體輸出：舍／佈／覆滅／惡心
+        assert processor.ensure_simplified("舍离一切，舍寿往生，舍一得万报") == "舍离一切，舍寿往生，舍一得万报"
+        assert processor.ensure_simplified("本无而有生，生已而复灭") == "本无而有生，生已而复灭"
+        assert processor.ensure_simplified(
+            "遍佈、分佈、公佈、宣佈、頒佈、廣佈、流佈、佈滿、佈局、佈置、佈景、佈道、開誠佈公"
+        ) == "遍布、分布、公布、宣布、颁布、广布、流布、布满、布局、布置、布景、布道、开诚布公"
+        evil_mind = processor.ensure_simplified("你念任何咒都不是以伤害其他众生的那种恶心来念")
+        assert "恶心" in evil_mind and "噁心" not in evil_mind
