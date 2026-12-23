@@ -933,3 +933,12 @@ class TestI18nProcessor:
         assert "嚮往" in processor.to_traditional("我們所向往的死亡方式")
         assert "彌勒" in processor.to_traditional("彌勒菩薩")
         assert "瀰漫" in processor.to_traditional("風沙弥漫")
+
+    def test_gu_jiao_gluten(self, processor):
+        # gluten 台灣通稱「麩質」；谷膠 為大陸直譯形（僅繁體版替換）
+        out = processor.to_traditional("它里面有谷胶这样的成分")
+        assert "麩質" in out and "谷膠" not in out
+        # 簡體版保留來源原形
+        assert processor.ensure_simplified("它里面有谷胶这样的成分") == (
+            "它里面有谷胶这样的成分"
+        )
