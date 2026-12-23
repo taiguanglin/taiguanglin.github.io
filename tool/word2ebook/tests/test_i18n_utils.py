@@ -942,3 +942,17 @@ class TestI18nProcessor:
         assert processor.ensure_simplified("它里面有谷胶这样的成分") == (
             "它里面有谷胶这样的成分"
         )
+
+    def test_yuwang_huibao(self, processor):
+        # 慾望 名詞義 MOE 作「慾」（933:7 收斂）；匯報 MOE 作「匯」
+        assert "慾望" in processor.to_traditional("没有那么多的欲望")
+        assert "慾望" in processor.to_traditional("有很多欲望但是实现不了")
+        assert "匯報" in processor.to_traditional("跟师父汇报一下")
+        # 動詞義「欲」與 彙集/彙總 不受影響
+        assert "欲罷不能" in processor.to_traditional("欲罢不能")
+        assert "隨心所欲" in processor.to_traditional("随心所欲")
+        assert "彙集" in processor.to_traditional("汇集了")
+        assert "彙總" in processor.to_traditional("汇总")
+        # 簡體版如實保留
+        assert processor.ensure_simplified("没有那么多的欲望") == "没有那么多的欲望"
+        assert processor.ensure_simplified("跟师父汇报一下") == "跟师父汇报一下"

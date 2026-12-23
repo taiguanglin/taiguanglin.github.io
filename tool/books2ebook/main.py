@@ -315,6 +315,15 @@ def build(books_dir=None, out_dir=None):
     for i, bm in enumerate(books_meta):
         bc = bm["config"]
         blocks = bm["blocks"]
+        # 區塊級錯字掃尾：extract._TYPO_LINE_FIXES 只逐行套用，PDF 換行把詞
+        # 切開的殘留（如「般若波罗密」跨行）在此以區塊為單位補齊（2026-12-23）。
+        for blk in blocks:
+            if blk.get("text"):
+                blk["text"] = extract.apply_typo_line_fixes(blk["text"])
+            if blk.get("qa"):
+                for k in ("qtext", "atext"):
+                    if blk["qa"].get(k):
+                        blk["qa"][k] = extract.apply_typo_line_fixes(blk["qa"][k])
         prev_bc = books_meta[i - 1]["config"] if i > 0 else None
         next_bc = books_meta[i + 1]["config"] if i + 1 < len(books_meta) else None
         imap = image_maps.get(bc.number, {})
