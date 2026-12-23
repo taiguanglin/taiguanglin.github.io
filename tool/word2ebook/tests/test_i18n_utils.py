@@ -979,3 +979,26 @@ class TestI18nProcessor:
         assert processor.ensure_simplified("灭自己的贪嗔痴") == "灭自己的贪嗔痴"
         assert processor.ensure_simplified("心无挂碍") == "心无挂碍"
         assert processor.ensure_simplified("开车有点犯困") == "开车有点犯困"
+
+    def test_moe_round5(self, processor):
+        # 2026-12-23 第五輪 MOE
+        assert "螢幕" in processor.to_traditional("就像一个大荧幕一样")
+        assert "一棵樹" in processor.to_traditional("不需要在一棵树上吊死")
+        assert "靈籤" in processor.to_traditional("用观音灵签了")
+        assert "分量" in processor.to_traditional("说话比较有份量")
+        assert "藉由" in processor.to_traditional("想借由它灭文字妄想")
+        assert "藉著" in processor.to_traditional("再借着他打通的那个劲儿")
+        assert "菸癮" in processor.to_traditional("有烟瘾的人")
+        assert "戒了菸" in processor.to_traditional("戒了烟之后")
+        # 不受影響
+        assert "借力" in processor.to_traditional("借力使力")
+        assert "煙霧" in processor.to_traditional("烟雾")
+        assert "份額" in processor.to_traditional("份额")
+        assert "簽名" in processor.to_traditional("签名")
+        assert "巔峰" in processor.to_traditional("巅峰")
+        assert "顛倒" in processor.to_traditional("四種顛倒" if False else "颠倒")
+        # 簡體版如實保留
+        assert processor.ensure_simplified("就像一个大荧幕一样") == "就像一个大荧幕一样"
+        assert processor.ensure_simplified("说话比较有份量") == "说话比较有份量"
+        assert processor.ensure_simplified("想借由它灭文字妄想") == "想借由它灭文字妄想"
+        assert processor.ensure_simplified("有烟瘾的人") == "有烟瘾的人"
