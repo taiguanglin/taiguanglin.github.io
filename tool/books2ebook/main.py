@@ -106,6 +106,29 @@ def _convert_tag_attrs(tag):
     )
 
 
+_SUTRA_BLOCK_RE = re.compile(
+    r'(<div class="sutra-text[^"]*"[^>]*>)(.*?)(</div>)', re.S)
+# 佛典引文（講解內以彎引號標出的經文）：掃描顯示含「嗔」的引文 10/10 全為
+# 佛典（心經／圓覺／楞伽／壇經／四十二章），故一併掃換（2026-12-23 裁定）。
+_QUOTED_SPAN_RE = re.compile(r"([“][^“”]{0,100}?[嗔][^“”]{0,100}?[”])")
+
+
+def _buddhist_zhen(html):
+    """佛經段落（.sutra-text）與引文內 嗔→瞋（2026-12-23 使用者裁定）。
+
+    僅繁體版掃換；一般「嗔恨心」口語（講解正文）維持原狀。
+    """
+    def _fix_block(m):
+        return m.group(1) + m.group(2).replace("嗔", "瞋") + m.group(3)
+
+    def _fix_quote(m):
+        return m.group(1).replace("嗔", "瞋")
+
+    html = _SUTRA_BLOCK_RE.sub(_fix_block, html)
+    html = _QUOTED_SPAN_RE.sub(_fix_quote, html)
+    return html
+
+
 def convert_html_to_trad(html):
     """只轉換 HTML 文字節點與可含中文的屬性值，保留標籤、URL 及 script/style 原文。"""
     converted = []
@@ -348,6 +371,7 @@ def build(books_dir=None, out_dir=None):
             bc, blocks, imap, is_trad=True,
             prev_book=prev_bc, next_book=next_bc, out_dir=out_dir)
         html_t = convert_html_to_trad(html_t)
+        html_t = _buddhist_zhen(html_t)
         # <script> 區塊不會被轉換 → JSON-LD 文字自行轉繁後再注入
         _jsonld_t = _convert_payload_to_trad(
             html_generator.build_chapter_jsonld(

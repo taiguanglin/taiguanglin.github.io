@@ -956,3 +956,26 @@ class TestI18nProcessor:
         # 簡體版如實保留
         assert processor.ensure_simplified("没有那么多的欲望") == "没有那么多的欲望"
         assert processor.ensure_simplified("跟师父汇报一下") == "跟师父汇报一下"
+
+    def test_buddhist_zhen_gua_kun(self, processor):
+        # 2026-12-23 裁定：佛典用字 貪瞋癡／罣礙；睡意義作「睏」
+        assert "貪瞋痴" in processor.to_traditional("灭自己的贪嗔痴")
+        assert "罣礙" in processor.to_traditional("心无挂碍")
+        # 一般嗔恨口語維持原狀
+        assert "嗔恨心" in processor.to_traditional("嗔恨心重")
+        # 睏：睡意義；困難/困惑/困死 不動
+        assert "犯睏" in processor.to_traditional("开车有点犯困")
+        assert "睏了就睡" in processor.to_traditional("困了就睡")
+        assert "睏得" in processor.to_traditional("困得醒不过来")
+        assert "睏的時候" in processor.to_traditional("困的时候冥想")
+        assert "很睏" in processor.to_traditional("很想睡，很困，")
+        assert "困難" in processor.to_traditional("很困难")
+        assert "困惑" in processor.to_traditional("很困惑")
+        assert "困死" in processor.to_traditional("困死在山洞")
+        # 佛典引文
+        assert "一念瞋心起" in processor.to_traditional("一念嗔心起，百万业障开")
+        assert "被辱不瞋難" in processor.to_traditional("被辱不嗔难")
+        # 簡體版如實保留
+        assert processor.ensure_simplified("灭自己的贪嗔痴") == "灭自己的贪嗔痴"
+        assert processor.ensure_simplified("心无挂碍") == "心无挂碍"
+        assert processor.ensure_simplified("开车有点犯困") == "开车有点犯困"
