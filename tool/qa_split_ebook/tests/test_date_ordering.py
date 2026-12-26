@@ -298,8 +298,20 @@ class TestPublishedEbookOrdering:
         problems = []
         for path in chapters:
             for title, entries in self._sections(path):
+                seen_undated = False
                 keys = []
                 for qid, raw in entries:
+                    if not raw:
+                        # 來源本來就沒有日期的提問（無 question-time span 的
+                        # 論壇樓層等）：extract_time_key 給 (1,) 排最後——
+                        # 出現在區段尾端是設計行為，不算違規。
+                        seen_undated = True
+                        continue
+                    if seen_undated:
+                        problems.append(
+                            f"{path.name} [{title}] {qid} "
+                            f"帶日期條目出現在無日期條目之後：{raw!r}")
+                        continue
                     if not _ISO_DATE_RE.fullmatch(raw):
                         problems.append(
                             f"{path.name} [{title}] {qid} 日期未統一：{raw!r}")
@@ -384,7 +396,10 @@ class TestPublishedEbookOrdering:
                 if not path.exists():
                     pytest.skip("發布版電子書未建置（wenda2_ebook/ 不存在）")
                 text = path.read_text(encoding="utf-8")
-                assert "此章節已重新分類" in text, f"{path.name} 不是 stage 3 跳轉頁"
+                # 簡體頁帶簡體標記、繁體頁帶繁體標記（gen_classified._REDIRECT_TPL
+                # 依 is_traditional 分出兩種文案；其自身 probe 也接受兩者）。
+                assert ("此章節已重新分類" in text) or ("此章节已重新分类" in text), \
+                    f"{path.name} 不是 stage 3 跳轉頁"
                 assert 'class="question"' not in text, f"{path.name} 仍含月度底稿問答"
 
     def test_index_lists_exactly_twelve_chapters(self, ebook_dir):

@@ -44,6 +44,8 @@ ROOT_PAGES: list[tuple[str, str, str]] = [
     ("infographic.html", "佛法名詞圖解", "/infographic.html"),
     ("mindmap.html", "名詞關聯心智圖", "/mindmap.html"),
     ("wenda2_mindmap.html", "坐禪之問答錄2 名詞心智圖", "/wenda2_mindmap.html"),
+    ("world_model.html", "三千大千世界立體模型（three.js）", "/world_model.html"),
+    ("cosmos.html", "娑婆世界宇宙圖（三界天層對數比例）", "/cosmos.html"),
 ]
 
 # 電子書輸出目錄（掃描其 *.html；跳過 noindex / meta refresh 頁）→ 區段標題

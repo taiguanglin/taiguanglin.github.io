@@ -14,6 +14,16 @@
         （root AGENTS.md lang-switch 段：「兩份須同步維護」）。
 - CH-5  `hidden/` 不得復活（規則 10：2026-10-11 已全數移除，commit 15bbfd7）。
 - CH-6  root `script.js` 不得復活（規則 5：已由 shared.js 取代）。
+- CH-7  文件引用的 `tool/...` 路徑必須真實存在（2026-12-26 稽核發現 root
+        AGENTS.md 引用從未進版控的 `tool/infographic2webp.sh`、README 寫錯
+        `fix_lengyan_dropged_glyphs.py`／`html_templates.py`——文件漂移是
+        agent 維護的第一大坑，一律自動守門）。
+- CH-8  `tool/` 下每個目錄與頂層腳本都必須出現在 `tool/AGENTS.md`——
+        新增工具而不寫文件，等於對下一個 agent 隱藏它。
+- CH-9  root 的每個 `*.html` 頁面都必須出現在 root `AGENTS.md` 目錄地圖——
+        未記錄的頁面（如 2026-12 稽核時的 `world_model.html`／`cosmos.html`）
+        會被 agent 誤判為孤兒或垃圾。
+- CH-10 可索引的 root 頁面必須列入 `sitemap.xml`（`noindex`／meta refresh 頁除外）。
 
 用法：
     python3 tool/site_chrome/check_repo_rules.py          # 全部檢查，違規 exit 1
@@ -255,6 +265,113 @@ def check_root_script_js_retired() -> list[str]:
     return errors
 
 
+# ---------------------------------------------------------------------------
+# CH-7: 文件引用的 `tool/...` 路徑必須真實存在。掃所有 agent 會讀的文件
+# （root／tool AGENTS.md、各工具 README.md／AGENTS.md）。刻意只驗「tool/ 開頭」
+# 的引用——對檔案系統無歧義；相對路徑與佔位樣板（NN、YYYY-MM、*、..）不在
+# 範圍。含「移除／刪除／~~／回溯」的行是歷史紀錄（描述已刪的工具），跳過。
+# ---------------------------------------------------------------------------
+_DOC_RULE_FILES = ("AGENTS.md", "tool/AGENTS.md")
+_DOC_PATH_RE = re.compile(
+    r"tool/[\w\u4e00-\u9fff./\-]+\.(?:jsonl|json|yaml|yml|html|css|txt|py|sh|md|js)"
+)
+_DOC_SKIP_RE = re.compile(r"~~|移除|刪除|回溯")
+
+
+def _agent_doc_files() -> list[Path]:
+    docs = [REPO / name for name in _DOC_RULE_FILES]
+    tool_dir = REPO / "tool"
+    if tool_dir.is_dir():
+        for d in sorted(tool_dir.iterdir()):
+            if d.is_dir():
+                for name in ("README.md", "AGENTS.md"):
+                    p = d / name
+                    if p.is_file():
+                        docs.append(p)
+    return docs
+
+
+def check_doc_paths_exist() -> list[str]:
+    errors: list[str] = []
+    for doc in _agent_doc_files():
+        rel = doc.relative_to(REPO).as_posix()
+        for lineno, line in enumerate(
+            doc.read_text(encoding="utf-8").splitlines(), 1
+        ):
+            if _DOC_SKIP_RE.search(line):
+                continue
+            for tok in _DOC_PATH_RE.findall(line):
+                if "*" in tok or ".." in tok:
+                    continue
+                if any(seg.startswith(".") for seg in tok.split("/")):
+                    continue  # dotfile／dotdir（.venv、.pylibs…）不是文件引用
+                if not (REPO / tok).exists():
+                    errors.append(
+                        f"CH-7 {rel}:{lineno} 引用不存在的路徑 {tok}"
+                        "（改文件，或把工具補回來）"
+                    )
+    return errors
+
+
+def check_tool_doc_coverage() -> list[str]:
+    """tool/ 下每個目錄與頂層腳本都必須寫進 tool/AGENTS.md。"""
+    text = (REPO / "tool/AGENTS.md").read_text(encoding="utf-8")
+    errors: list[str] = []
+    tool_dir = REPO / "tool"
+    entries = sorted(
+        p.name
+        for p in tool_dir.iterdir()
+        if p.name not in ("AGENTS.md",)
+        and not p.name.startswith((".", "__"))
+        and (p.is_dir() or (p.is_file() and p.suffix in (".py", ".sh")))
+    )
+    for name in entries:
+        if name not in text:
+            errors.append(
+                f"CH-8 tool/{name} 未出現在 tool/AGENTS.md"
+                "（新增工具必須同步目錄指南，否則對下一個 agent 隱形）"
+            )
+    return errors
+
+
+def check_root_page_doc_coverage() -> list[str]:
+    """root 的每個 *.html 都必須寫進 root AGENTS.md 的目錄地圖。"""
+    text = (REPO / "AGENTS.md").read_text(encoding="utf-8")
+    errors: list[str] = []
+    for p in sorted(REPO.glob("*.html")):
+        if p.name not in text:
+            errors.append(
+                f"CH-9 {p.name} 未出現在 root AGENTS.md 目錄地圖"
+                "（新增頁面必須同步文件：來源／產生、索引政策）"
+            )
+    return errors
+
+
+def check_root_pages_in_sitemap() -> list[str]:
+    """可索引的 root 頁面（無 noindex／meta refresh）必須在 sitemap.xml。"""
+    sitemap = REPO / "sitemap.xml"
+    if not sitemap.is_file():
+        return ["CH-10 sitemap.xml 不存在（tool/site_chrome/sitemap.py）"]
+    text = sitemap.read_text(encoding="utf-8")
+    errors: list[str] = []
+    for p in sorted(REPO.glob("*.html")):
+        html = p.read_text(encoding="utf-8", errors="replace")
+        if re.search(r'<meta\s+name="robots"[^>]*noindex', html, re.I):
+            continue
+        if re.search(r'<meta\s+http-equiv="refresh"', html, re.I):
+            continue
+        if p.name == "index.html":
+            expected = "https://taiguanglin.info/</loc>"
+        else:
+            expected = f"https://taiguanglin.info/{p.name}</loc>"
+        if expected not in text:
+            errors.append(
+                f"CH-10 {p.name} 可索引但不在 sitemap.xml"
+                "（加入 tool/site_chrome/sitemap.py 的 ROOT_PAGES，或改成 noindex）"
+            )
+    return errors
+
+
 CHECKS = (
     ("CH-1 webp-policy", check_webp_policy),
     ("CH-2 audio-symlink", check_audio_symlink),
@@ -262,6 +379,10 @@ CHECKS = (
     ("CH-4 i18n-wordset-parity", check_i18n_wordset_parity),
     ("CH-5 hidden-not-reintroduced", check_hidden_not_reintroduced),
     ("CH-6 root-script-js-retired", check_root_script_js_retired),
+    ("CH-7 doc-paths-exist", check_doc_paths_exist),
+    ("CH-8 tool-dir-doc-coverage", check_tool_doc_coverage),
+    ("CH-9 root-page-doc-coverage", check_root_page_doc_coverage),
+    ("CH-10 root-pages-in-sitemap", check_root_pages_in_sitemap),
 )
 
 
@@ -281,7 +402,8 @@ def main() -> int:
         return 1
     print(
         "✓ repo rules OK — WebP 政策、audio symlink、draft_store 三副本、"
-        "lang-switch/i18n 字集同步、hidden/ 不復活、root script.js 不復活"
+        "lang-switch/i18n 字集同步、hidden/ 不復活、root script.js 不復活、"
+        "文件路徑真實性、tool/ 與 root 頁文件涵蓋、root 頁 sitemap 涵蓋"
     )
     return 0
 

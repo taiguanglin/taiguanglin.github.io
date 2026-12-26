@@ -19,8 +19,12 @@ python3 tool/site_chrome/sync.py
 # 只驗證，不寫檔（CI 或提交前用）
 python3 tool/site_chrome/sync.py --check
 
-# 站台一致性總檢查（含上述 --check）
+# 站台一致性總檢查（含上述 --check、每日精選稽核、電子書 SEO、sitemap 一致）
 python3 tool/site_chrome/check_site.py
+
+# 一鍵全站驗證入口（把 check_repo_rules／sync --check／sitemap --check／
+# check_site 串成一條命令；--pytest 加跑 6 套測試）——提交前跑這支就夠
+python3 tool/check_all.py [--pytest]
 
 # 「圖解」下拉互動測試（滑鼠／鍵盤／點外關閉；不依賴 jsdom）
 node tool/site_chrome/dropdown_harness.js

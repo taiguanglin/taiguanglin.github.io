@@ -13,9 +13,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 AI_NOTICE = "本頁圖解由 AI 生成，內容僅供參考，請以 Tai 師父原文教導為準。"
+# root AGENTS.md 規則 7：AI 生成圖解頁都必須帶這句免責聲明。
 AI_PAGES = (
     "infographic.html", "mindmap.html",
     "wenda2_mindmap.html",
+    "world_model.html", "cosmos.html",
 )
 KNOWLEDGE_PAGES = (
     "mindmap.html", "wenda2_mindmap.html",
@@ -127,6 +129,22 @@ def main() -> int:
         errors.extend(f"daily_quotes.json: {line}" for line in failures)
         if not failures:
             errors.append("daily_quotes.json: 每日精選稽核未通過")
+
+    # sitemap.xml 必須與產生器一致（<lastmod> 由 git log 反推；內容 commit 後忘了
+    # 重產 sitemap 時，lastmod 會停在舊日期，Google 因此持續顯示舊版）。
+    # 此檢查取代舊版 OK 橫幅裡「sitemap freshness」的空話——橫幅說有、程式卻沒驗。
+    sitemap_check = subprocess.run(
+        [sys.executable, str(ROOT / "tool/site_chrome/sitemap.py"), "--check"],
+        cwd=ROOT,
+        text=True,
+        capture_output=True,
+    )
+    if sitemap_check.returncode:
+        errors.append(
+            "sitemap.xml: 與產生器不一致（執行 python3 tool/site_chrome/sitemap.py 重產）；"
+            "差異細節見上方 sitemap.py 輸出"
+        )
+        print((sitemap_check.stdout.strip() or sitemap_check.stderr.strip()))
 
     for rel in AI_PAGES:
         text = (ROOT / rel).read_text(encoding="utf-8")
@@ -376,9 +394,9 @@ def main() -> int:
 
     print(
         f"SITE CHECK OK: {checked} shared-chrome pages, 3 menu entries, "
-        "8 AI notices, SEO JSON-LD, local links/anchors, sitemap, image attrs, "
-        "canonical/lang checks, unique IDs, b-truth=3, ebook SEO/JSON-LD, "
-        "sitemap freshness, robots search-index blocks"
+        f"{len(AI_PAGES)} AI-notice pages, SEO JSON-LD, local links/anchors, "
+        "sitemap generator consistency, image attrs, canonical/lang checks, "
+        "unique IDs, b-truth=3, ebook SEO/JSON-LD, robots search-index blocks"
     )
     return 0
 

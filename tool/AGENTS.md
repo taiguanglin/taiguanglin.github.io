@@ -9,6 +9,8 @@
 
 | 工具 | 做什麼 | 輸入 → 輸出 | Docs |
 |------|--------|-------------|------|
+| `tool/check_all.py` | **Agent 一鍵全站驗證入口**：把 `check_repo_rules.py`（CH-1..CH-10）／`sync.py --check`／`sitemap.py --check`／`check_site.py`（內含每日精選稽核＋電子書 SEO）串成一條命令，`--pytest` 再用鎖版 venv 跑 6 套測試；任何一項失敗即 exit 1。改完產生器／來源／文件後跑這支就等於跑完全部守門。 | `python3 tool/check_all.py [--pytest] [--only 關鍵字]` | 檔首 docstring |
+| `tool/infographic2webp.sh` | 「圖解」圖片的 WebP 產生器（cwebp，品質 85＝電子書同一政策）：預設由 `infographic/webp/` 重生 640px `thumbs/`；`--from-originals DIR` 把外部原始圖（png/jpg/jpeg/webp）轉成全尺寸 `webp/`＋640px `thumbs/`。 | 原始圖 → `infographic/{webp,thumbs}/*.webp` | 檔首註解 |
 | `tool/word2ebook/` | 問答錄 2 電子書產生器（Word + 月 PDF）。前 12 章（Word 分類）播放鈕由 `audio_map2/*.json` 注入；PDF 分類條目播放鈕由站台根目錄 `audio_map/*.json`（單一 SoT）注入。 | `問答錄2/*.docx` + `*.pdf` → `wenda2_ebook/` | **`AGENTS.md`**, `README.md`, `openspec/` |
 | `tool/site_chrome/` | 全站共用導覽的單一真相來源：把「圖解」下拉 3 入口（名詞圖解／坐禪與講經心智圖／問答錄2心智圖）、圖解頁 JSON-LD 寫回所有共用 chrome 頁；`sitemap.py` 產生 `sitemap.xml`（唯一 SoT，`--check` 可驗）；`indexnow.py` 送變更通知（Bing 等參與者立刻重抓）；並附站台一致性檢查（AI 免責聲明、canonical、連結／錨點、sitemap、圖片屬性、`b-truth` 三節點、**電子書 SEO／JSON-LD**）＋免 jsdom 的下拉互動測試。 | `sync.py` 定義 → root／`wenda2/`／`stories/` HTML；`dropdown_harness.js` 驗互動 | `README.md` |
 | `tool/books2ebook/` | 坐禅系列 + 講經系列九本著作（＋卷首《感恩與講經》一篇）→ 靜態電子書（簡/繁、全量搜尋、每講播放鈕、講經段落跟播）。`sync_para_pids.py` 修 pid 漂移；`pytest tests/` 守門「已校對講次真的能跟播」。 | `books/*.pdf` + `audio_map3/*.json` → `ebook/` | `README.md` |
@@ -22,7 +24,7 @@
 | `tool/jiangjing_para_map/` | 講經系列「段落 ↔ SRT 字元時間流」對齊 → `audio_map3/<series>.json`；重跑保留已 confirmed 段落與 reviewed 講次。books2ebook 只注入 reviewed 講次的段落時間。 | ebook HTML 段落 + `audio/srt/jiangjing/*.srt` → `audio_map3/*.json` | `README.md` |
 | `tool/qa_curation/` | 問答錄2「拆分＋分類」準則 SoT：把第 1–12 章（5,789 則人工分類）逐一實證檢驗後，整理成供 LLM 對第 13–21 章（未分類月度答疑）執行「問題拆分＋12 章主題分類」的操作準則——主準則（鐵律/拆分統計/分類總綱/輸出 schema）＋12 個逐章準則檔＋skill 檔。分類母體＝分類精選工作表「答疑汇总」A–D 欄。 | 13–21 章問答串 → JSONL（`section_path`＋信心＋依據） | **`README.md`**, `wenda2_split_classify_criteria.md`, `SKILL.md`, `chapters/` |
 | `tool/world_model/` | 三千大千世界模型圖素材：把兩套電子書的**生成產物**抽成純文字語料，再依 16 個主題章（宇宙總綱／三千大千世界／須彌山／**世界的基本構造**／三界二十八天／人間／地獄／六道／佛國／光子物理／六根複眼／時間劫／神通）逐字彙整，供餵大模型畫世界模型圖。讀電子書而非 PDF/Word，是為了拿到全量段落索引（可驗證無遺漏）、穩定錨點（可回溯）、並免寫第二套 PDF 解析器。`verify.py` 逐行回比原始 HTML。 | `wenda2_ebook/*_trad.html` + `ebook/*_trad.html` → `build/world_model_{source,core}.md` + `.jsonl`（`build/` 已 gitignore） | `README.md` |
-| `tool/series2audio.py` | 新錄音系列（義理／圓覺經／心經／金剛經）mp3·m4a → **去雜音（DNS64）+ 音量正規化** → opus（16kbps / mono / 48kHz / voip），輸出 `audio/yili/` 與 `audio/jiangjing/`。整合已移除的一次性三步（`jiangjing2audio.py`＋`normalize_jiangjing_audio.py`，加上 `audio_denoiser/denoise_jiangjing.py`）為一步（模型每個 worker 只載入一次）。 | `~/Downloads/Tai师父*/音頻/*.mp3`／`*.m4a` → `audio/{yili,jiangjing}/*.opus` | 檔首 docstring |
+| `tool/series2audio.py` | 新錄音系列（義理／圓覺經／心經／金剛經）mp3·m4a → **去雜音（DNS64）+ 音量正規化** → opus（16kbps / mono / 48kHz / voip），輸出 `audio/yili/` 與 `audio/jiangjing/`。把早期「轉檔 → 去雜音 → 正規化」三步整合為一步（模型每個 worker 只載入一次）；其中一次性工具 `jiangjing2audio.py`／`normalize_jiangjing_audio.py` 已移除，`audio_denoiser/denoise_jiangjing.py` **仍在**——它是既有 `audio/jiangjing/*.opus` 的原位去雜音批次工具（series2audio 內聯複製了同一套規格）。 | `~/Downloads/Tai师父*/音頻/*.mp3`／`*.m4a` → `audio/{yili,jiangjing}/*.opus` | 檔首 docstring |
 | `tool/audio_index/` | 掃描整個 `audio/` 目錄產生入口頁 `audio/index.html`（粉色系、置頂大悲咒、類別下拉篩選）；新增任何 `*.opus` 都會自動進清單。 | `audio/**/*.opus` → `audio/index.html` | **`README.md`** + `index_template.html` |
 
 ### 已移除（不再保留）

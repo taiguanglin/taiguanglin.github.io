@@ -50,6 +50,16 @@ python3 build_maps.py --srt-dir /path/to/srt    # 改用其他 SRT 目錄
 
 只需 Python 3 標準庫（opencc 可選）。
 
+### 測試
+
+```bash
+cd tool/jiangjing_para_map
+../../tool/word_audio_map2/.venv/bin/python -m pytest tests/ -q
+```
+
+`span_audit` 需要 numpy（已鎖版納入 `tool/word_audio_map2/requirements.txt`；
+`tool/check_all.py --pytest` 會一併跑本套件）。
+
 ## 輸出格式（`audio_map3/<series>.json`，UTF-8，`ensure_ascii=False`）
 
 ```json

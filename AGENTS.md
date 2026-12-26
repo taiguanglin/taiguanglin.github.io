@@ -5,8 +5,9 @@
 > Prefer updating this file (or a tool’s `AGENTS.md`) over adding `.cursor/rules/*.mdc`.
 >
 > 2026-12-26 起多條規則已程式化守門：`python3 tool/site_chrome/check_repo_rules.py`
->（WebP 政策／audio symlink／draft_store 三副本／lang-switch 字集同步／
-> hidden 不復活／root script.js 不復活），pytest 入口
+>（CH-1..CH-10：WebP 政策／audio symlink／draft_store 三副本／lang-switch 字集
+> 同步／hidden 不復活／root script.js 不復活／**文件引用路徑必須存在／
+> tool/ 與 root 頁必須寫進文件／可索引 root 頁必須進 sitemap**），pytest 入口
 > `tool/site_chrome/tests/test_repo_rules.py`。下文以「Guard:」標注。
 
 ---
@@ -15,6 +16,32 @@
 
 Static **GitHub Pages** site for TaiGuangLin (`taiguanglin.info` via `CNAME`).  
 Deploy = push to `main` (no CI build step). Site chrome for marketing pages is Traditional Chinese (`zh-TW`).
+
+## Agent 快速指令（2026-12-26 起）
+
+```bash
+# 一鍵全站驗證（repo 規則 CH-1..CH-10 ＋ chrome sync ＋ sitemap ＋ 全站一致性
+# ＋每日精選稽核＋電子書 SEO）；--pytest 加跑 6 套測試（鎖版 venv）
+python3 tool/check_all.py [--pytest]
+
+# 重建兩套電子書（一律用鎖版 venv；重建是確定性的——來源沒改就應零差異）
+tool/word_audio_map2/.venv/bin/python tool/word2ebook/gen_all.py    # → wenda2_ebook/（固定 12 章）
+tool/word_audio_map2/.venv/bin/python tool/books2ebook/gen_all.py   # → ebook/
+
+# 共用導覽 / sitemap / 圖解縮圖 / 音頻入口
+python3 tool/site_chrome/sync.py && python3 tool/site_chrome/sitemap.py
+tool/infographic2webp.sh                       # 只重生 infographic/thumbs/（640px）
+python3 tool/audio_index/build_index.py        # 掃 audio/ → audio/index.html
+
+# 實修故事（改原文或版型後）
+python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
+  && python3 tool/stories2html/build_index.py
+```
+
+⚠️ 重建／提交後跑一次 `python3 tool/site_chrome/sitemap.py`（`<lastmod>` 由
+git log 反推；內容 commit 之後不重產，`--check` 就會失敗）。**不要 pip 安裝
+root 依賴**——產生器環境鎖版，唯一入口是 `tool/word_audio_map2/.venv`（root
+舊 `requirements.txt` 已於 2026-12-26 移除，避免誤用系統 python 重建）。
 
 ---
 
@@ -26,7 +53,7 @@ Deploy = push to `main` (no CI build step). Site chrome for marketing pages is T
 4. **`audio` is a local symlink** (`/Users/paul/tai/audio`), gitignored — never commit audio blobs here.（Guard: check_repo_rules.py CH-2）
 5. **Do not confuse site chrome with ebook assets** — root `shared.js` / `style.css` ≠ `wenda2_ebook/assets/` (built from `tool/word2ebook/assets/`). Root `script.js` was retired (superseded by `shared.js`); only the ebook bundles keep an `assets/js/script.js`.（Guard: check_repo_rules.py CH-6）
 6. **Internal editors** (`/audio_map/`, `/audio_map2/`) are editorial UIs.
-7. **AI-generated content disclaimer** — `infographic.html`, `mindmap.html` and `wenda2_mindmap.html` must all display `本頁圖解由 AI 生成，內容僅供參考，請以 Tai 師父原文教導為準。` Do not remove it when editing these pages.
+7. **AI-generated content disclaimer** — `infographic.html`, `mindmap.html`, `wenda2_mindmap.html`, `world_model.html` and `cosmos.html` must all display `本頁圖解由 AI 生成，內容僅供參考，請以 Tai 師父原文教導為準。` Do not remove it when editing these pages.（Guard: check_site.py AI_PAGES＝5 頁）
 8. **Shared chrome CSS lives in root `style.css`** — `index.html`'s embedded `<style>` is page-local. Any class reused by other root pages (nav `logo-name`/`logo-sub`, `footer-top`, `dharma-section`, …) must also have rules in `style.css`, or those pages break. Note `:not(.x)` cannot test for a *child* `.x` — use `:not(:has(.x))`.
 9. **`mindmap.html`「三大初始設定」永遠只有三條** — 主幹 `b-truth` 固定為三個葉節點：`axiom-eternal`（自性恆常）、`axiom-firstthought`（初妄無因）、`axiom-onebody`（諸佛同體）。這是內容鐵律：**不可**在此主幹新增任何其他條目，也不可把其他節點移入。其他主題（如七處徵心、十番顯見等《楞嚴經》內容）一律屬「經典依據」主幹 `b-sutra`。若發現 `b-truth` 出現第 4 個葉節點，即為錯誤，必須移出。
 10. **內部頁不得被索引** — `audio_map*/index.html`（含 GitHub PAT 輸入欄位的校稿工具）部署於公開 Pages，但一律不得被搜尋引擎索引。三條件缺一不可，由 `tool/site_chrome/check_site.py` 自動守門：
@@ -98,6 +125,9 @@ Deploy = push to `main` (no CI build step). Site chrome for marketing pages is T
 | `infographic.html` | Gallery: `infographic/thumbs/` WebP thumbnails in the grid, `infographic/webp/` full-size WebP in the lightbox (`data-src`). |
 | `mindmap.html` | 坐禪與講經心智圖：自包含互動名詞心智圖（hand-edited）。 |
 | `wenda2_mindmap.html` | 問答錄2心智圖：57 個高頻名詞／11 主幹；自包含單頁，**已凍結為手工維護**（產生器＋語料 `tool/wenda2_curation/` 已於 2026-09-28 移除，互動引擎原從 `mindmap.html` 拷貝）。 |
+| `world_model.html` | 三千大千世界立體模型（three.js，對數尺度）：**獨立終點頁、未掛全站導覽**（無入站連結，僅直達網址）；素材由 `tool/world_model/` 產出。Hand-edited；可索引、已列 sitemap。 |
+| `cosmos.html` | 娑婆世界宇宙圖（three.js，三界天層對數比例）：**獨立終點頁、未掛全站導覽**。Hand-edited；可索引、已列 sitemap。 |
+| `404.html` | GitHub Pages 404 頁。自帶 `noindex`（不得進 sitemap；Guard: CH-10）。 |
 | `shared.js`, `style.css` | Shared nav / layout for root + `wenda2/` pages only. |
 | `lang-switch.js` | Sitewide 繁/簡切換：一般頁面用 OpenCC-JS 即時轉換；電子書區（`EBOOK_DIRS`：`/wenda2_ebook/`、`/ebook/`）依偏好跳轉 `XX` ↔ `XX_trad` 雙頁。偏好存 `localStorage('tgl-lang')`，首次依 `navigator.languages` 判定。**含一對多誤轉修正層**（只/隻・發/髮・後/后・裡/里，字集與 `tool/word2ebook/utils/i18n_utils.py` 同源，兩份須同步維護；Guard: check_repo_rules.py CH-4 逐字集比對）。**每頁都要含** `<script src="/lang-switch.js" defer></script>`（stories2html 與 word2ebook/books2ebook 範本皆已內建）；`audio_map*/` 刻意不加。⚠️ **跨語系轉址必須保留 `location.hash`**，且繁簡雙頁的段落 id（`p-*`／`answer-*`／`s*`）必須完全相同——首頁「每日精選」的「前往原文」靠這條才能落到引文段落。改 id 產生方式或轉址邏輯後跑 `node tool/site_chrome/lang_switch_harness.js`。 |
 | `sitemap.xml` | SEO URLs — **由 `tool/site_chrome/sitemap.py` 產生**（勿手改；`--check` 可驗）。 |
@@ -121,6 +151,9 @@ Deploy = push to `main` (no CI build step). Site chrome for marketing pages is T
 | `books/` | **Source** | 九本著作 PDF＋《感恩與講經》卷首一篇（坐禪系列 `01…05`＋講經系列 `06…09`，共 10 個 PDF；感恩與講經**不算一本書**）。 |
 | `audio_map3/` | Editorial UI + data | 講經系列「段落 ↔ 音檔」對齊校對：`<series>.json` 由 `tool/jiangjing_para_map/build_maps.py` 產出（SRT ↔ 段落），`index.html` 審核；books2ebook 只注入 `reviewed=true` 講次的段落時間（跟播功能閘門）。pid 漂移用 `tool/books2ebook/sync_para_pids.py` 修（規則 13）。 |
 | `ebook/` | **Generated** | 坐禪系列與講經系列**九本著作**＋卷首《感恩與講經》的合集靜態電子書（簡/繁、全量搜尋、每講播放鈕）。Rebuild from `tool/books2ebook/gen_all.py`。 |
+| `vendor/` | Assets | 自架第三方 JS：`opencc-full.js`（lang-switch 繁簡轉換）＋`three/`（three.js，`world_model.html`／`cosmos.html` 用）。只升級、不改寫；文件 SoT 在各上游。 |
+| `DESIGN.md` | **Doc (site)** | 全站視覺系統規格「素瓷緋櫻」v3.0——**非電子書**頁面的 design tokens／版型規範；改 root／`wenda2/`／`stories/` 樣式前先讀。電子書 `assets/` 與此無關。 |
+| `錯字複查報告_2026-12-22.md`, `search_index_rebuild_research.md` | **Doc (archive)** | 已完成的調查報告（錯字深度複查第二輪；2026-10-16 環境事故後的 search_index 重建研究）。歷史證據，不隨程式碼維護；找背景事故時先讀後者。 |
 
 ### Tools (`tool/`)
 
@@ -236,6 +269,7 @@ mp3  →  (optional) tool/audio_denoiser
 | 12-theme TOC pages | `wenda2.html`, `wenda2/` | Commit (no ebook rebuild) |
 | Story reader text/layout | `stories2html` + originals / `docs.py` | extract → build → verify → build_index |
 | Infographic / mindmap | `infographic/`, `infographic.html`, `mindmap.html` | Commit |
+| 3D 模型頁（世界模型／宇宙圖） | `world_model.html`, `cosmos.html`（hand-edited；語料素材 `tool/world_model/`） | Commit（獨立終點頁，不掛導覽；AI 免責聲明勿移除） |
 | 問答錄2心智圖內容 | `wenda2_mindmap.html`（**手工維護**；產生器已移除） | 直接改頁面 → `python3 tool/site_chrome/sync.py --check` → `check_site.py` → commit |
 
 ---
@@ -250,6 +284,7 @@ mp3  →  (optional) tool/audio_denoiser
 | Root `script.js` vs ebook `script.js` | Root `script.js` 已移除（root chrome JS 是 `shared.js`）；ebook bundle 與其同名無關，由 `tool/word2ebook/assets/js/modules/` 串接而成。 |
 | Production `/audio/` | Code expects same-origin audio; files are not in this git repo. Local preview needs the symlink. |
 | `hidden/` | **已於 2026-10-11 從版控與部署移除**（commit `60d10b6`）：目錄已不存在，舊網址 404。曾為四本複習電子書；產生器 `tool/wenda2_knowledge/`、`tool/ebook_knowledge/` 已同日整包刪除（`d229820`），僅 git 歷史可回溯。（Guard: check_repo_rules.py CH-5） |
+| `wenda2_ebook_sep/`（本機殘留） | **已除役的舊實驗產物**（21 章時間序版，qa_split_ebook 實驗期輸出；2026-10-26 起管線改為就地重建 `wenda2_ebook/`，此目錄不再被任何產生器讀寫）。已 gitignore、不部署；本機可整包刪除，要用 `--draft-only` 隨時可重生成。**不要編輯它、更不要提交它。** |
 | 「圖解」下拉選單 | 全站統一 3 個入口：名詞圖解（`infographic.html`）／坐禪與講經心智圖（`mindmap.html`）／問答錄2心智圖（`wenda2_mindmap.html`）。三頁皆為獨立終點頁，無「檢視切換」下一層。下拉單一真相來源為 `tool/site_chrome/sync.py`；生成或修改頁面後執行 `python3 tool/site_chrome/sync.py`，以 `--check` 驗證 root、`wenda2/`、`stories/` 的共用 chrome 頁。 |
 | 導覽列頂層順序 | 全站統一：首頁／禪師／入門路徑／著作／問答錄 2／圖解 ▾／實修故事／下載資料——認識、兩大系列＋共用知識工具相連、延伸內容、行動（下載）最後。 |
 

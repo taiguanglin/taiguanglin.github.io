@@ -139,7 +139,7 @@ docx→PDF 轉檔偶爾把**同一個視覺行**拆成兩個文字物件、中�
 修法：`fix_lengyan_dropped_glyphs.py`（一次性修原檔，保留在 repo）——
 
 ```bash
-tool/word_audio_map2/.venv/bin/python tool/books2ebook/fix_lengyan_dropged_glyphs.py --check   # 只報告
+tool/word_audio_map2/.venv/bin/python tool/books2ebook/fix_lengyan_dropped_glyphs.py --check   # 只報告
 tool/word_audio_map2/.venv/bin/python tool/books2ebook/fix_lengyan_dropped_glyphs.py          # 實際修
 ```
 
