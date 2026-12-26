@@ -1002,3 +1002,69 @@ class TestI18nProcessor:
         assert processor.ensure_simplified("说话比较有份量") == "说话比较有份量"
         assert processor.ensure_simplified("想借由它灭文字妄想") == "想借由它灭文字妄想"
         assert processor.ensure_simplified("有烟瘾的人") == "有烟瘾的人"
+
+    def test_round8_typo_fixes(self, processor):
+        # 2026-12-23 深度錯字複查（wenda2_ebook 高信心）
+        cases = [
+            ("释迦摩尼佛", "釋迦牟尼佛", "释迦牟尼佛"),
+            ("释加牟尼佛", "釋迦牟尼佛", "释迦牟尼佛"),
+            ("舍利佛", "舍利弗", "舍利弗"),
+            ("目建连", "目犍連", "目犍连"),
+            ("罗侯罗", "羅睺羅", "罗睺罗"),
+            ("鸡足山伽叶佛", "雞足山迦葉佛", "鸡足山迦叶佛"),
+            ("祈请地臧王菩萨", "祈請地藏王菩薩", "祈请地藏王菩萨"),
+            ("晚上历害", "晚上厲害", "晚上厉害"),
+            ("优波离尊者", "優婆離尊者", "优婆离尊者"),
+            ("涅盘", "涅槃", "涅槃"),
+            ("愣严咒", "楞嚴咒", "楞严咒"),
+            ("愣伽经", "楞伽經", "楞伽经"),
+            ("《瑜珈师地论》", "《瑜伽師地論》", "《瑜伽师地论》"),
+            ("修行到普萨位", "修行到菩薩位", "修行到菩萨位"),
+            ("用手一指，耶稣陀罗就有孩子了", "用手一指，耶輸陀羅就有孩子了", "用手一指，耶输陀罗就有孩子了"),
+        ]
+        for src, trad, simp in cases:
+            assert trad in processor.to_traditional(src), (src, trad)
+            assert processor.ensure_simplified(src) == simp, src
+        # 簡體頁殘留繁體形收尾：至於→至于
+        assert processor.ensure_simplified("至於这个问题") == "至于这个问题"
+
+    def test_round9_user_rulings(self, processor):
+        # 2026-12-24 使用者裁定（簡繁兩頁同步）
+        assert processor.to_traditional("他没归依，没戒肉") == "他沒皈依，沒戒肉"
+        assert processor.ensure_simplified("他没归依，没戒肉") == "他没皈依，没戒肉"
+        assert processor.to_traditional("吃辣椒对打做餐饮影响大吗") == (
+            "吃辣椒對坐禪影響大嗎"
+        )
+        assert processor.ensure_simplified("吃辣椒对打做餐饮影响大吗") == (
+            "吃辣椒对坐禅影响大吗"
+        )
+        assert processor.to_traditional("把这个都事情都算了") == (
+            "把這個事情都算了"
+        )
+        assert processor.ensure_simplified("把这个都事情都算了") == (
+            "把这个事情都算了"
+        )
+
+    def test_nanzhanbuzhou(self, processor):
+        # 2026-12-24 裁定：繁體頁南瞻部洲、簡體頁南赡部洲
+        for src in ("南瞻部洲", "南赡部洲", "南贍部洲"):
+            assert processor.to_traditional(src) == "南瞻部洲"
+            assert processor.ensure_simplified(src) == "南赡部洲"
+
+    def test_round9_duplication(self, processor):
+        # 2026-12-24 裁定：明顯口語誤重收斂；合法疊字不動
+        assert processor.to_traditional("以何以何为自") == "以何為自"
+        assert processor.ensure_simplified("以何以何为自") == "以何为自"
+        assert processor.to_traditional("用妄想观察世界的时候时候") == (
+            "用妄想觀察世界的時候"
+        )
+        assert processor.ensure_simplified("用妄想观察世界的时候时候") == (
+            "用妄想观察世界的时候"
+        )
+        assert processor.ensure_simplified("有人摸是顺滑的的") == "有人摸是顺滑的"
+        assert processor.to_traditional("念观世音菩萨菩萨") == "念觀世音菩薩"
+        assert processor.ensure_simplified("念观世音菩萨菩萨") == "念观世音菩萨"
+        # 合法疊字／詞彙保留
+        assert processor.to_traditional("了了分明") == "了了分明"
+        assert processor.ensure_simplified("实实在在") == "实实在在"
+        assert processor.to_traditional("为目的的修行") == "為目的的修行"

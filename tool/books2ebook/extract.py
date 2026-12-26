@@ -39,6 +39,47 @@ _TYPO_LINE_FIXES = [
     ("汇报了望您", "汇报了，望您", None),  # 「了」為句末助詞，非「瞭望」（2026-12-22 裁定）
     ("波罗密", "波罗蜜", None),         # CBETA／通行佛典作 波羅蜜（同書 密/蜜 混用 59:237）
     ("至於", "至于", None),             # 來源 PDF 混排繁體「於」；簡體頁應作「至於→至于」
+    # ── 2026-12-23 第二輪深度錯字複查（高信心）──
+    ("释迦摩尼", "释迦牟尼", None),      # 佛名誤字（ebook/09、10）
+    ("舍利佛", "舍利弗", None),          # 十大弟子 舍利弗（ebook/07）
+    ("涅盘", "涅槃", None),              # 佛典通行「涅槃」（ebook/02、07）
+    ("愣严", "楞严", None),              # 《楞嚴經》誤作「愣嚴」（ebook/02）
+    ("楞迦", "楞伽", None),              # 《楞伽經》誤作「楞迦」（ebook/10）
+    ("阿毗达摩", "阿毗达磨", None),      # 《阿毗達磨俱舍論》（ebook/10）
+    # 《六祖壇經》般若品：「摩訶般若波羅蜜」被誤植為「摩訶般若般若密／蜜」；
+    # 先修特例，再收尾單獨的「般若密」（講解「所以叫般若蜜」→波羅蜜）。
+    ("般若般若密", "般若波罗蜜", None),
+    ("般若般若蜜", "般若波罗蜜", None),
+    ("般若密", "波罗蜜", None),
+    ("般若蜜", "波罗蜜", None),
+    ("衣食往行", "衣食住行", None),      # 成語 衣食住行（ebook/02）
+    ("双手全十", "双手合十", None),      # 合十（ebook/02）
+    ("七十分种", "七十分钟", None),      # 分鐘（ebook/02）
+    ("空法海师", "空海法师", None),      # 同段前文作「空海法师」（ebook/02）
+    ("忘师父开示", "望师父开示", None),  # 望（ebook/02；「不忘师父说的」不動）
+    ("象蚁咬", "像蚁咬", None),          # 比喻 像（ebook/02）
+    ("象打麻药", "像打麻药", None),      # 比喻 像（ebook/02）
+    ("都是不佛法的本身", "都不是佛法的本身", None),  # 語序（ebook/02）
+    ("拿刀子桶我", "拿刀子捅我", None),  # 捅（ebook/03）
+    ("一个小时候开始", "一个小时之后开始", None),  # 過一個小時候開始→過一個小時之後開始（ebook/01）
+    ("时间和经历", "时间和精力", None),  # 花了不少時間和精力（ebook/01）
+    ("蹦裂", "迸裂", None),              # 上半身迸裂、粉碎（ebook/02）
+    ("汗毛激竖", "汗毛直竖", None),      # 汗毛直豎（ebook/02）
+    ("拿来实用", "拿来食用", None),      # 拿來食用（ebook/02）
+    ("留不留都无所畏", "留不留都无所谓", None),  # 無所謂（ebook/03；佛教「無所畏」不動）
+    # ── 2026-12-24 使用者裁定（簡體形）──
+    ("归依", "皈依", None),
+    ("真得真得", "真的真的", None),      # ebook/02 提問結巴（真得真得）
+    ("反回来说", "反过来说", None),      # ebook/02 反回來說→反過來說
+    ("持肉和色戒", "戒肉戒色", None),    # ebook/02 持肉和色戒→戒肉戒色
+    ("南瞻部洲", "南赡部洲", None),      # 簡體頁作南赡部洲（繁體頁由 i18n 轉南瞻）
+    ("以何以何", "以何", None),          # ebook/10 口語誤重
+    ("时候时候", "时候", None),          # ebook/10 口語誤重
+    ("这位师这位师父", "这位师父", None),  # ebook/09
+    ("息众疑息众疑", "息众疑", None),    # ebook/10
+    ("捏一肢捏一肢", "捏一肢", None),    # ebook/10
+    ("与众生与众生", "与众生", None),    # ebook/10
+    ("是识心是识心", "是识心", None),    # ebook/10
 ]
 
 
@@ -73,11 +114,11 @@ class Line:
     （例如《金刚经》解析裡的重引經文 vs 名相注釋詞頭）。
     """
 
-    __slots__ = ("text", "size", "font", "fonts", "page", "x0", "y0",
+    __slots__ = ("text", "size", "font", "fonts", "page", "x0", "y0", "x1",
                  "block_id", "spans")
 
     def __init__(self, text, size, font, page, x0=0.0, y0=0.0, block_id=0,
-                 fonts=None, spans=None):
+                 fonts=None, spans=None, x1=0.0):
         self.text = text
         self.size = size
         self.font = font
@@ -85,6 +126,7 @@ class Line:
         self.page = page
         self.x0 = x0
         self.y0 = y0
+        self.x1 = x1 if x1 else x0
         self.block_id = block_id
         # 各 span 的 (text, font, size)；用於行內楷/黑混排拆分（楞嚴）。
         self.spans = tuple(spans) if spans else ((text, font, size),)
@@ -150,6 +192,7 @@ def extract_lines(pdf_path, skip_pages=0):
         if pno <= skip_pages:
             continue
         page_lines = []
+        marked_frags = []
         raw = page.get_text("dict")
         for b_idx, block in enumerate(raw["blocks"]):
             if block.get("type") != 0:
@@ -174,22 +217,69 @@ def extract_lines(pdf_path, skip_pages=0):
                 span_info = tuple(
                     (s["text"], s["font"].split("--")[0], round(s["size"], 1))
                     for s in spans)
-                frags.append({
+                frag = {
                     "text": text, "size": size, "font": font, "fonts": fonts,
                     "x0": x0, "x1": max(s["bbox"][2] for s in spans),
                     "y0": y0, "baseline": max(s["origin"][1] for s in spans),
                     "span_info": span_info,
-                })
+                }
+                # 來源 PDF 以 TextWriter 整行重寫的行：字型名帶「--TFIX」。
+                # PyMuPDF 會把重寫行排到頁面內容流末端（抽取順序無關），
+                # 故先收集，待正常行處理完再依幾何位置插回正確次序。
+                if any("--TFIX" in s["font"] for s in ln["spans"]):
+                    marked_frags.append(frag)
+                else:
+                    frags.append(frag)
             for f in _merge_baseline_fragments(frags):
                 f["text"] = apply_typo_line_fixes(f["text"])
                 f["span_info"] = tuple(
                     (apply_typo_line_fixes(s[0]), s[1], s[2])
                     for s in f["span_info"])
                 line = Line(f["text"], f["size"], f["font"], pno, f["x0"],
-                            f["y0"], b_idx, f["fonts"], f["span_info"])
+                            f["y0"], b_idx, f["fonts"], f["span_info"],
+                            x1=f["x1"])
                 if line.is_page_number:
                     continue
                 page_lines.append(line)
+        if marked_frags:
+            marked_frags.sort(key=lambda f: (f["y0"], f["x0"]))
+            for f in _merge_baseline_fragments(marked_frags):
+                f["text"] = apply_typo_line_fixes(f["text"])
+                f["span_info"] = tuple(
+                    (apply_typo_line_fixes(s[0]), s[1], s[2])
+                    for s in f["span_info"])
+                line = Line(f["text"], f["size"], f["font"], pno, f["x0"],
+                            f["y0"], -1, f["fonts"], f["span_info"],
+                            x1=f["x1"])
+                if line.is_page_number:
+                    continue
+                # 重寫行被 PyMuPDF 排到內容流末端，不能只依 raw dict 次序
+                # 追加；依幾何位置插回同一文字欄（水平重疊）的相鄰行之間。
+                # 頁面可能有側欄（如金剛經右側直排書名），故先限定同欄。
+                tol = max(8.0, line.size * 2.0)
+                same_col = [
+                    (idx, pl) for idx, pl in enumerate(page_lines)
+                    if (min(pl.x1, line.x1) - max(pl.x0, line.x0) > -1.0
+                        or abs(pl.x0 - line.x0) <= tol)
+                ]
+                above = [(pl.y0, pl.x0, idx) for idx, pl in same_col
+                         if pl.y0 < line.y0 - 1.5
+                         or (abs(pl.y0 - line.y0) <= 1.5
+                             and pl.x0 < line.x0)]
+                below = [(pl.y0, pl.x0, idx) for idx, pl in same_col
+                         if pl.y0 > line.y0 + 1.5
+                         or (abs(pl.y0 - line.y0) <= 1.5
+                             and pl.x0 > line.x0)]
+                if above:
+                    # 取上方最近的行，插在它後面（包含其後已插入的重寫行）
+                    _, _, idx = max(above, key=lambda t: (round(t[0], 1), t[1]))
+                    ins = idx + 1
+                elif below:
+                    _, _, idx = min(below, key=lambda t: (round(t[0], 1), t[1]))
+                    ins = idx
+                else:
+                    ins = len(page_lines)
+                page_lines.insert(ins, line)
         if page_lines:
             lines[pno] = page_lines
         imgs = []
