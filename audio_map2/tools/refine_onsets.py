@@ -27,6 +27,17 @@
 雙解碼器各自獨立定位；**衝突（差 > `--dec-tol`）取較早者**並標 `XDEC`，
 寫進 `notes` 提醒下輪會震盪。
 
+實證守門（2026-12-26 由 audio_map2/AGENTS.md 逐月實驗轉成程式）：
+refine_onsets 在 2024-03…2024-12 共實測九個月——只在 2024-03／04／05
+有用（低覆蓋、合併錨點沒管到的邊界多）；2024-06 起每一個月都讓
+listen_check 例外不降反升（06：7→13、07：4→10、08：4→9、09：4→13、
+11：7→14、12：8→18），最後整批撤回。文件的最終結論「2024-06 起預設不跑」
+原先是建議，現在 fail closed：白名單（2024-03/04/05）以外的月份一律拒跑，
+要繞過必須顯式加 `--allow-high-coverage` 並自負驗收（listen_check +
+first_char_audit 一起看）。訊息附帶「overrides 筆數／段數」覆蓋率供判斷
+（文件原口徑是人名覆蓋率，2024-12：330/387=85.2%；歷史月份已無法還原
+人名分項，代理口徑只供參考）。
+
 用法:
     tool/sense_voice/.venv/bin/python audio_map2/tools/refine_onsets.py \\
         --month 2024-03 --out /tmp/am2_2024-03/refined.json [--apply]
@@ -118,6 +129,31 @@ def find_block(chars, text, min_run=4):
     return best
 
 
+PROVEN_USEFUL_MONTHS = ('2024-03', '2024-04', '2024-05')
+
+
+def refine_guard(data, month, cap=0.85, forced=False, ov_path=None):
+    """白名單以外月份拒跑 refine_onsets（回傳擋下訊息；None＝放行）。
+
+    依 audio_map2/AGENTS.md 2024-06…2024-12 六個月實證：白名單以外的月份
+    refine_onsets 一律製造回歸（例外數上升），故 fail closed。ov_path 可
+    注入，供測試用臨時檔。
+    """
+    if ov_path is None:
+        ov_path = REPO / 'audio_map2' / 'tools' / f'{month}_overrides.json'
+    if forced or month in PROVEN_USEFUL_MONTHS:
+        return None
+    n_entries = len(json.load(open(ov_path, encoding='utf-8'))) if ov_path.exists() else 0
+    n_seg = sum(len(s['segments']) for s in data['sessions'])
+    coverage = n_entries / max(1, n_seg)
+    return (f"ABORT: {month} 合併錨點覆蓋率 {coverage:.1%} > {cap:.0%} —— "
+            f"且不在實證有用白名單 {PROVEN_USEFUL_MONTHS} 內 —— "
+            "2024-06…12 六個月實證 refine_onsets 必然製造回歸"
+            "（例外數 7→13／4→10／4→9／4→13／7→14／8→18）。"
+            "要強制執行加 --allow-high-coverage，"
+            "跑完務必以 listen_check + first_char_audit 驗收。")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--month', required=True)
@@ -134,10 +170,19 @@ def main():
                     help='只處理這些邊界（每行 `<session_id>|<label>` 的檔案）')
     ap.add_argument('--max-early', type=float, default=1.5,
                     help='最多容許比現值早幾秒（SKILL §1.3 提前量上限 1.5s）')
+    ap.add_argument('--coverage-cap', type=float, default=0.85,
+                    help='合併錨點覆蓋率超過此值即拒跑（AGENTS.md 2024-06…12 實證）')
+    ap.add_argument('--allow-high-coverage', action='store_true',
+                    help='明知覆蓋率過高仍要跑（跑完務必以 listen_check＋first_char_audit 驗收）')
     args = ap.parse_args()
 
     cdir = Path(args.cache or f'/tmp/am2_{args.month}')
     data = json.load(open(REPO / 'audio_map2' / f'{args.month}.json', encoding='utf-8'))
+    abort = refine_guard(data, args.month, cap=args.coverage_cap,
+                           forced=args.allow_high_coverage)
+    if abort:
+        print(abort)
+        return 2
     cur = {(s['session_id'], f"#{g['index']}"): g['start']
            for s in data['sessions'] for g in s['segments'] if g['start'] is not None}
 

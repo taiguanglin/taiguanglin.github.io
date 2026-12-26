@@ -3,6 +3,11 @@
 > Read this first for **repo-wide** structure and conventions.  
 > Tool-specific details live next to each tool (e.g. `tool/word2ebook/AGENTS.md`).  
 > Prefer updating this file (or a tool’s `AGENTS.md`) over adding `.cursor/rules/*.mdc`.
+>
+> 2026-12-26 起多條規則已程式化守門：`python3 tool/site_chrome/check_repo_rules.py`
+>（WebP 政策／audio symlink／draft_store 三副本／lang-switch 字集同步／
+> hidden 不復活／root script.js 不復活），pytest 入口
+> `tool/site_chrome/tests/test_repo_rules.py`。下文以「Guard:」標注。
 
 ---
 
@@ -18,8 +23,8 @@ Deploy = push to `main` (no CI build step). Site chrome for marketing pages is T
 1. **Know source vs output** before editing. If a path is generated, change the generator / source, then rebuild.
 2. **Never implement ebook features by editing `wenda2_ebook/`** — change `tool/word2ebook/`, then run the rebuild. `gen_all.py` now runs all three stages by default（stage 1 底稿 → `tool/qa_split_ebook/extract.py` → `gen_classified.py`），所以**任何重建的預設產物都是固定 12 章**；只有重新分類才用 `--draft-only`（21 章底稿，不可發布）。一鍵版 `gen_all_and_push.py`，見「Main data flows」。Same for play buttons: edit maps / injectors, not chapter HTML.
 3. **`wenda2/` is not ebook output** — hand-maintained 12-chapter TOC pages; regenerating the ebook does **not** update `wenda2/`.
-4. **`audio` is a local symlink** (`/Users/paul/tai/audio`), gitignored — never commit audio blobs here.
-5. **Do not confuse site chrome with ebook assets** — root `shared.js` / `style.css` ≠ `wenda2_ebook/assets/` (built from `tool/word2ebook/assets/`). Root `script.js` was retired (superseded by `shared.js`); only the ebook bundles keep an `assets/js/script.js`.
+4. **`audio` is a local symlink** (`/Users/paul/tai/audio`), gitignored — never commit audio blobs here.（Guard: check_repo_rules.py CH-2）
+5. **Do not confuse site chrome with ebook assets** — root `shared.js` / `style.css` ≠ `wenda2_ebook/assets/` (built from `tool/word2ebook/assets/`). Root `script.js` was retired (superseded by `shared.js`); only the ebook bundles keep an `assets/js/script.js`.（Guard: check_repo_rules.py CH-6）
 6. **Internal editors** (`/audio_map/`, `/audio_map2/`) are editorial UIs.
 7. **AI-generated content disclaimer** — `infographic.html`, `mindmap.html` and `wenda2_mindmap.html` must all display `本頁圖解由 AI 生成，內容僅供參考，請以 Tai 師父原文教導為準。` Do not remove it when editing these pages.
 8. **Shared chrome CSS lives in root `style.css`** — `index.html`'s embedded `<style>` is page-local. Any class reused by other root pages (nav `logo-name`/`logo-sub`, `footer-top`, `dharma-section`, …) must also have rules in `style.css`, or those pages break. Note `:not(.x)` cannot test for a *child* `.x` — use `:not(:has(.x))`.
@@ -31,17 +36,18 @@ Deploy = push to `main` (no CI build step). Site chrome for marketing pages is T
 
     **`hidden/`（四本複習電子書＋入口頁）與其兩套產生器
     （`tool/wenda2_knowledge/`、`tool/ebook_knowledge/`）已於 2026-10-11 全數移除**
-    （hidden/ 下線＝commit `15bbfd7`）：舊網址直接 404，`robots.txt` 的
+    （hidden/ 下線＝commit `60d10b6`；⚠️ 本文過去誤寫 `15bbfd7`，2026-12-26
+    稽核以 git 查證修正）：舊網址直接 404，`robots.txt` 的
     `Disallow: /hidden/` 與 `check_site.py` 的 hidden 相關登錄已同步清除。
-    產生器連同內容 SoT（`src/*.py`）一併刪除——git 歷史（`3c40066` 及更早）可完整
-    回溯。若要重新上線：先從歷史還原產生器與語料管線，重建後恢復 noindex／
+    產生器連同內容 SoT（`src/*.py`）一併刪除——git 歷史（`d229820` 及更早；
+    ⚠️ 本文過去誤寫 `3c40066`）可完整回溯。若要重新上線：先從歷史還原產生器與語料管線，重建後恢復 noindex／
     不列 sitemap／robots Disallow 三重守門，並維持「不掛全站導覽、
     `EBOOK_DIRS` 不含 `/hidden/`」的既有隔離。
 
     ⚠️ `session_knowledge.html`（查證工程紀錄）已於 2026-09 徹底移除，連同 `SESSION_KNOWLEDGE.md`、`tool/session_knowledge/`（含 `mm_harness.js`）與 `style.css` 的 `.sk-*` 區段；不要重新引入。
     ⚠️ `robots.txt` 不是存取控制，`audio_map*` 的 PAT 輸入仍無保護——真正的修法是把工具移出公開 repo。
 
-11. **頁面顯示用圖片一律 WebP** — 全站圖片格式的 SoT 是 `tool/word2ebook/utils/image_markup.py`（`encode_webp` / `webp_dimensions`），`word2ebook`、`books2ebook`、`stories2html` 三個生成器皆引用它，品質一律 `WEBP_QUALITY`(85)。新增圖片產出時請走同一條路徑，不要再落地 PNG/JPEG。**兩個例外必須維持 PNG**：`images/taiguanglin.png`（`og:image`，社群 crawler 不支援 WebP）與 `images/buddha.png`（`manifest.webmanifest` 的 PWA icon）——`index.html` 的 `<img>` 改用另出的 `images/buddha.webp`，manifest 仍指 PNG。
+11. **頁面顯示用圖片一律 WebP** — 全站圖片格式的 SoT 是 `tool/word2ebook/utils/image_markup.py`（`encode_webp` / `webp_dimensions`），`word2ebook`、`books2ebook`、`stories2html` 三個生成器皆引用它，品質一律 `WEBP_QUALITY`(85)。新增圖片產出時請走同一條路徑，不要再落地 PNG/JPEG。**兩個例外必須維持 PNG**：`images/taiguanglin.png`（`og:image`，社群 crawler 不支援 WebP）與 `images/buddha.png`（`manifest.webmanifest` 的 PWA icon）——`index.html` 的 `<img>` 改用另出的 `images/buddha.webp`，manifest 仍指 PNG。（Guard: check_repo_rules.py CH-1——實際例外以 `RASTER_ALLOWLIST` 白名單管理，新增 PNG/JPG 必須附「為何不能是 WebP」的理由）
 12. **兩套電子書的初始畫面必須由伺服器端渲染完成（不得留給 JS）** — `wenda2_ebook/` 與 `ebook/` 的目錄（TOC）在 `script.js` 到位前就會被繪製，因此 HTML 必須自帶正確的初始狀態，否則使用者會先看到亂版畫面：
     - **`.toc-expandable` 是版面關鍵 class，不是裝飾** — `04a-toc-levels.css` 用 `.toc-item:not(.toc-expandable){display:flex}` 排葉節點。過去此 class 只由 JS 的 `initializeTocExpandableItems()` 補上，JS 未執行時全部 `<li>` 命中 `:not()`，巢狀 `<ul>` 被拉成 flex 兄弟而**橫向並排成多欄**——這就是「CSS/JS 沒載入完時目錄排列很怪」的真正根因（不是 CSS 慢）。故 `toc_generator.py` / `books2ebook/html_generator.py` 必須在有子 `<ul>` 時就輸出它。
     - **顯示層級與展開鈕也要預先輸出** — 依預設層級（首頁 2 層／章節頁 3 層）預先加上 `.hidden`、並把該層展開鈕輸出為 `▶`＋`aria-expanded="false"`，與 JS `setTocDisplayLevel()` 同規則。JS 之後只負責套用 `localStorage` 偏好。
@@ -93,7 +99,7 @@ Deploy = push to `main` (no CI build step). Site chrome for marketing pages is T
 | `mindmap.html` | 坐禪與講經心智圖：自包含互動名詞心智圖（hand-edited）。 |
 | `wenda2_mindmap.html` | 問答錄2心智圖：57 個高頻名詞／11 主幹；自包含單頁，**已凍結為手工維護**（產生器＋語料 `tool/wenda2_curation/` 已於 2026-09-28 移除，互動引擎原從 `mindmap.html` 拷貝）。 |
 | `shared.js`, `style.css` | Shared nav / layout for root + `wenda2/` pages only. |
-| `lang-switch.js` | Sitewide 繁/簡切換：一般頁面用 OpenCC-JS 即時轉換；電子書區（`EBOOK_DIRS`：`/wenda2_ebook/`、`/ebook/`）依偏好跳轉 `XX` ↔ `XX_trad` 雙頁。偏好存 `localStorage('tgl-lang')`，首次依 `navigator.languages` 判定。**含一對多誤轉修正層**（只/隻・發/髮・後/后・裡/里，字集與 `tool/word2ebook/utils/i18n_utils.py` 同源，兩份須同步維護）。**每頁都要含** `<script src="/lang-switch.js" defer></script>`（stories2html 與 word2ebook/books2ebook 範本皆已內建）；`audio_map*/` 刻意不加。⚠️ **跨語系轉址必須保留 `location.hash`**，且繁簡雙頁的段落 id（`p-*`／`answer-*`／`s*`）必須完全相同——首頁「每日精選」的「前往原文」靠這條才能落到引文段落。改 id 產生方式或轉址邏輯後跑 `node tool/site_chrome/lang_switch_harness.js`。 |
+| `lang-switch.js` | Sitewide 繁/簡切換：一般頁面用 OpenCC-JS 即時轉換；電子書區（`EBOOK_DIRS`：`/wenda2_ebook/`、`/ebook/`）依偏好跳轉 `XX` ↔ `XX_trad` 雙頁。偏好存 `localStorage('tgl-lang')`，首次依 `navigator.languages` 判定。**含一對多誤轉修正層**（只/隻・發/髮・後/后・裡/里，字集與 `tool/word2ebook/utils/i18n_utils.py` 同源，兩份須同步維護；Guard: check_repo_rules.py CH-4 逐字集比對）。**每頁都要含** `<script src="/lang-switch.js" defer></script>`（stories2html 與 word2ebook/books2ebook 範本皆已內建）；`audio_map*/` 刻意不加。⚠️ **跨語系轉址必須保留 `location.hash`**，且繁簡雙頁的段落 id（`p-*`／`answer-*`／`s*`）必須完全相同——首頁「每日精選」的「前往原文」靠這條才能落到引文段落。改 id 產生方式或轉址邏輯後跑 `node tool/site_chrome/lang_switch_harness.js`。 |
 | `sitemap.xml` | SEO URLs — **由 `tool/site_chrome/sitemap.py` 產生**（勿手改；`--check` 可驗）。 |
 | `robots.txt`, `CNAME` | Crawl / domain config. |
 | `sw.js`, `manifest.webmanifest` | PWA（2026-09）：兩套電子書頁（`/wenda2_ebook/`、`/ebook/`）由 word2ebook `17-theme-pwa.js` 註冊根 SW；音檔永不快取；電子書頁面與搜尋索引採 **network-first**（2026-10-21，每次導覽以 ETag 重驗——部署後使用者打開即最新版，只有離線才吃快取；從前 stale-while-revalidate 會先回舊頁，是「要手動 Cmd+Shift+R」的根因）。manifest 被兩套電子書模板 `<head>` 引用。 |
@@ -243,7 +249,7 @@ mp3  →  (optional) tool/audio_denoiser
 | `audio_map/` 的 SoT | 2026-10-26 起 `audio_map/` 既是校對 UI 也是 JSON 唯一真相（產生器、注入器、抽取器直接讀寫同一份）；舊的 `tool/word2ebook/data/audio_map/` 副本已移除，不存在「兩份要同步」的問題。 |
 | Root `script.js` vs ebook `script.js` | Root `script.js` 已移除（root chrome JS 是 `shared.js`）；ebook bundle 與其同名無關，由 `tool/word2ebook/assets/js/modules/` 串接而成。 |
 | Production `/audio/` | Code expects same-origin audio; files are not in this git repo. Local preview needs the symlink. |
-| `hidden/` | **已於 2026-10-11 從版控與部署移除**（commit `15bbfd7`）：目錄已不存在，舊網址 404。曾為四本複習電子書；產生器 `tool/wenda2_knowledge/`、`tool/ebook_knowledge/` 已同日整包刪除，僅 git 歷史可回溯。 |
+| `hidden/` | **已於 2026-10-11 從版控與部署移除**（commit `60d10b6`）：目錄已不存在，舊網址 404。曾為四本複習電子書；產生器 `tool/wenda2_knowledge/`、`tool/ebook_knowledge/` 已同日整包刪除（`d229820`），僅 git 歷史可回溯。（Guard: check_repo_rules.py CH-5） |
 | 「圖解」下拉選單 | 全站統一 3 個入口：名詞圖解（`infographic.html`）／坐禪與講經心智圖（`mindmap.html`）／問答錄2心智圖（`wenda2_mindmap.html`）。三頁皆為獨立終點頁，無「檢視切換」下一層。下拉單一真相來源為 `tool/site_chrome/sync.py`；生成或修改頁面後執行 `python3 tool/site_chrome/sync.py`，以 `--check` 驗證 root、`wenda2/`、`stories/` 的共用 chrome 頁。 |
 | 導覽列頂層順序 | 全站統一：首頁／禪師／入門路徑／著作／問答錄 2／圖解 ▾／實修故事／下載資料——認識、兩大系列＋共用知識工具相連、延伸內容、行動（下載）最後。 |
 
