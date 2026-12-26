@@ -961,8 +961,9 @@ class TestI18nProcessor:
         # 2026-12-23 裁定：佛典用字 貪瞋癡／罣礙；睡意義作「睏」
         assert "貪瞋痴" in processor.to_traditional("灭自己的贪嗔痴")
         assert "罣礙" in processor.to_traditional("心无挂碍")
-        # 一般嗔恨口語維持原狀
-        assert "嗔恨心" in processor.to_traditional("嗔恨心重")
+        # 2026-12-25 裁定：佛教語境「嗔」一律作「瞋」（含一般口語嗔恨心）
+        assert processor.to_traditional("嗔恨心重") == "瞋恨心重"
+        assert "嗔" not in processor.to_traditional("灭自己的贪嗔痴")
         # 睏：睡意義；困難/困惑/困死 不動
         assert "犯睏" in processor.to_traditional("开车有点犯困")
         assert "睏了就睡" in processor.to_traditional("困了就睡")
@@ -979,6 +980,12 @@ class TestI18nProcessor:
         assert processor.ensure_simplified("灭自己的贪嗔痴") == "灭自己的贪嗔痴"
         assert processor.ensure_simplified("心无挂碍") == "心无挂碍"
         assert processor.ensure_simplified("开车有点犯困") == "开车有点犯困"
+
+    def test_round10_user_rulings(self, processor):
+        # 2026-12-25 裁定：諮決、挓暉→拕暉、毩多→毱多
+        assert processor.to_traditional("谘决心疑") == "諮決心疑"
+        assert processor.to_traditional("如虹拕晖") == "如虹拕暉"
+        assert processor.to_traditional("优波毱多") == "優波毱多"
 
     def test_moe_round5(self, processor):
         # 2026-12-23 第五輪 MOE

@@ -111,3 +111,9 @@ def test_round9_user_rulings():
     assert apply_typo_line_fixes("归依") == "皈依"
     # 合法詞彙不受影響
     assert apply_typo_line_fixes("了了分明") == "了了分明"
+
+
+def test_round10_user_rulings():
+    # 2026-12-25 使用者裁定
+    assert apply_typo_line_fixes("如虹挓晖，如日舒光") == "如虹拕晖，如日舒光"
+    assert apply_typo_line_fixes("第四、优波毩多尊者") == "第四、优波毱多尊者"
