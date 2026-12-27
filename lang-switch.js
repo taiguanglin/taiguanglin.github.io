@@ -335,6 +335,92 @@
         out += text.slice(last).split('舍').join('捨');
         return out;
     }
+    /* 睡意義「困」→「睏」語境修正（2026-12-27 使用者裁定；與
+     * i18n_utils._fix_kun_overconversion 同步，兩份規則須一致）。
+     * 非睡意義固定詞（困難／困惑／困擾／困境／困住／困在／圍困／貧困／
+     * 困局／困窘／困苦…）與受困義（困了我好幾年、困到那個地方）保留「困」；
+     * 其餘依程度副詞、後接 了／得／的／意，或鄰近睡眠／精神／身體線索改「睏」。 */
+    var KUN_PROTECT_WORDS = [
+        '困難', '困惑', '困擾', '困境', '困窘', '困局', '困厄', '困獸',
+        '困苦', '困頓', '貧困', '窮困', '困乏', '撫困', '困阻', '困窮',
+        '困住', '困在', '困於', '困于', '困入', '困進', '困进', '困著',
+        '困着', '困得住', '困不得', '困不住', '困不了', '困不著',
+        '困不着', '困不死', '困得了', '圍困', '受困', '被困', '交困',
+        '久困', '困死', '困守', '所困', '酸困', '濕困', '大困龍'
+    ];
+    var KUN_LE_TRAP_WORDS = ['我', '你', '他', '她', '它', '人', '眾', '众', '自己', '大家', '所有人'];
+    var KUN_DEGREE_BEFORE_RE = /(?:很|太|好|挺|更|最|真|都|又|也|還|还|不|沒|没|有點|有点|有些|特別|特别|非常|十分|比較|比较|容易|愛|爱|發|发|犯|經常|经常|總是|总是|老是|常常|時常|时常|突然|忽然|感覺|感觉|覺得|觉得|感到|會|会|變得|变得|開始|开始|越來越|越来越|越|相當|相当|異常|异常|極|极|超|特|蠻|蛮|頗|颇|可|極度|极度|超級|超级)$/;
+    var KUN_SLEEP_CUE_RE = /睡|醒|眠|夢|梦|哈欠|眼皮|眼睛|精神|疲勞|疲劳|疲憊|疲惫|疲乏|乏力|累|昏沉|昏|缺氧|呼吸|打坐|坐禪|坐禅|念經|念经|讀經|读经|誦經|诵经|念佛|念咒|念《|讀《|读《|聽經|听经|早課|早课|上班|開車|开车|熬夜|晚上|白天|中午|早上|早晨|凌晨|飯後|饭后|吃飽|吃饱|吃多|體能|体能|能量|休息|提神|清醒|腦袋|脑袋|頭昏|头昏|身體|身体|意識|意识|注意力|專注|专注|誦|讀|读|看小說|看小说|高速|午睡|睡前|入睡|失眠|睡意|打盹|瞌睡|賴床|赖床|起床|起不來|起不来|想睡|躺|蔫|乏/;
+    var KUN_SLEEP_AFTER_RE = /睡|醒|眠|夢|梦|哈欠|眼皮|眼睛|精神|疲勞|疲劳|疲憊|疲惫|乏力|昏沉|缺氧|打坐|念經|念经|讀經|读经|念佛|念咒|早課|早课|上班|開車|开车|晚上|白天|中午|早上|早晨|凌晨|飯後|饭后|吃飽|吃饱|休息|提神|清醒|腦袋|脑袋|身體|身体|意識|意识|累|躺|上課|上课|工作|讀書|读书/;
+    var KUN_SLEEP_DAO_RE = /^(?:必須|必须|要睡|眼皮|不行|受不了|睡|醒|起不|睜不|睁不|馬上|马上|快|要命|極了|极了|不行了|沒法|没法|不能|死|昏|頭|头|眼睛|整晚|一整天|好幾|好几|中午|晚上)/;
+    var KUN_BARE_BEFORE_RE = /(?:出現|出现|有|感覺|感觉|覺得|觉得|感到|整個人|整个人|白天|晚上|中午|早上|飯後|饭后|醒來|醒来|睡醒)$/;
+    var KUN_CAUSE_BEFORE_RE = /(?:讓|让|使)(?:你|我|他|她|人)?$/;
+    var KUN_PUNCT = '，。！？；、：,.!?;:';
+    var KUN_CONNECTIVES = '就也又才但或而';
+    function fixKun(text) {
+        if (text.indexOf('困') === -1) return text;
+        var protectedPos = {};
+        for (var wi = 0; wi < KUN_PROTECT_WORDS.length; wi++) {
+            var word = KUN_PROTECT_WORDS[wi];
+            var from = 0, idx;
+            while ((idx = text.indexOf(word, from)) !== -1) {
+                for (var k = idx; k < idx + word.length; k++) protectedPos[k] = true;
+                from = idx + 1;
+            }
+        }
+        var out = '', last = 0;
+        for (var i = 0; i < text.length; i++) {
+            if (text.charAt(i) !== '困' || protectedPos[i]) continue;
+            if (text.substr(i, 2) === '困了') {
+                var rest = text.slice(i + 2);
+                var trap = false;
+                for (var t = 0; t < KUN_LE_TRAP_WORDS.length; t++) {
+                    if (rest.indexOf(KUN_LE_TRAP_WORDS[t]) === 0) { trap = true; break; }
+                }
+                if (trap) continue;
+            }
+            var prev1 = i > 0 ? text.charAt(i - 1) : '';
+            var nxt = text.slice(i + 1, i + 6);
+            var after1 = text.charAt(i + 1);
+            var convert = false;
+            var pre4 = text.slice(Math.max(0, i - 4), i);
+            if (prev1 && '犯發发愛爱'.indexOf(prev1) !== -1) convert = true;
+            else if (nxt.indexOf('了') === 0 || nxt.indexOf('得') === 0 ||
+                     nxt.indexOf('意') === 0 || nxt.indexOf('倦') === 0) convert = true;
+            else if (nxt.indexOf('的') === 0) {
+                convert = !(prev1 && '所被受為为爲'.indexOf(prev1) !== -1);
+            } else if (nxt.indexOf('不困') === 0 || nxt.indexOf('不睏') === 0) convert = true;
+            else if (after1 && KUN_CONNECTIVES.indexOf(after1) !== -1) convert = true;
+            else if (nxt.indexOf('到') === 0) {
+                var pre10 = text.slice(Math.max(0, i - 10), i);
+                var after14 = text.slice(i + 2, i + 14);
+                if (!(prev1 && '被把將将讓让'.indexOf(prev1) !== -1)) {
+                    if (KUN_SLEEP_DAO_RE.test(after14) ||
+                        KUN_SLEEP_CUE_RE.test(pre10) ||
+                        KUN_SLEEP_CUE_RE.test(after14) ||
+                        KUN_DEGREE_BEFORE_RE.test(pre4)) convert = true;
+                }
+            }
+            if (!convert && KUN_DEGREE_BEFORE_RE.test(pre4)) convert = true;
+            if (!convert) {
+                var pre12 = text.slice(Math.max(0, i - 12), i);
+                var after12 = text.slice(i + 1, i + 13);
+                if (KUN_SLEEP_CUE_RE.test(pre12) || KUN_SLEEP_AFTER_RE.test(after12)) convert = true;
+            }
+            if (!convert && KUN_CAUSE_BEFORE_RE.test(pre4)) convert = true;
+            if (!convert && ((after1 !== '' && KUN_PUNCT.indexOf(after1) !== -1) || nxt === '')) {
+                var pre8 = text.slice(Math.max(0, i - 8), i);
+                if (KUN_BARE_BEFORE_RE.test(pre8) ||
+                    (pre8 && '或和及'.indexOf(pre8.charAt(pre8.length - 1)) !== -1)) convert = true;
+            }
+            if (convert) {
+                out += text.slice(last, i) + '睏';
+                last = i + 1;
+            }
+        }
+        if (last === 0) return text;
+        return out + text.slice(last);
+    }
     /* 詞層級誤轉／片語劫持殘留（與 i18n_utils.variant_char_map 同源，須同步）。
      * 順序即替換順序：長詞在前。 */
     var PHRASE_FIXES = [
@@ -407,12 +493,13 @@
         ['谷膠', '麩質'],
         /* 「慾望」「匯報」（與 i18n_utils._CONTEXT_FIXES 同步） */
         ['欲望', '慾望'], ['彙報', '匯報'],
-        /* 2026-12-23／2026-12-25 裁定：佛典用字（嗔→瞋／罣礙）＋睏（睡意義）——
+        /* 2026-12-23／2026-12-25 裁定：佛典用字（嗔→瞋／罣礙）——
          * 與 i18n_utils._TRAD_FINAL_FIXES 同步；佛經段落（sutra-text）另由
          * books2ebook 建置期掃換 嗔→瞋（同一規則的保險） */
         ['嗔', '瞋'], ['掛礙', '罣礙'],
-        ['犯困', '犯睏'], ['困了', '睏了'], ['困得', '睏得'],
-        ['困的時候', '睏的時候'], ['很困，', '很睏，'],
+        /* 2026-12-27 使用者裁定：困囧→困窘（非睡意義；須在 fixKun 之前，
+         * 否則會被當睡意轉成睏；與 i18n_utils._CONTEXT_FIXES 同步） */
+        ['困囧', '困窘'],
         /* 2026-12-23 第五輪 MOE（與 i18n_utils._TRAD_FINAL_FIXES 同步） */
         ['熒幕', '螢幕'], ['一顆樹', '一棵樹'], ['靈簽', '靈籤'],
         ['份量', '分量'], ['借由', '藉由'], ['借著', '藉著'],
@@ -657,7 +744,8 @@
                 out = fixXian(out);
                 out = fixShe(out);
                 out = fixUniformForms(out);
-                return fixPhrases(out);
+                out = fixPhrases(out);
+                return fixKun(out);
             };
         }
     }

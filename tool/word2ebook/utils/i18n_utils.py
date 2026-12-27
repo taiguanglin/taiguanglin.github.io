@@ -309,11 +309,11 @@ _DIGIT_ZHI_MEASURE_RE = re.compile(
 # 1.「一歸何處，那一隻能回到自性」中的「一」是禪宗的「那個一」（代詞），
 #    語意是「只能」；但通用規則因前一字是數字「一」而保留「隻」，故特別修正。
 #    以「回到自性」為語意錨點，確保不誤改真正的量詞用法（如「這一隻能飛」）。
-# 2.「反而你現在困才是更大的問題」中的「困」是「睏」（睡意），非「受困」之困；
-#    s2tw 無從分辨，以整句錨點修正成「睏」。
 _CONTEXT_FIXES = {
     "一隻能回到自性": "一只能回到自性",
-    "現在困才是": "現在睏才是",
+    # 2026-12-27 使用者裁定：「困囧」→「困窘」（非睡意義；在睡意「困→睏」
+    # 語境規則之前先收斂，睏規則便會把「困窘」列為保護詞而不誤轉）。
+    "困囧": "困窘",
     # 量詞前綴（一／多…）會壓住「隻X→只」的語境修正；下列「最多隻能」等片語
     # 的「隻」一律是副詞「只」（最多＋只能算／只能看…），用片語層級修正補上。
     "最多隻能": "最多只能",
@@ -530,12 +530,6 @@ _TRAD_FINAL_FIXES = {
     "嗔": "瞋",
     # 《心經》「罣礙」：CBETA 佛典慣例（使用者裁定；MOE 視 罣 為 掛 之異體）。
     "掛礙": "罣礙",
-    # 睏：指明睡意的上下文（MOE 睏倦義；困難/困惑/困住/困死 不受影響）。
-    "犯困": "犯睏",
-    "困了": "睏了",
-    "困得": "睏得",
-    "困的時候": "睏的時候",
-    "很困，": "很睏，",
     # ── 2026-12-23 第五輪 MOE 標準用字 ──
     # 「螢幕」台灣標準（語料 熒幕52 vs 螢幕3 混用，同一答問並存）。
     "熒幕": "螢幕",
@@ -667,6 +661,64 @@ _SHE_KEEP_RE = re.compile(
         )
     )
 )
+
+# ---------------------------------------------------------------------------
+# 修正 s2tw/s2twp 把睡意義「困」漏轉（台灣正體睡意義作「睏」）。
+# 2026-12-27 使用者裁定：睡意義「困」→「睏」一律轉換（含「有點困」「很困
+# 但睡不著」「發困」「困的話」「不會困」「困的不行」「困到眼皮睜不開」）；
+# 非睡意義固定詞（困難／困惑／困擾／困境／困住／困在／圍困／貧困／困局／
+# 困窘／困苦…）與「困了我好幾年」「困到那個地方」這類受困義一律保留「困」。
+# OpenCC 只轉部分片語（犯困、困倦、困意…），其餘沿用「困」，故由本規則依
+# 語境轉換：先排除非睡意義固定詞與受困義，再辨識睡意義（前接程度副詞／
+# 發犯愛、後接 了／得／的／意，或鄰近睡眠／精神／身體線索）。
+# ---------------------------------------------------------------------------
+_KUN_PROTECT_RE = re.compile(
+    "|".join(sorted(set([
+        # 困難／困惑／困擾／困境／困苦…（非睡意義）
+        "困難", "困惑", "困擾", "困境", "困窘", "困局", "困厄", "困獸",
+        "困苦", "困頓", "貧困", "窮困", "困乏", "撫困", "困阻", "困窮",
+        # 受困／困住／困死…（困住義）
+        "困住", "困在", "困於", "困于", "困入", "困進", "困进", "困著",
+        "困着", "困得住", "困不得", "困不住", "困不了", "困不著",
+        "困不着", "困不死", "困得了", "圍困", "受困", "被困", "交困",
+        "久困", "困死", "困守", "所困", "酸困", "濕困", "大困龍",
+    ]), key=len, reverse=True))
+)
+_KUN_LE_TRAP_WORDS = ("我", "你", "他", "她", "它", "人", "眾", "众", "自己", "大家", "所有人")
+_KUN_DEGREE_BEFORE_RE = re.compile(
+    r"(?:很|太|好|挺|更|最|真|都|又|也|還|还|不|沒|没|有點|有点|有些|特別|特别|"
+    r"非常|十分|比較|比较|容易|愛|爱|發|发|犯|經常|经常|總是|总是|老是|常常|"
+    r"時常|时常|突然|忽然|感覺|感觉|覺得|觉得|感到|會|会|變得|变得|開始|开始|"
+    r"越來越|越来越|越|相當|相当|異常|异常|極|极|超|特|蠻|蛮|頗|颇|可|"
+    r"極度|极度|超級|超级)$"
+)
+_KUN_SLEEP_CUE_RE = re.compile(
+    r"睡|醒|眠|夢|梦|哈欠|眼皮|眼睛|精神|疲勞|疲劳|疲憊|疲惫|疲乏|乏力|累|"
+    r"昏沉|昏|缺氧|呼吸|打坐|坐禪|坐禅|念經|念经|讀經|读经|誦經|诵经|"
+    r"念佛|念咒|念《|讀《|读《|聽經|听经|早課|早课|上班|開車|开车|熬夜|"
+    r"晚上|白天|中午|早上|早晨|凌晨|飯後|饭后|吃飽|吃饱|吃多|體能|体能|"
+    r"能量|休息|提神|清醒|腦袋|脑袋|頭昏|头昏|身體|身体|意識|意识|注意力|"
+    r"專注|专注|誦|讀|读|看小說|看小说|高速|午睡|睡前|入睡|失眠|睡意|"
+    r"打盹|瞌睡|賴床|赖床|起床|起不來|起不来|想睡|躺|蔫|乏"
+)
+_KUN_SLEEP_AFTER_RE = re.compile(
+    r"睡|醒|眠|夢|梦|哈欠|眼皮|眼睛|精神|疲勞|疲劳|疲憊|疲惫|乏力|昏沉|缺氧|"
+    r"打坐|念經|念经|讀經|读经|念佛|念咒|早課|早课|上班|開車|开车|晚上|白天|"
+    r"中午|早上|早晨|凌晨|飯後|饭后|吃飽|吃饱|休息|提神|清醒|腦袋|脑袋|身體|"
+    r"身体|意識|意识|累|躺|上課|上课|工作|讀書|读书"
+)
+_KUN_SLEEP_DAO_RE = re.compile(
+    r"^(?:必須|必须|要睡|眼皮|不行|受不了|睡|醒|起不|睜不|睁不|馬上|马上|快|要命|"
+    r"極了|极了|不行了|沒法|没法|不能|死|昏|頭|头|眼睛|整晚|一整天|好幾|好几|"
+    r"中午|晚上)"
+)
+_KUN_BARE_BEFORE_RE = re.compile(
+    r"(?:出現|出现|有|感覺|感觉|覺得|觉得|感到|整個人|整个人|白天|晚上|中午|"
+    r"早上|飯後|饭后|醒來|醒来|睡醒)$"
+)
+_KUN_CAUSE_BEFORE_RE = re.compile(r"(?:讓|让|使)(?:你|我|他|她|人)?$")
+_KUN_PUNCT = set("，。！？；、：,.!?;:")
+_KUN_CONNECTIVES = set("就也又才但或而")
 
 # ---------------------------------------------------------------------------
 # 移除 OOXML（Word）控制字元轉義。
@@ -868,6 +920,8 @@ class I18nProcessor:
         traditional = self._fix_she_overconversion(traditional)    # 舍（施捨）→ 捨
         # 4. 個別需人工判斷的情境修正
         traditional = self._apply_context_fixes(traditional)
+        # 4.5 睡意義「困」→「睏」語境修正（2026-12-27 裁定）
+        traditional = self._fix_kun_overconversion(traditional)
         # 5. 標準化異體字與誤轉字詞
         traditional = self.standardize_variant_chars(traditional)
         # 6. 僅繁體版的 MOE 字形收尾（_TRAD_FINAL_FIXES）：這些映射不可放進
@@ -1071,6 +1125,81 @@ class I18nProcessor:
             out.append(match.group(0))
             last = match.end()
         out.append(text[last:].replace("舍", "捨"))
+        return "".join(out)
+
+    @staticmethod
+    def _fix_kun_overconversion(text: str) -> str:
+        """把睡意義的「困」改為「睏」（非睡意義／受困義保留「困」）。
+
+        詳見模組頂端 ``_KUN_PROTECT_RE`` 等規則的說明。
+        """
+        if "困" not in text:
+            return text
+        protected = set()
+        for m in _KUN_PROTECT_RE.finditer(text):
+            protected.update(range(m.start(), m.end()))
+        out = []
+        last = 0
+        for m in re.finditer("困", text):
+            i = m.start()
+            if i in protected:
+                continue
+            # 「困了我好幾年」＝受困、困擾義（非睡意）
+            if text.startswith("困了", i) and text[i + 2:].startswith(_KUN_LE_TRAP_WORDS):
+                continue
+            prev1 = text[i - 1] if i > 0 else ""
+            nxt = text[i + 1:i + 6]
+            after1 = text[i + 1] if i + 1 < len(text) else ""
+            convert = False
+            # 1. 前接 犯／發／愛
+            if prev1 and prev1 in "犯發发愛爱":
+                convert = True
+            # 2. 「困了」「困得」「困意」「困倦」「困的話」「困的時候」
+            elif nxt.startswith(("了", "得", "意", "倦")):
+                convert = True
+            elif nxt.startswith("的"):
+                # 「所困的」「被困的」等受困義已在保護詞內；其餘為睡意
+                convert = not (prev1 and prev1 in "所被受為为爲")
+            # 3. 「困不困」「不困」等問句
+            elif nxt.startswith(("不困", "不睏")):
+                convert = True
+            # 4. 後接連接詞／副詞（困就睡、困也…、困才是…）
+            elif after1 and after1 in _KUN_CONNECTIVES:
+                convert = True
+            # 5. 「困到…」：僅睡意語境轉（避免「困到那個地方」）
+            elif nxt.startswith("到"):
+                pre = text[max(0, i - 10):i]
+                after = text[i + 2:i + 14]
+                if not (prev1 and prev1 in "被把將将讓让"):
+                    if (_KUN_SLEEP_DAO_RE.match(after)
+                            or _KUN_SLEEP_CUE_RE.search(pre)
+                            or _KUN_SLEEP_CUE_RE.search(after)
+                            or _KUN_DEGREE_BEFORE_RE.search(text[max(0, i - 4):i])):
+                        convert = True
+            # 6. 前接程度副詞／發犯愛等
+            if not convert and _KUN_DEGREE_BEFORE_RE.search(text[max(0, i - 4):i]):
+                convert = True
+            # 7. 鄰近睡眠／精神／身體線索
+            if not convert:
+                pre12 = text[max(0, i - 12):i]
+                after12 = text[i + 1:i + 13]
+                if _KUN_SLEEP_CUE_RE.search(pre12) or _KUN_SLEEP_AFTER_RE.search(after12):
+                    convert = True
+            # 8. 「讓你困、流眼淚」：前接 讓／使＋人稱
+            if not convert and _KUN_CAUSE_BEFORE_RE.search(text[max(0, i - 4):i]):
+                convert = True
+            # 9. 句尾／標點前的裸「困」（前有 出現、感覺、或／和／及…）
+            if not convert and (after1 in _KUN_PUNCT or nxt == ""):
+                pre8 = text[max(0, i - 8):i]
+                if _KUN_BARE_BEFORE_RE.search(pre8) or (pre8 and pre8[-1] in "或和及"):
+                    convert = True
+            if convert:
+                out.append(text[last:i])
+                out.append("睏")
+                last = i + 1
+        if last == 0:
+            return text
+        out.append(text[last:])
         return "".join(out)
 
     def to_simplified(self, text: str) -> str:

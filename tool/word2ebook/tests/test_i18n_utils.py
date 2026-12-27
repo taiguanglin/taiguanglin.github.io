@@ -415,6 +415,39 @@ class TestI18nProcessor:
         assert "困難" in processor.to_traditional("遇到困难")
         assert "被困" in processor.to_traditional("被困住")
 
+    def test_to_traditional_sleepy_kun_context_rule(self, processor):
+        # 2026-12-27 裁定：睡意義「困」→「睏」一律轉換（含使用者明列例句）
+        assert processor.to_traditional("有点困") == "有點睏"
+        assert processor.to_traditional("很困但睡不着") == "很睏但睡不著"
+        assert processor.to_traditional("容易发困") == "容易發睏"
+        assert processor.to_traditional("困的话就睡") == "睏的話就睡"
+        assert processor.to_traditional("不会困") == "不會睏"
+        assert processor.to_traditional("困的不行了") == "睏的不行了"
+        assert processor.to_traditional("困到眼皮睁不开") == "睏到眼皮睜不開"
+        assert processor.to_traditional("困就睡") == "睏就睡"
+        assert processor.to_traditional("困不困") == "睏不睏"
+        assert processor.to_traditional("我一点都不困") == "我一點都不睏"
+        assert processor.to_traditional("让你困、流眼泪") == "讓你睏、流眼淚"
+
+    def test_to_traditional_keeps_non_sleep_kun_compounds(self, processor):
+        # 非睡意義固定詞與受困義一律保留「困」
+        for src, expected in [
+            ("遇到困难", "困難"), ("很困惑", "困惑"), ("带来困扰", "困擾"),
+            ("走出困境", "困境"), ("被困住", "被困住"), ("困在里边", "困在裡邊"),
+            ("被围困", "被圍困"), ("经济贫困", "貧困"), ("困局", "困局"),
+            ("家境顿时困囧", "家境頓時困窘"), ("困苦", "困苦"), ("困顿", "困頓"),
+            ("困死在山洞", "困死在山洞"), ("大困龙", "大困龍"), ("困兽之斗", "困獸之鬥"),
+            ("这问题困了我好几年了", "這問題困了我好幾年"),
+            ("把另一个人困到那个地方", "把另一個人困到那個地方"),
+        ]:
+            assert expected in processor.to_traditional(src), (src, processor.to_traditional(src))
+
+    def test_to_traditional_kun_conjie_context_fix(self, processor):
+        assert processor.to_traditional("家境顿时困囧") == "家境頓時困窘"
+        assert processor.to_traditional("困窘") == "困窘"
+        assert processor.ensure_simplified("家境顿时困囧") == "家境顿时困窘"
+        assert processor.ensure_simplified("困窘") == "困窘"
+
     def test_to_simplified_empty(self, processor):
         assert processor.to_simplified("") == ""
 

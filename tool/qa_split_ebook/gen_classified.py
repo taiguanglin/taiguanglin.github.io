@@ -576,7 +576,7 @@ _INFERRED_DATES = {
     "question-5742cd4c8474": "2024-02-11",
     "question-2c97cf33bd62": "2024-08-12",
     "question-fc1ec5d5c21b": "2024-03-18",
-    "question-a528a36e6ef1": "2025-01-17 19:02",  # 同一提問者、同一提問的續答
+    "question-a4c08dac9c8f": "2025-01-17 19:02",  # 同一提問者、同一提問（原 question-a528a36e6ef1 修復後新 id）
     "question-36f022d174a3": "2025-01-17",
     "question-e2659b929821": "2024-03-02",
     "question-3adbb87b6522": "2025-01-17",
