@@ -11,17 +11,19 @@ Static **GitHub Pages** site for TaiGuangLin（`taiguanglin.info` via `CNAME`）
 ## 驗證與重建（唯一入口）
 
 ```bash
-python3 tool/check_all.py [--pytest]   # 一鍵全站驗證；--pytest 加跑 6 套測試（鎖版 venv）
+python3 tool/check_all.py [--pytest]   # 一鍵全站驗證（含 3 支 node harness）；--pytest 自動跑 tool/*/tests（鎖版 venv）
+python3 tool/regen_all.py              # 一鍵重建全部 HTML 產物（兩套電子書→sync→audio_index→stories→sitemap）
 tool/word_audio_map2/.venv/bin/python tool/word2ebook/gen_all.py    # → wenda2_ebook/（固定 12 章）
 tool/word_audio_map2/.venv/bin/python tool/books2ebook/gen_all.py   # → ebook/
 python3 tool/site_chrome/sync.py && python3 tool/site_chrome/sitemap.py
-tool/infographic2webp.sh; python3 tool/audio_index/build_index.py
+tool/infographic2webp.sh  # 只在新增／替換圖解原圖時跑（cwebp 版本會影響 thumbs 位元組）
+python3 tool/audio_index/build_index.py
 python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
   && python3 tool/stories2html/build_index.py
 ```
 
 - 重建是確定性的（來源沒改＝零差異）。一律用鎖版 venv（`utils/env_guard.py` 會自動切換並驗 PyMuPDF 版本），**不要 pip 安裝 root 依賴**。
-- **commit 之後跑一次 `python3 tool/site_chrome/sitemap.py`**（`<lastmod>` 由 git log 反推；不重產則 `--check` 必失敗）。
+- `sitemap.py` 的 `<lastmod>` 會把工作樹中未提交的檔案當成今天，所以 commit 前後產物一致；若仍因 commit 後的 `git log` 日期變動而讓 `--check` 失敗，再跑一次 `python3 tool/site_chrome/sitemap.py`。
 
 ## Golden rules
 
@@ -42,7 +44,8 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
     - 原檔 PDF「點陣掉字」要掃文字層：全書掃描 `tool/books2ebook/check_dropped_glyphs.py`；修復流程（`fix_lengyan_dropped_glyphs.py`）與守門測試見 README。
     - `reviewed=true` 是唯一開關；`audio_map3/*.json` 與 `ebook/*.html` 不得手改後直接 commit。問答錄映射 qid 碰撞由 `tool/word2ebook/core/audio_map_guard.py` fail closed。
 14. **經文必須輸出為 `.sutra-text` 區塊**（經文置頂、樣式、搜尋錨點、每日精選經文防線都只認它），且盡量不改區塊切分（pid 與搜尋／每日精選連動）。判定細節與例外（金剛經／圓覺經重引條目、六祖壇經併偈、章首全文不置頂、成書兩本無置頂）見 `tool/books2ebook/README.md`；改判定後重跑 `tool/daily_quotes/` 三支管線。（Guard: `tool/books2ebook/tests/test_sutra_markup.py`＋`test_sutra_pin_wrappers.py`＋`test_liuzu_recited_merge.py`）
-15. **SEO 由產生器負責、不得手改產物**：`sitemap.xml` 由 `tool/site_chrome/sitemap.py` 唯一產生；跳轉頁（`wenda2_ebook/13–21*.html`）noindex,follow＋canonical＋不進 sitemap；每頁恰好一個 JSON-LD＋動態描述（繁體頁須在 `convert_html_to_trad()` 之後注入）；`search_index*.json` 由 robots Disallow 但 `assets/` 不可擋。（Guard: check_site.py＋各 `test_seo_jsonld.py`＋`tool/site_chrome/tests/test_sitemap.py`）推送後 `gen_all_and_push.py --indexnow` 通知 Bing 重抓。
+15. **SEO 由產生器負責、不得手改產物**：`sitemap.xml` 由 `tool/site_chrome/sitemap.py` 唯一產生（未提交變更的檔案 lastmod 自動標今天，commit 前後產物一致）；跳轉頁（`wenda2_ebook/13–21*.html`）noindex,follow＋canonical＋不進 sitemap；每頁恰好一個 JSON-LD＋動態描述（繁體頁須在 `convert_html_to_trad()` 之後注入）；`search_index*.json` 由 robots Disallow 但 `assets/` 不可擋。（Guard: check_site.py＋各 `test_seo_jsonld.py`＋`tool/site_chrome/tests/test_sitemap.py`）推送後 `gen_all_and_push.py --indexnow` 通知 Bing 重抓。
+16. **每個工具目錄都要有入口文件（README.md／AGENTS.md），且頂層腳本都要在文件中列出**：新增腳本未寫文件等同對下一個 agent 隱形。（Guard: `check_repo_rules.py` CH-11／CH-12）
 
 ## Directory map
 

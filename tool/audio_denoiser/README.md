@@ -50,6 +50,15 @@ python denoise.py input.mp3 --keep-wav
 | `--overlap-seconds` | 段與段重疊（秒），預設 `0.5`，減少接縫 |
 | `--device` | `cpu` 或 `cuda` |
 
+## 批次與講經音檔工具
+
+- `denoise_jiangjing.py`：既有 `audio/jiangjing/*.opus` 的**原位**去雜音批次
+  （DNS64 → 音量補償 → 重新編碼 libopus 16k/mono/48k，維持原檔名與時長，
+  播放鈕 `data-audio` 不需改）。支援 `--only NAME`、`--dry-run`、`--workers N`。
+  **新**錄音（義理／講經系列）改走 `tool/series2audio.py`，不要用它。
+- `batch_clean.sh`：去雜音＋ffmpeg 後製（highpass／acompressor／loudnorm）
+  的 shell 批次流程，輸出 `<stem>_clean.mp3`；參數與範例見檔首註解。
+
 ## 效能說明
 
 - 在 **CPU** 上處理約 30 分鐘語音，可能需要數分鐘到十餘分鐘，視機器而定。

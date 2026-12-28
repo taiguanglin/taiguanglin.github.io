@@ -1,10 +1,10 @@
 """HTML / 搜索索引生成：输出与 wenda2_ebook 同风格的电子书页面。"""
 
 import hashlib
-import importlib.util
 import json
 import os
 
+import _shared_w2e
 from config import (
     SITE_TITLE,
     TYPE_ANSWER,
@@ -82,20 +82,8 @@ def slug_id(text):
 
 
 def _load_render_img_tag():
-    """載入 word2ebook 的 <img> 標記 SoT（lazy + 語意 alt + 實檔寬高）。
-
-    image_markup.py 無內部 import，可獨立執行；與 main.py 載入
-    i18n_utils 的方式一致，避開兩工具的 config 模組名稱衝突。
-    """
-    path = os.path.abspath(os.path.join(
-        os.path.dirname(__file__), "..", "word2ebook", "utils", "image_markup.py"
-    ))
-    spec = importlib.util.spec_from_file_location("_w2e_image_markup", path)
-    if spec is None or spec.loader is None:
-        raise ImportError("無法載入 word2ebook image_markup：%s" % path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module.render_img_tag
+    """載入 word2ebook 的 <img> 標記 SoT（lazy + 語意 alt + 實檔寬高）。"""
+    return _shared_w2e.load_image_markup().render_img_tag
 
 
 render_img_tag = _load_render_img_tag()

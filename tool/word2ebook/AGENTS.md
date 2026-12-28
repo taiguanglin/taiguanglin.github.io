@@ -64,8 +64,10 @@ main.py
 **Audio play buttons are never hand-patched under `wenda2_ebook/`.**  
 PDF month maps live in the site-root `audio_map/` (single SoT, 2026-10-26 起；built by `tool/pdf_audio_map/`, 與校對 UI 同一份);  
 Word chapter maps (前 12 章) come from the **reviewed** `audio_map2/*.json`
-(via `chapter_question_ids`, which are already frozen into those JSONs — the
-script that wrote them has been removed).
+(via `chapter_question_ids`). After any resplit (`build_maps.py` /
+`apply_resplit.py`), rewrite/repair those chapter links with
+`tool/word_audio_map2/link_chapters.py` (fill-empty-only by default; see
+`tool/AGENTS.md`「分段與章節對應」).
 The legacy `data/audio_map_word/word-*.json` flow has been removed. Only
 the injectors inside this converter insert `.qa-play`; then step 4 writes the
 ebook. Regenerate with `gen_all.py` / `main.py` after mapping changes.

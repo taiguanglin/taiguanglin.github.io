@@ -92,3 +92,66 @@ def _lit(node):
     if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and node.func.id == "set":
         return _lit(node.args[0]) if node.args else ""
     return None
+
+
+def test_tool_script_doc_guard_catches_undocumented_script(mod, tmp_path, monkeypatch):
+    """CH-11：文件未列出的頂層腳本必須被擋下；列在 README 才算數。"""
+    tool_dir = tmp_path / "tool" / "demo"
+    tool_dir.mkdir(parents=True)
+    (tool_dir / "README.md").write_text("`main.py` 是入口\n", encoding="utf-8")
+    (tool_dir / "main.py").write_text("", encoding="utf-8")
+    (tool_dir / "mystery.py").write_text("", encoding="utf-8")
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    errors = mod.check_tool_script_doc_coverage()
+    assert len(errors) == 1
+    assert "mystery.py" in errors[0]
+
+
+def test_tool_doc_present_guard_requires_entry_doc(mod, tmp_path, monkeypatch):
+    """CH-12：沒有 README／AGENTS／SKILL 的工具目錄要被擋下。"""
+    (tmp_path / "tool" / "withdoc").mkdir(parents=True)
+    (tmp_path / "tool" / "withdoc" / "README.md").write_text("ok\n", encoding="utf-8")
+    (tmp_path / "tool" / "nodoc").mkdir(parents=True)
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    errors = mod.check_tool_doc_present()
+    assert len(errors) == 1
+    assert "nodoc" in errors[0]
+
+
+def test_check_all_discovers_every_tests_suite():
+    """check_all --pytest 自動探索 tool/*/tests，不靠硬編碼清單。"""
+    import importlib.util
+
+    path = ROOT / "tool" / "check_all.py"
+    spec = importlib.util.spec_from_file_location("_check_all", path)
+    check_all = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(check_all)
+    suites = check_all._pytest_suites()
+    expected = {
+        f"tool/{d.name}"
+        for d in (ROOT / "tool").iterdir()
+        if d.is_dir() and (d / "tests").is_dir()
+    }
+    assert set(suites) == expected
+    assert "tool/site_chrome" in suites
+
+
+def test_regen_all_puts_sitemap_last():
+    """regen_all 的步驟順序：sitemap 必須最後跑，才會收錄所有重生頁面。"""
+    import importlib.util
+
+    path = ROOT / "tool" / "regen_all.py"
+    spec = importlib.util.spec_from_file_location("_regen_all", path)
+    regen = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(regen)
+    steps = regen._steps()
+    names = [name for name, _cmd, _prereq in steps]
+    assert names[-1] == "site_chrome: sitemap.xml"
+    joined = "\n".join(cmd[-1] for _name, cmd, _preq in steps)
+    for expected in (
+        "tool/word2ebook/gen_all.py",
+        "tool/books2ebook/gen_all.py",
+        "tool/site_chrome/sync.py",
+        "tool/site_chrome/sitemap.py",
+    ):
+        assert expected in joined

@@ -58,11 +58,49 @@ EBOOK_DIRS = {
 WENDA2_DIR = "wenda2"
 
 
-def _git_lastmod(rel_path: str) -> str:
+def _dirty_paths() -> set[str]:
+    """工作樹中尚未提交（修改／新增／刪除）的檔案相對路徑。
+
+    有未提交變更的檔案，產生的 sitemap 必須標今天——否則檔案 commit 後
+    ``git log`` 的日期變成今天，與 commit 前產生的 sitemap 不一致，
+    造成「commit 後還要再跑一次 sitemap 才能通過 --check」的兩段式操作。
+    """
+    try:
+        proc = subprocess.run(
+            ["git", "status", "--porcelain", "-z", "--untracked-files=all"],
+            cwd=ROOT,
+            capture_output=True,
+            check=True,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return set()
+    dirty: set[str] = set()
+    entries = proc.stdout.decode("utf-8", errors="surrogateescape").split("\0")
+    i = 0
+    while i < len(entries):
+        entry = entries[i]
+        i += 1
+        if len(entry) < 4:
+            continue
+        status, path = entry[:2], entry[3:]
+        dirty.add(path)
+        # rename/copy 的第二個 NUL 欄位是來源路徑，一併消耗
+        if "R" in status or "C" in status:
+            if i < len(entries):
+                dirty.add(entries[i])
+            i += 1
+    return dirty
+
+
+def _git_lastmod(rel_path: str, dirty: set[str] | None = None) -> str:
     """檔案最後一次被 git 提交修改的日期（YYYY-MM-DD）。
 
-    沒有 git 紀錄（新檔、尚未 commit）時退回檔案 mtime；再不行就用今天。
+    工作樹有未提交變更（或尚未 commit 的新檔）時回傳今天，讓 commit 前
+    產生的 sitemap 在 commit 後仍與 ``git log`` 一致。沒有 git 紀錄時退回
+    檔案 mtime；再不行就用今天。
     """
+    if dirty is not None and rel_path in dirty:
+        return date.today().isoformat()
     try:
         proc = subprocess.run(
             ["git", "log", "-1", "--format=%cs", "--", rel_path],
@@ -161,6 +199,7 @@ def render_sitemap() -> str:
         '        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">',
         "",
     ]
+    dirty = _dirty_paths()
     for title, items in build_sections():
         lines.append(f"  <!-- ============ {title} ============ -->")
         for rel, comment, site_path in items:
@@ -168,7 +207,7 @@ def render_sitemap() -> str:
             lines.append(f"  <!-- {comment} -->")
             lines.append("  <url>")
             lines.append(f"    <loc>{url}</loc>")
-            lines.append(f"    <lastmod>{_git_lastmod(rel)}</lastmod>")
+            lines.append(f"    <lastmod>{_git_lastmod(rel, dirty)}</lastmod>")
             lines.append("  </url>")
         lines.append("")
     lines.append("</urlset>")

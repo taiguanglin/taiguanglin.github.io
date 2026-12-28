@@ -52,6 +52,10 @@ flows」）；音檔映射讀 `audio_map/`（站台根目錄單一 SoT）。
 | 5 | `venv/bin/python expand_classified.py NNN …`（或 `--all`） | compact＋splits → 完整 `build/classified/batch_NNN.jsonl`；驗證批次守恆、path 命中樹；更新 `build/self_classified/progress.json` |
 | 6 | `venv/bin/python gen_all.py` | 組裝**實驗分離版** `wenda2_ebook_sep/`（gitignore，舊實驗輸出）：12 章主題樹×簡繁、章目錄頁、index、全量搜尋索引（含 .hash）、播放鈕（拆分子題共用母條目音段）、99 未歸類收容章、`build/report.md`。**線上發布版不走這步**——改由 `gen_classified.py` 就地把 `wenda2_ebook/` 轉成分類合併版（stage 3） |
 
+> 早期批次工具 `make_batches.py`（`build/items.jsonl` → `build/batches/batch_NNN.jsonl`
+> ＋`manifest.json`，每批 75 則、非拆分答案截 800 字）保留作全量實驗批次用；
+> 目前自制作業主線是上表的 `make_self_batches.py`。
+
 > **stage 3 的分類輸入以版控目錄 `tool/qa_split_ebook/classified/*.jsonl` 為準**；
 > `build/classified/` 只是可重建的歷史工作目錄，不會被當成唯一來源。新 clone
 > 若缺少版控分類檔會直接拒絕建置，不會靜默產出「只有 Word、沒有 PDF 條目」的半套成品。

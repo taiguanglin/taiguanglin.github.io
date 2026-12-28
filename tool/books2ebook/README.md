@@ -411,12 +411,34 @@ tool/word_audio_map2/.venv/bin/python tool/books2ebook/main.py --books-dir books
 
 此法不依賴編號，所以無編號的「如来不以具足相故，得阿耨多罗三藐三菩提。」與縮寫的「1．须菩提，汝若作是念……须菩提，莫作是念」同樣會轉粗體。目前共辨識出 134 段。另外，第 04 本少數頁面的「译文：」是用黑體而非 `FZLTHBJW` 排版，現在也一併歸為 `label`。
 
+## 檔案一覽
+
+| 檔案 | 責任 |
+|------|------|
+| `main.py` | CLI／`build()` 編排：解析 PDF、轉繁、產生 HTML／索引／資產 |
+| `config.py` | 全域設定：路徑、`BOOKS` 書籍註冊表、共用資產清單、SEO 文案 |
+| `extract.py` | PDF 抽取（PyMuPDF）：文字片段、圖片、視覺行接回、掉字修補 |
+| `parsers.py` | 各書專屬解析器（`zuochan`／`wendalu`／講經系列…）與段落切分 |
+| `html_generator.py` | 章節／首頁 HTML 產生、sutra 標記、播放鈕／跟播屬性、JSON-LD 注入 |
+| `search_index.py` | 輸出 `search_index*.json` 與 `.hash`（格式同 `wenda2_ebook`） |
+| `audio_map.py` | 系列→講次→音檔檔名對照（`AUDIO_MAP`／`AUDIO_BASE`） |
+| `para_audio_map.py` | 讀 `audio_map3/*.json`，輸出段落 `data-start/data-end` |
+| `sync_para_pids.py` | pid 漂移修復（檢查／`--apply`），改文字正規化後必跑 |
+| `check_dropped_glyphs.py` | 掃描 PDF 文字層的「點陣掉字」 |
+| `fix_lengyan_dropped_glyphs.py` | 楞嚴經掉字修復流程（見上方章節） |
+| `_shared_w2e.py` | 唯一載入 word2ebook 共用模組（env_guard／i18n／image_markup／static_assets）的入口 |
+| `gen_all.py` | 一鍵重建 `books/ → ebook/`（含 sitemap 更新） |
+| `gen_all_and_push.py` | 重建→commit→push（可選 `--indexnow`） |
+| `dev_verify.py` | 唯讀一致性驗證（連結／索引／文字健全性／簡繁／目錄圖標） |
+| `dev_peek.py` | 開發除錯：印出指定書的標題階層／區塊 JSON |
+
 ## 開發工具
 
 ```
 cd tool/books2ebook
 ../../tool/word_audio_map2/.venv/bin/python dev_peek.py [N]   # 看第 N 本書的標題階層
 ../../tool/word_audio_map2/.venv/bin/python dev_peek.py 2 -v # 連區塊 JSON 一併印出
+python3 dev_verify.py [--out DIR] [--http]              # 唯讀驗證已產生的 ebook/
 ```
 
 ## 與站點的連動

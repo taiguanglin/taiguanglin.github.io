@@ -60,6 +60,26 @@ cd tool/jiangjing_para_map
 `span_audit` 需要 numpy（已鎖版納入 `tool/word_audio_map2/requirements.txt`；
 `tool/check_all.py --pytest` 會一併跑本套件）。
 
+## 腳本一覽
+
+| 腳本 | 用途 |
+|------|------|
+| `build_maps.py` | 主產生器：五系列電子書段落 → SRT 對齊 → `audio_map3/<series>.json`（保留 confirmed／reviewed） |
+| `realign_dtw.py` | FunASR 字元級時間流＋DTW 精準對齊引擎（`align_lengqie.py` 與 milli-align skill 共用） |
+| `align_lengqie.py` | 楞伽經專用精準對齊器（DTW 引擎＋結構修正層；`--tune`／`--dry-run`／`--apply`） |
+| `funasr_dump.py` | 用 FunASR 對講經音檔做逐字時間戳 dump（`realign_dtw.py` 的輸入；用 sense_voice venv） |
+| `gen_srt.py` | 由最終 `audio_map3` 時間產生每講精準 SRT（`audio_map3/srt/<series>/*.srt`） |
+| `span_audit.py` | 獨立 span 層稽核（頭部命中／區塊覆蓋／無朗讀三分類；`--json` 出報告） |
+| `diag_flags.py` | 診斷 `span_bad` 列：頭部字串是否逐字出現在 span 內（判斷位置對或門檻過嚴） |
+| `diag_ltj.py` / `diag_ltj2.py` | 六祖壇經低信心列的診斷（全流探測／鄰近段與 4-gram 佐證） |
+| `pin_check.py` | 驗證首字毫秒釘定：逐字命中列的 start 是否對齊 ASR 字元時間 |
+| `pin_case.py` | 裁決旗標列：比對 span start 與逐字命中處的 ASR（前段殘音 vs 重複唸） |
+| `eyeball.py` | 人眼複核工具：印出 `(講次, 段序)` 的書頭與對應 ASR 鄰近文字 |
+| `dump_window.py` | 印出指定時間窗的原始 ASR 字元與時間 |
+| `rescore_segment.py` | 對 `[t0,t1)` 音段單獨重跑 FunASR（補全檔 ASR 在段尾被 VAD 截斷的情況） |
+
+驗證報告 JSON／Markdown（人工複核記錄）保存在 `reports/`，不參與建置。
+
 ## 輸出格式（`audio_map3/<series>.json`，UTF-8，`ensure_ascii=False`）
 
 ```json

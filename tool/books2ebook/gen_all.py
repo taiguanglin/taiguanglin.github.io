@@ -23,18 +23,10 @@ TOOL_DIR = Path(__file__).resolve().parent
 
 
 def _load_env_guard():
-    """以 spec 載入 word2ebook 的 env_guard（兩工具共用的守門 SoT）。
+    """載入 word2ebook 的 env_guard（必須在 ``import main`` 之前）。"""
+    from _shared_w2e import load_env_guard
 
-    必須在 ``import main`` **之前**載入：main → extract → pymupdf 會在
-    非鎖版直譯器上 import 失敗（或缺 docx/opencc），re-exec 得先發生。
-    """
-    path = TOOL_DIR.parent / "word2ebook" / "utils" / "env_guard.py"
-    spec = importlib.util.spec_from_file_location("_w2e_env_guard", path)
-    if spec is None or spec.loader is None:
-        raise ImportError("無法載入共用環境守門模組：%s" % path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    return load_env_guard()
 
 
 if __name__ == "__main__":
@@ -47,8 +39,6 @@ if __name__ == "__main__":
 
     # sitemap.xml 同步更新（單一產生器：tool/site_chrome/sitemap.py）。
     # lastmod 取自 git 最後提交日期——內容更新後 sitemap 不再停在舊日期。
-    import importlib.util  # noqa: E402
-
     _sitemap_path = TOOL_DIR.parent / "site_chrome" / "sitemap.py"
     _spec = importlib.util.spec_from_file_location("_site_chrome_sitemap", _sitemap_path)
     _module = importlib.util.module_from_spec(_spec)

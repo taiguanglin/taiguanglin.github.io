@@ -64,6 +64,9 @@ docx / opencc / slugify / yaml / jieba / pymupdf）。OpenCC 做 繁↔簡 norma
   已於 2026-09 全部接回（含 4 個「合併段內的其中一個 block」，另記 `html-portion:` note）。
   只動上述兩欄與 `notes`；dry-run 預設，`--apply` 才寫檔。
   ⚠️ block id 的正則必須含去重後綴（`answer-…-2`），否則會把正常 block 誤判成孤兒。
+- `fix_2024_02_13_seg38_split.py` / `fix_2024_02_15_seg19_seg36.py` —— 2024-02
+  的一次性手術（#38 拆分獨立「问题缺失」題；#36 錯字修正與 #19 兩段式回答），
+  細節見檔首 docstring，dry-run 預設、`--apply` 才寫檔。
 - `fix_2025_05_17_seg2.py` / `fix_2025_05_12_seg74.py` —— 一次性手術：把「一個
   Word 段黏住多個電子書 block」的段切開（文字在電子書 block 邊界切、時間按
   字數比例、`lastPlayed` 清除待重聽、同 qid 跨章 blocks 以`chapter_answer_ids`
@@ -77,6 +80,17 @@ docx / opencc / slugify / yaml / jieba / pymupdf）。OpenCC 做 繁↔簡 norma
   同 qid 連續多段（C）、block 文字頭落在段內／漏掛／錯掛（D）、跨 session 同
   qid（E）、未凍結的 block。`--month` 可限月份，`--json` 出機讀報告。
   （只走 question block，無題目段的 block 對它不可見——那些由 `link_image_blocks.py` 負責。）
+
+### HTML 對帳與嚴格稽核腳本
+
+| 腳本 | 用途 |
+|------|------|
+| `extract_html_qa.py` | 由 `wenda2_ebook/01–12` 直接抽 question→answer 原文 → `build/html_qa_{simp,trad}.json` |
+| `build_answer_map.py` | 抽 `question_id → answer_id` 配對 → `build/answer_map.json`（供 `add_answer_ids.py`） |
+| `verify_strict.py` | 嚴格對帳：每段 `q_text`/`answer_text`（正規化後）必須等於 HTML 原文；輸出 `reports/verify_strict.json` |
+| `audit_strict.py` | 全量嚴格稽核（孤兒漏題／空 q_text／答案混題／內容不符／多 qid／重複掛段）→ `reports/strict_audit.json` |
+| `fix_struct.py` | 以逐字（保長正規化）比對修正結構：多 qid 拆段、孤兒漏題、問題回讀、答案尾端溢出（`--apply` 寫檔） |
+| `resplit_by_html.py` | 以 `wenda2_ebook` 的 HTML question 為唯一分段單位重切 `audio_map2/*.json`（merge/split，刪受影響段的 `lastPlayed`） |
 
 ## Word 解析規則
 

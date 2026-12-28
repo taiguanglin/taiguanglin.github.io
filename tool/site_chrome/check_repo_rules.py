@@ -24,6 +24,10 @@
         未記錄的頁面（如 2026-12 稽核時的 `world_model.html`／`cosmos.html`）
         會被 agent 誤判為孤兒或垃圾。
 - CH-10 可索引的 root 頁面必須列入 `sitemap.xml`（`noindex`／meta refresh 頁除外）。
+- CH-11 每個工具目錄頂層的腳本（`*.py`／`*.sh`，`__init__.py` 除外）都必須
+        出現在該工具自己的 README／AGENTS／SKILL 文件——未寫文件的腳本對下一個
+        agent 等同不存在（延續 CH-8 的「不讓工具隱形」）。
+- CH-12 每個 `tool/` 子目錄都必須有 README.md 或 AGENTS.md（工具的入口文件）。
 
 用法：
     python3 tool/site_chrome/check_repo_rules.py          # 全部檢查，違規 exit 1
@@ -347,6 +351,52 @@ def check_root_page_doc_coverage() -> list[str]:
     return errors
 
 
+_TOOL_DOC_NAMES = ("README.md", "AGENTS.md", "SKILL.md")
+
+
+def _tool_dirs() -> list[Path]:
+    tool_dir = REPO / "tool"
+    return [
+        d for d in sorted(tool_dir.iterdir())
+        if d.is_dir() and not d.name.startswith(".") and not d.name.startswith("__")
+    ]
+
+
+def check_tool_script_doc_coverage() -> list[str]:
+    """各工具頂層腳本必須在該工具有自己的文件中出現（CH-11）。"""
+    errors: list[str] = []
+    for d in _tool_dirs():
+        docs = "\n".join(
+            (d / name).read_text(encoding="utf-8")
+            for name in _TOOL_DOC_NAMES
+            if (d / name).is_file()
+        )
+        for p in sorted(d.iterdir()):
+            if not p.is_file() or p.suffix not in (".py", ".sh"):
+                continue
+            if p.name == "__init__.py":
+                continue
+            pattern = r"(?<![\w.-])" + re.escape(p.name) + r"(?![\w.-])"
+            if not re.search(pattern, docs):
+                errors.append(
+                    f"CH-11 tool/{d.name}/{p.name} 未出現在 tool/{d.name}/ 的"
+                    " README／AGENTS 文件（新增或保留腳本都要寫清楚它的用途）"
+                )
+    return errors
+
+
+def check_tool_doc_present() -> list[str]:
+    """每個工具目錄都要有入口文件（CH-12）。"""
+    errors: list[str] = []
+    for d in _tool_dirs():
+        if not any((d / name).is_file() for name in _TOOL_DOC_NAMES):
+            errors.append(
+                f"CH-12 tool/{d.name}/ 缺少 README.md／AGENTS.md"
+                "（新增工具必須有入口文件，列出用途、輸入輸出與指令）"
+            )
+    return errors
+
+
 def check_root_pages_in_sitemap() -> list[str]:
     """可索引的 root 頁面（無 noindex／meta refresh）必須在 sitemap.xml。"""
     sitemap = REPO / "sitemap.xml"
@@ -383,6 +433,8 @@ CHECKS = (
     ("CH-8 tool-dir-doc-coverage", check_tool_doc_coverage),
     ("CH-9 root-page-doc-coverage", check_root_page_doc_coverage),
     ("CH-10 root-pages-in-sitemap", check_root_pages_in_sitemap),
+    ("CH-11 tool-script-doc-coverage", check_tool_script_doc_coverage),
+    ("CH-12 tool-doc-present", check_tool_doc_present),
 )
 
 
@@ -403,7 +455,8 @@ def main() -> int:
     print(
         "✓ repo rules OK — WebP 政策、audio symlink、draft_store 三副本、"
         "lang-switch/i18n 字集同步、hidden/ 不復活、root script.js 不復活、"
-        "文件路徑真實性、tool/ 與 root 頁文件涵蓋、root 頁 sitemap 涵蓋"
+        "文件路徑真實性、tool/ 與 root 頁文件涵蓋、root 頁 sitemap 涵蓋、"
+        "工具腳本與入口文件涵蓋"
     )
     return 0
 

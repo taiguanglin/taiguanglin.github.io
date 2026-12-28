@@ -42,18 +42,10 @@ if str(TOOL_DIR) not in sys.path:
 
 
 def _load_env_guard():
-    """以 spec 載入 word2ebook 的 env_guard（兩工具共用守門 SoT）。
+    """載入 word2ebook 的 env_guard（必須在 ``import main`` 之前）。"""
+    from _shared_w2e import load_env_guard
 
-    必須在 ``import main`` 之前就緒：main → extract → pymupdf 會在
-    非鎖版直譯器上 import 失敗，re-exec 得先發生。
-    """
-    path = TOOL_DIR.parent / "word2ebook" / "utils" / "env_guard.py"
-    spec = importlib.util.spec_from_file_location("_w2e_env_guard", path)
-    if spec is None or spec.loader is None:
-        raise ImportError("無法載入共用環境守門模組：%s" % path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    return load_env_guard()
 
 
 def _load_indexnow():

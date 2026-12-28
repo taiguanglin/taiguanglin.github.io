@@ -23,6 +23,20 @@ SRT / MP3 root (default):
 
 Opus playback files: `~/tai/audio/` (linked from the site as `../audio/`).
 
+## Script map
+
+| 腳本 | 用途 |
+|------|------|
+| `align.py` | 主對齊器：PDF 月份條目 ↔ SRT → `audio_map/*.json`（`--fresh --apply --require-complete`） |
+| `fill_misses.py` | 補漏：對缺 SRT 的場次呼叫 `tool/sense_voice/` 重新轉寫後再對齊 |
+| `common.py` | 共用工具：載入 SRT／PDF 條目、正規化、媒體解析、時間插值 |
+| `extract_sessions.py` | 從 PDF 電子書抽 session（opening＋questions＋closing）建 `audio_map` 骨架 |
+| `closing.py` | 從 PDF 文字＋SRT 偵測並附加 session 收場（closing）範圍 |
+| `backfill_closing.py` | 為既有 `audio_map` JSON 回填 `closing` 欄位 |
+| `fix_boundaries.py` | 以 SRT「下一個問題」錨點＋內容吻合重切段邊界（DP 配對，改動大者標 manual） |
+| `realign_content_aware.py` | 內容感知重對齊（下一個問題＋段落內容檢查，防止漂移） |
+| `realign_half_second.py` | 以自適應 lead-in（依停頓 0.1–0.5s）重對齊 2025-06-12 起的場次 |
+
 ## Media resolution
 
 `resolve_media()` picks files for each PDF source (`官网` / `微信公众号` / `贴吧`).

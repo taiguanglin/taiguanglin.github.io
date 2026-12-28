@@ -1,15 +1,27 @@
 #!/usr/bin/env python3
-"""Fast checks for shared chrome and content invariants."""
+"""Fast checks for shared chrome and content invariants.
+
+每個檢查都是獨立函式（``check_*``），回傳錯誤訊息清單；``main()`` 只負責
+呼叫並彙總。要新增／修改一條站台不變量時，改對應的單一函式即可，不必在
+400 行的 main 裡找位置：
+
+- 共用 chrome：``check_sync``／``check_chrome_markup``／``check_links``
+- 圖解頁：``check_ai_pages``／``check_knowledge_pages``／``check_seo_pages``／
+  ``check_mindmap_branch``
+- 內部頁與 SEO：``check_internal_pages``／``check_sitemap_targets``／
+  ``check_ebook_seo``／``check_sitemap_policy``／``check_search_index_robots``
+- 內容／圖片：``check_daily_quotes``／``check_image_attrs``
+"""
 
 from __future__ import annotations
 
 import re
 import subprocess
 import sys
-from html.parser import HTMLParser
-from urllib.parse import unquote, urlsplit
 from collections import Counter
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 AI_NOTICE = "本頁圖解由 AI 生成，內容僅供參考，請以 Tai 師父原文教導為準。"
@@ -99,29 +111,28 @@ class HeadParser(HTMLParser):
         ]
 
 
-def main() -> int:
-    errors: list[str] = []
-
-    sync = subprocess.run(
-        [sys.executable, str(ROOT / "tool/site_chrome/sync.py"), "--check"],
+def _run_tool(script: str, *args: str) -> subprocess.CompletedProcess[str]:
+    return subprocess.run(
+        [sys.executable, str(ROOT / script), *args],
         cwd=ROOT,
         text=True,
         capture_output=True,
     )
-    if sync.returncode:
-        errors.append(sync.stdout.strip() or sync.stderr.strip())
 
-    # 首頁「每日精選」的「前往原文」連結：電子書重建搬動段落／錨點後，
-    # 舊的 daily_quotes.json 會悄悄斷鏈或跳到不相干的段落（id 仍存在）。
-    # 站級守門必須連語意一起驗，不可只看檔案存在。
-    daily_quotes = subprocess.run(
-        [sys.executable, str(ROOT / "tool/daily_quotes/audit_quotes.py")],
-        cwd=ROOT,
-        text=True,
-        capture_output=True,
-    )
-    if daily_quotes.returncode:
-        detail = daily_quotes.stdout.strip() or daily_quotes.stderr.strip()
+
+def check_sync(errors: list[str]) -> None:
+    result = _run_tool("tool/site_chrome/sync.py", "--check")
+    if result.returncode:
+        errors.append(result.stdout.strip() or result.stderr.strip())
+
+
+def check_daily_quotes(errors: list[str]) -> None:
+    """首頁「每日精選」的「前往原文」連結：電子書重建搬動段落／錨點後，
+    舊的 daily_quotes.json 會悄悄斷鏈或跳到不相干的段落（id 仍存在）。
+    站級守門必須連語意一起驗，不可只看檔案存在。"""
+    result = _run_tool("tool/daily_quotes/audit_quotes.py")
+    if result.returncode:
+        detail = result.stdout.strip() or result.stderr.strip()
         failures = [
             line.strip() for line in detail.splitlines()
             if line.strip().startswith("✗")
@@ -130,30 +141,28 @@ def main() -> int:
         if not failures:
             errors.append("daily_quotes.json: 每日精選稽核未通過")
 
-    # sitemap.xml 必須與產生器一致（<lastmod> 由 git log 反推；內容 commit 後忘了
-    # 重產 sitemap 時，lastmod 會停在舊日期，Google 因此持續顯示舊版）。
-    # 此檢查取代舊版 OK 橫幅裡「sitemap freshness」的空話——橫幅說有、程式卻沒驗。
-    sitemap_check = subprocess.run(
-        [sys.executable, str(ROOT / "tool/site_chrome/sitemap.py"), "--check"],
-        cwd=ROOT,
-        text=True,
-        capture_output=True,
-    )
-    if sitemap_check.returncode:
+
+def check_sitemap_consistency(errors: list[str]) -> None:
+    """sitemap.xml 必須與產生器一致（<lastmod> 由 git log 反推；內容 commit 後忘了
+    重產 sitemap 時，lastmod 會停在舊日期，Google 因此持續顯示舊版）。
+    此檢查取代舊版 OK 橫幅裡「sitemap freshness」的空話——橫幅說有、程式卻沒驗。"""
+    result = _run_tool("tool/site_chrome/sitemap.py", "--check")
+    if result.returncode:
         errors.append(
             "sitemap.xml: 與產生器不一致（執行 python3 tool/site_chrome/sitemap.py 重產）；"
             "差異細節見上方 sitemap.py 輸出"
         )
-        print((sitemap_check.stdout.strip() or sitemap_check.stderr.strip()))
+        print(result.stdout.strip() or result.stderr.strip())
 
+
+def check_ai_pages(errors: list[str]) -> None:
     for rel in AI_PAGES:
         text = (ROOT / rel).read_text(encoding="utf-8")
         if AI_NOTICE not in text:
             errors.append(f"{rel}: missing AI notice")
 
-    # 內部頁：noindex + 不在 sitemap + robots.txt Disallow
-    sitemap_text = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-    robots_text = (ROOT / "robots.txt").read_text(encoding="utf-8")
+
+def check_noindex_pages(errors: list[str], sitemap_text: str, robots_text: str) -> None:
     for rel in NOINDEX_PAGES:
         path = ROOT / rel
         # exists() 護欄：容忍只重建單一產物的工作區。
@@ -169,6 +178,8 @@ def main() -> int:
         if f"Disallow: {path}" not in robots_text:
             errors.append(f"robots.txt: missing 'Disallow: {path}'")
 
+
+def check_knowledge_pages(errors: list[str]) -> None:
     for rel in KNOWLEDGE_PAGES:
         text = (ROOT / rel).read_text(encoding="utf-8")
         if f"https://taiguanglin.info/{rel}" not in text:
@@ -176,6 +187,8 @@ def main() -> int:
         if "/lang-switch.js" not in text:
             errors.append(f"{rel}: missing lang-switch.js")
 
+
+def check_seo_pages(errors: list[str]) -> None:
     for rel in SEO_PAGES:
         text = (ROOT / rel).read_text(encoding="utf-8")
         if text.count('type="application/ld+json"') != 1:
@@ -187,27 +200,35 @@ def main() -> int:
         if '"@type":"BreadcrumbList"' not in text:
             errors.append(f"{rel}: BreadcrumbList structured data missing")
 
-    chrome_paths = list(ROOT.glob("*.html"))
-    chrome_paths += list((ROOT / "wenda2").glob("*.html"))
-    chrome_paths += list((ROOT / "stories").glob("*.html"))
+
+def shared_chrome_paths() -> list[Path]:
+    paths = list(ROOT.glob("*.html"))
+    paths += list((ROOT / "wenda2").glob("*.html"))
+    paths += list((ROOT / "stories").glob("*.html"))
+    return paths
+
+
+def check_chrome_markup(errors: list[str], chrome_paths: list[Path]) -> int:
+    """驗共用 chrome 頁面的 dropdown 標記與 id 唯一性，回傳檢查頁數。"""
     checked = 0
     for path in chrome_paths:
         text = path.read_text(encoding="utf-8", errors="ignore")
         if 'id="navbar"' not in text or "shared.js" not in text:
             continue
         checked += 1
+        rel = path.relative_to(ROOT)
         ids = re.findall(r'\bid="([^"]+)"', text)
         duplicates = sorted(k for k, count in Counter(ids).items() if count > 1)
         if duplicates:
-            errors.append(f"{path.relative_to(ROOT)}: duplicate ids {duplicates}")
+            errors.append(f"{rel}: duplicate ids {duplicates}")
         if text.count('class="nav-dropdown-item') != 3:
-            errors.append(f"{path.relative_to(ROOT)}: expected 3 knowledge menu items")
+            errors.append(f"{rel}: expected 3 knowledge menu items")
         toggle = re.search(
             r'<button[^>]*class="[^"]*\bnav-dropdown-toggle\b[^"]*"[^>]*>',
             text,
         )
         if not toggle:
-            errors.append(f"{path.relative_to(ROOT)}: accessible dropdown button missing")
+            errors.append(f"{rel}: accessible dropdown button missing")
         else:
             tag = toggle.group(0)
             for required in (
@@ -216,10 +237,13 @@ def main() -> int:
                 'aria-controls="nav-knowledge-menu"',
             ):
                 if required not in tag:
-                    errors.append(f"{path.relative_to(ROOT)}: {required} missing")
+                    errors.append(f"{rel}: {required} missing")
         if 'id="nav-knowledge-menu"' not in text:
-            errors.append(f"{path.relative_to(ROOT)}: controlled dropdown menu missing")
+            errors.append(f"{rel}: controlled dropdown menu missing")
+    return checked
 
+
+def check_links(errors: list[str], chrome_paths: list[Path]) -> None:
     link_cache: dict[Path, set[str]] = {}
     broken_links: list[str] = []
     for path in chrome_paths:
@@ -259,6 +283,8 @@ def main() -> int:
     for broken in broken_links:
         errors.append(broken)
 
+
+def check_sitemap_targets(errors: list[str], sitemap_text: str) -> None:
     for url in re.findall(r"<loc>(.*?)</loc>", sitemap_text):
         rel = unquote(urlsplit(url).path).lstrip("/") or "index.html"
         target = ROOT / rel
@@ -267,7 +293,8 @@ def main() -> int:
         if not target.exists():
             errors.append(f"sitemap.xml -> {url} (missing target)")
 
-    image_issues: list[str] = []
+
+def check_image_attrs(errors: list[str]) -> None:
     for rel in ("index.html", "infographic.html", "stories.html"):
         path = ROOT / rel
         text = path.read_text(encoding="utf-8")
@@ -283,44 +310,47 @@ def main() -> int:
             element_id = element_id.group(1) if element_id else ""
             if element_id == "lightbox-img":
                 if "decoding=" not in tag:
-                    image_issues.append(f"{rel}: lightbox img missing decoding")
+                    errors.append(f"{rel}: lightbox img missing decoding")
                 continue
             for required in ("width=", "height=", "decoding="):
                 if required not in tag:
-                    image_issues.append(f"{rel}: <img src=\"{src}\"> missing {required}")
+                    errors.append(f"{rel}: <img src=\"{src}\"> missing {required}")
             # 首屏主圖可刻意 eager，但必須明示優先序；其餘內容圖一律延後載入。
             if "loading=" not in tag and 'fetchpriority="high"' not in tag:
-                image_issues.append(
+                errors.append(
                     f"{rel}: <img src=\"{src}\"> needs loading=lazy or fetchpriority=high"
                 )
-    errors.extend(image_issues)
 
+
+def check_mindmap_branch(errors: list[str]) -> None:
     mindmap = (ROOT / "mindmap.html").read_text(encoding="utf-8")
     branch_start = mindmap.find("id: 'b-truth'")
     next_branch = mindmap.find("\n            {\n                id:", branch_start + 1)
     if branch_start < 0 or next_branch < 0:
         errors.append("mindmap.html: cannot locate the complete b-truth branch")
-    else:
-        branch = mindmap[branch_start:next_branch]
-        leaves_start = branch.find("leaves: [")
-        if leaves_start < 0:
-            errors.append("mindmap.html: b-truth has no leaves array")
-        else:
-            leaf_block = branch[leaves_start:]
-            children = re.findall(r"\bid:\s*'([^']+)'", leaf_block)
-            expected = ["axiom-eternal", "axiom-firstthought", "axiom-onebody"]
-            if children != expected:
-                errors.append(
-                    f"mindmap.html: b-truth leaves are {children}, expected {expected}"
-                )
+        return
+    branch = mindmap[branch_start:next_branch]
+    leaves_start = branch.find("leaves: [")
+    if leaves_start < 0:
+        errors.append("mindmap.html: b-truth has no leaves array")
+        return
+    leaf_block = branch[leaves_start:]
+    children = re.findall(r"\bid:\s*'([^']+)'", leaf_block)
+    expected = ["axiom-eternal", "axiom-firstthought", "axiom-onebody"]
+    if children != expected:
+        errors.append(
+            f"mindmap.html: b-truth leaves are {children}, expected {expected}"
+        )
 
-    # ── 電子書 SEO 守門（2026-10-28）────────────────────────────────────
-    # 1) 實質頁：唯一 JSON-LD（Book／Chapter／BreadcrumbList）、description
-    #    長度合理、self-canonical、簡繁 hreflang 三件套，且都在 sitemap。
-    # 2) 舊章跳轉頁（帶 meta refresh）：必須 noindex, follow ＋ canonical，
-    #    且不得出現在 sitemap（否則公開搜尋結果會一直是舊標題）。
-    # 3) sitemap 不輸出 priority／changefreq（Google 直接忽略）。
-    # 4) robots.txt 擋下站內搜尋 JSON（約 47 MB，crawler 抓了只是浪費）。
+
+def check_ebook_seo(errors: list[str], sitemap_text: str) -> None:
+    """電子書 SEO 守門（2026-10-28）。
+
+    1) 實質頁：唯一 JSON-LD（Book／Chapter／BreadcrumbList）、description
+       長度合理、self-canonical、簡繁 hreflang 三件套，且都在 sitemap。
+    2) 舊章跳轉頁（帶 meta refresh）：必須 noindex, follow ＋ canonical，
+       且不得出現在 sitemap（否則公開搜尋結果會一直是舊標題）。
+    """
     sitemap_locs = set(re.findall(r"<loc>(.*?)</loc>", sitemap_text))
     for dirname in EBOOK_DIRS:
         folder = ROOT / dirname
@@ -378,13 +408,43 @@ def main() -> int:
             if url not in sitemap_locs:
                 errors.append(f"{rel}: substantive page missing from sitemap.xml")
 
+
+def check_sitemap_policy(errors: list[str], sitemap_text: str) -> None:
     if "<priority>" in sitemap_text:
         errors.append("sitemap.xml: <priority> is ignored by Google — remove it")
     if "<changefreq>" in sitemap_text:
         errors.append("sitemap.xml: <changefreq> is ignored by Google — remove it")
+
+
+def check_search_index_robots(errors: list[str], robots_text: str) -> None:
     for rel in SEARCH_INDEX_FILES:
         if f"Disallow: /{rel}" not in robots_text:
             errors.append(f"robots.txt: missing 'Disallow: /{rel}'")
+
+
+def main() -> int:
+    errors: list[str] = []
+
+    check_sync(errors)
+    check_daily_quotes(errors)
+    check_sitemap_consistency(errors)
+    check_ai_pages(errors)
+
+    sitemap_text = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+    robots_text = (ROOT / "robots.txt").read_text(encoding="utf-8")
+    check_noindex_pages(errors, sitemap_text, robots_text)
+    check_knowledge_pages(errors)
+    check_seo_pages(errors)
+
+    chrome_paths = shared_chrome_paths()
+    checked = check_chrome_markup(errors, chrome_paths)
+    check_links(errors, chrome_paths)
+    check_sitemap_targets(errors, sitemap_text)
+    check_image_attrs(errors)
+    check_mindmap_branch(errors)
+    check_ebook_seo(errors, sitemap_text)
+    check_sitemap_policy(errors, sitemap_text)
+    check_search_index_robots(errors, robots_text)
 
     if errors:
         print("SITE CHECK FAILED")

@@ -95,3 +95,34 @@ def test_redirect_stubs_are_not_listed(rendered):
     for path in stubs:
         url = "https://taiguanglin.info/wenda2_ebook/%s" % path.name
         assert url not in urls, f"跳轉頁 {url} 不得列入 sitemap"
+
+
+def test_dirty_worktree_paths_mark_today(sitemap_mod, tmp_path, monkeypatch):
+    """未提交變更（含新檔）的 lastmod 必須是今天，讓單次 commit 前後一致。
+
+    舊行為只看 ``git log``：commit 前是舊日期、commit 後變今天，
+    導致 commit 後 ``sitemap.py --check`` 必失敗、要再跑一次 sitemap。
+    """
+    import datetime
+    import subprocess
+
+    subprocess.run(["git", "init", "-q"], cwd=tmp_path, check=True)
+    subprocess.run(["git", "config", "user.email", "t@example.com"], cwd=tmp_path, check=True)
+    subprocess.run(["git", "config", "user.name", "t"], cwd=tmp_path, check=True)
+    (tmp_path / "a.html").write_text("<html>a</html>", encoding="utf-8")
+    subprocess.run(["git", "add", "a.html"], cwd=tmp_path, check=True)
+    subprocess.run(["git", "commit", "-qm", "init"], cwd=tmp_path, check=True)
+
+    monkeypatch.setattr(sitemap_mod, "ROOT", tmp_path)
+    assert "a.html" not in sitemap_mod._dirty_paths()
+
+    (tmp_path / "new.html").write_text("<html>new</html>", encoding="utf-8")
+    dirty = sitemap_mod._dirty_paths()
+    assert "new.html" in dirty
+    assert sitemap_mod._git_lastmod("new.html", dirty) == datetime.date.today().isoformat()
+
+    with (tmp_path / "a.html").open("a", encoding="utf-8") as fh:
+        fh.write("!")
+    dirty = sitemap_mod._dirty_paths()
+    assert "a.html" in dirty
+    assert sitemap_mod._git_lastmod("a.html", dirty) == datetime.date.today().isoformat()

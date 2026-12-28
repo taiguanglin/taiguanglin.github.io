@@ -7,7 +7,6 @@
 """
 
 import argparse
-import importlib.util
 import json
 import os
 import re
@@ -18,58 +17,25 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import config
 import extract
+import _shared_w2e
 import parsers
 import html_generator
 import search_index
 
 
 def _load_i18n_processor():
-    """直接載入共用轉換模組，避開兩個工具各自的 ``config`` 套件名稱衝突。"""
-    path = os.path.abspath(os.path.join(
-        os.path.dirname(__file__), "..", "word2ebook", "utils", "i18n_utils.py"
-    ))
-    spec = importlib.util.spec_from_file_location("_shared_taiwan_i18n", path)
-    if spec is None or spec.loader is None:
-        raise ImportError("無法載入共用台灣正體轉換器：%s" % path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module.I18nProcessor()
+    """載入共用轉換模組（SoT 與載入器：``_shared_w2e.py``）。"""
+    return _shared_w2e.load_i18n_processor()
 
 
 def _load_image_markup():
-    """載入 word2ebook 的圖片格式 SoT（``image_markup.py``：WebP 編碼 + 寬高）。
-
-    同 :func:`_load_i18n_processor` 的理由：該模組無內部 import，可獨立載入，
-    避開兩工具各自 ``config`` 套件名稱衝突。電子書圖一律 WebP 由此把關。
-    """
-    path = os.path.abspath(os.path.join(
-        os.path.dirname(__file__), "..", "word2ebook", "utils", "image_markup.py"
-    ))
-    spec = importlib.util.spec_from_file_location("_shared_image_markup", path)
-    if spec is None or spec.loader is None:
-        raise ImportError("無法載入共用圖片模組：%s" % path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    """載入 word2ebook 圖片格式 SoT（``image_markup.py``）。"""
+    return _shared_w2e.load_image_markup()
 
 
 def _load_env_guard():
-    """載入 word2ebook 的環境守門 SoT（``env_guard.py``）。
-
-    與 :func:`_load_i18n_processor` 同理由：該模組僅依賴 stdlib，
-    可獨立載入。``build()`` 開頭會用 :func:`ensure_locked_pymupdf` 驗
-    PyMuPDF 版本與鎖版 pin 一致——換版會讓 PDF 抽字空白、段落 pid 與
-    search_index 漂移（root AGENTS.md 規則 13）。
-    """
-    path = os.path.abspath(os.path.join(
-        os.path.dirname(__file__), "..", "word2ebook", "utils", "env_guard.py"
-    ))
-    spec = importlib.util.spec_from_file_location("_w2e_env_guard", path)
-    if spec is None or spec.loader is None:
-        raise ImportError("無法載入共用環境守門模組：%s" % path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    """載入 word2ebook 環境守門 SoT（``env_guard.py``）。"""
+    return _shared_w2e.load_env_guard()
 
 
 _IMAGE_MARKUP = _load_image_markup()
@@ -235,20 +201,8 @@ def export_images(books_meta, books_dir, out_dir):
 
 
 def _load_w2e_static_assets():
-    """載入 word2ebook 的 StaticAssetsManager（CSS/JS 模組串接的單一真相來源）。
-
-    與 _load_i18n_processor 同樣以 spec_from_file_location 載入，避免兩個
-    工具各自的 ``config`` 模組名稱衝突。
-    """
-    path = os.path.abspath(os.path.join(
-        os.path.dirname(__file__), "..", "word2ebook", "templates", "static_assets.py"
-    ))
-    spec = importlib.util.spec_from_file_location("_w2e_static_assets", path)
-    if spec is None or spec.loader is None:
-        raise ImportError("無法載入 word2ebook StaticAssetsManager：%s" % path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    """載入 word2ebook 的 StaticAssetsManager（CSS/JS 模組串接 SoT）。"""
+    return _shared_w2e.load_static_assets()
 
 
 def _verify_shared_assets():
