@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tool" / "books2ebook"))
 from audio_map import AUDIO_MAP  # noqa: E402
 
-AUDIO_DIR = Path("/Users/paul/tai/audio/jiangjing")
+AUDIO_DIR = Path.home() / "tai" / "audio" / "jiangjing"
 DEFAULT_OUT = Path("/tmp/funasr_cache")
 
 

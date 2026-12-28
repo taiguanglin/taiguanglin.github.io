@@ -30,9 +30,9 @@ $V audio_map3/skills/milli-align/scripts/boundary_walk.py \
 先以 `volumedetect` 量底噪，必要時調整門檻與最短停頓。
 
 ```bash
-ffmpeg -hide_banner -i "/Users/paul/tai/audio/jiangjing/<audio>.opus" \
+ffmpeg -hide_banner -i ~/tai/audio/jiangjing/<audio>.opus \
   -af silencedetect=noise=-28dB:d=0.20 -f null - 2> /tmp/strict.log
-ffmpeg -hide_banner -i "/Users/paul/tai/audio/jiangjing/<audio>.opus" \
+ffmpeg -hide_banner -i ~/tai/audio/jiangjing/<audio>.opus \
   -af silencedetect=noise=-22dB:d=0.20 -f null - 2> /tmp/soft.log
 ```
 

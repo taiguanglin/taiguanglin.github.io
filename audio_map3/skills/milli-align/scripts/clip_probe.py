@@ -25,7 +25,7 @@ sys.path.insert(0, str(ROOT / "tool" / "jiangjing_para_map"))
 from realign_dtw import PUNCT_RE  # noqa: E402
 
 DUMP_DIR = Path("/tmp/funasr_cache")
-AUDIO_DIR = Path("/Users/paul/tai/audio/jiangjing")
+AUDIO_DIR = Path.home() / "tai" / "audio" / "jiangjing"
 CLIP_LEN = 40.0
 
 

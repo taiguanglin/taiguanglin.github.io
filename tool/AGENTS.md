@@ -9,7 +9,7 @@
 
 | 工具 | 做什麼 | 輸入 → 輸出 | Docs |
 |------|--------|-------------|------|
-| `tool/check_all.py` | **Agent 一鍵全站驗證入口**：把 `check_repo_rules.py`（CH-1..CH-12）／`sync.py --check`／`sitemap.py --check`／`check_site.py`（內含每日精選稽核＋電子書 SEO）＋3 支 node harness（dropdown／lang-switch／每日精選觸控滑動，缺 node 時略過）串成一條命令；`--pytest` 再用鎖版 venv **自動探索** `tool/*/tests` 全部套件。任何一項失敗即 exit 1。改完產生器／來源／文件後跑這支就等於跑完全部守門。 | `python3 tool/check_all.py [--pytest] [--only 關鍵字]` | 檔首 docstring |
+| `tool/check_all.py` | **Agent 一鍵全站驗證入口**：把 `check_repo_rules.py`（CH-1..CH-14）／`check_site.py`（內含 `sync.py --check`、`sitemap.py --check`、每日精選稽核＋電子書 SEO）＋3 支 node harness（dropdown／lang-switch／每日精選觸控滑動，缺 node 時略過）串成一條命令；`--pytest` 再用鎖版 venv **自動探索** `tool/*/tests` 全部套件。任何一項失敗即 exit 1。改完產生器／來源／文件後跑這支就等於跑完全部守門。 | `python3 tool/check_all.py [--pytest] [--only 關鍵字]` | 檔首 docstring |
 | `tool/regen_all.py` | **Agent 一鍵重建入口**：依序跑兩套電子書重建 → `sync.py` → `audio_index/build_index.py` → stories extract/build/build_index → `sitemap.py`（最後）。`--only SUBSTR` 只跑部分步驟、`--list` 列出步驟；缺 `audio` symlink 時自動略過該步。`infographic2webp.sh` 不列入（不同 cwebp 版本會重編碼 thumbs 造成 binary diff；只有換圖才跑）。daily_quotes 不包含（改電子書文字才需另跑）。 | `python3 tool/regen_all.py [--only SUBSTR] [--list]` | 檔首 docstring |
 | `tool/infographic2webp.sh` | 「圖解」圖片的 WebP 產生器（cwebp，品質 85＝電子書同一政策）：預設由 `infographic/webp/` 重生 640px `thumbs/`；`--from-originals DIR` 把外部原始圖（png/jpg/jpeg/webp）轉成全尺寸 `webp/`＋640px `thumbs/`。 | 原始圖 → `infographic/{webp,thumbs}/*.webp` | 檔首註解 |
 | `tool/word2ebook/` | 問答錄 2 電子書產生器（Word + 月 PDF）。前 12 章（Word 分類）播放鈕由 `audio_map2/*.json` 注入；PDF 分類條目播放鈕由站台根目錄 `audio_map/*.json`（單一 SoT）注入。 | `問答錄2/*.docx` + `*.pdf` → `wenda2_ebook/` | **`AGENTS.md`**, `README.md`, `openspec/` |

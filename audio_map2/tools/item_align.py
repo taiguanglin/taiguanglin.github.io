@@ -21,7 +21,7 @@ import json
 import sys
 from pathlib import Path
 
-REPO = Path('/Users/paul/tai/taiguanglin.github.io')
+REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO / 'tool/word_audio_map2'))
 spec = importlib.util.spec_from_file_location(
     'sms', REPO / 'tool/word_audio_map2/split_missing_subquestions.py')

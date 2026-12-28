@@ -43,6 +43,10 @@ description: >-
 - 原音：先 `volumedetect`，再產生全講 strict/soft `silencedetect`。L3 可用 **−28dB/0.30s** 與 **−22dB/0.20s** 起點；不可因壓縮音檔有聲而誤用 −38dB 後宣稱無停頓。
 - 每個目標邊界都要有：前段尾字級 END、本段 own_first、前／本／後段文字、附近全部 strict/soft 停頓、舊值與淘汰理由。
 - ASR 洞 ≥2.5s 先用切片恢復文字並以 `volumedetect` 分辨有聲掉字；主 dump 有同字就回主 dump 時間，切片時間不得直接當人工真值。
+- 本 skill 輔助腳本（`scripts/`，皆唯讀取證、不改 SoT）：`physical_pauses.py`（ffmpeg silencedetect 產生 strict/soft 停頓事件）、
+  `boundary_evidence.py`（重建單一邊界的原音與字級證據窗）、`boundary_adjudicate.py`（逐段產出 prev_tail／own_first／停止候選等裁決證據）、
+  `boundary_basis_audit.py`（稽核每個邊界實際依據是停頓中點或接觸）、`audit_alignment.py`（保護 golden 與驗收候選 SoT）、
+  `windowed_clip_stream.py`（40s 重疊窗字級流與時基報告）。
 
 ## 3. 每段逐一音頻對齊（不可跳段或整批套公式）
 

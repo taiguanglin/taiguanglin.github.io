@@ -36,7 +36,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-ROOT = Path("/Users/paul/tai/audio/jiangjing")
+ROOT = Path.home() / "tai" / "audio" / "jiangjing"
 SCRIPT_DIR = Path(__file__).resolve().parent
 VENV_PY = SCRIPT_DIR / ".venv" / "bin" / "python"
 DENOISE_PY = SCRIPT_DIR / "denoise.py"

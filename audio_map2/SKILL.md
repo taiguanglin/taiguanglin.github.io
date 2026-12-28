@@ -96,7 +96,7 @@ start = onset − lead            ← 毫秒，三位小數
 ASR 一律用 `tool/sense_voice/.venv`。
 
 ```bash
-cd /Users/paul/tai/taiguanglin.github.io/tool/sense_voice
+cd ~/tai/taiguanglin.github.io/tool/sense_voice
 M=2024-03; S=2024-03-28-main; D=2024-03-28
 cp ../../audio_map2/$M.json /tmp/$M.backup.json
 

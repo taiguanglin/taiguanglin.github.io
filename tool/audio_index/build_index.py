@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """掃描 audio/ 目錄內容，產生 `audio/index.html`（粉色系、類別篩選、涵蓋所有 .opus）。
 
-- 來源：`/Users/paul/tai/audio/`（repo 的 `audio` 是 symlink，未進本 repo 的 git）
+- 來源：`~/tai/audio/`（repo 的 `audio` 是 symlink，未進本 repo 的 git）
 - 樣板：`tool/audio_index/index_template.html`
   （保留置頂大悲咒播放器、關螢幕循環、Media Session 等既有 JS，只換資料與版面配色）
 - 產物：`audio/index.html`
@@ -24,7 +24,7 @@ from pathlib import Path
 
 TOOL_DIR = Path(__file__).resolve().parent
 TEMPLATE = TOOL_DIR / "index_template.html"
-AUDIO_ROOT = Path("/Users/paul/tai/audio")
+AUDIO_ROOT = Path.home() / "tai" / "audio"
 OUT_PATH = AUDIO_ROOT / "index.html"
 
 SKIP_DIRS = {".git", "srt", "node_modules"}

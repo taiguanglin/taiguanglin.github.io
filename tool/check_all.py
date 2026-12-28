@@ -10,11 +10,12 @@
 
 包含：
 
-  1. tool/site_chrome/check_repo_rules.py   repo 級規則 CH-1..CH-12
-  2. tool/site_chrome/sync.py --check       共用導覽 chrome 與 SoT 一致
-  3. tool/site_chrome/sitemap.py --check    sitemap.xml 與產生器一致（lastmod）
-  4. tool/site_chrome/check_site.py         全站一致性＋每日精選稽核＋電子書 SEO
-  5. 三支 node harness（dropdown／lang-switch／每日精選觸控滑動；無 node 時略過）
+  1. tool/site_chrome/check_repo_rules.py   repo 級規則 CH-1..CH-14
+  2. tool/site_chrome/check_site.py         全站一致性（內含 sync --check、sitemap
+                                             --check、每日精選稽核、電子書 SEO）
+  3. 三支 node harness（dropdown／lang-switch／每日精選觸控滑動；無 node 時略過）
+
+（sync／sitemap 只由 check_site.py 跑一次；不要在 CHECKS 再重複呼叫。）
 
 --pytest 會用**鎖版 venv**（tool/word_audio_map2/.venv，唯一有 pytest 的環境）
 自動探索並逐一跑 tool/*/tests 套件（新增工具測試目錄會自動納入，不必改本檔）。
@@ -31,10 +32,11 @@ REPO = Path(__file__).resolve().parents[1]
 VENV_PY = REPO / "tool/word_audio_map2/.venv/bin/python"
 
 CHECKS: list[tuple[str, list[str]]] = [
-    ("repo-rules CH-1..CH-12", [sys.executable, "tool/site_chrome/check_repo_rules.py"]),
-    ("site-chrome sync --check", [sys.executable, "tool/site_chrome/sync.py", "--check"]),
-    ("sitemap generator consistency", [sys.executable, "tool/site_chrome/sitemap.py", "--check"]),
-    ("site consistency + daily quotes + ebook SEO", [sys.executable, "tool/site_chrome/check_site.py"]),
+    ("repo-rules CH-1..CH-14", [sys.executable, "tool/site_chrome/check_repo_rules.py"]),
+    (
+        "site consistency (sync + sitemap + daily quotes + ebook SEO)",
+        [sys.executable, "tool/site_chrome/check_site.py"],
+    ),
 ]
 
 NODE_HARNESSES: tuple[tuple[str, str], ...] = (

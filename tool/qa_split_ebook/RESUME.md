@@ -81,7 +81,7 @@
 ## 5. 給新 session 的啟動檢查表
 
 ```bash
-cd /Users/paul/tai/taiguanglin.github.io
+cd ~/tai/taiguanglin.github.io
 # ① 進度與下一批（動態計算，不依賴任何文字記錄）：
 python3 - <<'EOF'
 import json

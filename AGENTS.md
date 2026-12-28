@@ -45,7 +45,8 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
     - `reviewed=true` 是唯一開關；`audio_map3/*.json` 與 `ebook/*.html` 不得手改後直接 commit。問答錄映射 qid 碰撞由 `tool/word2ebook/core/audio_map_guard.py` fail closed。
 14. **經文必須輸出為 `.sutra-text` 區塊**（經文置頂、樣式、搜尋錨點、每日精選經文防線都只認它），且盡量不改區塊切分（pid 與搜尋／每日精選連動）。判定細節與例外（金剛經／圓覺經重引條目、六祖壇經併偈、章首全文不置頂、成書兩本無置頂）見 `tool/books2ebook/README.md`；改判定後重跑 `tool/daily_quotes/` 三支管線。（Guard: `tool/books2ebook/tests/test_sutra_markup.py`＋`test_sutra_pin_wrappers.py`＋`test_liuzu_recited_merge.py`）
 15. **SEO 由產生器負責、不得手改產物**：`sitemap.xml` 由 `tool/site_chrome/sitemap.py` 唯一產生（未提交變更的檔案 lastmod 自動標今天，commit 前後產物一致）；跳轉頁（`wenda2_ebook/13–21*.html`）noindex,follow＋canonical＋不進 sitemap；每頁恰好一個 JSON-LD＋動態描述（繁體頁須在 `convert_html_to_trad()` 之後注入）；`search_index*.json` 由 robots Disallow 但 `assets/` 不可擋。（Guard: check_site.py＋各 `test_seo_jsonld.py`＋`tool/site_chrome/tests/test_sitemap.py`）推送後 `gen_all_and_push.py --indexnow` 通知 Bing 重抓。
-16. **每個工具目錄都要有入口文件（README.md／AGENTS.md），且頂層腳本都要在文件中列出**：新增腳本未寫文件等同對下一個 agent 隱形。（Guard: `check_repo_rules.py` CH-11／CH-12）
+16. **每個工具目錄都要有入口文件（README.md／AGENTS.md），且頂層腳本都要在文件中列出**：新增腳本未寫文件等同對下一個 agent 隱形；`audio_map2/tools/` 與 `audio_map3/skills/*/scripts/` 的長尾輔助腳本同樣要列在各自的 README／skill Markdown。（Guard: `check_repo_rules.py` CH-11／CH-12／CH-13）
+17. **現役程式與文件不得寫死個人 home 路徑**（`/Users/<name>/…`、`/home/<name>/…`）：改用 `Path.home()`／`~`／`$HOME`，讓其他機器與 agent 也能跑；歷史報告與資料 JSON 除外。（Guard: CH-14）
 
 ## Directory map
 

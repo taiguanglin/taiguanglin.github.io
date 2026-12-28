@@ -1,6 +1,6 @@
 # audio_index — `audio/index.html` 產生器
 
-掃描本機音檔庫 `/Users/paul/tai/audio/`（repo 內的 `audio` 是 symlink，未進 git），
+掃描本機音檔庫 `~/tai/audio/`（repo 內的 `audio` 是 symlink，未進 git），
 產生該目錄的入口頁 `audio/index.html`：粉色系版面、置頂大悲咒播放器、類別／年份篩選。
 
 ## 版面（改樣板就好）

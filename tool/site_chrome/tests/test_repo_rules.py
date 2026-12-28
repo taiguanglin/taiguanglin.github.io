@@ -155,3 +155,84 @@ def test_regen_all_puts_sitemap_last():
         "tool/site_chrome/sitemap.py",
     ):
         assert expected in joined
+
+
+def test_helper_script_doc_guard_covers_audio_map2_tools(mod, tmp_path, monkeypatch):
+    """CH-13：audio_map2/tools/ 的長尾腳本必須列在該目錄 README。"""
+    tdir = tmp_path / "audio_map2" / "tools"
+    tdir.mkdir(parents=True)
+    (tdir / "README.md").write_text("`audit_x.py`：稽核\n", encoding="utf-8")
+    (tdir / "audit_x.py").write_text("", encoding="utf-8")
+    (tdir / "mystery_x.py").write_text("", encoding="utf-8")
+    (tdir / "2024-02_overrides.json").write_text("{}", encoding="utf-8")
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    errors = mod.check_helper_script_doc_coverage()
+    assert len(errors) == 1
+    assert "mystery_x.py" in errors[0]
+    assert "overrides" not in errors[0]
+
+
+def test_helper_script_doc_guard_requires_audio_map2_readme(mod, tmp_path, monkeypatch):
+    """CH-13：audio_map2/tools/ 沒有 README 要被擋下。"""
+    tdir = tmp_path / "audio_map2" / "tools"
+    tdir.mkdir(parents=True)
+    (tdir / "audit_x.py").write_text("", encoding="utf-8")
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    errors = mod.check_helper_script_doc_coverage()
+    assert any("audio_map2/tools/README.md" in e for e in errors)
+
+
+def test_helper_script_doc_guard_covers_audio_map3_skill_scripts(mod, tmp_path, monkeypatch):
+    """CH-13：audio_map3/skills/*/scripts/ 腳本必須列在該 skill 的 Markdown。"""
+    skill = tmp_path / "audio_map3" / "skills" / "demo"
+    sdir = skill / "scripts"
+    sdir.mkdir(parents=True)
+    (skill / "SKILL.md").write_text("`known.py` 已文件化\n", encoding="utf-8")
+    (sdir / "known.py").write_text("", encoding="utf-8")
+    (sdir / "hidden_tool.py").write_text("", encoding="utf-8")
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    errors = mod.check_helper_script_doc_coverage()
+    assert len(errors) == 1
+    assert "hidden_tool.py" in errors[0]
+
+
+def test_no_hardcoded_home_paths_guard_flags_active_code_and_docs(mod, tmp_path, monkeypatch):
+    """CH-14：現役程式／文件中的 /Users/<name>、/home/<name> 要被擋下。"""
+    tool_dir = tmp_path / "tool" / "demo"
+    tool_dir.mkdir(parents=True)
+    users_path = "/" + "Users" + "/alice"
+    home_path = "/" + "home" + "/alice"
+    (tool_dir / "run.py").write_text(
+        f'ROOT = Path("{users_path}/tai/audio")\n', encoding="utf-8"
+    )
+    (tool_dir / "README.md").write_text(
+        f"cd {home_path}/project\n", encoding="utf-8"
+    )
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    errors = mod.check_no_hardcoded_home_paths()
+    assert len(errors) == 2
+    joined = "\n".join(errors)
+    assert users_path in joined and home_path in joined
+
+
+def test_no_hardcoded_home_paths_guard_allows_portable_and_historical(mod, tmp_path, monkeypatch):
+    """CH-14：Path.home()/~/ $HOME 可過；歷史報告、資料 JSON 與非路徑字樣不誤擋。"""
+    tool_dir = tmp_path / "tool" / "demo"
+    tool_dir.mkdir(parents=True)
+    (tool_dir / "ok.py").write_text(
+        'ROOT = Path.home() / "tai" / "audio"\n', encoding="utf-8"
+    )
+    (tool_dir / "ok.md").write_text(
+        "wheel/touchstart/arrow/page/home/end/space\n", encoding="utf-8"
+    )
+    reports = tool_dir / "reports"
+    reports.mkdir()
+    users_path = "/" + "Users" + "/alice"
+    (reports / "history.md").write_text(f"{users_path}/old\n", encoding="utf-8")
+    data = tmp_path / "audio_map2"
+    data.mkdir()
+    (data / "2024-02.json").write_text(
+        '{"path": "' + users_path + '/x"}', encoding="utf-8"
+    )
+    monkeypatch.setattr(mod, "REPO", tmp_path)
+    assert mod.check_no_hardcoded_home_paths() == []

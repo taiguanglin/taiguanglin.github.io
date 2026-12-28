@@ -47,7 +47,7 @@ OVERLAP_SECONDS = 0.5
 OPUS_ARGS = ["-vn", "-ac", "1", "-ar", "48000", "-c:a", "libopus", "-b:a", "16k",
              "-application", "voip"]
 
-AUDIO_ROOT = Path("/Users/paul/tai/audio")
+AUDIO_ROOT = Path.home() / "tai" / "audio"
 DOWNLOADS = Path(os.path.expanduser("~/Downloads"))
 
 # 系列定義：輸出資料夾 / 來源資料夾 / 來源副檔名

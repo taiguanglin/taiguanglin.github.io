@@ -9,6 +9,8 @@
 """
 
 # series → {講次 N: 音檔檔名（不含 .opus，含日期，平放 audio/jiangjing/）}
+from pathlib import Path
+
 AUDIO_MAP = {
     "ganen": {1: "2024年4月14日Tai师父讲经·感恩与讲经(1)"},
     "sishierzhang": {
@@ -128,7 +130,7 @@ AUDIO_MAP = {
 AUDIO_BASE = "../audio/jiangjing/"
 
 # 實際音檔所在目錄（本機，供建置時讀取時長）
-AUDIO_DIR = "/Users/paul/tai/audio/jiangjing"
+AUDIO_DIR = str(Path.home() / "tai" / "audio" / "jiangjing")
 
 _DUR_CACHE = {}
 

@@ -18,9 +18,9 @@
 #   -n           dry-run，僅列出要處理的檔案就退出
 #
 # 範例：
-#   ./batch_clean.sh "/Users/paul/Documents/2024答疑音频/2024年2月11日Tai师父答疑（音频版）.MP3"
+#   ./batch_clean.sh "$HOME/Documents/2024答疑音频/2024年2月11日Tai师父答疑（音频版）.MP3"
 #
-#   ./batch_clean.sh -d "/Users/paul/Documents/2024答疑音频" \
+#   ./batch_clean.sh -d "$HOME/Documents/2024答疑音频" \
 #                    -p '2024年2月1?日Tai师父答疑（音频版）.MP3'
 
 set -euo pipefail

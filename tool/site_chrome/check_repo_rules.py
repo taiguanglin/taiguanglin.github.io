@@ -28,6 +28,11 @@
         出現在該工具自己的 README／AGENTS／SKILL 文件——未寫文件的腳本對下一個
         agent 等同不存在（延續 CH-8 的「不讓工具隱形」）。
 - CH-12 每個 `tool/` 子目錄都必須有 README.md 或 AGENTS.md（工具的入口文件）。
+- CH-13 `tool/` 以外的長尾輔助腳本也必須有文件：`audio_map2/tools/*.py` 全數列在
+        該目錄的 `README.md`；`audio_map3/skills/<skill>/scripts/*` 全數列在該 skill
+        的 Markdown 文件。這些腳本過去大量未列入入口文件，等於對下一個 agent 隱形。
+- CH-14 現役程式與文件不得寫死使用者 home 路徑（`/Users/<name>/…`、`/home/<name>/…`）；
+        改用 `Path.home()`／`~`／`$HOME`。歷史報告與資料 JSON 不在此守門範圍。
 
 用法：
     python3 tool/site_chrome/check_repo_rules.py          # 全部檢查，違規 exit 1
@@ -38,6 +43,7 @@ from __future__ import annotations
 
 import ast
 import hashlib
+import os
 import re
 import subprocess
 import sys
@@ -362,6 +368,12 @@ def _tool_dirs() -> list[Path]:
     ]
 
 
+def _doc_mentions(docs: str, filename: str) -> bool:
+    """文件名稱是否以獨立詞彙出現在文件中（避免 prefix/suffix 誤命中）。"""
+    pattern = r"(?<![\w.-])" + re.escape(filename) + r"(?![\w.-])"
+    return re.search(pattern, docs) is not None
+
+
 def check_tool_script_doc_coverage() -> list[str]:
     """各工具頂層腳本必須在該工具有自己的文件中出現（CH-11）。"""
     errors: list[str] = []
@@ -376,8 +388,7 @@ def check_tool_script_doc_coverage() -> list[str]:
                 continue
             if p.name == "__init__.py":
                 continue
-            pattern = r"(?<![\w.-])" + re.escape(p.name) + r"(?![\w.-])"
-            if not re.search(pattern, docs):
+            if not _doc_mentions(docs, p.name):
                 errors.append(
                     f"CH-11 tool/{d.name}/{p.name} 未出現在 tool/{d.name}/ 的"
                     " README／AGENTS 文件（新增或保留腳本都要寫清楚它的用途）"
@@ -394,6 +405,91 @@ def check_tool_doc_present() -> list[str]:
                 f"CH-12 tool/{d.name}/ 缺少 README.md／AGENTS.md"
                 "（新增工具必須有入口文件，列出用途、輸入輸出與指令）"
             )
+    return errors
+
+
+def check_helper_script_doc_coverage() -> list[str]:
+    """tool/ 以外的長尾輔助腳本也必須有文件（CH-13）。"""
+    errors: list[str] = []
+
+    tools_dir = REPO / "audio_map2" / "tools"
+    if tools_dir.is_dir():
+        scripts = [
+            p for p in sorted(tools_dir.iterdir())
+            if p.is_file() and p.suffix in (".py", ".sh") and p.name != "__init__.py"
+        ]
+        if scripts and not (tools_dir / "README.md").is_file():
+            errors.append(
+                "CH-13 audio_map2/tools/README.md 不存在"
+                "（人工輔助腳本目錄必須有腳本清單）"
+            )
+        else:
+            readme = tools_dir / "README.md"
+            docs = readme.read_text(encoding="utf-8") if readme.is_file() else ""
+            for p in scripts:
+                if not _doc_mentions(docs, p.name):
+                    errors.append(
+                        f"CH-13 audio_map2/tools/{p.name} 未出現在"
+                        " audio_map2/tools/README.md（長尾腳本也必須列用途）"
+                    )
+
+    skills_dir = REPO / "audio_map3" / "skills"
+    if skills_dir.is_dir():
+        for skill in sorted(p for p in skills_dir.iterdir() if p.is_dir()):
+            scripts_dir = skill / "scripts"
+            if not scripts_dir.is_dir():
+                continue
+            docs_paths = sorted(skill.glob("*.md")) + sorted(scripts_dir.glob("*.md"))
+            docs = "\n".join(
+                p.read_text(encoding="utf-8") for p in docs_paths if p.is_file()
+            )
+            for p in sorted(scripts_dir.iterdir()):
+                if not p.is_file() or p.suffix not in (".py", ".sh"):
+                    continue
+                if not _doc_mentions(docs, p.name):
+                    rel_skill = skill.relative_to(REPO).as_posix()
+                    errors.append(
+                        f"CH-13 {p.relative_to(REPO).as_posix()} 未出現在"
+                        f" {rel_skill}/ 的 Markdown 文件（skill 腳本必須可被發現）"
+                    )
+    return errors
+
+
+_PORTABLE_SCAN_ROOTS = ("tool", "audio_map", "audio_map2", "audio_map3")
+_PORTABLE_SCAN_SUFFIXES = {".py", ".sh", ".md", ".js", ".html", ".css"}
+_PORTABLE_SKIP_DIRS = {
+    ".git", ".venv", ".pylibs", ".pytest_cache", "__pycache__",
+    "node_modules", "reports", "build", "dist",
+}
+_HARDCODED_HOME_RE = re.compile(r"(?<![\w./-])/(?:Users|home)/[A-Za-z0-9._-]+")
+
+
+def check_no_hardcoded_home_paths() -> list[str]:
+    """現役程式與文件不得寫死個人 home 路徑（CH-14）。"""
+    errors: list[str] = []
+    for root_name in _PORTABLE_SCAN_ROOTS:
+        base = REPO / root_name
+        if not base.is_dir():
+            continue
+        for dirpath, dirnames, filenames in os.walk(base):
+            dirnames[:] = sorted(
+                d for d in dirnames
+                if d not in _PORTABLE_SKIP_DIRS
+                and not d.startswith(".")
+            )
+            for filename in sorted(filenames):
+                p = Path(dirpath) / filename
+                if p.suffix not in _PORTABLE_SCAN_SUFFIXES:
+                    continue
+                rel = p.relative_to(REPO).as_posix()
+                text = p.read_text(encoding="utf-8", errors="replace")
+                for lineno, line in enumerate(text.splitlines(), 1):
+                    m = _HARDCODED_HOME_RE.search(line)
+                    if m:
+                        errors.append(
+                            f"CH-14 {rel}:{lineno} 寫死個人 home 路徑 {m.group(0)}"
+                            "（改用 Path.home()／~／$HOME）"
+                        )
     return errors
 
 
@@ -435,6 +531,8 @@ CHECKS = (
     ("CH-10 root-pages-in-sitemap", check_root_pages_in_sitemap),
     ("CH-11 tool-script-doc-coverage", check_tool_script_doc_coverage),
     ("CH-12 tool-doc-present", check_tool_doc_present),
+    ("CH-13 helper-script-doc-coverage", check_helper_script_doc_coverage),
+    ("CH-14 portable-home-paths", check_no_hardcoded_home_paths),
 )
 
 
@@ -456,7 +554,7 @@ def main() -> int:
         "✓ repo rules OK — WebP 政策、audio symlink、draft_store 三副本、"
         "lang-switch/i18n 字集同步、hidden/ 不復活、root script.js 不復活、"
         "文件路徑真實性、tool/ 與 root 頁文件涵蓋、root 頁 sitemap 涵蓋、"
-        "工具腳本與入口文件涵蓋"
+        "工具腳本與入口文件涵蓋、長尾輔助腳本文件涵蓋、可攜 home 路徑"
     )
     return 0
 

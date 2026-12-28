@@ -4,7 +4,7 @@
 用法（locked venv 不需要 numpy，但用同一 venv 保持一致）：
   tool/sense_voice/.venv/bin/python \
     audio_map3/skills/lengyanjing-milli-align/scripts/physical_pauses.py \
-    --audio "/Users/paul/tai/audio/jiangjing/2026年2月4日Tai师父讲经·楞严经(12).opus" \
+    --audio ~/tai/audio/jiangjing/2026年2月4日Tai师父讲经·楞严经(12).opus \
     --out /tmp/lengyanjing_L12_pauses.json
 
 規則（依 audio-boundary-review SKILL §2）：

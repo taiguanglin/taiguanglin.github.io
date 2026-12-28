@@ -54,8 +54,9 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tool" / "books2ebook"))
 from audio_map import AUDIO_MAP  # noqa: E402
 
-SRT_DIR = Path("/Users/paul/tai/audio/srt/jiangjing")
-AUDIO_DIR = Path("/Users/paul/tai/audio/jiangjing")
+AUDIO_ROOT = Path.home() / "tai" / "audio"
+SRT_DIR = AUDIO_ROOT / "srt" / "jiangjing"
+AUDIO_DIR = AUDIO_ROOT / "jiangjing"
 OUT_DIR = ROOT / "audio_map3"
 
 SERIES = {

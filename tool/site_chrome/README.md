@@ -22,13 +22,13 @@ python3 tool/site_chrome/sync.py --check
 # 站台一致性總檢查（含上述 --check、每日精選稽核、電子書 SEO、sitemap 一致）
 python3 tool/site_chrome/check_site.py
 
-# repo 級規則守門（CH-1..CH-12：WebP、audio symlink、draft_store 副本、
+# repo 級規則守門（CH-1..CH-14：WebP、audio symlink、draft_store 副本、
 # i18n 字集同步、hidden/script.js 不復活、文件路徑真實、tool/root 頁與腳本
-# 文件涵蓋、sitemap 涵蓋）
+# 文件涵蓋、長尾輔助腳本文件、sitemap 涵蓋、可攜 home 路徑）
 python3 tool/site_chrome/check_repo_rules.py
 
-# 一鍵全站驗證入口（check_repo_rules／sync --check／sitemap --check／
-# check_site＋3 支 JS harness；--pytest 自動探索 tool/*/tests 全部套件）
+# 一鍵全站驗證入口（check_repo_rules／check_site（含 sync／sitemap）／
+# 3 支 JS harness；--pytest 自動探索 tool/*/tests 全部套件）
 # ——提交前跑這支就夠
 python3 tool/check_all.py [--pytest]
 

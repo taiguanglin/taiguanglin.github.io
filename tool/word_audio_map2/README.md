@@ -206,7 +206,7 @@ end_label / confidence / status / notes / srt_preview`。
 本機瀏覽需走 http server（fetch 相對路徑），例如：
 
 ```bash
-python3 -m http.server -d /Users/paul/tai/taiguanglin.github.io 8000
+python3 -m http.server -d ~/tai/taiguanglin.github.io 8000
 # → http://localhost:8000/audio_map2/
 ```
 

@@ -10,8 +10,8 @@
 | 來源 | 路徑 |
 |------|------|
 | 電子書 | `ebook/04|07|08|09|10.html`（h2 播放鈕 `data-audio` 對應音檔 basename） |
-| 音檔 | `/Users/paul/tai/audio/jiangjing/<basename>.opus`（ffprobe 讀時長，可缺） |
-| 字幕 | `/Users/paul/tai/audio/srt/jiangjing/<basename>.srt`（**缺檔直接跳過該講**，可重跑補） |
+| 音檔 | `~/tai/audio/jiangjing/<basename>.opus`（ffprobe 讀時長，可缺） |
+| 字幕 | `~/tai/audio/srt/jiangjing/<basename>.srt`（**缺檔直接跳過該講**，可重跑補） |
 | 系列↔講次↔basename | `tool/books2ebook/audio_map.py` 的 `AUDIO_MAP` |
 
 五系列：`ganen`(1講） / `sishierzhang`(14) / `lengqie`(42) / `liuzutanjing`(27) / `lengyanjing`(21，含楞严咒長咒語段落）。

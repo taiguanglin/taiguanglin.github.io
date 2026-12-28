@@ -53,7 +53,7 @@ pip install --prefer-binary -r requirements.txt
 
 ```bash
 source .venv/bin/activate
-python transcribe.py "/Users/paul/Documents/2026答疑音频/2026年1月5日Tai師父微信公眾號答疑.mp3"
+python transcribe.py "$HOME/Documents/2026答疑音频/2026年1月5日Tai師父微信公眾號答疑.mp3"
 ```
 
 指定輸出檔基底（會自動加 `.srt`、`.txt`）：
@@ -67,7 +67,7 @@ python transcribe.py input.mp3 -o /tmp/out
 
 ```bash
 source .venv/bin/activate
-python batch_transcribe.py "/Users/paul/Documents/2026答疑音频"
+python batch_transcribe.py "$HOME/Documents/2026答疑音频"
 ```
 
 - 依檔案大小由小到大處理（先看到結果）

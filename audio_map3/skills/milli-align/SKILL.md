@@ -18,7 +18,7 @@ description: >-
 腳本（`scripts/`，全部用 `tool/sense_voice/.venv/bin/python`）：**`boundary_walk.py`
 （邊界走查證據器，主力）**、`seq_align.py`（metric/final 提案＝線索；chars 模式輔助）、
 `clip_probe.py`（掉字區切片）、`milli_refine.py`（套用正典，勿在 /tmp 重建）、
-`milli_audit.py`、`zero_audit.py`、`batch_verify.py`、`win.py`、`golden_offsets.py`。
+`milli_audit.py`、`zero_audit.py`、`batch_verify.py`、`win.py`、`golden_offsets.py`、`zero_probe.py`（候選零寬段的字級證據快照：anchor 前後字流與下段開頭，用來判斷假 zero）、`series_cls.py`（泛化各講經系列的 ebook cls 載入：`lecture_cls(series, lecture)`）。
 
 逐講實戰紀錄（L5–L42 舊方法時代的全部數據與案例）→ [`HISTORY.md`](HISTORY.md)。
 
