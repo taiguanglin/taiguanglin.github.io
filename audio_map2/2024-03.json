@@ -31964,7 +31964,7 @@
           "end_label": "00:15:38.600",
           "confidence": 0.85,
           "status": "manual",
-          "notes": "answer_opening | ok | anchor:字級 opus/mp3 921.34/921.36 | anchor:字級 manual | anchor:字級 opus/mp3 921.29/921.33 | 2026-10-18 length-fix：自 #22 搬入本段 block 缺字（249 保留字）；時間窗不動 | 2026-11-30 golden-calib: 921.270→921.170（manual-set；李磊(李雷) 921.32；lead≤0.15s）",
+          "notes": "answer_opening | ok | anchor:字級 opus/mp3 921.34/921.36 | anchor:字級 manual | anchor:字級 opus/mp3 921.29/921.33 | 2026-10-18 length-fix：自 #22 搬入本段 block 缺字（249 保留字）；時間窗不動 | 2026-11-30 golden-calib: 921.270→921.170（manual-set；李磊(李雷) 921.32；lead≤0.15s） | 2026-12-31 起訖依雙模型重聽更正",
           "srt_preview": "妮莱雅呃，男性爱的供氧总量有限啊，现在医的说的啊，男性有五千次，那就怎么负重磕头啊，",
           "chapter_question_ids": [
             "question-21de2733e6d0"
@@ -31983,7 +31983,17 @@
           "chapter_answer_ids": [
             "answer-2d744ba630d1"
           ],
-          "html_verbatim": true
+          "html_verbatim": true,
+          "parts": [
+            [
+              921.17,
+              938.6
+            ],
+            [
+              981.7,
+              1057.19
+            ]
+          ]
         },
         {
           "questioner": "李磊",
@@ -31991,12 +32001,12 @@
           "q_text": "2、当然我这么问的原因主要还是自己精力以及身体比较一般甚至比较弱鸡，想问下泰师，如果从这个爱的供养的角度，我们要怎么提升自己的身体及精力，有哪些可以操作但是又不杀生太多且不太有悖于修行的有效的提升方法？",
           "answer_text": "这方面的能力，这主要是你的大腿肌肉，看大腿肌肉是性能力。所以你就多磕头。要想变得更强，那就负重磕头，负重五体投地磕头，让大腿更强一点，大腿肌肉更大一点，这样就有了。还有平时得练，平时练提肛运动。\n\n我是不建议杀生的，吃什么补品的方式，这不需要，刚才已经都说了，提肛运动加大腿运动就可以了。",
           "start": 938.6,
-          "end": 1057.19,
+          "end": 981.7,
           "start_label": "00:15:38.600",
-          "end_label": "00:17:37.190",
+          "end_label": "00:16:21.700",
           "confidence": 0.92,
           "status": "manual",
-          "notes": "answer_opening | ok | anchor:字級 manual | anchor:字級 opus/mp3 938.75/938.75 | anchor:字級 opus/mp3 938.78/938.76 | 2026-10-18 length-fix：本段多出的 249 保留字 屬 #21 的 block → 搬出；時間窗不動 | 2026-11-30 golden-calib: 938.700→938.600（agree/head8；opus/mp3 939.03/938.75；lead≤0.15s）",
+          "notes": "answer_opening | ok | anchor:字級 manual | anchor:字級 opus/mp3 938.75/938.75 | anchor:字級 opus/mp3 938.78/938.76 | 2026-10-18 length-fix：本段多出的 249 保留字 屬 #21 的 block → 搬出；時間窗不動 | 2026-11-30 golden-calib: 938.700→938.600（agree/head8；opus/mp3 939.03/938.75；lead≤0.15s） | 2026-12-31 起訖依雙模型重聽更正",
           "srt_preview": "负重磕五体投地得让大腿更强一点，呃，大腿肌肉更大一点。呃，这样就这个就有了，还有平时得练嗯，平时呃练那个提纲运动嗯，提纲运动，还有还有啊，不不能我我是不建议杀生的那个什么吃什么补品来方式的，这不需要的啊，这不需要。刚才已经都说了啊，提纲运动",
           "chapter_question_ids": [
             "question-2cdbb23203b0"
