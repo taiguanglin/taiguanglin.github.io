@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "qa2_data/legacy_redirects.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["anchors", "merged"],
+  "properties": {
+    "anchors": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^(question-[0-9a-f]{12}(-\\d+)?|\\d{4}-\\d{2}-\\d{2}-[a-z]+#(opening|closing))$"
+      }
+    },
+    "merged": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "pattern": "^question-[0-9a-f]{12}(-\\d+)?$" }
+    }
+  }
+}

@@ -88,6 +88,8 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | `ebook/` | **Generated** | 坐禪＋講經系列合集電子書，由 `tool/books2ebook/gen_all.py` 重建。 |
 | `vendor/` | Assets | 自架第三方 JS（OpenCC、three.js）；只升級不改寫。 |
 | `DESIGN.md` | Doc | 非電子書頁面的視覺規格；改 root／`wenda2/`／`stories/` 樣式前先讀。 |
+| `docs/wenda2-redesign/` | Doc | 問答錄2 重新設計的設計文件（`DESIGN.md`）與實作文件（`IMPLEMENTATION.md`）；已完成資料搬遷，現行系統仍以本檔規則為準。 |
+| `qa2_data/` | Source | 問答錄2 新系統的資料（由 `tool/qa2/` 匯入，尚未上線）；規則見 `tool/qa2/README.md`。 |
 | `錯字複查報告_2026-12-22.md`, `search_index_rebuild_research.md` | Doc (archive) | 歷史調查報告，不隨程式碼維護。 |
 
 ### Tools (`tool/`)

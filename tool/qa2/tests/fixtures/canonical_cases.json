@@ -1,0 +1,21 @@
+[
+  {
+    "name": "鍵順序依 schema，其餘依碼位排序",
+    "schema": {
+      "type": "object",
+      "properties": { "b": { "type": "string" }, "a": { "type": "string" } }
+    },
+    "value": { "𠮷": 1, "～": 2, "a": "甲", "10": 3, "2": 4, "b": "乙" },
+    "text": "{\n  \"b\": \"乙\",\n  \"a\": \"甲\",\n  \"10\": 3,\n  \"2\": 4,\n  \"～\": 2,\n  \"𠮷\": 1\n}\n"
+  },
+  {
+    "name": "巢狀參照、空容器、數字與特殊字元",
+    "schema": {
+      "type": "object",
+      "properties": { "parts": { "type": "array", "items": { "$ref": "#/$defs/part" } }, "note": {}, "none": {} },
+      "$defs": { "part": { "type": "object", "properties": { "start": {}, "end": {} } } }
+    },
+    "value": { "none": null, "note": "引號\" 反斜線\\ 換行\n 定位\t <b>&", "parts": [{ "end": 171.35, "start": 10.0 }, {}], "x": [], "y": {} },
+    "text": "{\n  \"parts\": [\n    {\n      \"start\": 10,\n      \"end\": 171.35\n    },\n    {}\n  ],\n  \"note\": \"引號\\\" 反斜線\\\\ 換行\\n 定位\\t <b>&\",\n  \"none\": null,\n  \"x\": [],\n  \"y\": {}\n}\n"
+  }
+]

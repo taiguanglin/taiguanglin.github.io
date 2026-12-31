@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>問答錄2 校對</title>
+    <link rel="stylesheet" href="admin.css">
+    <script type="module" src="js/main.js"></script>
+</head>
+<body>
+    <header class="top">
+        <nav class="tabs" id="tabs" aria-label="功能">
+            <button type="button" data-view="review" aria-current="page">校對</button>
+            <button type="button" data-view="toc">目錄</button>
+            <button type="button" data-view="tags">標籤</button>
+            <button type="button" data-view="publish">發布</button>
+        </nav>
+        <span class="state" id="state" role="status">載入中…</span>
+        <button type="button" class="btn" id="undo" title="復原（U）">復原</button>
+        <button type="button" class="btn primary" id="save" title="存成一次提交（Ctrl／⌘＋S）" disabled>儲存</button>
+        <button type="button" class="btn" id="settings">設定</button>
+        <button type="button" class="btn" id="help" aria-label="快捷鍵說明">?</button>
+    </header>
+    <div id="alerts"></div>
+
+    <main>
+        <section class="view" id="view-review">
+            <aside id="queue-panel">
+                <button type="button" class="btn queue-toggle" id="queue-toggle" aria-expanded="false">佇列</button>
+                <div class="queue-body">
+                    <div class="filters">
+                        <label>佇列<select id="queue"></select></label>
+                        <label>排序<select id="sort"></select></label>
+                        <label>篇<select id="part"></select></label>
+                        <label>尋找<input type="search" id="find" placeholder="暱稱、題目、日期、編號、#標籤" autocomplete="off"></label>
+                    </div>
+                    <p class="count" id="count"></p>
+                    <div class="none" id="none" hidden></div>
+                    <div id="list" tabindex="-1"></div>
+                    <details id="progress-box" open><summary>各篇進度</summary><div id="progress"></div></details>
+                </div>
+            </aside>
+
+            <article id="segment" tabindex="-1" hidden>
+                <header class="seg-head" id="seg-head"></header>
+                <div class="place" id="place"></div>
+                <div id="seg-alerts"></div>
+                <div id="notices"></div>
+                <details id="edges-box"><summary>起訖 <span class="num" id="edges-now"></span></summary><div id="edges"></div></details>
+
+                <div class="stick">
+                <div class="player">
+                    <button type="button" class="btn primary" id="play" data-key="P" title="播放／暫停（P 或空白鍵）">播放</button>
+                    <button type="button" class="btn" id="restart" title="從頭播放（R）">從頭</button>
+                    <button type="button" class="btn" id="last" data-key="L" title="播放最後 3 秒（L）">最後 3 秒</button>
+                    <input type="range" id="seek" min="0" max="1" step="0.01" value="0" aria-label="播放位置">
+                    <span class="time" id="time"></span>
+                    <label class="rate">速度<select id="rate"></select></label>
+                </div>
+                <div class="pane-tabs" id="pane-tabs" role="tablist">
+                    <button type="button" data-pane="verbatim">口語稿</button>
+                    <button type="button" data-pane="book" aria-current="true">書稿</button>
+                    <button type="button" data-pane="compare">對照</button>
+                </div>
+                </div>
+                <div class="panes" id="panes" data-pane="book">
+                    <section class="pane" data-name="verbatim">
+                        <h2>口語稿 <button type="button" class="link" id="verbatim-edit">修正錯字</button></h2>
+                        <h3>提問</h3>
+                        <div class="text" id="verbatim-q-text"></div>
+                        <textarea id="verbatim-q" aria-label="口語稿提問" hidden></textarea>
+                        <h3>回答</h3>
+                        <div class="text" id="verbatim-a-text"></div>
+                        <textarea id="verbatim-a" aria-label="口語稿回答" hidden></textarea>
+                        <div id="images"></div>
+                    </section>
+                    <section class="pane" data-name="book">
+                        <h2>書稿 <span id="book-status"></span> <button type="button" class="link" id="from-verbatim" title="B">以口語稿為底</button></h2>
+                        <h3>提問</h3>
+                        <textarea id="book-q" aria-label="書稿提問"></textarea>
+                        <h3>回答</h3>
+                        <textarea id="book-a" aria-label="書稿回答"></textarea>
+                    </section>
+                    <section class="pane" data-name="compare">
+                        <h2><select id="compare" aria-label="對照方式">
+                            <option value="verbatim">差異：口語稿 → 書稿</option>
+                            <option value="saved">差異：已儲存 → 目前書稿</option>
+                            <option value="trad">繁體預覽</option>
+                        </select></h2>
+                        <p class="note" id="trad-note" hidden>預覽，以發布結果為準。選取轉錯的字，再按「修正選取的字」。
+                            <button type="button" class="btn small" id="trad-fix">修正選取的字</button></p>
+                        <h3>提問</h3>
+                        <div class="text" id="compare-q"></div>
+                        <h3>回答</h3>
+                        <div class="text" id="compare-a"></div>
+                        <div id="overrides"></div>
+                    </section>
+                </div>
+
+                <section class="fields" id="fields"></section>
+
+                <footer class="actions">
+                    <span class="done" id="done"></span>
+                    <button type="button" class="btn" id="previous" data-key="K" title="上一段（K）">上一段</button>
+                    <button type="button" class="btn" id="action-play" title="播放／暫停">播放</button>
+                    <button type="button" class="btn" id="skip" data-key="J" title="跳過（J）">跳過</button>
+                    <button type="button" class="btn primary" id="approve" data-key="Enter" title="Enter，或輸入文字時按 Ctrl／⌘＋Enter">通過，下一段</button>
+                </footer>
+            </article>
+            <p class="empty" id="empty">載入中…</p>
+        </section>
+
+        <section class="view" id="view-toc" hidden></section>
+        <section class="view" id="view-tags" hidden></section>
+        <section class="view" id="view-publish" hidden></section>
+    </main>
+    <div id="toast" role="status" hidden></div>
+    <noscript>這個頁面需要 JavaScript。</noscript>
+</body>
+</html>

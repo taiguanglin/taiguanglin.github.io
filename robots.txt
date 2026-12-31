@@ -7,6 +7,8 @@ Allow: /
 Disallow: /audio_map/
 Disallow: /audio_map2/
 Disallow: /audio_map3/
+Disallow: /qa2_admin/
+Disallow: /tool/qa2/admin/
 
 # 含 GitHub PAT 輸入欄位，與上面三個校稿工具同一套三守門。
 
