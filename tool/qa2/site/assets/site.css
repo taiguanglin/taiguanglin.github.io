@@ -51,11 +51,13 @@ html:not(.js) .js, html:not(.js) .play, html:not(.js) .mark, html:not(.js) .flip
 .find { display: flex; gap: 8px; margin: 16px 0; }
 .find input { flex: 1; min-width: 0; font-size: 17px; padding: 8px 16px; border: 1px solid var(--line-deep); border-radius: 999px; background: var(--surface); }
 .find button { background: var(--rose); border-color: var(--rose); color: var(--paper); padding: 4px 20px; white-space: nowrap; }
-.crumbs { margin: 20px 0 -16px; font-size: .78em; color: var(--mute); }
+.crumbs { margin: 12px 0 0; font-size: .78em; color: var(--mute); }
 .crumbs span::before { content: '›'; margin: 0 .5em; }
 
 /* 目錄：連結是玫瑰色，只能展開的是墨色；每一列至少 44px */
-.order { display: flex; gap: 8px; margin: 0 0 16px; }
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0 0 16px; }
+.head > * { margin: 0; }
+.order { display: flex; gap: 8px; }
 .order button { min-height: 44px; font-size: 14px; }
 .toc-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }
 .toc-tools input { flex: 1 1 140px; min-width: 0; min-height: 44px; font-size: 16px; padding: 6px 12px; border: 1px solid var(--line-deep); border-radius: 10px; background: var(--surface); }

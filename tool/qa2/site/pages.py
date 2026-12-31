@@ -232,8 +232,8 @@ class Pages:
         crumbs = "".join(f"<span>{escape(t, quote=False)}</span>" for t in path[:-1])
         several = len({s.session[:10] for s in rows}) > 1
         body = (f'<nav class="crumbs"><a href="index{SUFFIX[lang]}.html">{ui["toc_new"]}</a>{crumbs}</nav>\n'
-                f'<h1>{escape(path[-1], quote=False)}</h1>\n<p class="lede">{ui["count"].format(n=len(rows))}</p>\n'
-                 + (self.order_bar(lang) if several else "") +
+                f'<div class="head"><h1>{escape(path[-1], quote=False)}</h1>\n<p class="lede">{ui["count"].format(n=len(rows))}</p>\n'
+                 + (self.order_bar(lang) if several else "") + "</div>\n"
                 '<div class="segs">\n' + "".join(self.segment(s, lang) for s in rows) + "</div>\n"
                 # 首繪前套用讀者選的順序
                 + ("<script>QA2.order()</script>\n" if several else "") +
@@ -248,7 +248,7 @@ class Pages:
         """由瀏覽器載入資料檔組成的頁面。"""
         ui = self.ui[lang]
         form = self.search_form(lang) if kind == "search" else ""
-        body = f'<h1>{ui[title]}</h1>\n{form}<noscript><p class="note">{ui["noscript"]}</p></noscript>\n<div id="app"></div>\n'
+        body = f'<div class="head"><h1>{ui[title]}</h1></div>\n{form}<noscript><p class="note">{ui["noscript"]}</p></noscript>\n<div id="app"></div>\n'
         return self.page(lang, kind, kind, f'{ui[title]}｜{ui["site"]}', ui["lede"], body, index=False)
 
     def share(self) -> str:

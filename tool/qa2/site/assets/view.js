@@ -7,7 +7,7 @@ import { unpack } from './text.js';
 
 const PAGE = 20;
 const box = document.getElementById('app');
-const heading = document.querySelector('h1');
+const heading = document.querySelector('h1'), head = heading.parentElement;       // 標題、段數與排序同一列
 let turn = 0;
 
 // Map.groupBy 與 Set.intersection 在較舊的手機上沒有
@@ -76,8 +76,9 @@ async function legacy(id, at) {
         for (let x = by.get(node.parent); x; x = by.get(x.parent)) path.unshift(h('span', {}, x.title));
         title(node.title, 'legacy');
         side.at('legacy', id);
-        box.append(h('nav', { class: 'crumbs' }, h('a', { href: '#legacy' }, ui.toc_legacy), path), h('p', { class: 'lede' }, count(node.ns.length)));
-        return dated(node.ns, at);
+        box.append(h('nav', { class: 'crumbs' }, h('a', { href: '#legacy' }, ui.toc_legacy), path));
+        head.append(h('p', { class: 'lede' }, count(node.ns.length)));
+        return dated(node.ns, at, head);
     }
     side.at(null);
     await contents('legacy', ui.legacy_note);
@@ -94,7 +95,7 @@ const orderBar = (redraw) => h('div', { class: 'order js', role: 'group', 'aria-
 } }, ['asc', 'desc'].map((x) => h('button', { type: 'button', 'data-order': x }, ui['order_' + x])));
 
 // 可選日期正序或倒序的清單。序號不完全照日期，順序以 sessions.json 為準
-async function dated(numbers, at) {
+async function dated(numbers, at, row) {
     const mine = turn, wanted = new Set(numbers), day = new Map();
     for (const d of await days()) for (const n of d.ns) if (wanted.has(n)) day.set(n, d.key.slice(0, 10));
     if (mine !== turn) return;
@@ -103,12 +104,12 @@ async function dated(numbers, at) {
         return list(QA2.byDate([...day.keys()], (n) => day.get(n)), to);
     };
     if (new Set(day.values()).size > 1) {
-        const bar = orderBar(() => {
+        const kept = box.childNodes.length;
+        row.append(orderBar(() => {
             turn++;             // 停掉還在載入的舊清單
-            while (bar.nextSibling) bar.nextSibling.remove();
+            while (box.childNodes.length > kept) box.lastChild.remove();
             draw();
-        });
-        box.append(bar);
+        }));
     }
     await draw(at);
 }
@@ -118,7 +119,8 @@ async function date(id, at) {
     if (day) {
         title(dayName(id), 'date');
         side.at('date', id);
-        box.append(h('nav', { class: 'crumbs' }, h('a', { href: '#date' }, ui.toc_date)), h('p', { class: 'lede' }, count(day.ns.length)));
+        box.append(h('nav', { class: 'crumbs' }, h('a', { href: '#date' }, ui.toc_date)));
+        head.append(h('p', { class: 'lede' }, count(day.ns.length)));
         const edges = day.opening || day.closing ? await load(`data/day/${id}.${lang}.json`) : {};
         return list(day.ns, at, edges.opening && edge('opening', edges.opening, id), edges.closing && edge('closing', edges.closing, id));
     }
@@ -140,8 +142,9 @@ async function tags(chosen, at) {
             t.name, ' ', h('small', {}, String(t.ns.length))))))));
     if (!picked.length) return;
     const both = picked.map((t) => new Set(t.ns)).reduce((a, b) => new Set([...a].filter((n) => b.has(n))));
-    box.append(h('p', {}, both.size ? count(both.size) : ui.tags_none, ' ', h('a', { href: '#tags' }, ui.clear)));
-    if (both.size) await dated([...both], at);
+    const row = h('div', { class: 'head' }, h('p', {}, both.size ? count(both.size) : ui.tags_none, ' ', h('a', { href: '#tags' }, ui.clear)));
+    box.append(row);
+    if (both.size) await dated([...both], at, row);
 }
 
 async function bookmarks() {
@@ -157,6 +160,7 @@ async function show() {
     const at = args.get('at');
     if (!args.get('legacy') && !args.get('date')) side.at(null);
     box.replaceChildren();
+    head.replaceChildren(heading);
     if (args.has('date')) await date(args.get('date'), at);
     else if (args.has('tags')) await tags(args.get('tags').split(',').filter(Boolean), at);
     else if (args.has('bookmarks')) await bookmarks();
