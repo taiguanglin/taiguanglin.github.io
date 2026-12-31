@@ -55,7 +55,9 @@ html:not(.js) .js, html:not(.js) .play, html:not(.js) .mark, html:not(.js) .flip
 .crumbs span::before { content: '›'; margin: 0 .5em; }
 
 /* 目錄：連結是玫瑰色，只能展開的是墨色；每一列至少 44px */
-.head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0 0 16px; }
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 16px; margin: 2px 0 8px; }
+.head:first-child { margin-top: 12px; }
+#app > .crumbs { margin: 0 0 8px; }
 .head > * { margin: 0; }
 .order { display: flex; gap: 8px; }
 .order button { min-height: 44px; font-size: 14px; }
