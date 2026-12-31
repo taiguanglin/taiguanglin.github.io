@@ -1277,10 +1277,30 @@ def _merge_recited_together(blocks):
     return out
 
 
+# 部首補充區（U+2E80–U+2EFF）沒有 NFKC 對應，需自行對照（壇經第 6 講）。
+_CJK_RADICALS = str.maketrans("⻙⻅⻝⻘⻩⻓⻆⻬⻰⻔⻚⻄", "韦见食青黄长角齐龙门页西")
+_CJK_SPACE_RE = re.compile(
+    r"(?<=[\u4e00-\u9fff“”，。、？；：！]) +(?=[\u4e00-\u9fff“”，。、？；：！])")
+
+
+def _tidy_blocks(blocks):
+    """壇經／楞嚴收尾：部首字碼換回通用漢字，去掉中文字間的空格、疊字標點與段尾的開引號。"""
+    for b in blocks:
+        if b["kind"] in ("para", "quote"):
+            t = _CJK_SPACE_RE.sub("", b["text"].translate(_CJK_RADICALS))
+            b["text"] = re.sub(r"([，。])\1+", r"\1", t)
+    # 開引號落在段尾時移到下一段開頭
+    for a, b in zip(blocks, blocks[1:]):
+        if a["kind"] in ("para", "quote") and b["kind"] in ("para", "quote") and len(a["text"]) > 1:
+            t = a["text"].rstrip("“‘")
+            a["text"], b["text"] = t, a["text"][len(t):] + b["text"]
+
+
 def parse_liuzutanjing(ctx):
     _parse_jiangjing(ctx)
     ctx.blocks = _merge_sutra_clauses(_fix_inline_sutra_layout(ctx.blocks))
     ctx.blocks = _merge_recited_together(ctx.blocks)
+    _tidy_blocks(ctx.blocks)
     return True
 
 
@@ -1290,6 +1310,7 @@ def parse_lengyanjing(ctx):
         # 與六祖相同：只合併相鄰經文／講解，段落總字數不變；
         # 超過 120 段的講次逐級收斂到 ≤130，其他講次完全不動。
         ctx.blocks = _merge_sutra_clauses(ctx.blocks, series="lengyanjing")
+        _tidy_blocks(ctx.blocks)
     return ok
 
 

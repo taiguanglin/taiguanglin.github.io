@@ -157,7 +157,7 @@ tool/word_audio_map2/.venv/bin/python tool/books2ebook/fix_lengyan_dropped_glyph
 - 系統字型是 TTC（數 MB），內嵌前先用 fontTools（`tool/fonts/.pylibs`）裁成
   只剩用到的字形，否則 PDF 會從 7.6MB 暴增到 30MB 以上。
 - 工具**冪等**：修完再跑會顯示「無須修正」。
-- 守門：`tests/test_lengyanjing_dropped_glyphs.py`（文字層有「孛×10、憫×1」＋
+- 守門：`tests/test_lengyanjing_dropped_glyphs.py`（文字層有「孛×11、犹恃㤭怜」，2026-12-31 勘誤後＋
   全書不再有圖片化的掉字）。
 
 ⚠️ 改完原檔 PDF 一定要跟著跑：`sync_para_pids.py --series lengyanjing --apply`
