@@ -140,6 +140,7 @@ details[open] > summary > .peek, .side .peek { display: none; }
 .play .len { font-size: 13px; font-variant-numeric: tabular-nums; }
 .badge { font-size: 13px; line-height: 1.5; color: var(--mute); border: 1px solid var(--line-deep); border-radius: 6px; padding: 1px 8px; }
 /* 平時只是文字「書稿 ⇄」，滑鼠移上去或鍵盤選到才變成按鈕「切換成口語稿」 */
+.seg .badge { margin-left: auto; }
 .flip { font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
 .flip::after { content: '⇄' / ''; margin-left: 5px; }
 .flip .to { display: none; }

@@ -219,6 +219,7 @@ async function reading() {
     // 單段切換：只換這一段，按鈕留在原位，焦點不丟
     await tab.go(`/qa2/${busy}`, SEGS);
     const button = `document.getElementById('${id}').querySelector('.flip')`;
+    check(await tab.eval(`Math.abs(${button}.getBoundingClientRect().right - ${button}.parentElement.getBoundingClientRect().right) < 1`), '書稿與口語稿的切換靠右');
     for (const want of ['verbatim', 'book', 'verbatim', 'book']) {
         const spot = await tab.eval(`(${button}.scrollIntoView({ block: 'center' }), ${button}.getBoundingClientRect().top)`);
         await tab.eval(`${button}.click()`);

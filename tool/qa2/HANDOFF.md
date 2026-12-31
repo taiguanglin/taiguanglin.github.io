@@ -39,7 +39,7 @@
 | 首頁放師父的序言，預設收合 | `site/pages.py` 的 `prefaces()`，原生 `<details>`；內容在 `qa2_data/book/front_matter/`，匯入時漏掉的 4 處追蹤修訂文字已補 |
 | 可選日期正序或倒序 | 新目錄各節、舊 12 章、標籤頁的段落上方有「日期正序／日期倒序」，選擇記在瀏覽器（`qa2-order`）；同一天的段落維持原順序。只有一個日期的清單不顯示按鈕。排序在 `site/assets/prepaint.js` 的 `byDate()` |
 | 段落照日期排列 | 讀者網站預設由舊到新；`toc.new_order`（範本或管理員排的順序）只用在匯出的書，見 `export/content.py` 的 `segs()` |
-| 預設書稿，點「書稿」才切到口語稿 | 每段頂端一顆，平時是文字，滑鼠移上去或鍵盤選到時變成按鈕；觸控裝置一直有框線 |
+| 預設書稿，點「書稿」才切到口語稿 | 每段頂端右側一顆，平時是文字，滑鼠移上去或鍵盤選到時變成按鈕；觸控裝置一直有框線 |
 | 不要總開關 | 已移除；`?mode=verbatim` 只套用在分享連結指向的那一段 |
 
 書籤頁仍是「最近加入的在前」，沒有改成照日期。使用者若要改，在 `site/assets/view.js` 的 `bookmarks()`。
@@ -67,7 +67,7 @@ $PY tool/qa2/schema/check_data.py
 $PY tool/qa2/tests/fixtures/site_data.py tool/qa2/build/sample-data
 $PY tool/qa2/site/build.py --data tool/qa2/build/sample-data --out tool/qa2/build/sample
 $PY tool/qa2/site/build.py
-node tool/qa2/site/browser_check.mjs tool/qa2/build/site tool/qa2/build/sample   # 應為 198 項全過
+node tool/qa2/site/browser_check.mjs tool/qa2/build/site tool/qa2/build/sample   # 應為 199 項以上全過
 $PY tool/qa2/site/accept.py                 # 約 5 分鐘，執行中不要改檔案
 $PY -m pytest tool/qa2/tests -q
 python3 tool/check_all.py --pytest
