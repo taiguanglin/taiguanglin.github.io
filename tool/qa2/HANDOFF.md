@@ -154,9 +154,8 @@ $PY tool/qa2/schema/check_data.py
 
 ## 6. 其他待辦
 
-- **重建網站：** `source_commit` 在 `qa2_data/` 提交前是 `null`，提交後要重跑 `site/build.py` 才有值。
-- **查證音頻更正：** 提交 `60b3164`（2026-12-31）修正了 14 處問答錄2 音頻範圍，還沒確認是否已反映在 `qa2_data/`。逐筆比對，不可整批覆蓋。
-- **看截圖：** 先前的模型不能讀圖；現有截圖拍於加入日期排序按鈕之前，要先重拍。能讀圖的模型請看 `build/shots/`，先看 `mobile-dark-2-index-open.png`、`mobile-light-5-section-toc.png`、`desktop-light-4-section.png`。重拍：`SHOTS=tool/qa2/build/shots node tool/qa2/site/browser_check.mjs tool/qa2/build/site`。
+- **音頻更正已查證：** 提交 `60b3164` 在 `audio_map*/` 改動時間的 13 段，`qa2_data/` 都已是更正後的數值，不必再處理。
+- **看截圖：** 先前的模型不能讀圖；截圖已在 2027-01-01 07:48 重拍，含日期排序按鈕。能讀圖的模型請看 `build/shots/`，先看 `mobile-dark-2-index-open.png`、`mobile-light-5-section-toc.png`、`desktop-light-4-section.png`。重拍：`SHOTS=tool/qa2/build/shots node tool/qa2/site/browser_check.mjs tool/qa2/build/site`。
 - **匯出：** `build/export/` 的 `pdf/`、`epub/`、`html/` 是 2027-01-01 00:03 的舊版，對外提供前要重匯。EPUB 要跑一次 epubcheck（這台電腦沒有可用的 Java）。
 - **未測：** 實體手機、Safari、Firefox、螢幕報讀器、微信內建瀏覽器。
 - **已知小問題：** 手機播放跨檔錄音時檔名被擠得很窄；舊 12 章有兩個節點既有段落又可展開，部分報讀器可能讀不出連結。
