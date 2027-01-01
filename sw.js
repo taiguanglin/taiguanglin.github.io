@@ -17,10 +17,16 @@
  * 這三個審核 UI 的 assets），而靜態資產是 cache-first：改到這些檔案時必須同時換 VERSION，
  * 否則已經裝了 SW 的瀏覽器會繼續吃舊快取、看不到修正。
  * VERSION 換掉 → activate 刪掉舊 cache ＋ clients.claim()。
+ *
+ * ⚠️ `cacheFirst()` 必須用「完整網址（含 ?v=）」查快取，不可 ignoreSearch：
+ * qa2 的 JS/CSS 網址帶內容雜湊 ?v=xxxx（見 tool/qa2/site/build.py），
+ * 舊版用 ignoreSearch 會讓新 ?v= 仍命中舊版檔案——HTML 已更新、prepaint.js
+ * 卻還是舊版，首繪就拋 TypeError（2027-01-01 事故：.from 已移除、舊 JS 仍讀
+ * `.from.hash`），版面也吃到舊 CSS，要 Cmd+Shift+R 才恢復。
  */
 'use strict';
 
-var VERSION = 'v1-2026-10k';
+var VERSION = 'v1-2027-01-01';
 var STATIC_CACHE = 'tgl-ebook-static-' + VERSION;
 var PAGES_CACHE = 'tgl-ebook-pages-' + VERSION;
 
@@ -70,7 +76,8 @@ function networkFirst(request, cacheName) {
 }
 
 function cacheFirst(request) {
-  return caches.match(request, { ignoreSearch: true }).then(function (cached) {
+  /* 不可 ignoreSearch：帶 ?v= 的資產必須把查詢字串當成快取鍵的一部分 */
+  return caches.match(request).then(function (cached) {
     if (cached) return cached;
     return fetch(request).then(function (resp) {
       /* ⚠️ clone 必須在「把 resp 交還頁面」之前同步做：放進 caches.open()
