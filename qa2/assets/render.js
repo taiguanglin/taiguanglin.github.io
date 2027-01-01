@@ -1,5 +1,5 @@
 // 資料檔與畫面元件。段落結構與 pages.py 的 segment() 相同；所有文字一律以文字節點插入。
-import UI from './ui.js?v=abb7fdde08';
+import UI from './ui.js?v=2fb25af09d';
 
 export const lang = document.documentElement.dataset.page === 's' ? QA2.lang : document.documentElement.dataset.lang;
 export const ui = UI[lang];
@@ -111,7 +111,7 @@ export function segment(r, mode, tags = new Map()) {
     const who = r.anon ? ui.anonymous : r.who || ui.asker;
     const when = (r.asked || r.day.slice(0, 10)) + (r.time ? ' ' + r.time : '');
     return h('article', { class: 'seg', id: r.id, 'data-n': r.n, 'data-day': r.day, 'data-shown': kind },
-        h('div', { class: 'bar' }, h('span', { class: 'when' }, when), playButton(r.parts), flipButton(r.status, kind, name) || badge(name)),
+        h('div', { class: 'bar' }, playButton(r.parts), h('span', { class: 'when' }, when), flipButton(r.status, kind, name) || badge(name)),
         h('div', { class: 'q' }, paragraphs(q || ui.empty_q, who + ui.colon), figures(r, ['q'])),
         h('div', { class: 'a' }, paragraphs(a || ui.empty_a, ui.answerer + ui.colon), figures(r, ['a', 'after'])),
         h('div', { class: 'meta' }, (r.tags || []).map((t) => h('a', { class: 'tag', href: `view${suffix}.html#tags=${t}` }, tags.get(t) || t)),

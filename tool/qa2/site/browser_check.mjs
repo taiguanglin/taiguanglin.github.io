@@ -237,6 +237,7 @@ async function reading() {
     check(new Set(oldest.map((r) => r[0])).size > 1 && oldest.every((r, i) => !i || oldest[i - 1][0] <= r[0]), '預設日期正序');
     await tab.run('Emulation.setDeviceMetricsOverride', { width: 1280, height: 900, deviceScaleFactor: 1, mobile: false });
     check(await tab.eval(`(([a, b]) => b.top < a.bottom && b.left > a.right)(['.head h1', '.head .order'].map((x) => document.querySelector(x).getBoundingClientRect()))`), '寬螢幕上標題與日期排序同一行');
+    check(await tab.eval(`Math.abs(document.querySelector('.head .order').getBoundingClientRect().right - document.querySelector('.head').getBoundingClientRect().right) < 1`), '寬螢幕上日期排序靠右');
     check(await tab.eval(`document.querySelector('.crumbs').getBoundingClientRect().bottom <= document.querySelector('h1').getBoundingClientRect().top`), '標題沒有蓋住上方路徑');
     await tab.run('Emulation.setDeviceMetricsOverride', { width: SIZES.手機[0], height: SIZES.手機[1], deviceScaleFactor: 1, mobile: true });
     await tab.click('[data-order="desc"]');

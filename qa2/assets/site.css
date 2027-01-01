@@ -59,7 +59,7 @@ html:not(.js) .js, html:not(.js) .play, html:not(.js) .mark, html:not(.js) .flip
 .head:first-child { margin-top: 12px; }
 #app > .crumbs { margin: 0 0 8px; }
 .head > * { margin: 0; }
-.order { display: flex; gap: 8px; }
+.order { display: flex; gap: 8px; margin-left: auto; }
 .order button { min-height: 44px; font-size: 14px; }
 .toc-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }
 .toc-tools input { flex: 1 1 140px; min-width: 0; min-height: 44px; font-size: 16px; padding: 6px 12px; border: 1px solid var(--line-deep); border-radius: 10px; background: var(--surface); }

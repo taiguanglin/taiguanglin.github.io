@@ -178,11 +178,13 @@ def test_top_level_of_the_directory_comes_from_the_data(tmp_path):
 def test_segment_meta_and_time(built):
     files, _, _ = built
     one = article(files["t-one-a.html"], 1)
-    assert '<span class="when">2025-01-01 10:27</span><button type="button" class="play"' in one
+    assert '</button><span class="when">2025-01-01 10:27</span>' in one
+    assert one.index('<button type="button" class="play"') < one.index('<span class="when">')
     assert '（2025-01-01）' not in one and 'class="from"' not in one and 'class="file"' not in one
     assert one.index('class="acts"') > one.index('class="meta"') and one.count('class="acts"') == 1
     two = article(files["t-one-a.html"], 2)
-    assert '<span class="when">2025-01-01</span><button type="button" class="play"' in two
+    assert '</button><span class="when">2025-01-01</span>' in two
+    assert two.index('<button type="button" class="play"') < two.index('<span class="when">')
     assert '（2025-01-01）' not in two
     assert rows(files, "s")[1]["time"] == "10:27" and rows(files, "s")[2]["time"] is None
 

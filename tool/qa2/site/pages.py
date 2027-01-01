@@ -108,7 +108,7 @@ class Pages:
                        for t in seg.tags)
         return (
             f'<article class="seg"{attrs(id=seg.id, data_n=seg.n, data_day=seg.session, data_shown=kind)}>'
-            f'<div class="bar"><span class="when">{escape(when, quote=False)}</span>{self.play(seg.parts, ui)}{label}</div>'
+            f'<div class="bar">{self.play(seg.parts, ui)}<span class="when">{escape(when, quote=False)}</span>{label}</div>'
             f'<div class="q">{self.paragraphs(q or ui["empty_q"], name + ui["colon"])}{self.figures(seg, ("q",))}</div>'
             f'<div class="a">{self.paragraphs(a or ui["empty_a"], ui["answerer"] + ui["colon"])}{self.figures(seg, ("a", "after"))}</div>'
             f'<div class="meta">{tags}<div class="acts"><button type="button" class="mark">{ui["mark"]}</button>'
