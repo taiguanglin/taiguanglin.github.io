@@ -285,11 +285,14 @@ async function reading() {
     const desk = await Tab.open(SIZES.桌面);
     await desk.go('/qa2/' + busy, SEGS);
     const words = `document.querySelector('[id="${id}"] .flip').textContent`;
+    const border = `getComputedStyle(document.querySelector('[id="${id}"] .flip')).borderColor`;
     const spot = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
+    const dry = await desk.eval(border);
     check(await desk.eval(words) === '书稿', '切換鈕顯示目前文字');
     await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot[0], y: spot[1] });
     await sleep(150);
     check(await desk.eval(words) === '书稿', '滑鼠移上去不會變成切換按鈕', await desk.eval(words));
+    check(await desk.eval(border) === dry, '滑鼠移上去不改變邊框顏色', await desk.eval(border));
     await desk.press(spot[0], spot[1]);
     await desk.until(`document.getElementById('${id}').dataset.shown === 'verbatim'`, '滑鼠按下切換');
     await desk.go('/qa2/index.html');

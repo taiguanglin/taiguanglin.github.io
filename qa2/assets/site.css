@@ -149,6 +149,7 @@ details[open] > summary > .peek, .side .peek { display: none; }
 .when { font-size: 13px; line-height: 1.7; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .flip { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
 .flip::after { content: '⇄' / ''; }
+.flip:hover { border-color: transparent; }
 .flip:focus-visible { color: var(--rose-deep); background: var(--surface); border-color: var(--rose); }
 /* 觸控裝置沒有滑鼠移上去這一步，一直看得出是按鈕 */
 @media (hover: none) {
