@@ -147,26 +147,23 @@ details[open] > summary > .peek, .side .peek { display: none; }
 /* 平時只是文字「書稿 ⇄」，滑鼠移上去或鍵盤選到才變成按鈕「切換成口語稿」 */
 .seg .badge { margin-left: auto; }
 .when { font-size: 13px; line-height: 1.7; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.flip { display: inline-grid; grid-template-columns: 1fr 5px auto; align-items: center; column-gap: 0; font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; min-width: 6em; text-align: center; pointer-events: none; }
+.flip { display: inline-grid; grid-template-columns: 1fr 5px auto; align-items: center; column-gap: 0; font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; text-align: center; pointer-events: none; }
 /* 文字與 ⇄ 中間的 5px 空格也要吃滑鼠事件，游標經過時才不會閃掉按鈕外觀 */
 .flip::before { content: ''; grid-area: 1 / 2; align-self: stretch; pointer-events: auto; }
 .flip::after { content: '⇄' / ''; grid-area: 1 / 3; }
-/* 兩種文字疊在同一格：寬度固定為較長的那一個，切換與滑鼠移上去都不會讓按鈕變寬而擠動版面 */
+/* 只量目前顯示的文字，不預留另一種文字的寬度；按鈕靠右，切換時由左側伸縮 */
 .flip > span { grid-area: 1 / 1; justify-self: end; white-space: nowrap; pointer-events: auto; }
 .flip::after { pointer-events: auto; }
-.flip .to { visibility: hidden; }
+.flip .to { display: none; }
 .flip:focus-visible { color: var(--rose-deep); background: var(--surface); border-color: var(--rose); }
-.flip:focus-visible .now { visibility: hidden; }
-.flip:focus-visible .to { visibility: visible; }
 @media (hover: hover) {
   .flip:hover { color: var(--rose-deep); background: var(--surface); border-color: var(--rose); }
-  .flip:hover .now { visibility: hidden; }
-  .flip:hover .to { visibility: visible; }
+  .flip:focus-visible .now, .flip:hover .now { display: none; }
+  .flip:focus-visible .to, .flip:hover .to { display: block; }
 }
 /* 觸控裝置沒有滑鼠移上去這一步，一直看得出是按鈕 */
 @media (hover: none) {
   .flip { border-color: var(--line-deep); }
-  .flip .to { display: none; }
 }
 .badge-near { background: var(--tint); }
 .seg p, .edge p { margin: .5em 0; }

@@ -221,6 +221,7 @@ async function reading() {
     const button = `document.getElementById('${id}').querySelector('.flip')`;
     check(await tab.eval(`Math.abs(${button}.getBoundingClientRect().right - ${button}.parentElement.getBoundingClientRect().right) < 1`), '書稿與口語稿的切換靠右');
     check(await tab.eval(`(() => { const b = ${button}, cs = getComputedStyle(b), n = b.querySelector('.now').getBoundingClientRect(); const want = b.getBoundingClientRect().right - parseFloat(cs.paddingRight) - parseFloat(getComputedStyle(b, '::after').width) - parseFloat(getComputedStyle(b, '::before').width); return Math.abs(n.right - want) < 2; })()`), '書稿與口語稿文字靠右貼近⇄');
+    check(await tab.eval(`(() => { const b = ${button}, cs = getComputedStyle(b), n = b.querySelector('.now').getBoundingClientRect(); const want = b.getBoundingClientRect().left + parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft); return Math.abs(n.left - want) < 2; })()`), '文字左邊不預留「口語稿」的空白');
     for (const want of ['verbatim', 'book', 'verbatim', 'book']) {
         const spot = await tab.eval(`(${button}.scrollIntoView({ block: 'center' }), ${button}.getBoundingClientRect().top)`);
         await tab.eval(`${button}.click()`);

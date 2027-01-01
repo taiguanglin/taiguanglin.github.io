@@ -1,8 +1,8 @@
 // 頁面共用功能：語言、閱讀設定、文字模式、書籤、分享、播放器；再依頁型載入內容。
-import { shard } from './text.js?v=ffcffb6d4f';
-import { h, ui, lang, suffix, fill, load, records, segment, tagNames } from './render.js?v=ffcffb6d4f';
-import { mountPlayer } from './player.js?v=ffcffb6d4f';
-import { enhance, mountSide } from './toc.js?v=ffcffb6d4f';
+import { shard } from './text.js?v=abda6beb85';
+import { h, ui, lang, suffix, fill, load, records, segment, tagNames } from './render.js?v=abda6beb85';
+import { mountPlayer } from './player.js?v=abda6beb85';
+import { enhance, mountSide } from './toc.js?v=abda6beb85';
 
 const root = document.documentElement;
 const params = new URLSearchParams(location.search);
@@ -194,7 +194,7 @@ if (kind === 's') {
     ready.then(jump);
     addEventListener('hashchange', jump);
 } else if (kind === 'view') {
-    import('./view.js?v=ffcffb6d4f').then((m) => m.start());
+    import('./view.js?v=abda6beb85').then((m) => m.start());
 } else if (kind === 'search') {
-    import('./find.js?v=ffcffb6d4f').then((m) => m.start());
+    import('./find.js?v=abda6beb85').then((m) => m.start());
 }
