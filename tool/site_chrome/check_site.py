@@ -42,11 +42,17 @@ NOINDEX_PAGES = (
     "audio_map/index.html",
     "audio_map2/index.html",
     "audio_map3/index.html",
+    # 問答錄2 校對網站（發布產物與產生器目錄各一份；無權杖不能寫入，
+    # 但任何人都能打開，故與校稿工具同一套三守門）
+    "qa2_admin/index.html",
+    "tool/qa2/admin/index.html",
 )
 ROBOTS_TXT_DISALLOW = (
     "/audio_map/",
     "/audio_map2/",
     "/audio_map3/",
+    "/qa2_admin/",
+    "/tool/qa2/admin/",
 )
 # 兩套電子書的輸出目錄（建置產物；SEO 守門針對產物，不針對產生器）
 EBOOK_DIRS = ("wenda2_ebook", "ebook")

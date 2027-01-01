@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "qa2_data/tags.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tags"],
+  "properties": {
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "group", "definition", "synonyms"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^tag-[0-9a-z-]+$" },
+          "name": { "type": "string" },
+          "group": { "type": "string" },
+          "definition": { "type": "string" },
+          "synonyms": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "qa2_data/toc/{new,legacy}.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "nodes"],
+  "properties": {
+    "name": { "type": "string", "enum": ["new", "legacy"] },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "parent", "order"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[tl]-[0-9a-z-]+$" },
+          "title": { "type": "string" },
+          "parent": { "type": ["string", "null"] },
+          "order": { "type": "integer", "minimum": 1 }
+        }
+      }
+    }
+  }
+}

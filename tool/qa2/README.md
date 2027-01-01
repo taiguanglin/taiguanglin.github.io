@@ -1,7 +1,8 @@
 # qa2：問答錄2 新系統
 
 設計與各階段驗收條件見 `docs/wenda2-redesign/`，**目前進度與接手步驟見 `HANDOFF.md`**。
-資料搬遷、讀者網站、管理員網站、匯出的程式都已完成，但都還沒上線；
+資料搬遷、讀者網站、管理員網站、匯出的程式都已完成；讀者網站已發布到根目錄 `qa2/`
+（<https://taiguanglin.info/qa2/>），校對網站已發布到 `qa2_admin/`（<https://taiguanglin.info/qa2_admin/>）；
 現行電子書仍由 `tool/word2ebook/` 產生。
 
 - `site/`：讀者網站與搜尋，見 `site/README.md`。

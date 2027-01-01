@@ -1,7 +1,7 @@
 # qa2/admin：校對網站
 
 讀寫 `qa2_data/` 的純前端頁面。需求見 `docs/wenda2-redesign/DESIGN.md` §8、§10，驗收見 `IMPLEMENTATION.md` §6.2。
-尚未上線；上線時用 `build.py --out qa2_admin` 複製到公開目錄。
+已上線到 `https://taiguanglin.info/qa2_admin/`；更新時用 `build.py --out qa2_admin` 複製到根目錄公開目錄。
 
 | 路徑 | 用途 |
 |---|---|

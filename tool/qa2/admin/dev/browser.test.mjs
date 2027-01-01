@@ -24,6 +24,8 @@ after(async () => {
 async function site(files = fixture()) {
     const github = new MockGitHub(files);
     const overlay = new Map([...files].map(([path, text]) => ['/' + path, text]));
+    // 明確 404：不讓磁碟上的 qa2/（發布產物）影響「尚未發布」的測試前提。
+    overlay.set('/qa2/build_manifest.json', null);
     const at = await serve({ github, overlay, audio: silence(60) });
     sites.push(at);
     return { ...at, github, overlay, page: at.origin + '/tool/qa2/admin/' };

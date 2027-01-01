@@ -52,7 +52,8 @@ function sendRange(request, response, size, type, open) {
     else open(from, to, response);
 }
 
-// overlay：網址路徑 → 文字或 Buffer，優先於磁碟上的檔案。audio：代替所有 .opus 的 Buffer。
+// overlay：網址路徑 → 文字或 Buffer，優先於磁碟上的檔案；值為 null 代表明確 404、
+// 不回退磁碟（讓測試不受工作樹中是否已有發布產物影響）。audio：代替所有 .opus 的 Buffer。
 export async function serve({ port = 0, github, overlay = new Map(), audio = null, log = [] }) {
     const server = createServer(async (request, response) => {
         const url = new URL(request.url, 'http://local');
@@ -74,6 +75,7 @@ export async function serve({ port = 0, github, overlay = new Map(), audio = nul
             return;
         }
         const type = TYPES[extname(path)] || 'application/octet-stream';
+        if (overlay.has(path) && overlay.get(path) === null) { response.writeHead(404).end(); return; }
         const given = overlay.get(path) ?? (audio && path.endsWith('.opus') ? audio : null);
         if (given !== null) {
             const data = Buffer.from(given);

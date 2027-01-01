@@ -57,6 +57,10 @@ EBOOK_DIRS = {
 # 問答錄主題目錄（wenda2/ 是手工維護的 12 章 TOC 頁，非電子書產物）
 WENDA2_DIR = "wenda2"
 
+# 問答錄2 新讀者網站（tool/qa2/site/build.py 的產物；view／search／s 等
+# noindex 頁由 _is_indexable 自動跳過，qa2_admin/ 一律不收錄）
+QA2_DIR = "qa2"
+
 
 def _dirty_paths() -> set[str]:
     """工作樹中尚未提交（修改／新增／刪除）的檔案相對路徑。
@@ -164,6 +168,21 @@ def _wenda2_entries() -> list[tuple[str, str, str]]:
     return entries
 
 
+def _qa2_entries() -> list[tuple[str, str, str]]:
+    """qa2/ 讀者網站的可索引頁（index.html 的 canonical 是 /qa2/，跟隨它）。"""
+    entries: list[tuple[str, str, str]] = []
+    folder = ROOT / QA2_DIR
+    if not folder.is_dir():
+        return entries
+    for path in sorted(folder.glob("*.html")):
+        if not _is_indexable(path):
+            continue
+        rel = f"{QA2_DIR}/{path.name}"
+        site_path = f"/{QA2_DIR}/" if path.name == "index.html" else f"/{rel}"
+        entries.append((rel, path.stem, site_path))
+    return entries
+
+
 def build_sections() -> list[tuple[str, list[tuple[str, str, str]]]]:
     """組出 (區段標題, [(來源檔, 註解, 站台路徑)])。"""
     sections: list[tuple[str, list[tuple[str, str, str]]]] = [
@@ -172,6 +191,7 @@ def build_sections() -> list[tuple[str, list[tuple[str, str, str]]]]:
     ]
     for dirname, title in EBOOK_DIRS.items():
         sections.append((title, _ebook_entries_for_dir(dirname)))
+    sections.append(("問答錄2 讀者網站", _qa2_entries()))
     sections.append(("實修故事（逐篇 HTML）", _story_entries()))
     return [(title, items) for title, items in sections if items]
 

@@ -1,6 +1,6 @@
 # 問答錄2 新系統：進度與接手步驟
 
-更新：2027-01-01 07:50。給接手的人或模型。先讀本檔，再讀 `README.md`；要改規則時才讀 `docs/wenda2-redesign/DESIGN.md`。
+更新：2027-01-01 08:45。給接手的人或模型。先讀本檔，再讀 `README.md`；要改規則時才讀 `docs/wenda2-redesign/DESIGN.md`。
 一律用正體中文回覆使用者，程式註解照周圍檔案的寫法。
 
 ## 0. 不可做的事
@@ -24,8 +24,8 @@
 | 2 準則、試稿、目錄、標籤 | 完成，使用者 2027-01-01 同意 |
 | 消業篇 12 條 | 完成，照使用者同意的建議寫入 |
 | 3 結尾修剪 | 350 段有候選值並機器試聽過；其餘約 8,844 段還沒辨識；套用**等同意** |
-| 4 讀者網站 | 完成，**未上線** |
-| 5 管理員網站 | 完成，只在模擬的 GitHub 上測過 |
+| 4 讀者網站 | 完成，已上線：`https://taiguanglin.info/qa2/`（繁體入口 `index_trad.html`） |
+| 5 管理員網站 | 完成，已上線：`https://taiguanglin.info/qa2_admin/`（noindex＋robots Disallow；仍在模擬的 GitHub 上測） |
 | 6 全量改稿、歸類 | 完成，308 批全部寫入，不要重做 |
 | 7 匯出 | 完成；EPUB 未經 epubcheck，版面未經人眼確認 |
 | 8 切換、刪除舊系統 | 未開始，**等同意** |
@@ -122,16 +122,20 @@ $PY tool/qa2/schema/check_data.py
 - `check` 列出的「提前超過 8 秒」要逐一對照 `listen.json`。
 - 出錯就還原：`$PY tool/qa2/audio_tail/apply.py revert`。
 
-## 4. 上線（使用者已同意「全部歸類完再上線」；推送前仍要給使用者看過）
+## 4. 上線（2027-01-01 已由使用者確認網址並發布）
 
-歸類已完成，所以可以開始準備，但還缺：
+已上線：
+
+1. 讀者網站：`$PY tool/qa2/site/build.py --out qa2` → 根目錄 `qa2/`，網址 `https://taiguanglin.info/qa2/`（繁體入口 `index_trad.html`）。
+2. 管理員網站：`$PY tool/qa2/admin/build.py --out qa2_admin` → 根目錄 `qa2_admin/`，網址 `https://taiguanglin.info/qa2_admin/`（noindex＋robots Disallow，沒有權杖不能寫入，但任何人都能打開）。
+3. `tool/site_chrome/sitemap.py` 已收錄 `qa2/` 的可索引頁面（`view`、`search`、`s` 是 noindex，自動跳過）；`check_site.py` 已把 `qa2_admin` 納入三守門。
+4. `robots.txt` 已有 `/qa2_admin/`、`/tool/qa2/admin/` 的 Disallow。
+
+仍未做：
 
 1. **`tool/qa2/publish.py` 還沒寫**，規格在 `docs/wenda2-redesign/IMPLEMENTATION.md` §9。管理員網站的發布頁已經叫使用者執行它。要點：預設只預覽，`--push` 才推送；只提交 `qa2/`、`qa2_admin/`、`sitemap.xml`；遠端有新提交時只允許快轉；不可強制推送。
-2. `site/build.py` 的輸出要放到根目錄 `qa2/`，管理員網站放到 `qa2_admin/`。網址是 `https://taiguanglin.info/qa2/`（繁體 `index_trad.html`）與 `https://taiguanglin.info/qa2_admin/`。
-3. `tool/site_chrome/sitemap.py` 要加入 `qa2/` 的可索引頁面（`view`、`search`、`s` 是 noindex，不可加入）。
-4. `robots.txt` 已加入 `/qa2_admin/`、`/tool/qa2/admin/` 的 Disallow。
-5. 現有網站的首頁與導覽還沒有連到新網站。要不要放連結、放哪裡，問使用者。
-6. 推送前請使用者確認管理員網站的公開路徑。它沒有權杖就不能寫入，但任何人都能打開。
+2. 現有網站的首頁與導覽還沒有連到新網站。要不要放連結、放哪裡，問使用者。
+3. 音檔路徑 `../audio/` 與舊電子書相同；`audio/` 不進版控，線上能否播放取決於部署端是否提供 `/audio/`。
 
 舊網站（`wenda2_ebook/`、`wenda2/`、`audio_map*/`）在階段 8 之前必須照常運作，不可改動。
 
