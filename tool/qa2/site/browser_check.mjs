@@ -220,7 +220,7 @@ async function reading() {
     await tab.go(`/qa2/${busy}`, SEGS);
     const button = `document.getElementById('${id}').querySelector('.flip')`;
     check(await tab.eval(`Math.abs(${button}.getBoundingClientRect().right - ${button}.parentElement.getBoundingClientRect().right) < 1`), '書稿與口語稿的切換靠右');
-    check(await tab.eval(`(() => { const b = ${button}, cs = getComputedStyle(b), n = b.querySelector('.now').getBoundingClientRect(); const want = b.getBoundingClientRect().right - parseFloat(cs.paddingRight) - parseFloat(getComputedStyle(b, '::after').width) - parseFloat(cs.columnGap); return Math.abs(n.right - want) < 2; })()`), '書稿與口語稿文字靠右貼近⇄');
+    check(await tab.eval(`(() => { const b = ${button}, cs = getComputedStyle(b), n = b.querySelector('.now').getBoundingClientRect(); const want = b.getBoundingClientRect().right - parseFloat(cs.paddingRight) - parseFloat(getComputedStyle(b, '::after').width) - parseFloat(getComputedStyle(b, '::before').width); return Math.abs(n.right - want) < 2; })()`), '書稿與口語稿文字靠右貼近⇄');
     for (const want of ['verbatim', 'book', 'verbatim', 'book']) {
         const spot = await tab.eval(`(${button}.scrollIntoView({ block: 'center' }), ${button}.getBoundingClientRect().top)`);
         await tab.eval(`${button}.click()`);
@@ -285,11 +285,14 @@ async function reading() {
     const desk = await Tab.open(SIZES.桌面);
     await desk.go('/qa2/' + busy, SEGS);
     const words = `[...document.querySelectorAll('[id="${id}"] .flip span')].filter((x) => x.checkVisibility({ visibilityProperty: true })).map((x) => x.textContent).join()`;
-    const spot = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); const t = b.querySelector('.now').getBoundingClientRect(); return { blank: [r.x + 4, r.y + r.height / 2], text: [t.x + t.width / 2, t.y + t.height / 2] }; })()`);
+    const spot = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); const t = b.querySelector('.now').getBoundingClientRect(); const gap = parseFloat(getComputedStyle(b, '::before').width); return { blank: [r.x + 4, r.y + r.height / 2], gap: [t.right + gap / 2, t.y + t.height / 2], text: [t.x + t.width / 2, t.y + t.height / 2] }; })()`);
     const idle = await desk.eval(words);
     await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.blank[0], y: spot.blank[1] });
     await sleep(150);
     check(idle === '书稿' && await desk.eval(words) === '书稿', '滑鼠移到文字前面的空白處不會變成切換按鈕', `${idle} → ${await desk.eval(words)}`);
+    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.gap[0], y: spot.gap[1] });
+    await sleep(150);
+    check(idle === '书稿' && await desk.eval(words) === '切换成口语稿', '滑鼠移到文字與 ⇄ 之間的空白處仍維持切換按鈕', `${idle} → ${await desk.eval(words)}`);
     await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.text[0], y: spot.text[1] });
     await sleep(150);
     check(idle === '书稿' && await desk.eval(words) === '切换成口语稿', '滑鼠移到「書稿」文字上變成切換按鈕', `${idle} → ${await desk.eval(words)}`);

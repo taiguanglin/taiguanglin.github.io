@@ -611,10 +611,11 @@ Traditional Chinese variants of HTML files SHALL use the `_trad.html` suffix.
 All user-visible UI strings SHALL be defined in `config.yaml` under the `i18n`
 key, with `simplified` and `traditional` sub-keys for each string.
 Header navigation labels SHALL use `navigation.ebook_toc` on chapter pages
-and `navigation.site_home` plus `navigation.cross_ebook` on the top-level
-index, so the ebook total, site-home, and sibling-ebook destinations remain
-unambiguous in both variants. The sibling-ebook label SHALL appear only on
-the index, not on chapter pages.
+and `navigation.site_home`, `navigation.cross_ebook`, plus
+`navigation.cross_qa2` on the top-level index, so the ebook total, site-home,
+sibling-ebook, and new-version Q&A destinations remain unambiguous in both
+variants. The cross-ebook and cross-qa2 labels SHALL appear only on the index,
+not on chapter pages.
 
 #### Scenario: i18n text retrieval
 - GIVEN `config.yaml` defines `i18n.navigation.home.simplified = "首页"`

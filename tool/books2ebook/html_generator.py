@@ -1109,10 +1109,16 @@ def render_index(books_meta, source_pdfs, is_trad):
 
     _idx_cross_href = "../wenda2_ebook/index_trad.html" if is_trad else "../wenda2_ebook/index.html"
     _idx_cross_text = "📚 問答錄2" if is_trad else "📚 问答录2"
+    _idx_new_href = "../qa2/index_trad.html" if is_trad else "../qa2/index.html"
+    _idx_new_text = "新版問答錄2" if is_trad else "新版问答录2"
     _site_home_text = "🏠 首頁" if is_trad else "🏠 首页"
     _header_class = "header-nav index-header"
     _site_home_href = "../index.html"
-    _nav_left_content = f'<a href="{_site_home_href}">{_site_home_text}</a> | <a href="{_idx_cross_href}">{_idx_cross_text}</a>'
+    _nav_left_content = (
+        f'<a href="{_site_home_href}">{_site_home_text}</a>'
+        f' | <a href="{_idx_cross_href}">{_idx_cross_text}</a>'
+        f' | <a href="{_idx_new_href}">{_idx_new_text}</a>'
+    )
     _lang_switch_links = build_lang_switch_links("index.html", "index_trad.html", is_trad)
     # SEO：<title>「系列名｜站名」＋meta（website）；繁版由整頁轉換處理
     _seo_title = "%s｜%s" % (SITE_TITLE, SEO_SITE_NAME)

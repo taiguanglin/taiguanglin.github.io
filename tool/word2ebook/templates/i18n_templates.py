@@ -182,6 +182,8 @@ class I18nTemplateManager:
             'site_home_href': "../index.html",
             'cross_href': "../ebook/index_trad.html" if is_traditional else "../ebook/index.html",
             'cross_text': get_i18n_text('navigation.cross_ebook', is_traditional, '📚 坐禪與講經' if is_traditional else '📚 坐禅与讲经'),
+            'cross_qa2_href': "../qa2/index_trad.html" if is_traditional else "../qa2/index.html",
+            'cross_qa2_text': get_i18n_text('navigation.cross_qa2', is_traditional, '新版問答錄2' if is_traditional else '新版问答录2'),
             'dark_mode_prepaint': DARK_MODE_PREPAINT_SCRIPT,
             'dark_mode_body_prepaint': DARK_MODE_BODY_PREPAINT_SCRIPT,
             'minisearch_script': (
@@ -298,7 +300,7 @@ class I18nTemplateManager:
 {dark_mode_body_prepaint}
 <header class="header-nav index-header">
   <nav class="nav-home" aria-label="站內導覽">
-    <a href="{site_home_href}">{site_home_text}</a> | <a href="{cross_href}">{cross_text}</a>
+    <a href="{site_home_href}">{site_home_text}</a> | <a href="{cross_href}">{cross_text}</a> | <a href="{cross_qa2_href}">{cross_qa2_text}</a>
   </nav>
   <div class="lang-switch">
     {lang_switch_links}

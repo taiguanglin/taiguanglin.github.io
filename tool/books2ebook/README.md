@@ -375,7 +375,8 @@ tool/word_audio_map2/.venv/bin/python tool/books2ebook/main.py --books-dir books
 | 每頁內聯防閃腳本 ×2 | 深色主題首繪前套用：`_DARK_MODE_PREPAINT`（`<head>`，掛 `<html>` 並把決定存 `window.__W2E_THEME_*`）＋ `_DARK_MODE_BODY_PREPAINT`（`<body>` 第一個子元素，把 `dark-mode`／`dark-neutral` 掛上 `<body>`——內容配色主體，晚於首繪才補就會閃日間配色）。與 word2ebook 模板同源，`tests/test_dark_prepaint.py` 守兩份同步 |
 
 頁首導覽依頁面層級區分：總目錄頁顯示「首頁」（固定連到
-`../index.html`）與「問答錄2」；單書內頁只顯示「坐禪與講經總目錄」，
+`../index.html`）、「問答錄2」（舊版 12 章 `wenda2_ebook/`）與
+「新版問答錄2」（`qa2/`）；單書內頁只顯示「坐禪與講經總目錄」，
 不連到另一本電子書，也不直接跳離電子書回網站。語言切換每頁只顯示
 「切到另一語系」的單一按鈕：繁頁顯示「简体」、簡頁顯示「繁體」。
 

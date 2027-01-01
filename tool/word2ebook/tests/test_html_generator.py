@@ -407,7 +407,25 @@ class TestHTMLGeneratorIndexPages:
         content = (output_dir / "index_trad.html").read_text(encoding="utf-8")
         assert '<a href="../index.html">🏠 首頁</a>' in content
         assert '<a href="../ebook/index_trad.html">📚 坐禪與講經</a>' in content
+        assert '<a href="../qa2/index_trad.html">新版問答錄2</a>' in content
         assert "../index_trad.html" not in content
+
+    def test_index_header_links_old_and_new_qa(
+        self, html_gen, sample_chapters, output_dir, tmp_path
+    ):
+        fake_input = tmp_path / "book.docx"
+        fake_input.touch()
+        cfg = ConversionConfig(input_file=fake_input, output_folder=output_dir)
+        html_gen.generate_index_pages(
+            sample_chapters, cfg,
+            generate_traditional=True, generate_simplified=True,
+        )
+        simp = (output_dir / "index.html").read_text(encoding="utf-8")
+        assert '<a href="../ebook/index.html">📚 坐禅与讲经</a>' in simp
+        assert '<a href="../qa2/index.html">新版问答录2</a>' in simp
+        trad = (output_dir / "index_trad.html").read_text(encoding="utf-8")
+        assert '<a href="../ebook/index_trad.html">📚 坐禪與講經</a>' in trad
+        assert '<a href="../qa2/index_trad.html">新版問答錄2</a>' in trad
 
 
 # ---------------------------------------------------------------------------

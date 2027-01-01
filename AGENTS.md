@@ -70,7 +70,7 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | Path | Kind | Notes |
 |------|------|-------|
 | `問答錄2/` | Source | Word＋月度 PDF，`gen_all.py` 預設輸入。 |
-| `wenda2_ebook/` | **Generated** | 問答錄2 電子書（12 章）；本機殘留的 `wenda2_ebook_sep/` 已除役，勿編輯勿提交。 |
+| `wenda2_ebook/` | **Generated** | 問答錄2 舊版 12 章電子書；本機殘留的 `wenda2_ebook_sep/` 已除役，勿編輯勿提交。 |
 | `stories/` | Hybrid | 原始檔＝source；`*.html`＋`assets/img/` 由 stories2html 產生。 |
 | `infographic/` | Assets | 圖解圖片，WebP only（`webp/`＋`thumbs/`）。 |
 | `images/` | Assets | 全站共用圖；顯示用一律 WebP，例外見規則 11。 |
@@ -84,7 +84,7 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | `vendor/` | Assets | 自架第三方 JS（OpenCC、three.js）；只升級不改寫。 |
 | `DESIGN.md` | Doc | 非電子書頁面的視覺規格；改 root／`qa2/`／`stories/` 樣式前先讀。 |
 | `docs/wenda2-redesign/` | Doc | 問答錄2 重新設計的設計文件（`DESIGN.md`）與實作文件（`IMPLEMENTATION.md`）；已完成資料搬遷，現行系統仍以本檔規則為準。 |
-| `qa2/`, `qa2_admin/` | **Generated** | 坐禪之問答錄 2 讀者網站／校對網站，由 `tool/qa2/` 重建，勿手改。 |
+| `qa2/`, `qa2_admin/` | **Generated** | 坐禪之問答錄 2 新版電子書讀者網站／校對網站，由 `tool/qa2/` 重建，勿手改。 |
 | `qa2_data/` | Source | 問答錄2 新系統的資料（由 `tool/qa2/` 匯入，已上線於 `qa2/`／`qa2_admin/`）；規則見 `tool/qa2/README.md`。 |
 | `錯字複查報告_2026-12-22.md`, `search_index_rebuild_research.md` | Doc (archive) | 歷史調查報告，不隨程式碼維護。 |
 
@@ -101,7 +101,7 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 - **每日精選**：兩套電子書 `search_index_trad.json` → `tool/daily_quotes/`（`build_quotes.py` → `select_1095.py` → `audit_quotes.py`）→ 根目錄 `daily_quotes.json`；經文防線 SoT 是 `tool/daily_quotes/scripture_filter.py`。
 - **ASR／去雜音**（離線，不參與部署）：mp3 →（`tool/audio_denoiser`）→ `tool/sense_voice` → srt/txt → `tool/pdf_audio_map`（補漏）。
 
-首頁雙入口：線上閱讀＝`qa2/`（生成，由 `tool/qa2/site/build.py` 重建）；進入電子書＝`wenda2_ebook/index_trad.html`（生成）。
+首頁雙入口：新版電子書＝`qa2/`（生成，由 `tool/qa2/site/build.py` 重建）；舊版 12 章電子書＝`wenda2_ebook/index_trad.html`（生成）。
 
 ## Where to edit
 
