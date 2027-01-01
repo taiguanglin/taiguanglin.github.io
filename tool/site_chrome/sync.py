@@ -3,7 +3,7 @@
 
 The site is static, so navigation stays in the HTML for no-JS users and crawlers.
 This script is the single source of truth for the dropdown information architecture.
-Run it after any generator that writes root, wenda2/, or stories/ HTML.
+Run it after any generator that writes root or stories/ HTML.
 """
 
 from __future__ import annotations
@@ -22,25 +22,9 @@ ITEMS = (
         "用圖像快速認識核心概念",
         {"infographic.html"},
     ),
-    (
-        "mindmap.html",
-        "坐禪與講經心智圖",
-        "看懂名詞關聯與經典依據",
-        {"mindmap.html"},
-    ),
-    (
-        "wenda2_mindmap.html",
-        "問答錄2心智圖",
-        "看懂 57 個高頻名詞關聯",
-        {"wenda2_mindmap.html"},
-    ),
 )
 
-SEO_PAGES = {
-    "infographic.html",
-    "mindmap.html",
-    "wenda2_mindmap.html",
-}
+SEO_PAGES = {"infographic.html"}
 
 DROPDOWN_RE = re.compile(
     r'(?P<indent>[ \t]*)<div class="nav-dropdown(?: is-current)?" id="nav-dropdown">'
@@ -173,7 +157,6 @@ def sync_structured_data(path: Path, text: str) -> str:
 
 def html_targets() -> list[Path]:
     paths = list(ROOT.glob("*.html"))
-    paths += list((ROOT / "wenda2").glob("*.html"))
     paths += list((ROOT / "stories").glob("*.html"))
     return sorted(
         p for p in paths

@@ -14,7 +14,7 @@ var path = require('path');
 var ROOT = path.resolve(__dirname, '..', '..');
 var PAGES = process.argv.slice(2).length
     ? process.argv.slice(2)
-    : ['index.html', 'mindmap.html', 'wenda2/chapter-01.html', 'stories/kedatou-jieba-ganwu.html'];
+    : ['index.html', 'infographic.html', 'stories/kedatou-jieba-ganwu.html'];
 
 var failures = [];
 function check(label, condition) {
@@ -224,20 +224,16 @@ PAGES.forEach(function (rel) {
 
     var dd = parseFragment(fragment)[0];
     check(rel + ' dropdown 節點解析成功', !!dd && dd._classes.indexOf('nav-dropdown') !== -1);
-    check(rel + ' 有 3 個入口', dd.querySelectorAll('.nav-dropdown-item').length === 3);
+    check(rel + ' 有 1 個入口', dd.querySelectorAll('.nav-dropdown-item').length === 1);
 
     var items = dd.querySelectorAll('.nav-dropdown-item');
     var strongs = dd.querySelectorAll('.nav-dropdown-menu strong');
-    check(rel + ' 入口標籤＝名詞圖解／坐禪與講經心智圖／問答錄2心智圖',
-        strongs.length === 3
-        && strongs[0].text.trim() === '名詞圖解'
-        && strongs[1].text.trim() === '坐禪與講經心智圖'
-        && strongs[2].text.trim() === '問答錄2心智圖');
+    check(rel + ' 入口標籤＝名詞圖解',
+        strongs.length === 1
+        && strongs[0].text.trim() === '名詞圖解');
     var hrefs = items.map(function (a) { return a.getAttribute('href') || ''; });
-    check(rel + ' 入口連結指向三個保留頁',
-        hrefs[0].indexOf('infographic.html') !== -1
-        && hrefs[1].indexOf('mindmap.html') !== -1 && hrefs[1].indexOf('wenda2_') === -1
-        && hrefs[2].indexOf('wenda2_mindmap.html') !== -1);
+    check(rel + ' 入口連結指向名詞圖解',
+        hrefs.length === 1 && hrefs[0].indexOf('infographic.html') !== -1);
 
     DOCUMENT.activeElement = null;
     DOCUMENT._listeners = {};

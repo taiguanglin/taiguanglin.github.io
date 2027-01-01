@@ -6,7 +6,7 @@
 
 ## 為什麼需要它
 
-`「圖解」下拉選單` 原本逐頁手工複製，散落在 root 頁、`wenda2/` 章節頁、`stories/` 故事頁與多個生成器模板中；
+`「圖解」下拉選單` 原本逐頁手工複製，散落在 root 頁、`stories/` 故事頁與多個生成器模板中；
 改一次導覽要同步幾十處，很容易漂移成不一致。
 現在選單只由 `sync.py` 定義一次，再由它寫回所有頁面。
 
@@ -39,7 +39,7 @@ python3 tool/regen_all.py
 # 「圖解」下拉互動測試（滑鼠／鍵盤／點外關閉；不依賴 jsdom）
 node tool/site_chrome/dropdown_harness.js
 # 不帶參數測 4 個代表頁；帶參數可測任意頁面
-node tool/site_chrome/dropdown_harness.js index.html wenda2/chapter-01.html
+node tool/site_chrome/dropdown_harness.js index.html infographic.html
 
 # lang-switch.js 跨語系轉址（含首頁「前往原文」的錨點保留；不依賴 jsdom）
 node tool/site_chrome/lang_switch_harness.js
@@ -53,7 +53,7 @@ node tool/site_chrome/daily_quote_swipe_harness.js
 它從**真實頁面**抽出 dropdown 的 HTML，用內建的極簡 DOM stub 解析成節點樹，再把 `shared.js`
 裡那段 dropdown 程式碼**原封不動**抽出來執行，然後斷言：
 
-- 初始 `aria-expanded="false"`、選單有 3 個入口
+- 初始 `aria-expanded="false"`、選單有 1 個入口（名詞圖解）
 - 點 toggle 展開／再點收合，`aria-expanded` 同步
 - `ArrowDown` 展開並把焦點移到第一個連結
 - `Escape` 收合並把焦點交回 toggle
@@ -105,17 +105,17 @@ Android 手機上「完全滑不動」。故 `touchmove` listener 必須 `passiv
 
 ## 涵蓋頁面
 
-`sync.py` 自動處理「含 `id="navbar"` 且載入 `shared.js`」的頁面：root `*.html`、`wenda2/*.html`、`stories/*.html`。
+`sync.py` 自動處理「含 `id="navbar"` 且載入 `shared.js`」的頁面：root `*.html`、`stories/*.html`。
 
 ## 定義了什麼
 
 | 內容 | 位置 |
 |------|------|
-| 「圖解」下拉 3 個入口（名詞圖解／坐禪與講經心智圖／問答錄2心智圖）、目前頁面高亮、相對路徑前綴 | `ITEMS` + `render()` |
+| 「圖解」下拉單一入口（名詞圖解）、目前頁面高亮、相對路徑前綴 | `ITEMS` + `render()` |
 | 圖解頁的 `WebPage`＋`BreadcrumbList` JSON-LD | `SEO_PAGES` + `sync_structured_data()` |
 | **`sitemap.xml` 全文（唯一 SoT）** | `sitemap.py`（見下） |
 | **IndexNow 變更通知** | `indexnow.py`（見下） |
-| 站台不變量（AI 免責聲明、canonical、連結與錨點、sitemap、圖片屬性、`b-truth` 三節點…） | `check_site.py` |
+| 站台不變量（AI 免責聲明、canonical、連結與錨點、sitemap、圖片屬性…） | `check_site.py` |
 
 ## `sitemap.py` — sitemap.xml 的唯一產生器（2026-10-28）
 
@@ -130,8 +130,8 @@ python3 tool/site_chrome/sitemap.py            # 產生（寫回 repo 根 sitema
 python3 tool/site_chrome/sitemap.py --check    # 只檢查是否與產生器一致
 ```
 
-- URL 來源：主要頁面（root `*.html`）＋ `wenda2/` 章節＋ 兩套電子書的**實質頁**
-  （`wenda2_ebook/`、`ebook/`）。
+- URL 來源：主要頁面（root `*.html`）＋ 兩套電子書的**實質頁**
+  （`wenda2_ebook/`、`ebook/`）＋ `qa2/` 讀者網站。
 - **帶 `noindex` 或 `meta refresh` 的頁面一律不收錄**（13–21 章跳轉頁因此不會
   出現在 sitemap）。
 - `<lastmod>` 取 `git log -1 --format=%cs`（無 git 紀錄時退回檔案 mtime）——

@@ -40,24 +40,18 @@ SITEMAP_PATH = ROOT / "sitemap.xml"
 ROOT_PAGES: list[tuple[str, str, str]] = [
     ("index.html", "網站首頁", "/"),
     ("stories.html", "實修故事列表", "/stories.html"),
-    ("wenda2.html", "問答錄主頁面", "/wenda2.html"),
     ("infographic.html", "佛法名詞圖解", "/infographic.html"),
-    ("mindmap.html", "名詞關聯心智圖", "/mindmap.html"),
-    ("wenda2_mindmap.html", "坐禪之問答錄2 名詞心智圖", "/wenda2_mindmap.html"),
     ("world_model.html", "三千大千世界立體模型（three.js）", "/world_model.html"),
     ("cosmos.html", "娑婆世界宇宙圖（三界天層對數比例）", "/cosmos.html"),
 ]
 
 # 電子書輸出目錄（掃描其 *.html；跳過 noindex / meta refresh 頁）→ 區段標題
 EBOOK_DIRS = {
-    "wenda2_ebook": "問答錄完整版2 電子書",
+    "wenda2_ebook": "坐禪之問答錄 2 電子書",
     "ebook": "坐禪與講經系列電子書",
 }
 
-# 問答錄主題目錄（wenda2/ 是手工維護的 12 章 TOC 頁，非電子書產物）
-WENDA2_DIR = "wenda2"
-
-# 問答錄2 新讀者網站（tool/qa2/site/build.py 的產物；view／search／s 等
+# 坐禪之問答錄 2 讀者網站（tool/qa2/site/build.py 的產物；view／search／s 等
 # noindex 頁由 _is_indexable 自動跳過，qa2_admin/ 一律不收錄）
 QA2_DIR = "qa2"
 
@@ -156,18 +150,6 @@ def _story_entries() -> list[tuple[str, str, str]]:
     return entries
 
 
-def _wenda2_entries() -> list[tuple[str, str, str]]:
-    """wenda2/ 手工目錄頁。"""
-    entries: list[tuple[str, str, str]] = []
-    folder = ROOT / WENDA2_DIR
-    if not folder.is_dir():
-        return entries
-    for path in sorted(folder.glob("chapter-*.html")):
-        rel = f"{WENDA2_DIR}/{path.name}"
-        entries.append((rel, path.stem.replace("-", " "), f"/{WENDA2_DIR}/{path.name}"))
-    return entries
-
-
 def _qa2_entries() -> list[tuple[str, str, str]]:
     """qa2/ 讀者網站的可索引頁（index.html 的 canonical 是 /qa2/，跟隨它）。"""
     entries: list[tuple[str, str, str]] = []
@@ -187,11 +169,10 @@ def build_sections() -> list[tuple[str, list[tuple[str, str, str]]]]:
     """組出 (區段標題, [(來源檔, 註解, 站台路徑)])。"""
     sections: list[tuple[str, list[tuple[str, str, str]]]] = [
         ("主要頁面", ROOT_PAGES),
-        ("問答錄章節（主題目錄）", _wenda2_entries()),
     ]
     for dirname, title in EBOOK_DIRS.items():
         sections.append((title, _ebook_entries_for_dir(dirname)))
-    sections.append(("問答錄2 讀者網站", _qa2_entries()))
+    sections.append(("坐禪之問答錄 2 讀者網站", _qa2_entries()))
     sections.append(("實修故事（逐篇 HTML）", _story_entries()))
     return [(title, items) for title, items in sections if items]
 

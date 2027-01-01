@@ -248,11 +248,11 @@ async function reading() {
     const old = await tab.eval(`fetch('data/legacy.json').then((r) => r.json()).then((rows) => rows.find((r) => r[4].length > 40)[0])`);
     await tab.go(`/qa2/view.html#legacy=${old}`, SEGS);
     const newest = await tab.eval(read);
-    check(newest.every((r, i) => !i || newest[i - 1][0] >= r[0]), '舊 12 章也是倒序');
+    check(newest.every((r, i) => !i || newest[i - 1][0] >= r[0]), '原 12 章也是倒序');
     await tab.click('[data-order="asc"]');
-    await tab.until(`document.querySelector('.seg') && document.querySelector('.seg').id !== '${newest[0][1]}'`, '舊 12 章換回正序');
+    await tab.until(`document.querySelector('.seg') && document.querySelector('.seg').id !== '${newest[0][1]}'`, '原 12 章換回正序');
     const again = await tab.eval(read);
-    check(again.every((r, i) => !i || again[i - 1][0] <= r[0]) && again[0][0] < newest[0][0], '舊 12 章換回正序');
+    check(again.every((r, i) => !i || again[i - 1][0] <= r[0]) && again[0][0] < newest[0][0], '原 12 章換回正序');
     await tab.go(`/qa2/${busy}`, SEGS);
     check(same(await tab.eval(read), oldest), '換回正序後順序與原本相同');
 
@@ -281,16 +281,19 @@ async function reading() {
     check(dark === 'rgb(29, 20, 24)' && await color() === dark, '深色模式會記住');
     await tab.close('閱讀');
 
-    // 滑鼠移到「書稿」上才變成按鈕；首頁序言預設收合
+    // 滑鼠移到「書稿」文字本身才變成按鈕（左邊預留空白不算）；首頁序言預設收合
     const desk = await Tab.open(SIZES.桌面);
     await desk.go('/qa2/' + busy, SEGS);
     const words = `[...document.querySelectorAll('[id="${id}"] .flip span')].filter((x) => x.checkVisibility({ visibilityProperty: true })).map((x) => x.textContent).join()`;
-    const [x, y] = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); return [r.x + 12, r.y + r.height / 2]; })()`);
+    const spot = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); const t = b.querySelector('.now').getBoundingClientRect(); return { blank: [r.x + 4, r.y + r.height / 2], text: [t.x + t.width / 2, t.y + t.height / 2] }; })()`);
     const idle = await desk.eval(words);
-    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y });
+    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.blank[0], y: spot.blank[1] });
     await sleep(150);
-    check(idle === '书稿' && await desk.eval(words) === '切换成口语稿', '滑鼠移到「書稿」上變成切換按鈕', `${idle} → ${await desk.eval(words)}`);
-    await desk.press(x, y);
+    check(idle === '书稿' && await desk.eval(words) === '书稿', '滑鼠移到文字前面的空白處不會變成切換按鈕', `${idle} → ${await desk.eval(words)}`);
+    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.text[0], y: spot.text[1] });
+    await sleep(150);
+    check(idle === '书稿' && await desk.eval(words) === '切换成口语稿', '滑鼠移到「書稿」文字上變成切換按鈕', `${idle} → ${await desk.eval(words)}`);
+    await desk.press(spot.text[0], spot.text[1]);
     await desk.until(`document.getElementById('${id}').dataset.shown === 'verbatim'`, '滑鼠按下切換');
     await desk.go('/qa2/index.html');
     const folded = await desk.eval(`document.querySelector('.preface p').checkVisibility()`);
@@ -535,7 +538,7 @@ async function directory(size, name) {
     }
     await tab.go(`/qa2/view.html#legacy=${legacy}`, SEGS);
     if (size[2]) await tab.click('.toc-open');
-    await tab.until(`document.querySelector('#toc [data-toc=legacy] [aria-current]')?.checkVisibility({ visibilityProperty: true })`, `${name} 舊 12 章也有側欄或抽屜`);
+    await tab.until(`document.querySelector('#toc [data-toc=legacy] [aria-current]')?.checkVisibility({ visibilityProperty: true })`, `${name} 原 12 章也有側欄或抽屜`);
     await tab.close(`${name} 目錄`);
 }
 

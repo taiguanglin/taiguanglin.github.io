@@ -1,7 +1,7 @@
 # TaiGuangLin Site Redesign —「素瓷緋櫻」Design System v3.0
 
-整站視覺系統規格。所有**非電子書**頁面（根目錄 `index.html`、`wenda2.html`、`stories.html`、
-`infographic.html`、`mindmap.html`、`wenda2/chapter-*.html`、`stories/*.html`）共用
+整站視覺系統規格。所有**非電子書**頁面（根目錄 `index.html`、`stories.html`、
+`infographic.html`、`world_model.html`、`cosmos.html`、`stories/*.html`）共用
 根目錄 `style.css`；故事閱讀頁再加 `stories/assets/story.css`。
 
 > `ebook/` 與 `wenda2_ebook/` 各自使用 `assets/css/style.css`，**與本系統無關，不要動**。
@@ -59,12 +59,11 @@
 上緣有花瓣波浪）、`.card`、`.chip`、`.pill-nav-wrap > .pill-nav > .chip`、`.crumbs`、
 `.btn` + `.btn-primary` / `.btn-ghost` / `.btn-outline` / `.btn-light` / `.btn-sm`（結尾箭頭用 `<span class="arr">→</span>`）、
 `.dharma-section > .dharma-content > blockquote.dharma-quote + cite.dharma-author`（深梅墨帶，上下花瓣邊；
-同帶有第二段法語時，第二段加 `.dharma-verse`＝上方置中金線分隔、字距略放；`wenda2/chapter-*.html`
-的 `.qa-quote` 同理用 `.q-verse`）、
+同帶有第二段法語時，第二段加 `.dharma-verse`＝上方置中金線分隔、字距略放）、
 `.footer`、`.reveal` / `.reveal-d1..d3`（`shared.js` 的 IntersectionObserver 會加 `.in`，尊重 `prefers-reduced-motion`）、
 `.modal-overlay` / `.modal` / `.download-option`（首頁下載彈窗）、`.lightbox`（圖解頁）。
 
-## 4. 導覽列與頁尾（所有頁面統一；`wenda2/`、`stories/` 內頁加 `../`）
+## 4. 導覽列與頁尾（所有頁面統一；`stories/` 內頁加 `../`）
 
 ```html
 <nav class="navbar" id="navbar">
@@ -78,13 +77,12 @@
       <a href="index.html#about" class="nav-link">禪師</a>
       <a href="index.html#start" class="nav-link">入門路徑</a>
       <a href="index.html#books" class="nav-link">著作</a>
-      <a href="wenda2.html" class="nav-link">問答錄 2</a>
+      <a href="qa2/" class="nav-link">問答錄 2</a>
       <a href="stories.html" class="nav-link">實修故事</a>
       <div class="nav-dropdown" id="nav-dropdown">
         <a href="#" class="nav-link nav-dropdown-toggle" id="dropdown-toggle">圖解 ▾</a>
         <div class="nav-dropdown-menu">
           <a href="infographic.html" class="nav-dropdown-item">名詞圖解</a>
-          <a href="mindmap.html" class="nav-dropdown-item">名詞關聯心智圖</a>
         </div>
       </div>
       <a href="index.html#downloads" class="nav-link nav-cta" data-download-trigger>下載資料</a>
@@ -160,9 +158,9 @@
   修改時請保留既有 id 與「雙 `audio` 元素接力」的作法。
 
 ## 6. 內容與流程守則
-- 保留 SEO meta、canonical、og 標籤；保留所有功能連結（電子書、`stories/*.html`、
-  `wenda2/chapter-*.html`、語音、下載網盤）。
-- `infographic.html` 與 `mindmap.html` 必顯示
+- 保留 SEO meta、canonical、og 標籤；保留所有功能連結（電子書、`qa2/`、`stories/*.html`、
+  語音、下載網盤）。
+- `infographic.html`、`world_model.html`、`cosmos.html` 必顯示
   `本頁圖解由 AI 生成，內容僅供參考，請以 Tai 師父原文教導為準。`（樣式用 `.note-ai`）。
 - 文案可重寫，資訊架構不變；圖示用簡潔 inline SVG（線條風），**不用 emoji**。
 - `stories.html` 的清單區塊由 `tool/stories2html/build_index.py` 產生（保留

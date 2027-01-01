@@ -1,4 +1,4 @@
-/* 問答錄 2 讀者網站。色票與語感依根目錄 DESIGN.md；字級、行距、寬度由 prepaint.js 寫入變數。 */
+/* 坐禪之問答錄 2 讀者網站。色票與語感依根目錄 DESIGN.md；字級、行距、寬度由 prepaint.js 寫入變數。 */
 :root {
   --paper: #fdfafb; --surface: #fff; --tint: #f8eef2; --ink: #33202a; --soft: #5a414c; --mute: #7d6170;
   --line: #f0dde5; --line-deep: #e3c4d3; --rose: #b54d78; --rose-deep: #953a60; --gold: #b58a56; --mark: #fbe3a8;
@@ -147,10 +147,11 @@ details[open] > summary > .peek, .side .peek { display: none; }
 /* 平時只是文字「書稿 ⇄」，滑鼠移上去或鍵盤選到才變成按鈕「切換成口語稿」 */
 .seg .badge { margin-left: auto; }
 .when { font-size: 13px; line-height: 1.7; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
-.flip { display: inline-grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 5px; font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; min-width: 6em; text-align: center; }
+.flip { display: inline-grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 5px; font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; min-width: 6em; text-align: center; pointer-events: none; }
 .flip::after { content: '⇄' / ''; grid-area: 1 / 2; }
 /* 兩種文字疊在同一格：寬度固定為較長的那一個，切換與滑鼠移上去都不會讓按鈕變寬而擠動版面 */
-.flip > span { grid-area: 1 / 1; justify-self: end; white-space: nowrap; }
+.flip > span { grid-area: 1 / 1; justify-self: end; white-space: nowrap; pointer-events: auto; }
+.flip::after { pointer-events: auto; }
 .flip .to { visibility: hidden; }
 .flip:focus-visible { color: var(--rose-deep); background: var(--surface); border-color: var(--rose); }
 .flip:focus-visible .now { visibility: hidden; }

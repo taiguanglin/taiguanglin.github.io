@@ -1,9 +1,9 @@
 // 由資料檔組成的頁面：舊目錄、日期與來源、標籤、書籤。位置記在網址的 # 之後。
 //   #legacy  #legacy=l-01-01  #date  #date=2025-06-09-wechat  #tags=tag-a,tag-b  #bookmarks  （&at=段落 ID）
-import { h, ui, lang, fill, load, records, segment, edge, tagNames, dayName } from './render.js?v=c931c43e21';
-import { shownAs, marks, paintMarks, settle, side } from './app.js?v=c931c43e21';
-import { build, enhance } from './toc.js?v=c931c43e21';
-import { unpack } from './text.js?v=c931c43e21';
+import { h, ui, lang, fill, load, records, segment, edge, tagNames, dayName } from './render.js?v=99560800f5';
+import { shownAs, marks, paintMarks, settle, side } from './app.js?v=99560800f5';
+import { build, enhance } from './toc.js?v=99560800f5';
+import { unpack } from './text.js?v=99560800f5';
 
 const PAGE = 20;
 const box = document.getElementById('app');

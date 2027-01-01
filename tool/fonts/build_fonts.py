@@ -7,8 +7,8 @@
   /fonts/，全站 33+ 個頁面共用同一組檔案，跨頁快取、離線（Pages 同源）可載。
 
 語料來源（rebuild 時自動重掃）：
-  - 根目錄 *.html（含生成的 wenda2_mindmap.html）
-  - wenda2/*.html、stories/*.html、404.html
+  - 根目錄 *.html（含 404.html）
+  - stories/*.html
   - stories/assets/story.js（閱讀器 UI 文字）
   - daily_quotes.json（首頁「每日精選」動態注入的文字）
   - 以上全部再做一次 OpenCC t2s 轉換取聯集（lang-switch.js 會在繁頁上
@@ -26,7 +26,7 @@
 輸出：
     fonts/NotoSerifTC-{400,500,600,700,900}.woff2
     fonts/NotoSansTC-{300,400,500,600,700}.woff2
-    fonts/fonts.css   （絕對路徑 /fonts/...，wenda2/、stories/、404 皆可用）
+    fonts/fonts.css   （絕對路徑 /fonts/...，stories/、404 皆可用）
 """
 
 from __future__ import annotations
@@ -45,7 +45,6 @@ sys.path.insert(0, str(PYLIBS))
 
 CORPUS_FILES = (
     list(ROOT.glob("*.html"))
-    + list((ROOT / "wenda2").glob("*.html"))
     + list((ROOT / "stories").glob("*.html"))
     + [ROOT / "stories/assets/story.js", ROOT / "daily_quotes.json"]
 )

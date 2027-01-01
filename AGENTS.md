@@ -29,13 +29,12 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 
 1. **先分清 source vs output**：generated 目錄只改產生器／來源後重建，不手改產物。
 2. **電子書功能一律改 `tool/word2ebook/`（或 `tool/books2ebook/`）再重建**。`gen_all.py` 預設三段全跑＝固定 12 章；`--draft-only` 的 21 章底稿不可發布（`gen_all_and_push.py` 會在 push 前擋下）。播放鈕只改映射 JSON／注入器，不改章節 HTML。
-3. **`wenda2/` 是手工 12 章 TOC 頁**，不是電子書產物；重建電子書不會更新它。
+3. **`qa2/`／`qa2_admin/` 是 `tool/qa2/` 的產物**：改 `tool/qa2/site/`（讀者網站）或 `tool/qa2/admin/`（校對網站）後用 `build.py` 重建，勿手改發布產物。
 4. **`audio` 是本機 symlink**（gitignored），永不 commit 音檔。（Guard: check_repo_rules.py CH-2）
 5. **root chrome（`shared.js`／`style.css`）≠ 電子書 `assets/`**；root `script.js` 已除役。（Guard: CH-6）
 6. `/audio_map*/` 是校稿 UI＋音頻映射 SoT（規則見 `audio_map/AGENTS.md`、`audio_map2/AGENTS.md`）。
-7. **五個圖解頁必須顯示 AI 免責聲明**：`infographic.html`、`mindmap.html`、`wenda2_mindmap.html`、`world_model.html`、`cosmos.html`。（Guard: check_site.py AI_PAGES）
+7. **三個圖解頁必須顯示 AI 免責聲明**：`infographic.html`、`world_model.html`、`cosmos.html`。（Guard: check_site.py AI_PAGES）
 8. **共用 chrome CSS 的 SoT 是 root `style.css`**（`index.html` 內嵌 `<style>` 僅頁面本地）；多頁共用 class 必須進 `style.css`，注意 `:not(.x)` 測不了子元素，要用 `:not(:has(.x))`。改 chrome 後跑 `sync.py --check`。
-9. **`mindmap.html` 主幹 `b-truth` 永遠只有三葉**（`axiom-eternal`／`axiom-firstthought`／`axiom-onebody`）；其他主題一律歸 `b-sutra`，不可移入。（Guard: check_site.py b-truth=3）
 10. **內部頁不得被索引**：`audio_map*/` 三條件缺一不可——頁面自帶 noindex meta、不進 sitemap、robots.txt Disallow。（Guard: check_site.py＋CH-5）robots.txt 不是存取控制，PAT 輸入欄真正的修法是移出公開 repo。
 11. **頁面顯示圖片一律 WebP**，SoT 是 `tool/word2ebook/utils/image_markup.py`（品質 85，三個生成器共用）；crawler／manifest 例外以 check_repo_rules.py 的 `RASTER_ALLOWLIST` 管理，新增例外必附「為何不能是 WebP」。（Guard: CH-1）
 12. **電子書初始畫面由伺服器端渲染，不得留給 JS**：TOC 的 `toc-expandable`／預設層級 `.hidden`／展開鈕狀態、閱讀設定（字級／行距／寬度，經同步 `<script>` 的 `reading-prepaint.js` 寫 `<html>` CSS 變數）都必須在首繪前輸出；兩套電子書層級解析須同規則。根因與細節見 `tool/word2ebook/AGENTS.md` 與 openspec。（Guard: `tool/word2ebook/tests/test_html_generator.py::TestTOCInitialState`＋`test_static_assets.py` 的 `test_prepaint_js_*`）
@@ -55,15 +54,12 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | Path | Role / Rebuild |
 |------|----------------|
 | `index.html` | Landing。故事卡可被 `tool/stories2html/build_index.py` 補丁。「每日精選」依本地日期播種輪播；**觸控滑動必須走 Touch Events**（`touchmove`+`passive:false`，Android Chrome 的 pointer 串流會被 `pointercancel` 中斷），改手勢／DOM id 後跑 `node tool/site_chrome/daily_quote_swipe_harness.js`。 |
-| `wenda2.html` | 12 主題章目錄（`wenda2/`）的 landing。 |
 | `stories.html` | 故事列表殼；列表區塊由 `build_index.py` 更新。 |
 | `infographic.html` | 圖庫：`thumbs/`（640px）格＋`webp/` 燈箱（`data-src`）。 |
-| `mindmap.html` | 坐禪與講經心智圖（自包含，hand-edited）。 |
-| `wenda2_mindmap.html` | 問答錄2心智圖（自包含；產生器已移除，凍結手工維護）。 |
 | `world_model.html` | 三千大千世界立體模型（three.js）。獨立終點頁、不掛導覽；素材 `tool/world_model/`。 |
 | `cosmos.html` | 娑婆世界宇宙圖（three.js）。獨立終點頁、不掛導覽。 |
 | `404.html` | GitHub Pages 404，自帶 noindex、不進 sitemap。（Guard: CH-10） |
-| `shared.js`, `style.css` | root＋`wenda2/` 共用導覽／版型（規則 8）。 |
+| `shared.js`, `style.css` | root＋`stories/` 共用導覽／版型（規則 8）。 |
 | `lang-switch.js` | 全站繁/簡切換：一般頁 OpenCC 即時轉換；電子書區依偏好跳轉 `XX`↔`XX_trad`。一對多誤轉字集須與 `tool/word2ebook/utils/i18n_utils.py` 同步（Guard: CH-4）。**每頁都要含**（`audio_map*/` 刻意不加）；跨語系轉址保留 `location.hash`、繁簡雙頁段落 id 完全相同，改後跑 `node tool/site_chrome/lang_switch_harness.js`。 |
 | `sitemap.xml` | 由 `tool/site_chrome/sitemap.py` 產生（勿手改；`--check` 可驗）。 |
 | `robots.txt`, `CNAME` | Crawl／domain 設定。 |
@@ -75,7 +71,6 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 |------|------|-------|
 | `問答錄2/` | Source | Word＋月度 PDF，`gen_all.py` 預設輸入。 |
 | `wenda2_ebook/` | **Generated** | 問答錄2 電子書（12 章）；本機殘留的 `wenda2_ebook_sep/` 已除役，勿編輯勿提交。 |
-| `wenda2/` | Hand | `chapter-01..12.html` 站台風格 TOC。 |
 | `stories/` | Hybrid | 原始檔＝source；`*.html`＋`assets/img/` 由 stories2html 產生。 |
 | `infographic/` | Assets | 圖解圖片，WebP only（`webp/`＋`thumbs/`）。 |
 | `images/` | Assets | 全站共用圖；顯示用一律 WebP，例外見規則 11。 |
@@ -87,8 +82,9 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | `books/` | Source | 九本著作 PDF＋《感恩與講經》卷首（後者不算一本書）。 |
 | `ebook/` | **Generated** | 坐禪＋講經系列合集電子書，由 `tool/books2ebook/gen_all.py` 重建。 |
 | `vendor/` | Assets | 自架第三方 JS（OpenCC、three.js）；只升級不改寫。 |
-| `DESIGN.md` | Doc | 非電子書頁面的視覺規格；改 root／`wenda2/`／`stories/` 樣式前先讀。 |
+| `DESIGN.md` | Doc | 非電子書頁面的視覺規格；改 root／`qa2/`／`stories/` 樣式前先讀。 |
 | `docs/wenda2-redesign/` | Doc | 問答錄2 重新設計的設計文件（`DESIGN.md`）與實作文件（`IMPLEMENTATION.md`）；已完成資料搬遷，現行系統仍以本檔規則為準。 |
+| `qa2/`, `qa2_admin/` | **Generated** | 坐禪之問答錄 2 讀者網站／校對網站，由 `tool/qa2/` 重建，勿手改。 |
 | `qa2_data/` | Source | 問答錄2 新系統的資料（由 `tool/qa2/` 匯入，已上線於 `qa2/`／`qa2_admin/`）；規則見 `tool/qa2/README.md`。 |
 | `錯字複查報告_2026-12-22.md`, `search_index_rebuild_research.md` | Doc (archive) | 歷史調查報告，不隨程式碼維護。 |
 
@@ -105,7 +101,7 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 - **每日精選**：兩套電子書 `search_index_trad.json` → `tool/daily_quotes/`（`build_quotes.py` → `select_1095.py` → `audit_quotes.py`）→ 根目錄 `daily_quotes.json`；經文防線 SoT 是 `tool/daily_quotes/scripture_filter.py`。
 - **ASR／去雜音**（離線，不參與部署）：mp3 →（`tool/audio_denoiser`）→ `tool/sense_voice` → srt/txt → `tool/pdf_audio_map`（補漏）。
 
-首頁雙入口：查看目錄＝`wenda2.html`（手工 TOC）；進入電子書＝`wenda2_ebook/index_trad.html`（生成）。兩者內容不保證同步。
+首頁雙入口：線上閱讀＝`qa2/`（生成，由 `tool/qa2/site/build.py` 重建）；進入電子書＝`wenda2_ebook/index_trad.html`（生成）。
 
 ## Where to edit
 
@@ -117,9 +113,9 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | 電子書原文 | `問答錄2/` | `gen_all.py` |
 | 播放鈕時間 | `audio_map/*.json`（SoT） | 重建電子書 |
 | Landing／導覽 | root HTML＋`shared.js`／`style.css` | `sync.py --check` → commit |
-| 12 章 TOC | `wenda2.html`、`wenda2/` | commit（不必重建電子書） |
 | 故事 | stories2html＋原始檔／`docs.py` | extract → build → build_index |
-| 圖解／心智圖 | `infographic/`、三張圖解頁 | AI 免責聲明勿移除（規則 7、9）→ `sync.py --check` |
+| 圖解 | `infographic/`、`infographic.html` 等圖解頁 | AI 免責聲明勿移除（規則 7）→ `sync.py --check` |
+| 問答錄 2 讀者／校對網站 | `tool/qa2/site/`、`tool/qa2/admin/` | 以鎖版 venv 跑 `build.py` 重建 `qa2/`、`qa2_admin/` |
 | 3D 模型頁 | `world_model.html`、`cosmos.html` | commit（素材 `tool/world_model/`） |
 
 ## 文件分工

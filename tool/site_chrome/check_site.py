@@ -6,8 +6,7 @@
 400 行的 main 裡找位置：
 
 - 共用 chrome：``check_sync``／``check_chrome_markup``／``check_links``
-- 圖解頁：``check_ai_pages``／``check_knowledge_pages``／``check_seo_pages``／
-  ``check_mindmap_branch``
+- 圖解頁：``check_ai_pages``／``check_seo_pages``
 - 內部頁與 SEO：``check_internal_pages``／``check_sitemap_targets``／
   ``check_ebook_seo``／``check_sitemap_policy``／``check_search_index_robots``
 - 內容／圖片：``check_daily_quotes``／``check_image_attrs``
@@ -27,14 +26,10 @@ ROOT = Path(__file__).resolve().parents[2]
 AI_NOTICE = "本頁圖解由 AI 生成，內容僅供參考，請以 Tai 師父原文教導為準。"
 # root AGENTS.md 規則 7：AI 生成圖解頁都必須帶這句免責聲明。
 AI_PAGES = (
-    "infographic.html", "mindmap.html",
-    "wenda2_mindmap.html",
+    "infographic.html",
     "world_model.html", "cosmos.html",
 )
-KNOWLEDGE_PAGES = (
-    "mindmap.html", "wenda2_mindmap.html",
-)
-SEO_PAGES = ("infographic.html",) + KNOWLEDGE_PAGES
+SEO_PAGES = ("infographic.html",)
 # 內部頁：部署於公開 Pages，但不得被搜尋引擎索引。
 # 必須同時滿足 (a) 頁面自帶 noindex、(b) 不在 sitemap.xml、(c) robots.txt 有 Disallow。
 # 注意 (a) 與 (c) 不可互相取代：robots.txt 封鎖會讓爬蟲讀不到 noindex，反而殘留索引。
@@ -185,15 +180,6 @@ def check_noindex_pages(errors: list[str], sitemap_text: str, robots_text: str) 
             errors.append(f"robots.txt: missing 'Disallow: {path}'")
 
 
-def check_knowledge_pages(errors: list[str]) -> None:
-    for rel in KNOWLEDGE_PAGES:
-        text = (ROOT / rel).read_text(encoding="utf-8")
-        if f"https://taiguanglin.info/{rel}" not in text:
-            errors.append(f"{rel}: missing self canonical")
-        if "/lang-switch.js" not in text:
-            errors.append(f"{rel}: missing lang-switch.js")
-
-
 def check_seo_pages(errors: list[str]) -> None:
     for rel in SEO_PAGES:
         text = (ROOT / rel).read_text(encoding="utf-8")
@@ -209,7 +195,6 @@ def check_seo_pages(errors: list[str]) -> None:
 
 def shared_chrome_paths() -> list[Path]:
     paths = list(ROOT.glob("*.html"))
-    paths += list((ROOT / "wenda2").glob("*.html"))
     paths += list((ROOT / "stories").glob("*.html"))
     return paths
 
@@ -227,8 +212,8 @@ def check_chrome_markup(errors: list[str], chrome_paths: list[Path]) -> int:
         duplicates = sorted(k for k, count in Counter(ids).items() if count > 1)
         if duplicates:
             errors.append(f"{rel}: duplicate ids {duplicates}")
-        if text.count('class="nav-dropdown-item') != 3:
-            errors.append(f"{rel}: expected 3 knowledge menu items")
+        if text.count('class="nav-dropdown-item') != 1:
+            errors.append(f"{rel}: expected 1 knowledge menu item")
         toggle = re.search(
             r'<button[^>]*class="[^"]*\bnav-dropdown-toggle\b[^"]*"[^>]*>',
             text,
@@ -328,27 +313,6 @@ def check_image_attrs(errors: list[str]) -> None:
                 )
 
 
-def check_mindmap_branch(errors: list[str]) -> None:
-    mindmap = (ROOT / "mindmap.html").read_text(encoding="utf-8")
-    branch_start = mindmap.find("id: 'b-truth'")
-    next_branch = mindmap.find("\n            {\n                id:", branch_start + 1)
-    if branch_start < 0 or next_branch < 0:
-        errors.append("mindmap.html: cannot locate the complete b-truth branch")
-        return
-    branch = mindmap[branch_start:next_branch]
-    leaves_start = branch.find("leaves: [")
-    if leaves_start < 0:
-        errors.append("mindmap.html: b-truth has no leaves array")
-        return
-    leaf_block = branch[leaves_start:]
-    children = re.findall(r"\bid:\s*'([^']+)'", leaf_block)
-    expected = ["axiom-eternal", "axiom-firstthought", "axiom-onebody"]
-    if children != expected:
-        errors.append(
-            f"mindmap.html: b-truth leaves are {children}, expected {expected}"
-        )
-
-
 def check_ebook_seo(errors: list[str], sitemap_text: str) -> None:
     """電子書 SEO 守門（2026-10-28）。
 
@@ -439,7 +403,6 @@ def main() -> int:
     sitemap_text = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     robots_text = (ROOT / "robots.txt").read_text(encoding="utf-8")
     check_noindex_pages(errors, sitemap_text, robots_text)
-    check_knowledge_pages(errors)
     check_seo_pages(errors)
 
     chrome_paths = shared_chrome_paths()
@@ -447,7 +410,6 @@ def main() -> int:
     check_links(errors, chrome_paths)
     check_sitemap_targets(errors, sitemap_text)
     check_image_attrs(errors)
-    check_mindmap_branch(errors)
     check_ebook_seo(errors, sitemap_text)
     check_sitemap_policy(errors, sitemap_text)
     check_search_index_robots(errors, robots_text)
@@ -459,10 +421,10 @@ def main() -> int:
         return 1
 
     print(
-        f"SITE CHECK OK: {checked} shared-chrome pages, 3 menu entries, "
+        f"SITE CHECK OK: {checked} shared-chrome pages, 1 menu entry, "
         f"{len(AI_PAGES)} AI-notice pages, SEO JSON-LD, local links/anchors, "
         "sitemap generator consistency, image attrs, canonical/lang checks, "
-        "unique IDs, b-truth=3, ebook SEO/JSON-LD, robots search-index blocks"
+        "unique IDs, ebook SEO/JSON-LD, robots search-index blocks"
     )
     return 0
 

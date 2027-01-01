@@ -40,7 +40,7 @@ SITEMAP_PATH = ROOT / "sitemap.xml"
 MAX_URLS = 10_000
 
 # 站台路徑 → 可索引的 HTML 產物
-INDEXABLE_PREFIXES = ("wenda2_ebook/", "ebook/", "wenda2/", "stories/")
+INDEXABLE_PREFIXES = ("wenda2_ebook/", "ebook/", "qa2/", "stories/")
 
 
 def load_key() -> str:
@@ -85,10 +85,9 @@ def urls_from_changed(files: list[str]) -> list[str]:
         if not rel.startswith(INDEXABLE_PREFIXES) and rel not in (
             "index.html",
             "stories.html",
-            "wenda2.html",
             "infographic.html",
-            "mindmap.html",
-            "wenda2_mindmap.html",
+            "world_model.html",
+            "cosmos.html",
         ):
             continue
         url = SITE + "/" + rel

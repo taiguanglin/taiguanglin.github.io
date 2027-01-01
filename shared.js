@@ -120,7 +120,10 @@
         var aboutLink = firstMatch(function (a) { return isHashLink(a, 'about'); });
         var startLink = firstMatch(function (a) { return isHashLink(a, 'start'); });
         var booksLink = firstMatch(function (a) { return isHashLink(a, 'books'); });
-        var wendaLink = firstMatch(function (a) { return isFileLink(a, 'wenda2.html'); });
+        var wendaLink = firstMatch(function (a) {
+            var h = hrefOf(a);
+            return /(?:^|\/)qa2\/(?:index(?:_trad)?\.html)?$/.test(h);
+        });
         var storiesLink = firstMatch(function (a) { return isFileLink(a, 'stories.html'); });
         var downloadsLink = firstMatch(function (a) { return isHashLink(a, 'downloads'); });
         var graphicToggle = menu.querySelector('.nav-dropdown-toggle');
@@ -161,15 +164,15 @@
             }
         }
 
-        /* ----- 跨頁：先依 URL 判定（wenda2 / stories / 圖解系） ----- */
+        /* ----- 跨頁：先依 URL 判定（qa2 / stories / 圖解系） ----- */
         var path = window.location.pathname || '';
         var file = decodeURIComponent(path.split('/').pop() || '');
         var isIndex = file === '' || file === 'index.html' || file === 'index.htm' ||
             path === '/' || path.slice(-1) === '/';
-        var inWenda = path.indexOf('/wenda2/') !== -1;
+        var inQa2 = path.indexOf('/qa2/') !== -1;
         var inStories = path.indexOf('/stories/') !== -1;
 
-        if (file === 'wenda2.html' || inWenda) {
+        if (inQa2) {
             applyLink(wendaLink, 'wenda-page', true);
             return;
         }
@@ -177,8 +180,7 @@
             applyLink(storiesLink, 'stories-page', true);
             return;
         }
-        if (file === 'infographic.html' || file === 'mindmap.html' ||
-            file === 'wenda2_mindmap.html') {
+        if (file === 'infographic.html') {
             var item = null;
             graphicItems.forEach(function (a) {
                 if (hrefOf(a).split('/').pop() === file) item = a;

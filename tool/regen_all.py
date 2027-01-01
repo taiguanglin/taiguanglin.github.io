@@ -11,7 +11,7 @@
 步驟（依序）：
   1. tool/word2ebook/gen_all.py      Word＋PDF → wenda2_ebook/（固定 12 章發布版）
   2. tool/books2ebook/gen_all.py     books/*.pdf → ebook/
-  3. tool/site_chrome/sync.py        共用導覽／JSON-LD 寫回 root、wenda2/、stories/
+  3. tool/site_chrome/sync.py        共用導覽／JSON-LD 寫回 root、stories/
   4. tool/audio_index/build_index.py 掃描 audio/ → audio/index.html（需 audio symlink）
   5. tool/stories2html/extract.py    stories/ 原始檔 → build/*.json＋內文圖
   6. tool/stories2html/build.py      → stories/<slug>.html

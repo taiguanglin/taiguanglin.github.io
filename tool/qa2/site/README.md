@@ -14,8 +14,8 @@
 | `tables.py` → `tables/*.json` | 產生字形對照表與單字拼音表，兩個 JSON 進版控 |
 | `assets/prepaint.js` | 首繪前套用語言、深色、閱讀設定、目錄展開狀態與側欄（同步載入，不可 defer） |
 | `assets/app.js` | 每頁共用：單段切換書稿與口語稿、書籤、分享、閱讀設定、`s.html` 轉址 |
-| `assets/toc.js` | 目錄元件：首頁、舊 12 章、日期，以及閱讀時的側欄與抽屜 |
-| `assets/view.js` | 舊 12 章、日期、標籤、書籤 |
+| `assets/toc.js` | 目錄元件：首頁、原 12 章、日期，以及閱讀時的側欄與抽屜 |
+| `assets/view.js` | 原 12 章、日期、標籤、書籤 |
 | `assets/find.js` | 搜尋頁畫面與篩選 |
 | `assets/search.js`、`assets/text.js` | 搜尋核心，不碰 DOM，node 與瀏覽器共用 |
 | `assets/render.js` | 讀資料檔、組出段落 |
@@ -49,7 +49,7 @@ python3 -m http.server 8000             # http://localhost:8000/tool/qa2/build/s
 
 | 路徑 | 內容 |
 |---|---|
-| `index.html`、`t-*.html` | 新目錄與各節，不需 JavaScript 即可閱讀；`_trad` 為繁體 |
+| `index.html`、`t-*.html` | 目錄與各節，不需 JavaScript 即可閱讀；`_trad` 為繁體 |
 | `view.html`、`search.html`、`s.html` | 由資料檔組成，`noindex` |
 | `data/s/*.json`、`data/t/*.json` | 簡、繁段落文字，每檔 8 個序號 |
 | `data/idx/{g,p,u}/*.txt` | 相鄰兩字、同音、單字索引，各 256 片 |
@@ -81,7 +81,7 @@ python3 -m http.server 8000             # http://localhost:8000/tool/qa2/build/s
 - 匿名是比對文字：同名、繁簡不同、本人段落裡的同音寫法會換掉；語音辨識寫成完全不同的字，或只唸暱稱的一部分，就找不到。
   出現在 20 段以上的暱稱視為一般詞語，在別人的段落只換稱呼位置。設匿名後要看一次該段。
 - 一律先顯示書稿，沒有總開關。單段切換只在目前頁面有效，不寫進網址；分享該段時，連結以 `?mode=verbatim` 帶上它目前顯示的文字，只套用在連結指向的那一段。
-- 段落預設照日期由舊到新，讀者可在新目錄各節、舊 12 章、標籤頁切換「日期正序／日期倒序」（按鈕在標題列靠右），記在瀏覽器（`qa2-order`）；倒序時同一天的段落維持原順序。`toc.new_order`（範本或管理員排的順序）只用在匯出的書。
+- 段落預設照日期由舊到新，讀者可在目錄各節、原 12 章、標籤頁切換「日期正序／日期倒序」（按鈕在標題列靠右），記在瀏覽器（`qa2-order`）；倒序時同一天的段落維持原順序。`toc.new_order`（範本或管理員排的順序）只用在匯出的書。
 - 首頁序言取自 `qa2_data/book/front_matter/`，用原生 `<details>` 收合。
 - 段落不再顯示出處與音檔連結；問句結尾不加日期，日期與時間（`asked_on`／`asked_time`，缺提問日期時用場次日期）放在播放鈕右側的 `.when`。書籤與分享在標籤列最右側（`.meta` 內的 `.acts`）。搜尋結果與開場／收場仍顯示出處與音檔。
 - `.seg` 的日期放在 `data-day`（場次），`prepaint.js` 的日期排序與 `browser_check.mjs` 都讀它，不要改回從連結取。

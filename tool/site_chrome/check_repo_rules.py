@@ -70,7 +70,7 @@ RASTER_ALLOWLIST = {
 }
 
 # 手工維護、會被瀏覽器直接顯示的頁面（生成目錄的圖片政策由產生器測試守門）
-HAND_HTML_DIRS = ("wenda2", "stories")
+HAND_HTML_DIRS = ("stories",)
 
 
 def check_webp_policy() -> list[str]:

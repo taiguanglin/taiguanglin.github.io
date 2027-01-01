@@ -10,7 +10,7 @@
 |------|------|
 | `../../fonts/NotoSerifTC-{400,500,600,700,900}.woff2` | 標題襯線字重 |
 | `../../fonts/NotoSansTC-{300,400,500,600,700}.woff2` | 內文黑體字重 |
-| `../../fonts/fonts.css` | `@font-face`（絕對路徑 `/fonts/...`，root／`wenda2/`／`stories/`／404 皆可直接引用） |
+| `../../fonts/fonts.css` | `@font-face`（絕對路徑 `/fonts/...`，root／`stories/`／404 皆可直接引用） |
 | `../../fonts/OFL.txt` | Noto 字型授權（SIL OFL 1.1） |
 
 ## 重建流程
@@ -28,7 +28,7 @@
    tool/word_audio_map2/.venv/bin/python tool/fonts/build_fonts.py
    ```
 
-3. 語料自動重掃：root `*.html`＋`wenda2/*.html`＋`stories/*.html`＋
+3. 語料自動重掃：root `*.html`＋`stories/*.html`＋
    `stories/assets/story.js`＋`daily_quotes.json`，並把 OpenCC t2s 轉換後的
    簡體字併入聯集（`lang-switch.js` 在繁頁即時轉簡，缺字會退回系統字型）。
 
