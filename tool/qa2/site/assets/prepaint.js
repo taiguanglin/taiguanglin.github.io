@@ -77,7 +77,7 @@
     // 靜態頁直接移動段落
     function order() {
         var box = document.querySelector('.segs');
-        byDate(Array.from(box.children), function (el) { return el.querySelector('.from').hash.slice(6, 16); })
+        byDate(Array.from(box.children), function (el) { return el.dataset.day.slice(0, 10); })
             .forEach(function (el) { box.appendChild(el); });
         paintOrder();
     }

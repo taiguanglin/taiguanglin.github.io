@@ -1,8 +1,8 @@
 // 搜尋頁：查詢、篩選與結果列表。狀態都在網址，可分享、可返回。
-import { h, ui, lang, fill, read, load, place, playButton, badge, origin, pick } from './render.js?v=aa208d63fb';
-import { Engine, TIER } from './search.js?v=aa208d63fb';
-import { toast } from './app.js?v=aa208d63fb';
-import { unpack } from './text.js?v=aa208d63fb';
+import { h, ui, lang, fill, read, load, place, playButton, badge, origin, pick } from './render.js?v=abb7fdde08';
+import { Engine, TIER } from './search.js?v=abb7fdde08';
+import { toast } from './app.js?v=abb7fdde08';
+import { unpack } from './text.js?v=abb7fdde08';
 
 const PAGE = 10;
 const box = document.getElementById('app');

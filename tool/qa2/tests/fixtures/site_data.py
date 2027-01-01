@@ -17,10 +17,10 @@ def qid(n: int) -> str:
 
 
 def seg(n: int, name: str, q: str, a: str, *, book=("", ""), status="none", passed=None, anonymous=False, new=None,
-        legacy=None, tags=(), parts=(("一.opus", 10.0, 20.5),), overrides=()) -> dict:
+        legacy=None, tags=(), parts=(("一.opus", 10.0, 20.5),), overrides=(), asked_time=None) -> dict:
     return {
         "id": qid(n), "n": n, "seq": n, "asker": {"name": name, "anonymous": anonymous},
-        "asked_on": "2025-01-01", "asked_time": None, "answered_on": "2025-01-02",
+        "asked_on": "2025-01-01", "asked_time": asked_time, "answered_on": "2025-01-02",
         "verbatim": {"q": q, "a": a},
         "book": {"q": book[0], "a": book[1], "status": status, "origin": None if status == "none" else "ai", "model": None,
                  "rules_version": None, "reviewed_at": None,
@@ -35,7 +35,7 @@ def seg(n: int, name: str, q: str, a: str, *, book=("", ""), status="none", pass
 SEGMENTS = [
     seg(1, "甲" + EVIL, "双盘的时候腿疼怎么办" + EVIL, "疼的时候忍一忍，后面就好了。",
         book=("双盘时腿疼怎么办？" + EVIL, "疼的时候忍一忍，业力消了就好。\n第二段话。"), status="reviewed",
-        new="t-one-a", legacy="l-01", tags=["tag-pan", "tag-tong"],
+        new="t-one-a", legacy="l-01", tags=["tag-pan", "tag-tong"], asked_time="10:27",
         overrides=[{"field": "book.a", "before": "", "auto": "疼的時候", "after": "忍", "fixed": "痛的時候"},
                    {"field": "book.a", "before": "", "auto": "沒有這句", "after": "", "fixed": "不會套用"}]),
     seg(2, "乙同学", "怎么样念佛才好", "就是一直念，念到心里面清净。",

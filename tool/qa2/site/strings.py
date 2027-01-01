@@ -38,7 +38,7 @@ UI = {
     "anonymous": "匿名",
     "asker": "提問",
     "answer": "回答",
-    "asked_on": "（{date}）",
+    "asked_on": "（{date}）",  # 匯出書稿的問句結尾；讀者網站已移到播放列
     "empty_q": "（沒有提問文字）",
     "empty_a": "（沒有回答文字）",
     "origin": "出處：",

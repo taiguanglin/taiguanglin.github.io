@@ -137,6 +137,7 @@ details[open] > summary > .peek, .side .peek { display: none; }
 .seg, .edge, .hit { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; margin: 16px 0; }
 .seg.target, .edge.target { border-color: var(--rose); }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 6px; }
+.seg .bar { gap: 6px; }
 .play { display: inline-flex; align-items: center; gap: 6px; color: var(--rose-deep); }
 .play .ico { width: 0; height: 0; border-left: 9px solid currentColor; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
 .play.on { background: var(--rose); border-color: var(--rose); color: var(--paper); }
@@ -145,28 +146,34 @@ details[open] > summary > .peek, .side .peek { display: none; }
 .badge { font-size: 13px; line-height: 1.5; color: var(--mute); border: 1px solid var(--line-deep); border-radius: 6px; padding: 1px 8px; }
 /* 平時只是文字「書稿 ⇄」，滑鼠移上去或鍵盤選到才變成按鈕「切換成口語稿」 */
 .seg .badge { margin-left: auto; }
-.flip { font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
-.flip::after { content: '⇄' / ''; margin-left: 5px; }
-.flip .to { display: none; }
+.when { font-size: 13px; line-height: 1.7; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.flip { display: inline-grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 5px; font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; min-width: 6em; text-align: center; }
+.flip::after { content: '⇄' / ''; grid-area: 1 / 2; }
+/* 兩種文字疊在同一格：寬度固定為較長的那一個，切換與滑鼠移上去都不會讓按鈕變寬而擠動版面 */
+.flip > span { grid-area: 1 / 1; white-space: nowrap; }
+.flip .to { visibility: hidden; }
 .flip:focus-visible { color: var(--rose-deep); background: var(--surface); border-color: var(--rose); }
-.flip:focus-visible .now { display: none; }
-.flip:focus-visible .to { display: inline; }
+.flip:focus-visible .now { visibility: hidden; }
+.flip:focus-visible .to { visibility: visible; }
 @media (hover: hover) {
   .flip:hover { color: var(--rose-deep); background: var(--surface); border-color: var(--rose); }
-  .flip:hover .now { display: none; }
-  .flip:hover .to { display: inline; }
+  .flip:hover .now { visibility: hidden; }
+  .flip:hover .to { visibility: visible; }
 }
 /* 觸控裝置沒有滑鼠移上去這一步，一直看得出是按鈕 */
-@media (hover: none) { .flip { border-color: var(--line-deep); } }
+@media (hover: none) {
+  .flip { border-color: var(--line-deep); }
+  .flip .to { display: none; }
+}
 .badge-near { background: var(--tint); }
 .seg p, .edge p { margin: .5em 0; }
 .q { color: var(--soft); border-left: 3px solid var(--line-deep); padding-left: 12px; }
 .a { margin-top: .8em; border-left: 3px solid var(--gold); padding-left: 12px; }
 .who { font-weight: 600; color: var(--rose-deep); }
 .seg img { display: block; max-width: 100%; height: auto; border-radius: 8px; margin: 10px 0; }
-.meta { font-size: 13px; line-height: 1.7; color: var(--mute); margin-top: 12px; display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.meta { font-size: 13px; line-height: 1.7; color: var(--mute); margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px; }
 .meta a { color: inherit; }
-.acts { display: flex; gap: 8px; margin-top: 8px; }
+.acts { display: flex; align-items: center; gap: 8px; margin-left: auto; }
 .acts .share { font-size: 15px; line-height: 1.6; border: 1px solid var(--line-deep); border-radius: 999px; padding: 4px 14px; min-height: 36px; text-decoration: none; }
 .tag { display: inline-block; font-size: 14px; background: var(--tint); border-radius: 999px; padding: 3px 12px; margin: 2px 6px 2px 0; text-decoration: none; }
 .tag[aria-current] { background: var(--rose); color: var(--paper); }

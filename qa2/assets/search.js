@@ -2,7 +2,7 @@
 //
 // 兩步：先用索引挑出候選段落，再讀候選的全文確認是否真的相符並排序。
 // 每次查詢讀取的索引片數有上限（首次下載 300 KB 以內），所以長句只抽查部分相鄰兩字。
-import { Tables, pairs, soundPairs, shard, unpack } from './text.js?v=aa208d63fb';
+import { Tables, pairs, soundPairs, shard, unpack } from './text.js?v=abb7fdde08';
 
 export const TIER = { exact: 4, all: 3, sound: 2, near: 1 };
 const LIMIT = { phrases: 5, chars: 60, g: 6, p: 4, u: 3 };

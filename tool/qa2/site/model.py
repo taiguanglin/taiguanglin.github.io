@@ -35,6 +35,7 @@ class Seg:
     name: str
     anonymous: bool
     asked_on: str | None
+    asked_time: str | None
     answered_on: str
     status: str                       # none / ai / reviewed；未通過檢查的 AI 稿已改為 none
     text: dict[str, list[str]]        # {"s": [口語問, 口語答, 書稿問, 書稿答], "t": […]}
@@ -211,7 +212,7 @@ def load(data: Path) -> Site:
             segs.append(Seg(
                 id=raw["id"], n=raw["n"], session=day["session_id"], source=day["source"],
                 name="" if hidden else raw["asker"]["name"].strip(), anonymous=hidden,
-                asked_on=raw["asked_on"], answered_on=raw["answered_on"], status=status,
+                asked_on=raw["asked_on"], asked_time=raw["asked_time"], answered_on=raw["answered_on"], status=status,
                 text={"s": simp, "t": [clean(t) for t in changed]},
                 in_book=raw["publish"]["in_book"],
                 new=raw["toc"]["new"], new_order=raw["toc"]["new_order"],

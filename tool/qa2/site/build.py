@@ -50,7 +50,8 @@ def record(seg, lang: str, tables) -> dict:
     other = "t" if lang == "s" else "s"
     fold = [[tables.fold(t)[0] for t in seg.text[x]] for x in (lang, other)]
     edits = {i: indexer.diff(a, b) for i, (a, b) in enumerate(zip(*fold)) if a != b}
-    row = {"n": seg.n, "id": seg.id, "day": seg.session, "who": seg.name, "asked": seg.asked_on, "status": seg.status,
+    row = {"n": seg.n, "id": seg.id, "day": seg.session, "who": seg.name, "asked": seg.asked_on,
+           "time": seg.asked_time, "status": seg.status,
            "text": seg.text[lang] if seg.status != "none" else seg.text[lang][:2],
            "parts": [[p["file"], p["start"], p["end"]] for p in seg.parts],
            "new": seg.new, "old": seg.legacy}

@@ -230,7 +230,7 @@ async function reading() {
     check(await tab.eval(others) === rest && !await tab.eval('location.search'), '單段切換不影響其他段落與網址');
 
     // 日期正序與倒序：會記住，同一天的段落維持原順序
-    const read = `[...document.querySelectorAll('.seg')].map((x) => [x.querySelector('.from').hash.slice(6, 16), x.id])`;
+    const read = `[...document.querySelectorAll('.seg')].map((x) => [x.dataset.day.slice(0, 10), x.id])`;
     const turned = (rows) => [...new Set(rows.map((r) => r[0]))].reverse().flatMap((d) => rows.filter((r) => r[0] === d));
     const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
     const oldest = await tab.eval(read);
@@ -282,7 +282,7 @@ async function reading() {
     // 滑鼠移到「書稿」上才變成按鈕；首頁序言預設收合
     const desk = await Tab.open(SIZES.桌面);
     await desk.go('/qa2/' + busy, SEGS);
-    const words = `[...document.querySelectorAll('[id="${id}"] .flip span')].filter((x) => x.checkVisibility()).map((x) => x.textContent).join()`;
+    const words = `[...document.querySelectorAll('[id="${id}"] .flip span')].filter((x) => x.checkVisibility({ visibilityProperty: true })).map((x) => x.textContent).join()`;
     const [x, y] = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); return [r.x + 12, r.y + r.height / 2]; })()`);
     const idle = await desk.eval(words);
     await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x, y });

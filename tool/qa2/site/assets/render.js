@@ -109,15 +109,14 @@ export function segment(r, mode, tags = new Map()) {
     const [kind, name] = pick(r.status, mode);
     const [q, a] = kind === 'verbatim' ? r.text : r.text.slice(2);
     const who = r.anon ? ui.anonymous : r.who || ui.asker;
-    const asked = r.asked ? fill(ui.asked_on, { date: r.asked }) : '';
-    return h('article', { class: 'seg', id: r.id, 'data-n': r.n, 'data-shown': kind },
-        h('div', { class: 'bar' }, playButton(r.parts), flipButton(r.status, kind, name) || badge(name)),
-        h('div', { class: 'q' }, paragraphs(q || ui.empty_q, who + ui.colon, asked), figures(r, ['q'])),
+    const when = (r.asked || r.day.slice(0, 10)) + (r.time ? ' ' + r.time : '');
+    return h('article', { class: 'seg', id: r.id, 'data-n': r.n, 'data-day': r.day, 'data-shown': kind },
+        h('div', { class: 'bar' }, h('span', { class: 'when' }, when), playButton(r.parts), flipButton(r.status, kind, name) || badge(name)),
+        h('div', { class: 'q' }, paragraphs(q || ui.empty_q, who + ui.colon), figures(r, ['q'])),
         h('div', { class: 'a' }, paragraphs(a || ui.empty_a, ui.answerer + ui.colon), figures(r, ['a', 'after'])),
         h('div', { class: 'meta' }, (r.tags || []).map((t) => h('a', { class: 'tag', href: `view${suffix}.html#tags=${t}` }, tags.get(t) || t)),
-            origin(r.day), audioLinks(r.parts)),
-        h('div', { class: 'acts' }, h('button', { type: 'button', class: 'mark' }, ui.mark),
-            h('a', { class: 'share', href: 's.html#' + r.id }, ui.share)));
+            h('div', { class: 'acts' }, h('button', { type: 'button', class: 'mark' }, ui.mark),
+                h('a', { class: 'share', href: 's.html#' + r.id }, ui.share))));
 }
 
 export function edge(kind, [text, parts], day) {

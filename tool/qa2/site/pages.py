@@ -103,19 +103,16 @@ class Pages:
         label = flip(seg.status, kind, badge, ui) or f'<span class="badge {badge.replace("_", "-")}">{ui[badge]}</span>'
         q, a = seg.text[lang][:2] if kind == "verbatim" else seg.text[lang][2:]
         name = ui["anonymous"] if seg.anonymous else seg.name or ui["asker"]
-        asked = ui["asked_on"].format(date=seg.asked_on) if seg.asked_on else ""
-        date, source = seg.session[:10], seg.source
+        when = (seg.asked_on or seg.session[:10]) + (f" {seg.asked_time}" if seg.asked_time else "")
         tags = "".join(f'<a class="tag"{attrs(href=f"view{SUFFIX[lang]}.html#tags={t}")}>{escape(self.tag(t, lang), quote=False)}</a>'
                        for t in seg.tags)
         return (
-            f'<article class="seg"{attrs(id=seg.id, data_n=seg.n, data_shown=kind)}>'
-            f'<div class="bar">{self.play(seg.parts, ui)}{label}</div>'
-            f'<div class="q">{self.paragraphs(q or ui["empty_q"], name + ui["colon"], asked)}{self.figures(seg, ("q",))}</div>'
+            f'<article class="seg"{attrs(id=seg.id, data_n=seg.n, data_day=seg.session, data_shown=kind)}>'
+            f'<div class="bar"><span class="when">{escape(when, quote=False)}</span>{self.play(seg.parts, ui)}{label}</div>'
+            f'<div class="q">{self.paragraphs(q or ui["empty_q"], name + ui["colon"])}{self.figures(seg, ("q",))}</div>'
             f'<div class="a">{self.paragraphs(a or ui["empty_a"], ui["answerer"] + ui["colon"])}{self.figures(seg, ("a", "after"))}</div>'
-            f'<div class="meta">{tags}<a class="from"{attrs(href=f"view{SUFFIX[lang]}.html#date={seg.session}")}>'
-            f'{ui["origin"]}{date} {ui[source]}</a>{self.audio_links(seg.parts, ui)}</div>'
-            f'<div class="acts"><button type="button" class="mark">{ui["mark"]}</button>'
-            f'<a class="share"{attrs(href="s.html#" + seg.id)}>{ui["share"]}</a></div></article>\n')
+            f'<div class="meta">{tags}<div class="acts"><button type="button" class="mark">{ui["mark"]}</button>'
+            f'<a class="share"{attrs(href="s.html#" + seg.id)}>{ui["share"]}</a></div></div></article>\n')
 
     def tag(self, tag: str, lang: str) -> str:
         return self.tag_names[tag] if lang == "s" else self.site.trad(self.tag_names[tag])

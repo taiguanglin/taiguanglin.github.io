@@ -175,6 +175,18 @@ def test_top_level_of_the_directory_comes_from_the_data(tmp_path):
     assert "改過的篇名" in files["index_trad.html"]
 
 
+def test_segment_meta_and_time(built):
+    files, _, _ = built
+    one = article(files["t-one-a.html"], 1)
+    assert '<span class="when">2025-01-01 10:27</span><button type="button" class="play"' in one
+    assert '（2025-01-01）' not in one and 'class="from"' not in one and 'class="file"' not in one
+    assert one.index('class="acts"') > one.index('class="meta"') and one.count('class="acts"') == 1
+    two = article(files["t-one-a.html"], 2)
+    assert '<span class="when">2025-01-01</span><button type="button" class="play"' in two
+    assert '（2025-01-01）' not in two
+    assert rows(files, "s")[1]["time"] == "10:27" and rows(files, "s")[2]["time"] is None
+
+
 def test_static_page_needs_no_javascript(built):
     files, _, _ = built
     page = files["t-one-a.html"]
