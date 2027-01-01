@@ -25,7 +25,7 @@ def flip(status: str, kind: str, badge: str, ui: dict) -> str:
         return ""
     now, to = ui[badge], ui["to_verbatim" if kind == "book" else "to_book"]
     return (f'<button type="button" class="badge {badge.replace("_", "-")} flip" aria-label="{now}，{to}">'
-            f'<span class="now">{now}</span><span class="to">{to}</span></button>')
+            f'<span class="now">{now}</span></button>')
 
 
 def clock(seconds: float) -> str:

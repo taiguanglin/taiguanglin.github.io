@@ -220,8 +220,7 @@ async function reading() {
     await tab.go(`/qa2/${busy}`, SEGS);
     const button = `document.getElementById('${id}').querySelector('.flip')`;
     check(await tab.eval(`Math.abs(${button}.getBoundingClientRect().right - ${button}.parentElement.getBoundingClientRect().right) < 1`), '書稿與口語稿的切換靠右');
-    check(await tab.eval(`(() => { const b = ${button}, cs = getComputedStyle(b), n = b.querySelector('.now').getBoundingClientRect(); const want = b.getBoundingClientRect().right - parseFloat(cs.paddingRight) - parseFloat(getComputedStyle(b, '::after').width) - parseFloat(getComputedStyle(b, '::before').width); return Math.abs(n.right - want) < 2; })()`), '書稿與口語稿文字靠右貼近⇄');
-    check(await tab.eval(`(() => { const b = ${button}, cs = getComputedStyle(b), n = b.querySelector('.now').getBoundingClientRect(); const want = b.getBoundingClientRect().left + parseFloat(cs.borderLeftWidth) + parseFloat(cs.paddingLeft); return Math.abs(n.left - want) < 2; })()`), '文字左邊不預留「口語稿」的空白');
+    check(await tab.eval(`(() => { const b = ${button}, r = b.getBoundingClientRect(), t = b.querySelector('.now').getBoundingClientRect(); return !b.querySelector('.to') && t.left >= r.left && t.right <= r.right && getComputedStyle(b, '::after').content !== 'none'; })()`), '切換鈕只顯示目前文字與 ⇄');
     for (const want of ['verbatim', 'book', 'verbatim', 'book']) {
         const spot = await tab.eval(`(${button}.scrollIntoView({ block: 'center' }), ${button}.getBoundingClientRect().top)`);
         await tab.eval(`${button}.click()`);
@@ -282,22 +281,16 @@ async function reading() {
     check(dark === 'rgb(29, 20, 24)' && await color() === dark, '深色模式會記住');
     await tab.close('閱讀');
 
-    // 滑鼠移到「書稿」文字本身才變成按鈕（左邊預留空白不算）；首頁序言預設收合
+    // 滑鼠移上去不會改變文字，按一下才切換；首頁序言預設收合
     const desk = await Tab.open(SIZES.桌面);
     await desk.go('/qa2/' + busy, SEGS);
-    const words = `[...document.querySelectorAll('[id="${id}"] .flip span')].filter((x) => x.checkVisibility({ visibilityProperty: true })).map((x) => x.textContent).join()`;
-    const spot = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); const t = b.querySelector('.now').getBoundingClientRect(); const gap = parseFloat(getComputedStyle(b, '::before').width); return { blank: [r.x + 4, r.y + r.height / 2], gap: [t.right + gap / 2, t.y + t.height / 2], text: [t.x + t.width / 2, t.y + t.height / 2] }; })()`);
-    const idle = await desk.eval(words);
-    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.blank[0], y: spot.blank[1] });
+    const words = `document.querySelector('[id="${id}"] .flip').textContent`;
+    const spot = await desk.eval(`(() => { const b = document.querySelector('[id="${id}"] .flip'); b.scrollIntoView({ block: 'center' }); const r = b.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
+    check(await desk.eval(words) === '书稿', '切換鈕顯示目前文字');
+    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot[0], y: spot[1] });
     await sleep(150);
-    check(idle === '书稿' && await desk.eval(words) === '书稿', '滑鼠移到文字前面的空白處不會變成切換按鈕', `${idle} → ${await desk.eval(words)}`);
-    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.gap[0], y: spot.gap[1] });
-    await sleep(150);
-    check(idle === '书稿' && await desk.eval(words) === '切换成口语稿', '滑鼠移到文字與 ⇄ 之間的空白處仍維持切換按鈕', `${idle} → ${await desk.eval(words)}`);
-    await desk.run('Input.dispatchMouseEvent', { type: 'mouseMoved', x: spot.text[0], y: spot.text[1] });
-    await sleep(150);
-    check(idle === '书稿' && await desk.eval(words) === '切换成口语稿', '滑鼠移到「書稿」文字上變成切換按鈕', `${idle} → ${await desk.eval(words)}`);
-    await desk.press(spot.text[0], spot.text[1]);
+    check(await desk.eval(words) === '书稿', '滑鼠移上去不會變成切換按鈕', await desk.eval(words));
+    await desk.press(spot[0], spot[1]);
     await desk.until(`document.getElementById('${id}').dataset.shown === 'verbatim'`, '滑鼠按下切換');
     await desk.go('/qa2/index.html');
     const folded = await desk.eval(`document.querySelector('.preface p').checkVisibility()`);

@@ -61,7 +61,7 @@ function flipButton(status, kind, name) {
     if (status !== 'reviewed' && status !== 'ai') return null;
     const now = ui[name], to = kind === 'book' ? ui.to_verbatim : ui.to_book;
     return h('button', { type: 'button', class: `badge ${name.replace('_', '-')} flip`, 'aria-label': `${now}，${to}` },
-        h('span', { class: 'now' }, now), h('span', { class: 'to' }, to));
+        h('span', { class: 'now' }, now));
 }
 
 export function clock(seconds) {
