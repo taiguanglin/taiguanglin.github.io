@@ -150,7 +150,7 @@ details[open] > summary > .peek, .side .peek { display: none; }
 .flip { display: inline-grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 5px; font-size: 14px; background: none; border-color: transparent; border-radius: 999px; padding: 4px 10px; white-space: nowrap; min-width: 6em; text-align: center; }
 .flip::after { content: '⇄' / ''; grid-area: 1 / 2; }
 /* 兩種文字疊在同一格：寬度固定為較長的那一個，切換與滑鼠移上去都不會讓按鈕變寬而擠動版面 */
-.flip > span { grid-area: 1 / 1; white-space: nowrap; }
+.flip > span { grid-area: 1 / 1; justify-self: end; white-space: nowrap; }
 .flip .to { visibility: hidden; }
 .flip:focus-visible { color: var(--rose-deep); background: var(--surface); border-color: var(--rose); }
 .flip:focus-visible .now { visibility: hidden; }

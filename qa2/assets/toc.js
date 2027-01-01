@@ -1,7 +1,7 @@
 // 目錄元件：首頁、舊 12 章、日期與來源，以及閱讀時的側欄（桌面）與抽屜（手機）共用。
 // 展開收合用原生 details，這裡只加上記住、篩選與標示目前位置。首頁的內容由 pages.py 的 tree() 輸出，結構相同。
-import { h, ui, lang, suffix, fill, load, dayName } from './render.js?v=2fb25af09d';
-import { Tables } from './text.js?v=2fb25af09d';
+import { h, ui, lang, suffix, fill, load, dayName } from './render.js?v=c931c43e21';
+import { Tables } from './text.js?v=c931c43e21';
 
 const root = document.documentElement;
 
