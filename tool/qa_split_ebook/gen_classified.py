@@ -149,6 +149,15 @@ def extract_word_blocks(ch: int) -> tuple[list[str], list[tuple[int, str, str]]]
     return blocks, toc_items
 
 
+# PDF 條目合併：兩則分類條目合併成一則問答（同一段連續音訊、同一天同一提問人）。
+# key＝保留的條目 qid；value＝併入並略過的 qid 清單。合併後沿用 key 的樹路徑／id，
+# 文字依原順序串接。
+PDF_MERGE_GROUPS = {
+    "question-adece2c8513c": ["question-a0951a205496"],
+}
+_PDF_MERGED_AWAY = {qid for members in PDF_MERGE_GROUPS.values() for qid in members}
+
+
 # ────────────────────────────────────────────────────────────── #
 # 來源 2：PDF 分類條目                                                     #
 # ────────────────────────────────────────────────────────────── #
@@ -344,11 +353,15 @@ def extract_pdf_items(_audio_map: dict = None) -> list[dict]:
     if _audio_map is None:
         _audio_map = {}
 
+    items_by_qid = {d.get("qid"): d for d in items_raw.values() if d.get("qid")}
+
     results = []
     for r in rows:
         seq = r["i"]
         it = items_raw.get(seq)
         if not it:
+            continue
+        if it["qid"] in _PDF_MERGED_AWAY:
             continue
         ch = r["ch"]
         parts = [f"{ch:02d}"]
@@ -367,10 +380,17 @@ def extract_pdf_items(_audio_map: dict = None) -> list[dict]:
             a_html = _attach_imgs(a_html, it.get("a_imgs"))
             a_html = inject_play_button(a_html, qid, _audio_map)
         else:
-            q_html = fix_corrupted_text(qid, _wrap_qa(_parts_to_html(it["q_parts"]), qid, "question", clean_questioner(it.get("who","")), it.get("time","")))
-            q_html = _attach_imgs(q_html, it.get("q_imgs"))
-            a_html = _wrap_qa(_parts_to_html(it["a_parts"]), aid, "answer", "Taiguanglin", "")
-            a_html = _attach_imgs(a_html, it.get("a_imgs"))
+            parts_src = [it]
+            if it["qid"] in PDF_MERGE_GROUPS:
+                parts_src += [items_by_qid[q] for q in PDF_MERGE_GROUPS[it["qid"]]]
+            q_parts = [part for src in parts_src for part in (src.get("q_parts") or [])]
+            a_parts = [part for src in parts_src for part in (src.get("a_parts") or [])]
+            q_imgs = [img for src in parts_src for img in (src.get("q_imgs") or [])]
+            a_imgs = [img for src in parts_src for img in (src.get("a_imgs") or [])]
+            q_html = fix_corrupted_text(qid, _wrap_qa(_parts_to_html(q_parts), qid, "question", clean_questioner(it.get("who","")), it.get("time","")))
+            q_html = _attach_imgs(q_html, q_imgs)
+            a_html = _wrap_qa(_parts_to_html(a_parts), aid, "answer", "Taiguanglin", "")
+            a_html = _attach_imgs(a_html, a_imgs)
             a_html = inject_play_button(a_html, qid, _audio_map)
 
         results.append({
@@ -654,6 +674,44 @@ _QUESTIONER_FIXES = {
     "question-a29eaf73334c": "",
 }
 
+# Word 同題重複區塊修整（question-id → 要切除的 q／a 起始標記）。
+# 例：2024-04-26「善敬」在 docx 06 章合併了兩題（布施供養＋無生法忍），
+# 02 章又重複了第二題；前半段只留第一題／第一段回答，後半段由 02 章獨立呈現。
+_WORD_QA_TRIMS = {
+    "question-992802302559": {
+        "q": "在佛经中出现无生法忍",
+        "a": "下一个问题，无生法忍",
+    },
+}
+
+
+def fix_word_pair(q_html: str, a_html: str) -> tuple[str, str]:
+    """依 _WORD_QA_TRIMS 切掉 Word 區塊尾端重複的下一個問答內容。"""
+    m = re.search(r'<div class="question" id="([^"]+)"', q_html or "")
+    if not m:
+        return q_html, a_html
+    rule = _WORD_QA_TRIMS.get(m.group(1))
+    if not rule:
+        return q_html, a_html
+
+    def _cut(html: str, cls: str, marker: str | None) -> str:
+        if not marker or not html:
+            return html
+        pattern = re.compile(
+            r'(<div class="' + cls + r'-text">)(.*?)(</div>)', re.S)
+
+        def _repl(mm):
+            body = mm.group(2)
+            at = body.find(marker)
+            if at < 0:
+                return mm.group(0)
+            body = re.sub(r'(?:<br\s*/?>\s*)+$', '', body[:at])
+            return mm.group(1) + body + mm.group(3)
+
+        return pattern.sub(_repl, html, count=1)
+
+    return _cut(q_html, "question", rule.get("q")), _cut(a_html, "answer", rule.get("a"))
+
 
 def fix_question_text(qid: str, q_html: str) -> str:
     """依 _QUESTION_TEXT_FIXES 覆寫問題文字（保留原本的 div 包裹）。"""
@@ -863,7 +921,7 @@ def build_merged_chapter(ch: int, word_blocks: list[str],
         # ⚠️ 排序前先做「最終顯示化」：清理提問者姓名、補上推斷日期、
         #    修正損壞文字。正文日期若在排序後才補，該則會被當成無時間
         #    而排到最後。排序規則為舊到新；同一日期保持來源順序。
-        all_pairs = [(_prepare_question_html(q), a) for q, a in all_pairs]
+        all_pairs = [fix_word_pair(_prepare_question_html(q), a) for q, a in all_pairs]
         all_pairs.sort(key=lambda qa: extract_time_key(qa[0]))
 
         for q_html, a_html in all_pairs:

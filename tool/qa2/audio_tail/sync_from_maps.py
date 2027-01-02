@@ -11,8 +11,8 @@
 * 舊 map 的 `parts`（同一卡多段播放）；
 * 跨多個音檔的舊時間軸 → 換算回各音檔內秒數；
 * 舊 map 兩段合併成 qa2 一段（`legacy_redirects.json` 的 `merged`）→ 依序對應 parts；
-* 舊 map 一段、qa2 依 wenda2 問題邊界拆成多段（`SPLIT_GROUPS`）→ 只同步最外圈
-  start（第一段）與 end（最後一段），中間切點維持 qa2 的切法。
+* 同一問答拆成多段時，舊 map 也已拆成對應多張卡（各自的 question_id 對到 qa2
+  段落），逐張同步起訖，不再需要特例合併。
 
 套用後請重建 wenda2_ebook 與 qa2，見 HANDOFF §4.1。
 """
@@ -33,20 +33,6 @@ import canonical  # noqa: E402
 SCHEMA = canonical.load_schema("segments")
 DATA = REPO / "qa2_data"
 MAP_DIRS = (REPO / "audio_map", REPO / "audio_map2")
-
-# 舊 map 仍是一張卡（一個連續範圍），qa2 已依 wenda2 問題邊界拆成兩段。
-# 這裡記舊 map 的 question_id → qa2 的 [第一段, 第二段]。
-# sync 會把舊卡的 start 寫到第一段開頭、end 寫到第二段結尾；兩段中間的切點不動。
-SPLIT_GROUPS = {
-    "question-d66f8ef6710f": ["question-d66f8ef6710f", "question-a8ff2ac83f25"],
-    "question-afdc5decfa2c": ["question-afdc5decfa2c", "question-8cff82ff186d-2"],
-    "question-8e039fad65cb": ["question-8e039fad65cb", "question-01d8bc9d7a2f"],
-    "question-6b4d4b0d19da": ["question-6b4d4b0d19da", "question-2d1611c48721"],
-    "question-f9d222ae15c3": ["question-f9d222ae15c3", "question-32424d9a0a63"],
-    "question-adece2c8513c": ["question-adece2c8513c", "question-a0951a205496"],
-}
-SPLIT_MEMBERS = {qid for group in SPLIT_GROUPS.values() for qid in group}
-
 
 def load_maps(map_dirs: tuple[Path, ...]) -> dict[str, dict]:
     entries: dict[str, dict] = {}
@@ -193,7 +179,6 @@ def sync(data_dir: Path = DATA, map_dirs: tuple[Path, ...] = MAP_DIRS, *, apply:
                     mark_tail(seg, old_end, c["end"], stamp)
             touched.add(path)
 
-    seen_split_first: set[str] = set()
     for path, session in sessions:
         durations = {f["file"]: float(f["duration"]) for f in session["audio_files"]}
         for seg in session["segments"]:
@@ -202,64 +187,6 @@ def sync(data_dir: Path = DATA, map_dirs: tuple[Path, ...] = MAP_DIRS, *, apply:
                 stats["no_audio"] += 1
                 continue
             cid = seg["id"]
-            if cid in SPLIT_GROUPS:
-                seen_split_first.add(cid)
-                group = SPLIT_GROUPS[cid]
-                if any(g not in qa_by_id for g in group):
-                    stats["skipped_missing"] += 1
-                    skipped.extend(group)
-                    continue
-                old = maps.get(cid)
-                if old is None:
-                    stats["skipped_missing"] += 1
-                    skipped.extend(group)
-                    continue
-                converted = convert_parts(old["session"], old["seg"], durations)
-                if not converted or len(converted) != 1:
-                    stats["skipped_compat"] += 1
-                    skipped.extend(group)
-                    continue
-                outer_start, outer_end = converted[0]["start"], converted[0]["end"]
-                first = qa_by_id[group[0]][2]
-                last = qa_by_id[group[-1]]
-                first_parts, last_parts = first["audio"]["parts"], last[2]["audio"]["parts"]
-                if converted[0]["file"] != first_parts[0]["file"] or converted[0]["file"] != last_parts[-1]["file"]:
-                    stats["skipped_file"] += 1
-                    skipped.extend(group)
-                    continue
-                if not (outer_start < first_parts[0]["end"] and
-                        outer_end > last_parts[-1]["start"] and outer_start < outer_end):
-                    stats["skipped_invalid"] += 1
-                    skipped.extend(group)
-                    continue
-                stats["checked"] += len(group)
-                first_changed = abs(outer_start - first_parts[0]["start"]) > 1e-6
-                last_changed = abs(outer_end - last_parts[-1]["end"]) > 1e-6
-                if not first_changed and not last_changed:
-                    stats["unchanged"] += len(group)
-                    continue
-                if first_changed:
-                    stats["changed"] += 1
-                    changed.append(group[0])
-                    if apply:
-                        first_parts[0]["start"] = outer_start
-                        touched.add(qa_by_id[group[0]][0])
-                else:
-                    stats["unchanged"] += 1
-                if last_changed:
-                    stats["changed"] += 1
-                    changed.append(group[-1])
-                    if apply:
-                        old_end = last_parts[-1]["end"]
-                        last_parts[-1]["end"] = outer_end
-                        mark_tail(last[2], old_end, outer_end, stamp)
-                        touched.add(last[0])
-                else:
-                    stats["unchanged"] += 1
-                continue
-            if cid in SPLIT_MEMBERS:
-                # 非第一段由上面的 SPLIT_GROUPS 一起處理
-                continue
             members = target_members.get(cid)
             if not members:
                 stats["no_old_entry"] += 1

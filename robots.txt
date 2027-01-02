@@ -10,9 +10,6 @@ Disallow: /audio_map3/
 Disallow: /qa2_admin/
 Disallow: /tool/qa2/admin/
 
-# 暫時複查頁（決定後移除）
-Disallow: /qa2_fix_review/
-
 # 含 GitHub PAT 輸入欄位，與上面三個校稿工具同一套三守門。
 
 # 複習電子書 hidden/（四本＋入口）已於 2026-10-11 從部署移除（commit 15bbfd7），

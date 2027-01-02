@@ -8,10 +8,10 @@
 - **新舊系統暫時共存**（使用者 2027-01-02 決定）。舊系統（`wenda2_ebook/`、`audio_map*/`、`tool/word2ebook/` 等）維持運作，**不執行** `IMPLEMENTATION.md` §10 的切換與刪除；除非使用者之後明確改口。
 - 新版讀者網站已上線：<https://taiguanglin.info/qa2/>（繁體入口 `index_trad.html`）；管理員網站已上線：<https://taiguanglin.info/qa2_admin/>（noindex＋robots Disallow）。
 - 發布入口 `tool/qa2/publish.py`：預設只預覽；`--push` 驗證、重建 `qa2/`、`qa2_admin/`、`sitemap.xml`，跑 `check_all.py` 後逐檔提交並推送。遠端只允許快轉，不可 force。
-- **收錄政策（2027-01-02 使用者決定）**：`wenda2_ebook/` 裡存在的每一段都要收錄。`qa2_data/` 全部 9,278 段 `publish.in_book = true`，191 個 `suggest_exclude` 已全部清除，`in_book = false` 的 4 段已改為 true。個資與電話已由使用者確認沒有問題，32 個 `privacy` 標記已清除。
+- **收錄政策（2027-01-02 使用者決定）**：`wenda2_ebook/` 裡存在的每一段都要收錄。`qa2_data/` 全部 9,277 段 `publish.in_book = true`，191 個 `suggest_exclude` 已全部清除，`in_book = false` 的 4 段已改為 true。個資與電話已由使用者確認沒有問題，32 個 `privacy` 標記已清除。
 - **尾端修剪（2027-01-02 已套用）**：350 段全部套用（230 A1、34 A2、34 S、52 R），9 段依使用者試聽自訂結尾；`audio_map/`（128 筆）與 `audio_map2/`（163 筆）同步更新 `end`/`end_label`，`wenda2_ebook/` 與 `qa2/` 已重建。手動再微調舊 map 的流程見 §4.1。
-- **內容品質／分段修正（2027-01-02）**：`question-37b35cba5903-1` 補回完整第 2 問與回答；`question-5dafa1f264b1` 書稿移除提問句；2024-08-12-main #8 結尾 792.32→791.5（與 #9 不再重疊）；`question-29d8e9c45c94` 驗證結尾 2002.092 未含下一題引言。B 的 14 段同步差異已全部由 `sync_from_maps.py` 支援（9,199 段、0 跳過）。待決事項（A1 音頻缺失呈現方式、6 組舊 map 是否進一步拆分）在暫時頁 `qa2_fix_review/`（noindex＋robots Disallow），決定後移除。
-- 全庫 9,278 段：已校對 821（含 `question-219ea3dcb722`，見 §1.2）、AI 稿 8,454、無書稿 3；沒有被擋下的 AI 稿，沒有未歸類的段落。
+- **內容品質／分段修正（2027-01-02）**：`question-37b35cba5903-1` 補回完整第 2 問與回答；`question-5dafa1f264b1` 書稿移除提問句；2024-08-12-main #8 結尾 792.32→791.5（與 #9 不再重疊）；`question-29d8e9c45c94` 驗證結尾 2002.092 未含下一題引言。B 的 14 段同步差異已全部由 `sync_from_maps.py` 支援（9,198 段、0 跳過）。使用者後續決定已套用：A1 `question-fdd9990c5009` 書稿移除音頻缺失提示（口語稿保留）；五組 `question-d66f8ef6710f`、`question-afdc5decfa2c`、`question-8e039fad65cb`、`question-6b4d4b0d19da`、`question-f9d222ae15c3` 在 `wenda2_ebook/`、`qa2/` 與 `audio_map2/` 都拆成兩個獨立問答（第二張卡 qid 對齊 qa2 第二段）；`question-adece2c8513c` 與 `question-a0951a205496` 合併為單一問答（保留 `question-adece2c8513c`／`answer-882e51fd2ff4`，`legacy_redirects.json` 指向合併後段落，`audio_map/2026-01.json` 為單張合併卡）。暫時複查頁 `qa2_fix_review/` 與其 robots 暫行規則已移除。
+- 全庫 9,277 段：已校對 821（含 `question-219ea3dcb722`，見 §1.2）、AI 稿 8,453、無書稿 3；沒有被擋下的 AI 稿，沒有未歸類的段落。
 - PWA：`manifest.webmanifest` 的 `start_url` 為 `/qa2/index_trad.html`；`/qa2/` 引用 manifest、註冊根目錄 `/sw.js`，頁面與 `data/` 走 network-first，離線快取已測。
 - 匯出：`build/export/` 已於 2027-01-02 用目前資料重匯（Word、EPUB、PDF、HTML；日期 2027-01-02），`roundtrip.py` 一致；EPUB 尚未經外部 epubcheck（本機沒有可用的 Java）。
 - 驗證現況（2027-01-02）：`accept.py` 全部通過；`tool/qa2/tests` 142 項通過；`tool/check_all.py --pytest` 全部 12 項通過；`browser_check.mjs` 209 項通過；`publish.py` 預覽與 `--push` 無變更情境通過。
@@ -165,7 +165,7 @@ $PY tool/word2ebook/gen_all.py                       # 依 audio_map/、audio_ma
 python3 tool/qa2/publish.py --push                   # 重建 qa2/、qa2_admin/、sitemap.xml 並提交推送
 ```
 
-`sync_from_maps.py` 只改 `qa2_data/` 的段落音訊時間，不動書稿／校對／目錄／標籤；現在支援舊 map 的 `parts`、跨多檔時間軸、`legacy_redirects.merged` 的兩段合併，以及 qa2 依 wenda2 問題邊界拆成兩段的情況（只同步最外圈 start／end，中間切點維持 qa2）。目前 9,199 段音訊全部可對照、0 段跳過。不要為此重跑 `import_all.py`（會覆寫整個 `qa2_data/`）。
+`sync_from_maps.py` 只改 `qa2_data/` 的段落音訊時間，不動書稿／校對／目錄／標籤；支援舊 map 的 `parts`、跨多檔時間軸與 `legacy_redirects.merged` 的兩段合併。拆成兩段的問答在舊 map 也各自一張卡、qid 直接對到 qa2 段落，逐張同步起訖（不再需要特例只同步外圈）。目前 9,198 段音訊全部可對照、0 段跳過。不要為此重跑 `import_all.py`（會覆寫整個 `qa2_data/`）。
 
 ## 5. 需要使用者決定或提供
 
@@ -174,7 +174,6 @@ python3 tool/qa2/publish.py --push                   # 重建 qa2/、qa2_admin/�
 | EPUB 外部驗證與版面驗收 | `build/export/` 已重匯且 `roundtrip.py` 一致；外部 epubcheck 需要 Java，Word／PDF 版面仍需使用者人眼確認 |
 | 真 GitHub 存檔測試 | 需要私人測試 repo，以及只授權該 repo「Contents 讀寫」的權杖；權杖直接填在管理員頁面，不可貼進對話或檔案 |
 | 實體裝置與瀏覽器實測 | 實體手機、Safari、Firefox、螢幕報讀器、微信內建瀏覽器尚未測試 |
-| 內容／分段待決 | 暫時頁 `qa2_fix_review/`（noindex＋robots Disallow）：A1 `question-fdd9990c5009` 音頻缺失呈現方式；6 組舊 map 是否進一步拆成 qa2 的兩段並重建 wenda2。決定後刪除頁面與 robots 暫行規則 |
 
 （`bNNN` #N 是 `draft/build/batches/` 的批次與序號，只在本機。）
 
@@ -185,8 +184,8 @@ python3 tool/qa2/publish.py --push                   # 重建 qa2/、qa2_admin/�
 - **匯出：** 已於 2027-01-02 重匯全部格式至 `build/export/`（日期 2027-01-02）；對外提供下載前仍需用 epubcheck 驗一次。
 - **已知小問題：** 手機播放跨檔錄音時檔名被擠得很窄；原 12 章有兩個節點既有段落又可展開，部分報讀器可能讀不出連結。
 - **內容品質備註（不影響收錄）：**
-  - `question-fdd9990c5009`：來源註明以下音頻缺失（音檔只到「這就是冤親債主走了」；之後五點無錄音）。呈現方式待使用者在 `qa2_fix_review/` 決定。
-  - 其餘 2027-01-02 前列入的 A2／A3／A4／A5 已處理或驗證，見 §0 與 `qa2_fix_review/` 的「已直接處理」摘要。
+  - `question-fdd9990c5009`：來源註明以下音頻缺失（音檔只到「這就是冤親債主走了」；之後五點無錄音）。依使用者決定，書稿移除音頻缺失提示、口語稿保留。
+  - 其餘 2027-01-02 前列入的 A2／A3／A4／A5 已處理或驗證，見 §0。
 
 ## 7. 日後有新的答疑要改稿
 

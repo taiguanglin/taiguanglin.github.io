@@ -6,7 +6,7 @@
 目前新舊系統**暫時共存**（使用者 2027-01-02 決定）：新版讀者網站已發布到根目錄 `qa2/`
 （<https://taiguanglin.info/qa2/>），校對網站已發布到 `qa2_admin/`（<https://taiguanglin.info/qa2_admin/>）；
 舊版 `wenda2_ebook/` 仍由 `tool/word2ebook/` 產生並保留入口，暫不執行切換與刪除。
-`qa2_data/` 全部 9,278 段都已收入新書稿，包含 `wenda2_ebook/` 的每一段。
+`qa2_data/` 全部 9,277 段都已收入新書稿，包含 `wenda2_ebook/` 的每一段。
 
 - `site/`：讀者網站與搜尋，見 `site/README.md`。
 - `admin/`：校對網站，見 `admin/README.md`。
@@ -27,7 +27,7 @@
 | `migrate/reference/excel_new_toc.json` | Excel 的新目錄歸類，只供階段 2 參考 |
 | `audio_tail/tail_trim.py` | 結尾修剪：辨識（`decode`）、分級（`classify`）、機器試聽（`listen`） |
 | `audio_tail/apply.py` | 把修剪結果寫入 `qa2_data/`、還原、驗收 |
-| `audio_tail/sync_from_maps.py` | 把 `audio_map/`、`audio_map2/` 手動微調的起訖同步回 `qa2_data/`（只改時間；支援 parts／多檔時間軸／合併與拆段） |
+| `audio_tail/sync_from_maps.py` | 把 `audio_map/`、`audio_map2/` 手動微調的起訖同步回 `qa2_data/`（只改時間；支援 parts／多檔時間軸／`legacy_redirects.merged`） |
 | `draft/RULES.md` | 改稿準則（附版本號） |
 | `draft/check_draft.py` | 書稿自動檢查 |
 | `draft/pick_pilot.py`、`draft/pack.py` | 選試稿段落；把手寫格式的書稿轉成 JSONL |

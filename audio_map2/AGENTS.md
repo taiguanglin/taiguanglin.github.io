@@ -147,14 +147,14 @@ python3 -m http.server -d ~/tai/taiguanglin.github.io 8000
 
 ```bash
 PY=tool/word_audio_map2/.venv/bin/python
-$PY tool/qa2/audio_tail/sync_from_maps.py            # 預覽要同步的段（目前 9,199 段、0 跳過）
+$PY tool/qa2/audio_tail/sync_from_maps.py            # 預覽要同步的段（目前 9,198 段、0 跳過）
 $PY tool/qa2/audio_tail/sync_from_maps.py --apply    # 把 audio_map/、audio_map2/ 的起訖同步回 qa2_data/
 $PY tool/word2ebook/gen_all.py                       # 重建 wenda2_ebook/（讀 audio_map/、audio_map2/）
 # 提交 audio_map/、audio_map2/ 與 qa2_data/ 的修改（publish.py 要求 qa2_data 乾淨）
 python3 tool/qa2/publish.py --push                   # 重建 qa2/、qa2_admin/、sitemap.xml 並推送
 ```
 
-- `sync_from_maps.py` 只改 `qa2_data/` 的音訊 start／end，不動書稿、校對、目錄、標籤；支援舊 map 的 `parts`、多檔時間軸、`legacy_redirects.merged` 的兩段合併，以及 qa2 依 wenda2 問題邊界拆成兩段的情況（只同步最外圈 start／end，中間切點維持 qa2）。目前 9,199 段音訊全部可對照、0 段跳過。
+- `sync_from_maps.py` 只改 `qa2_data/` 的音訊 start／end，不動書稿、校對、目錄、標籤；支援舊 map 的 `parts`、多檔時間軸、`legacy_redirects.merged` 的兩段合併，拆成兩段的問答在舊 map 也各自一張卡、qid 直接對到 qa2 段落逐張同步（不再只同步外圈）。目前 9,198 段音訊全部可對照、0 段跳過。
 - 只改 `audio_map2/` 時，舊版重建同樣跑 `tool/word2ebook/gen_all.py`；`tool/qa2/publish.py --push` 會檢查 `qa2_data/`、`qa2/`、`qa2_admin/`、`sitemap.xml` 是否有未提交修改。
 
 ## 校對進度與歷史（耐久教訓索引）

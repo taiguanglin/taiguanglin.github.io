@@ -109,24 +109,24 @@ def test_sync_multipart_old_map(tmp_path):
     ]
 
 
-def test_sync_split_group_only_outer_edges(tmp_path):
+def test_sync_split_cards_map_one_to_one(tmp_path):
     data = tmp_path / "qa2_data"
     maps = tmp_path / "audio_map2"
-    old_id, first_id, second_id = next(
-        (k, v[0], v[1]) for k, v in sync_maps.SPLIT_GROUPS.items() if len(v) == 2
-    )
+    first_id, second_id = "question-aaaaaaaaaaaa", "question-bbbbbbbbbbbb"
     _write_segments(data / "segments", [
         _segment(first_id, [{"file": "a.opus", "start": 10.0, "end": 50.0}], n=1, seq=1),
         _segment(second_id, [{"file": "a.opus", "start": 50.0, "end": 90.0}], n=2, seq=2),
     ])
-    _write_map(maps / "2024-02.json", [(old_id, 12.0, 88.0)])
+    _write_map(maps / "2024-02.json", [
+        (first_id, 12.0, 48.0),
+        (second_id, 52.0, 88.0),
+    ])
     preview = sync_maps.sync(data, (maps,), apply=False)
     assert preview["stats"]["changed"] == 2 and preview["skipped"] == []
-    done = sync_maps.sync(data, (maps,), apply=True)
-    assert done["stats"]["changed"] == 2
+    sync_maps.sync(data, (maps,), apply=True)
     first, second = _read_segments(data)
-    assert first["audio"]["parts"][0] == {"file": "a.opus", "start": 12.0, "end": 50.0}
-    assert second["audio"]["parts"][0] == {"file": "a.opus", "start": 50.0, "end": 88.0}
+    assert first["audio"]["parts"][0] == {"file": "a.opus", "start": 12.0, "end": 48.0}
+    assert second["audio"]["parts"][0] == {"file": "a.opus", "start": 52.0, "end": 88.0}
 
 
 def test_sync_merged_old_entries_map_to_parts(tmp_path):

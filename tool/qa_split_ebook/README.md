@@ -114,6 +114,16 @@ Word 彙總（`wenda2_250810_截止25年5月17日答疑_含图版.docx`）有 **
 守門測試：`tests/test_date_ordering.py::TestOrphanAnswers` 與
 `TestPublishedEbookOrdering::test_orphan_answers_are_published_as_dated_pairs`。
 
+## 同題合併與重複區塊修整（`gen_classified.py`）
+
+- **PDF 合併**：`PDF_MERGE_GROUPS` 把同一場次、同一提問人的相鄰條目合併成一則問答；
+  key 沿用第一個條目的 qid／樹路徑／aid，略過被併入的條目（仍需留在版控
+  `classified/` 以維持覆蓋率）。例：`question-adece2c8513c` 併入
+  `question-a0951a205496`。
+- **Word 重複修整**：`_WORD_QA_TRIMS` 依 qid 切除 Word 區塊尾端重複的下一個問答
+  （問題／回答各自的起始標記），避免同題在兩章重複。例：`question-992802302559`
+  只留第一題，第二題由 `question-a8ff2ac83f25` 獨立呈現。
+
 ## 補充條目（`supplemental_items.json`，版控 SoT）
 
 收錄 **PDF 有收錄、但 stage 1 渲染為小節尾 `<p>`、`extract.py` 只抽

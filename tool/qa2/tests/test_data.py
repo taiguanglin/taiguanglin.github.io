@@ -61,7 +61,7 @@ def test_every_legacy_qa2_card_is_included_in_book():
         for seg in json.loads(path.read_text(encoding="utf-8"))["segments"]:
             segs[seg["id"]] = seg
     targets = {v for kind in ("anchors", "merged") for v in redirects[kind].values() if v in segs}
-    assert len(targets) == 9271
+    assert len(targets) == 9270
     missing = sorted(t for t in targets if not segs[t]["publish"]["in_book"])
     assert missing == []
 
