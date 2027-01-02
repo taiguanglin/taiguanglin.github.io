@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/images/favicon.ico">
+<title>問答錄2：內容品質與音頻分段待決事項</title>
+<style>
+:root { color-scheme: light dark; --bg:#fdfafb; --card:#fff; --ink:#33202a; --soft:#5a414c; --mute:#7d6170; --line:#f0dde5; --rose:#b54d78; --tint:#f8eef2; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1d1418; --card:#281c22; --ink:#f1e4ea; --soft:#d8c2cd; --mute:#b096a3; --line:#40303a; --rose:#efa3c3; --tint:#33232b; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 "PingFang TC","PingFang SC","Noto Sans TC",sans-serif; padding-bottom:120px; }
+main { max-width: 980px; margin: 0 auto; padding: 24px 16px; }
+h1 { font-size: 1.5rem; color: var(--rose); margin: 0 0 8px; }
+h2 { color: var(--rose); }
+.lede { color: var(--soft); margin: 0 0 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin: 18px 0; }
+.card h2 { margin: 0 0 2px; font-size: 1.15rem; word-break: break-all; }
+.sub { margin:0; color: var(--mute); font-size: .88rem; }
+.meta { padding-left: 1.2em; color: var(--soft); font-size: .92rem; }
+.meta li { margin: 4px 0; }
+.buttons { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+button { font: inherit; cursor:pointer; padding:8px 14px; border-radius:999px; border:1px solid var(--rose); background:var(--tint); color:var(--ink); min-height:40px; }
+button:hover { background:var(--rose); color:#fff; }
+.decision { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; padding:10px 12px; border-radius:12px; background:var(--tint); margin:8px 0 12px; }
+.decision label { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.decision select, .decision input { font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:8px; padding:4px 8px; min-height:36px; max-width:100%; }
+.chosen { font-weight:600; color:var(--rose); }
+.textblock { border-top:1px solid var(--line); padding-top:10px; margin-top:10px; }
+.textblock h3 { margin:0 0 4px; font-size:.95rem; color:var(--rose); }
+.text { white-space: pre-wrap; overflow-wrap:anywhere; }
+.summary { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin-top:24px; }
+.summary h2 { margin:0 0 8px; color:var(--rose); }
+.summary textarea { width:100%; min-height:260px; font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:10px; }
+#copy-status { color:var(--soft); margin-left:8px; }
+.player { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line); padding:8px 12px; box-shadow:0 -4px 20px #0002; z-index:10; }
+.player .inner { max-width:980px; margin:0 auto; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+#now { color:var(--soft); font-size:.9rem; flex:1 1 220px; }
+#audio { flex: 1 1 360px; }
+.notice { background:var(--tint); border-radius:12px; padding:12px 16px; }
+code { font-size:.92em; }
+</style>
+</head>
+<body>
+<main>
+<h1>問答錄2：內容品質與音頻分段待決事項</h1>
+<p class="lede">這頁列出尚未由我自行決定的項目；每張卡可選方案與備註，下方即時彙總，按「複製決策結果」直接貼回 session 即可。未改動的選項預設為目前建議。</p>
+<section class="notice">
+<b>已直接處理（供你確認，不需選擇）：</b>
+<ul>
+<li><b>A2 question-5dafa1f264b1</b>：書稿回答開頭誤含提問句「开悟不一定在打坐时吧？」，已移除該句；口語稿不變。</li>
+<li><b>A3 question-37b35cba5903-1</b>：qa2 口語稿／書稿原本漏了第 2 問與大部分回答；已依 wenda2_ebook 與音檔補回完整內容，舊 audio_map/2025-06.json 文字同步補回，清除 low_confidence/unclear。</li>
+<li><b>A4 question-29d8e9c45c94</b>：已核對目前結尾 2002.092 秒；下一句「嗯／好／下一個問題」約 2002.9 秒才開始，結尾沒有混入下一題，HANDOFF 舊備註已更正。</li>
+<li><b>A5 2024-08-12-main #8/#9 重疊</b>：第 8 段結束 792.32→791.5 秒（791.0–791.9 靜音；答案約 790.9 結束），第 9 段起點 792.12；qa2 與 audio_map2 同步更新，wenda2 重建。</li>
+<li><b>B 同步機制</b>：sync_from_maps.py 已支援舊 map 的 parts、多檔時間軸、合併的 two_part_group、以及下列 6 組拆段；現在可對照 9,199 段、0 跳過。另已修正 audio_map2 2024-02 的 question-26e4d15e37cf／question-21d6bb0c8205 切分並重建 wenda2。</li>
+</ul>
+</section>
+<h2>待決事項</h2>
+<article class="card" data-key="A1:question-fdd9990c5009" data-default="keep">
+<header><h2>A1・question-fdd9990c5009</h2><p class="sub">2024-02-12-main・提問者 水月光202429・「來源註明以下音頻缺失」</p></header>
+<ul class="meta">
+<li><b>音檔</b>：2024年2月12日Tai師父答疑.opus，目前段落 717.130–757.500 秒</li>
+<li><b>已核對</b>：音檔只到「這就是冤親債主走了」；之後「冤親債主的问题，第一忏悔…（五點）」在音檔中沒有錄到，無法補回。</li>
+<li><b>書稿現況</b>：書稿保留完整文字（含五點），沒有「音頻缺失」提示；口語稿保留（以下音频缺失）。</li>
+</ul>
+<div class="buttons"><button type="button" class="clip" data-file="2024年2月12日Tai師父答疑.opus" data-start="717.130" data-end="757.500" data-label="播放目前音訊段（717.13–757.5）">▶ 播放目前音訊段（717.13–757.5）</button></div>
+<div class="decision">
+<label>決策 <select class="choice"><option value="keep" selected>保留現狀（推薦）：書稿保留完整文字，音訊只播有錄到的前半，不加提示</option><option value="note">在書稿加上「（以下音頻缺失）」提示，讓讀者知道後半沒有音訊</option><option value="trim">書稿只保留有音訊的前半（移除沒有音訊的五點）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen">保留現狀</span>
+<label>備註 <input class="note" placeholder="可留空"></label>
+</div>
+<section class="textblock"><h3>口語稿・回答（目前）</h3><div class="text">还有，冤亲债主走的时候的表现，有一种是打喷嚏，狂打好几十个喷嚏，打到感觉肺都吐出来，这是一种。还有就是呕吐，吐的都不是正常的东西，感觉有点灰灰的那种不干净的东西。还有就是拉稀，拉出来的东西也是，不是正常的，气味都不一样，感觉像木头烧之后变成炭的那种气味。问题主要是走了之后的感觉，身体一下子变得很轻，意识也很清爽，这就算冤亲债主走了。
+（以下音频缺失）
+冤亲债主的问题，第一忏悔；第二发愿度他们；第三做功德回向，他们能投胎就算解决了；第四直接问他们要什么，他们自己提出要求，一般都能解决，但很多冤亲债主根本不理你，就是一直折腾下去；第五，请佛菩萨仲裁，前提是你得把前面的都做到了，佛菩萨都觉得你的诚意，你的功德已经够了，是冤亲债主太执著了，那佛菩萨有可能会介入。</div></section>
+<section class="textblock"><h3>書稿・回答（目前）</h3><div class="text">冤亲债主走的时候的表现，有一种是打喷嚏，狂打好几十个喷嚏，感觉肺都要吐出来；还有就是呕吐，吐的都不是正常的东西，感觉有点灰灰的那种不干净的东西；还有就是拉稀，拉出来的东西也是不正常的，气味都不一样，感觉像木头烧之后变成炭的那种气味。主要是走了之后的感觉，身体一下子变得很轻，意识也很清爽，这就算冤亲债主走了。
+解决冤亲债主的问题：第一，忏悔；第二，发愿度他们；第三，做功德回向，它们能投胎就算解决了；第四，直接问它们要什么，它们自己提出要求，一般都能解决，但很多冤亲债主根本不理你，就是一直折腾下去；第五，请佛菩萨仲裁。前提是你得把前面的都做到了，佛菩萨都觉得你的诚意和功德已经够了，是冤亲债主太执着了，那佛菩萨有可能会介入。</div></section>
+</article><article class="card" data-key="B:question-d66f8ef6710f" data-default="keep">
+<header><h2>B・question-d66f8ef6710f ↔ qa2 兩段</h2><p class="sub">舊 map：audio_map2/2024-04.json 2024-04-26-main</p></header>
+<ul class="meta">
+<li><b>舊 map 一張卡</b>：865.17–1086.88 秒（00:14:25.170–00:18:06.880）</li>
+<li><b>qa2 切兩段</b>：</li>
+<li style="list-style:none"><li><code>question-d66f8ef6710f</code>：865.170 秒 <button type="button" class="clip" data-file="2024年4月26日Tai師父答疑.opus" data-start="865.170" data-end="1023.500" data-label="播放 question-d66f8ef6710f">▶ 播放 question-d66f8ef6710f</button></li><li><code>question-a8ff2ac83f25</code>：1027.900 秒 <button type="button" class="clip" data-file="2024年4月26日Tai師父答疑.opus" data-start="1027.900" data-end="1086.880" data-label="播放 question-a8ff2ac83f25">▶ 播放 question-a8ff2ac83f25</button></li></li>
+<li><b>說明</b>：wenda2 尚有重複：06 章 question-992802302559 同時含第二題與第二段答案；02 章 question-a8ff2ac83f25 是第二段。拆 map 時建議一併清理 992802 的重複第二題內容。</li>
+<li><b>已實作</b>：sync_from_maps 已會把舊 map 的 start/end 同步到這組的最外圈（第一段 start、第二段 end），中間切點維持 qa2；目前 9,199 段全部可同步、0 跳過。</li>
+</ul>
+<div class="decision">
+<label>決策 <select class="choice"><option value="keep" selected>維持目前：只同步外圈 start/end（已實作，推薦）</option><option value="split">拆分舊 map 對齊 qa2，並重建 wenda2_ebook（讓舊站各區塊有各自範圍／按鈕）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen">維持目前</span>
+<label>備註 <input class="note" placeholder="可留空"></label>
+</div>
+</article><article class="card" data-key="B:question-afdc5decfa2c" data-default="keep">
+<header><h2>B・question-afdc5decfa2c ↔ qa2 兩段</h2><p class="sub">舊 map：audio_map2/2024-09.json 2024-09-14-main</p></header>
+<ul class="meta">
+<li><b>舊 map 一張卡</b>：2226.45–2308.16 秒（00:37:06.450–00:38:28.160）</li>
+<li><b>qa2 切兩段</b>：</li>
+<li style="list-style:none"><li><code>question-afdc5decfa2c</code>：2226.450 秒 <button type="button" class="clip" data-file="2024年9月14日Tai師父答疑.opus" data-start="2226.450" data-end="2275.600" data-label="播放 question-afdc5decfa2c">▶ 播放 question-afdc5decfa2c</button></li><li><code>question-8cff82ff186d-2</code>：2275.600 秒 <button type="button" class="clip" data-file="2024年9月14日Tai師父答疑.opus" data-start="2275.600" data-end="2308.160" data-label="播放 question-8cff82ff186d-2">▶ 播放 question-8cff82ff186d-2</button></li></li>
+<li><b>說明</b>：wenda2 已有兩段（02 章 question-8cff82ff186d、04 章 question-8cff82ff186d-2），目前播放鈕都指向舊 map 全段。</li>
+<li><b>已實作</b>：sync_from_maps 已會把舊 map 的 start/end 同步到這組的最外圈（第一段 start、第二段 end），中間切點維持 qa2；目前 9,199 段全部可同步、0 跳過。</li>
+</ul>
+<div class="decision">
+<label>決策 <select class="choice"><option value="keep" selected>維持目前：只同步外圈 start/end（已實作，推薦）</option><option value="split">拆分舊 map 對齊 qa2，並重建 wenda2_ebook（讓舊站各區塊有各自範圍／按鈕）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen">維持目前</span>
+<label>備註 <input class="note" placeholder="可留空"></label>
+</div>
+</article><article class="card" data-key="B:question-8e039fad65cb" data-default="keep">
+<header><h2>B・question-8e039fad65cb ↔ qa2 兩段</h2><p class="sub">舊 map：audio_map2/2024-11.json 2024-11-11-main</p></header>
+<ul class="meta">
+<li><b>舊 map 一張卡</b>：2276.683–2388.22 秒（00:37:56.683–00:39:48.220）</li>
+<li><b>qa2 切兩段</b>：</li>
+<li style="list-style:none"><li><code>question-8e039fad65cb</code>：2276.683 秒 <button type="button" class="clip" data-file="2024年11月11日Tai師父答疑.opus" data-start="2276.683" data-end="2328.500" data-label="播放 question-8e039fad65cb">▶ 播放 question-8e039fad65cb</button></li><li><code>question-01d8bc9d7a2f</code>：2328.500 秒 <button type="button" class="clip" data-file="2024年11月11日Tai師父答疑.opus" data-start="2328.500" data-end="2388.220" data-label="播放 question-01d8bc9d7a2f">▶ 播放 question-01d8bc9d7a2f</button></li></li>
+<li><b>說明</b>：wenda2 目前沒有對應 question-01d8bc9d7a2f 的獨立區塊（第二段「母親」）；拆 map 可讓 qa2 與舊 map 各自有獨立時間，但舊站不會多出第二段按鈕。</li>
+<li><b>已實作</b>：sync_from_maps 已會把舊 map 的 start/end 同步到這組的最外圈（第一段 start、第二段 end），中間切點維持 qa2；目前 9,199 段全部可同步、0 跳過。</li>
+</ul>
+<div class="decision">
+<label>決策 <select class="choice"><option value="keep" selected>維持目前：只同步外圈 start/end（已實作，推薦）</option><option value="split">拆分舊 map 對齊 qa2，並重建 wenda2_ebook（讓舊站各區塊有各自範圍／按鈕）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen">維持目前</span>
+<label>備註 <input class="note" placeholder="可留空"></label>
+</div>
+</article><article class="card" data-key="B:question-6b4d4b0d19da" data-default="keep">
+<header><h2>B・question-6b4d4b0d19da ↔ qa2 兩段</h2><p class="sub">舊 map：audio_map2/2025-05.json 2025-05-14-tieba</p></header>
+<ul class="meta">
+<li><b>舊 map 一張卡</b>：2016.458–2254.1 秒（00:33:36.458–00:37:34.100）</li>
+<li><b>qa2 切兩段</b>：</li>
+<li style="list-style:none"><li><code>question-6b4d4b0d19da</code>：2016.458 秒 <button type="button" class="clip" data-file="2025年5月14日Tai師父貼吧答疑.opus" data-start="2016.458" data-end="2175.950" data-label="播放 question-6b4d4b0d19da">▶ 播放 question-6b4d4b0d19da</button></li><li><code>question-2d1611c48721</code>：2175.950 秒 <button type="button" class="clip" data-file="2025年5月14日Tai師父貼吧答疑.opus" data-start="2175.950" data-end="2254.100" data-label="播放 question-2d1611c48721">▶ 播放 question-2d1611c48721</button></li></li>
+<li><b>說明</b>：wenda2 有兩個區塊（04 章 question-2d1611c48721-2 第一段、02 章 question-2d1611c48721 第二段），目前兩個按鈕都播舊 map 全段。</li>
+<li><b>已實作</b>：sync_from_maps 已會把舊 map 的 start/end 同步到這組的最外圈（第一段 start、第二段 end），中間切點維持 qa2；目前 9,199 段全部可同步、0 跳過。</li>
+</ul>
+<div class="decision">
+<label>決策 <select class="choice"><option value="keep" selected>維持目前：只同步外圈 start/end（已實作，推薦）</option><option value="split">拆分舊 map 對齊 qa2，並重建 wenda2_ebook（讓舊站各區塊有各自範圍／按鈕）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen">維持目前</span>
+<label>備註 <input class="note" placeholder="可留空"></label>
+</div>
+</article><article class="card" data-key="B:question-f9d222ae15c3" data-default="keep">
+<header><h2>B・question-f9d222ae15c3 ↔ qa2 兩段</h2><p class="sub">舊 map：audio_map2/2025-05.json 2025-05-16-tieba</p></header>
+<ul class="meta">
+<li><b>舊 map 一張卡</b>：3675.162–3928.765 秒（01:01:15.162–01:05:28.765）</li>
+<li><b>qa2 切兩段</b>：</li>
+<li style="list-style:none"><li><code>question-f9d222ae15c3</code>：3675.162 秒 <button type="button" class="clip" data-file="2025年5月16日Tai師父貼吧答疑.opus" data-start="3675.162" data-end="3868.200" data-label="播放 question-f9d222ae15c3">▶ 播放 question-f9d222ae15c3</button></li><li><code>question-32424d9a0a63</code>：3868.200 秒 <button type="button" class="clip" data-file="2025年5月16日Tai師父貼吧答疑.opus" data-start="3868.200" data-end="3928.765" data-label="播放 question-32424d9a0a63">▶ 播放 question-32424d9a0a63</button></li></li>
+<li><b>說明</b>：wenda2 有兩個區塊（10 章 question-32424d9a0a63-2 第一段、08 章 question-32424d9a0a63 第二段）；目前第一段沒有按鈕，第二段按鈕播全段。</li>
+<li><b>已實作</b>：sync_from_maps 已會把舊 map 的 start/end 同步到這組的最外圈（第一段 start、第二段 end），中間切點維持 qa2；目前 9,199 段全部可同步、0 跳過。</li>
+</ul>
+<div class="decision">
+<label>決策 <select class="choice"><option value="keep" selected>維持目前：只同步外圈 start/end（已實作，推薦）</option><option value="split">拆分舊 map 對齊 qa2，並重建 wenda2_ebook（讓舊站各區塊有各自範圍／按鈕）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen">維持目前</span>
+<label>備註 <input class="note" placeholder="可留空"></label>
+</div>
+</article><article class="card" data-key="B:question-adece2c8513c" data-default="keep">
+<header><h2>B・question-adece2c8513c ↔ qa2 兩段</h2><p class="sub">舊 map：audio_map/2026-01.json 2026-01-05-guanwang</p></header>
+<ul class="meta">
+<li><b>舊 map 一張卡</b>：449.964–521.78 秒（00:07:29.964–00:08:41.780）</li>
+<li><b>qa2 切兩段</b>：</li>
+<li style="list-style:none"><li><code>question-adece2c8513c</code>：449.964 秒 <button type="button" class="clip" data-file="2026年1月5日Tai師父官網答疑.opus" data-start="449.964" data-end="476.400" data-label="播放 question-adece2c8513c">▶ 播放 question-adece2c8513c</button></li><li><code>question-a0951a205496</code>：476.400 秒 <button type="button" class="clip" data-file="2026年1月5日Tai師父官網答疑.opus" data-start="476.400" data-end="521.780" data-label="播放 question-a0951a205496">▶ 播放 question-a0951a205496</button></li></li>
+<li><b>說明</b>：wenda2 有兩個區塊（12 章 question-adece2c8513c 第一段、11 章 question-a0951a205496 第二段）；目前第一段按鈕播全段，第二段沒有按鈕。</li>
+<li><b>已實作</b>：sync_from_maps 已會把舊 map 的 start/end 同步到這組的最外圈（第一段 start、第二段 end），中間切點維持 qa2；目前 9,199 段全部可同步、0 跳過。</li>
+</ul>
+<div class="decision">
+<label>決策 <select class="choice"><option value="keep" selected>維持目前：只同步外圈 start/end（已實作，推薦）</option><option value="split">拆分舊 map 對齊 qa2，並重建 wenda2_ebook（讓舊站各區塊有各自範圍／按鈕）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen">維持目前</span>
+<label>備註 <input class="note" placeholder="可留空"></label>
+</div>
+</article>
+<section class="summary">
+<h2>決策彙總</h2>
+<p>下方即時顯示每項目前選擇與備註；按「複製決策結果」後可直接貼回 session。</p>
+<button type="button" id="copy-all">複製決策結果</button><span id="copy-status"></span>
+<textarea id="summary" readonly></textarea>
+</section>
+</main>
+<div class="player"><div class="inner">
+<span id="now">尚未播放</span>
+<audio id="audio" controls preload="metadata"></audio>
+</div></div>
+<script>
+(() => {
+  const audio = document.getElementById('audio');
+  const now = document.getElementById('now');
+  const cards = [...document.querySelectorAll('article.card')];
+  let stopAt = null;
+  function playClip(file, start, end, label) {
+    audio.src = '/audio/' + encodeURIComponent(file);
+    stopAt = end;
+    now.textContent = '播放：' + (label || '') + `（${start.toFixed(3)}–${end.toFixed(3)} 秒）`;
+    audio.onloadedmetadata = () => { try { audio.currentTime = start; } catch (e) {} audio.play().catch(() => { now.textContent = '瀏覽器阻擋自動播放，請再按播放'; }); };
+    audio.load();
+  }
+  audio.addEventListener('timeupdate', () => {
+    if (stopAt !== null && audio.currentTime >= stopAt) { audio.pause(); stopAt = null; }
+  });
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('button.clip');
+    if (!btn) return;
+    playClip(btn.dataset.file, Number(btn.dataset.start), Number(btn.dataset.end), btn.dataset.label);
+  });
+  function chosenText(card) {
+    const sel = card.querySelector('select.choice');
+    return sel.options[sel.selectedIndex].text;
+  }
+  function render() {
+    const lines = ['問答錄2：內容品質與音頻分段決策'];
+    for (const card of cards) {
+      const note = card.querySelector('input.note').value.trim();
+      lines.push(`[${card.dataset.key}] 決策=${chosenText(card)}；備註：${note || '（無）'}`);
+      card.querySelector('.chosen').textContent = chosenText(card).split('：')[0];
+    }
+    document.getElementById('summary').value = lines.join('\n') + '\n';
+  }
+  for (const sel of document.querySelectorAll('select.choice')) sel.addEventListener('change', render);
+  for (const input of document.querySelectorAll('input.note')) input.addEventListener('input', render);
+  document.getElementById('copy-all').addEventListener('click', async () => {
+    const el = document.getElementById('summary'), status = document.getElementById('copy-status');
+    try { await navigator.clipboard.writeText(el.value); status.textContent = '已複製'; }
+    catch (e) { el.focus(); el.select(); status.textContent = (document.execCommand && document.execCommand('copy')) ? '已複製' : '請手動全選複製'; }
+  });
+  render();
+})();
+</script>
+</body>
+</html>

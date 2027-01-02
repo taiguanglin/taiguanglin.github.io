@@ -27,7 +27,7 @@
 | `migrate/reference/excel_new_toc.json` | Excel 的新目錄歸類，只供階段 2 參考 |
 | `audio_tail/tail_trim.py` | 結尾修剪：辨識（`decode`）、分級（`classify`）、機器試聽（`listen`） |
 | `audio_tail/apply.py` | 把修剪結果寫入 `qa2_data/`、還原、驗收 |
-| `audio_tail/sync_from_maps.py` | 把 `audio_map/`、`audio_map2/` 手動微調的起訖同步回 `qa2_data/`（只改時間，列出切割不同而跳過的段） |
+| `audio_tail/sync_from_maps.py` | 把 `audio_map/`、`audio_map2/` 手動微調的起訖同步回 `qa2_data/`（只改時間；支援 parts／多檔時間軸／合併與拆段） |
 | `draft/RULES.md` | 改稿準則（附版本號） |
 | `draft/check_draft.py` | 書稿自動檢查 |
 | `draft/pick_pilot.py`、`draft/pack.py` | 選試稿段落；把手寫格式的書稿轉成 JSONL |
@@ -69,7 +69,7 @@ for k in 0 1 2 3; do $SV tool/qa2/audio_tail/tail_trim.py decode --shard $k/4 & 
 $SV tool/qa2/audio_tail/tail_trim.py classify
 $SV tool/qa2/audio_tail/tail_trim.py listen     # 有一段「修剪後少了答案結尾」就不可套用
 $PY tool/qa2/audio_tail/apply.py apply          # 等使用者同意才可執行；還原：revert
-$PY tool/qa2/audio_tail/apply.py check
+$PY tool/qa2/audio_tail/apply.py check --partial
 
 # 手動微調 audio_map/ 或 audio_map2/ 後：同步到 qa2_data 再重建（詳見 HANDOFF §4.1）
 $PY tool/qa2/audio_tail/sync_from_maps.py
