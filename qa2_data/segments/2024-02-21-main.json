@@ -1501,7 +1501,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "没有实际回答，只说前面已经讲过"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-09-07",

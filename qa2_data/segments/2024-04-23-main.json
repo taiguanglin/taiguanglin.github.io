@@ -700,7 +700,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说前面的音频已经解释过，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-01-09",
@@ -1629,7 +1629,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只说前面已经回答过，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-09-08",

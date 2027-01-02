@@ -898,7 +898,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问与回答对不上：提问问是否已投胎，回答只有烧给外地亲人的内容，无法独立阅读"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-07-05",
@@ -1996,7 +1996,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有“前面已经讲过了”，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-03-06",

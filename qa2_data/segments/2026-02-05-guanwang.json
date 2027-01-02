@@ -1221,7 +1221,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-04-02",
@@ -1281,7 +1281,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-04-02",
@@ -1460,7 +1460,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-shenghuo-03-02",

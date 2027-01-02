@@ -2066,7 +2066,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有讲经录制与播放进度的通知"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",

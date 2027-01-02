@@ -1051,8 +1051,8 @@
         }
       },
       "publish": {
-        "in_book": false,
-        "suggest_exclude": "完整回答已收在 question-5e8292bd9544"
+        "in_book": true,
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-04-02",
@@ -1809,7 +1809,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只请对方回去看《坐禅2》，没有直接回答"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-05-02",

@@ -1933,7 +1933,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有留言精选与提问平台的事务内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",

@@ -713,7 +713,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有已在贴吧回答过，没有其他内容；提问与第6段相同"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-shenghuo-04-03",
@@ -1065,7 +1065,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-09-02",
@@ -1122,7 +1122,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-03",

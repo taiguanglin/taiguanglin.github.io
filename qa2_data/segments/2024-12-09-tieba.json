@@ -974,7 +974,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "与上一段（同一人同日的同一提问）几乎相同，回答大意相近"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-11-05",
@@ -2212,7 +2212,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问遗失，回答只有提问方式的通知"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",

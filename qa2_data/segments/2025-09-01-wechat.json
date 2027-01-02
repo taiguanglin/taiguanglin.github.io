@@ -301,7 +301,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "与上一段提问相同，回答只说已在贴吧回答过"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-07",

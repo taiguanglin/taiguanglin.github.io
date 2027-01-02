@@ -1,6 +1,6 @@
 # qa2/site：讀者網站與搜尋
 
-由 `qa2_data/` 產生靜態網站。預設輸出到 `tool/qa2/build/site/`（不進版控）；發布時 `--out qa2` 輸出到根目錄 `qa2/`（已上線：`https://taiguanglin.info/qa2/`，繁體入口 `index_trad.html`）。
+由 `qa2_data/` 產生靜態網站。預設輸出到 `tool/qa2/build/site/`（不進版控）；發布由 `tool/qa2/publish.py --push` 統一重建到根目錄 `qa2/`（已上線：`https://taiguanglin.info/qa2/`，繁體入口 `index_trad.html`）；手動時用 `--out qa2`。
 規格見 `docs/wenda2-redesign/DESIGN.md` §6、§7.1、§9、§11。
 
 | 路徑 | 用途 |

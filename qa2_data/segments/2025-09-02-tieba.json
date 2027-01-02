@@ -384,9 +384,7 @@
         "heard_at": "2026-08-03 21:05"
       },
       "images": [],
-      "flags": [
-        "privacy"
-      ],
+      "flags": [],
       "trad_overrides": []
     },
     {
@@ -660,7 +658,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-03",
@@ -1076,7 +1074,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-03",
@@ -1426,7 +1424,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问所说的“这个方法”在别处，单独看不懂在问什么"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-02-03-02",

@@ -175,7 +175,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-04",
@@ -351,7 +351,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-04-02",
@@ -532,7 +532,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有已回答过，且提问与第24段几乎相同"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-08-05",
@@ -1063,7 +1063,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有“已经回答过”，提问与第 8 段相同"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-07-04",

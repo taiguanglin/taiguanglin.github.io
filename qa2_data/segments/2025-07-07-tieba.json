@@ -2674,7 +2674,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说《坛经》正在另外讲解，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-02",

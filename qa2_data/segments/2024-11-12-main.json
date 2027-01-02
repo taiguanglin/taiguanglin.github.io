@@ -2396,7 +2396,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有请对方看书，且原文称“第四个问题”，与提问题号不符"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-09-05",
@@ -3527,9 +3527,7 @@
         "heard_at": "2026-10-27 18:16"
       },
       "images": [],
-      "flags": [
-        "privacy"
-      ],
+      "flags": [],
       "trad_overrides": []
     },
     {

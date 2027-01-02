@@ -3202,7 +3202,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有標記文字，沒有問答內容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",
@@ -4124,7 +4124,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有“这个答过了”，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-10-05",
@@ -4177,7 +4177,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有讲法的事务通知，没有开示内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",

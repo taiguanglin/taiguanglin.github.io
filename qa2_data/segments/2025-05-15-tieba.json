@@ -236,7 +236,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问遗失，无法独立阅读"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-03-05",

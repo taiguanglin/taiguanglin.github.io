@@ -1,6 +1,7 @@
 # qa2/export：匯出 Word、EPUB、PDF
 
 由 `qa2_data/` 產生書稿與下載檔，只輸出到 `tool/qa2/build/export/`（不進版控）。匯出是單向的，修改請回到資料上做。
+最近一次重匯：2027-01-02（全部格式；Word 收錄全部 9,278 段，EPUB／PDF 只收已校對 821 段；`roundtrip.py` 一致）。
 規格見 `docs/wenda2-redesign/DESIGN.md` §12。
 
 | 路徑 | 用途 |

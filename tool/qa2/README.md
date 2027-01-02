@@ -1,9 +1,12 @@
 # qa2：問答錄2 新系統
 
-設計與各階段驗收條件見 `docs/wenda2-redesign/`，**目前進度與接手步驟見 `HANDOFF.md`**。
-資料搬遷、讀者網站、管理員網站、匯出的程式都已完成；讀者網站已發布到根目錄 `qa2/`
+**目前狀態、決策與未辦事項的唯一入口是 [`HANDOFF.md`](HANDOFF.md)。** 本檔只列目錄地圖與常用指令；
+設計原案與驗收條件見 `docs/wenda2-redesign/`（歷史基準，狀態以 `HANDOFF.md` 為準）。
+
+目前新舊系統**暫時共存**（使用者 2027-01-02 決定）：新版讀者網站已發布到根目錄 `qa2/`
 （<https://taiguanglin.info/qa2/>），校對網站已發布到 `qa2_admin/`（<https://taiguanglin.info/qa2_admin/>）；
-現行電子書仍由 `tool/word2ebook/` 產生。
+舊版 `wenda2_ebook/` 仍由 `tool/word2ebook/` 產生並保留入口，暫不執行切換與刪除。
+`qa2_data/` 全部 9,278 段都已收入新書稿，包含 `wenda2_ebook/` 的每一段。
 
 - `site/`：讀者網站與搜尋，見 `site/README.md`。
 - `admin/`：校對網站，見 `admin/README.md`。
@@ -33,12 +36,21 @@
 | `draft/review_page.py` | 產生審閱頁 `draft/build/review.html`（含提問原文，不進版控） |
 | `input/` | 使用者提供的 Word／Excel，不進版控 |
 
+## 文件分工
+
+- `HANDOFF.md`：目前狀態、使用者決策、未辦事項與接手步驟（唯一現況入口）。
+- `README.md`：本目錄地圖與常用指令。
+- `site/README.md`、`admin/README.md`、`export/README.md`：各子系統的操作與規則。
+- `draft/RULES.md`、`draft/WORKER.md`：日後新答疑的改稿準則與分工。
+- `migrate/REPORT.md`：階段 1 匯入報告（歷史紀錄；人工改稿後不重跑匯入）。
+- `../../docs/wenda2-redesign/`：設計與驗收規格（歷史基準；狀態以 `HANDOFF.md` 為準）。
+
 ## 指令
 
 ```bash
 PY=tool/word_audio_map2/.venv/bin/python
-$PY tool/qa2/migrate/import_all.py    # 整批覆寫 qa2_data/
-$PY tool/qa2/migrate/verify.py
+$PY tool/qa2/migrate/import_all.py    # 整批覆寫 qa2_data/（有 .frozen 時禁止）
+$PY tool/qa2/migrate/verify.py        # 階段 1 驗收；人工改稿後部分差異為預期
 $PY tool/qa2/schema/check_data.py
 $PY -m pytest tool/qa2/tests
 
@@ -55,7 +67,7 @@ SV=tool/sense_voice/.venv/bin/python
 for k in 0 1 2 3; do $SV tool/qa2/audio_tail/tail_trim.py decode --shard $k/4 & done; wait
 $SV tool/qa2/audio_tail/tail_trim.py classify
 $SV tool/qa2/audio_tail/tail_trim.py listen     # 有一段「修剪後少了答案結尾」就不可套用
-$PY tool/qa2/audio_tail/apply.py apply          # 還原：revert
+$PY tool/qa2/audio_tail/apply.py apply          # 等使用者同意才可執行；還原：revert
 $PY tool/qa2/audio_tail/apply.py check
 ```
 

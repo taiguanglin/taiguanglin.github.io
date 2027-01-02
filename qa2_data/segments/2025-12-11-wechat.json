@@ -825,7 +825,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-02-03-02",
@@ -1355,7 +1355,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "与上一段提问几乎相同，回答只有“前面已经回答过了”"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-02-01",

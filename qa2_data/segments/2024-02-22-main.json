@@ -533,7 +533,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说前面已讲过，请对方自己去看，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-03-01",
@@ -3268,7 +3268,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问与第27段完全相同，回答大意也相近"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-05-04",
@@ -3606,7 +3606,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问遗失，回答无法对应"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-01-02",

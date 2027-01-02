@@ -1,12 +1,24 @@
-# 問答錄2 新系統：進度與接手步驟
+# 問答錄2 新系統：現況、規則與接手步驟
 
-更新：2027-01-02。給接手的人或模型。先讀本檔，再讀 `README.md`；要改規則時才讀 `docs/wenda2-redesign/DESIGN.md`。
+更新：2027-01-02。給接手的人或模型。先讀本檔，再讀 `README.md`；要查設計背景才讀 `docs/wenda2-redesign/`（設計文件保留原案，現況一律以本檔為準）。
 一律用正體中文回覆使用者，程式註解照周圍檔案的寫法。
 
-## 0. 不可做的事
+## 0. 目前狀態
+
+- **新舊系統暫時共存**（使用者 2027-01-02 決定）。舊系統（`wenda2_ebook/`、`audio_map*/`、`tool/word2ebook/` 等）維持運作，**不執行** `IMPLEMENTATION.md` §10 的切換與刪除；除非使用者之後明確改口。
+- 新版讀者網站已上線：<https://taiguanglin.info/qa2/>（繁體入口 `index_trad.html`）；管理員網站已上線：<https://taiguanglin.info/qa2_admin/>（noindex＋robots Disallow）。
+- 發布入口 `tool/qa2/publish.py`：預設只預覽；`--push` 驗證、重建 `qa2/`、`qa2_admin/`、`sitemap.xml`，跑 `check_all.py` 後逐檔提交並推送。遠端只允許快轉，不可 force。
+- **收錄政策（2027-01-02 使用者決定）**：`wenda2_ebook/` 裡存在的每一段都要收錄。`qa2_data/` 全部 9,278 段 `publish.in_book = true`，191 個 `suggest_exclude` 已全部清除，`in_book = false` 的 4 段已改為 true。個資與電話已由使用者確認沒有問題，32 個 `privacy` 標記已清除。
+- 全庫 9,278 段：已校對 821（含 `question-219ea3dcb722`，見 §1.2）、AI 稿 8,454、無書稿 3；沒有被擋下的 AI 稿，沒有未歸類的段落。
+- PWA：`manifest.webmanifest` 的 `start_url` 為 `/qa2/index_trad.html`；`/qa2/` 引用 manifest、註冊根目錄 `/sw.js`，頁面與 `data/` 走 network-first，離線快取已測。
+- 匯出：`build/export/` 已於 2027-01-02 用目前資料重匯（Word、EPUB、PDF、HTML；日期 2027-01-02），`roundtrip.py` 一致；EPUB 尚未經外部 epubcheck（本機沒有可用的 Java）。
+- 驗證現況（2027-01-02）：`accept.py` 全部通過；`tool/qa2/tests` 137 項通過；`tool/check_all.py --pytest` 全部 12 項通過；`browser_check.mjs` 209 項通過；`publish.py` 預覽與 `--push` 無變更情境通過。
+- 線上確認：`https://taiguanglin.info/qa2/index.html`、`manifest.webmanifest` 與 `/audio/` 音檔皆回應 200。
+
+### 0.1 不可做的事
 
 1. **標「等同意」的步驟，使用者沒有明確同意就不可執行。** 不可自行推定，也不可由另一個模型代替同意。
-2. 使用者 2027-01-01 早上要求在 07:57 前把全部檔案提交並推送一次（是否成功看 `git log origin/main`）。之後的推送仍要先問。提交時逐檔 `git add 路徑`，不可用 `git add -A` 或 `git add :/`，因為另有其他工作同時在改這個 repo。
+2. 推送前先確認使用者是否已授權；提交時逐檔 `git add 路徑`，不可用 `git add -A` 或 `git add :/`，因為同一 repo 可能有其他工作。
 3. `tool/books2ebook/gen_all_and_push.py` 會提交整個工作樹；`qa2_data/`、`tool/qa2/` 有改到一半的內容時不可執行。
 4. 不可刪除 `qa2_data/.frozen`，有這個檔案時也不可重跑 `import_all.py`。不可刪掉 `draft/build/batches/` 或重跑 `batch.py make`。
 5. 不可為了讓檢查通過而放寬檢查、改測試或改 `RULES.md`。
@@ -23,43 +35,32 @@
 | 1 資料搬遷 | 完成 |
 | 2 準則、試稿、目錄、標籤 | 完成，使用者 2027-01-01 同意 |
 | 消業篇 12 條 | 完成，照使用者同意的建議寫入 |
-| 3 結尾修剪 | 350 段有候選值；r2 112 段已機器試聽，r1 238 段待聽（`listen` 可續跑）；套用**等同意** |
-| 4 讀者網站 | 完成，已上線：`https://taiguanglin.info/qa2/`（繁體入口 `index_trad.html`） |
-| 5 管理員網站 | 完成，已上線：`https://taiguanglin.info/qa2_admin/`（noindex＋robots Disallow；仍在模擬的 GitHub 上測） |
+| 3 結尾修剪 | decode／classify／`listen` 完成（350 段；無「修剪後少了答案結尾」）；套用**等同意** |
+| 4 讀者網站 | 完成，已上線：<https://taiguanglin.info/qa2/> |
+| 5 管理員網站 | 完成，已上線：<https://taiguanglin.info/qa2_admin/>（noindex＋robots Disallow；仍在模擬的 GitHub 上測） |
 | 6 全量改稿、歸類 | 完成，308 批全部寫入，不要重做 |
-| 7 匯出 | 完成；EPUB 未經 epubcheck，版面未經人眼確認 |
-| 8 切換、刪除舊系統 | 未開始，**等同意** |
+| 7 匯出 | 完成並於 2027-01-02 重匯；EPUB 未經外部 epubcheck |
+| 8 切換、刪除舊系統 | **暫不執行**：使用者 2027-01-02 決定新舊暫時共存 |
 
-全庫 9,278 段：AI 稿通過 8,454、未通過 1（`question-219ea3dcb722`，見 §5）、無書稿 3、已校對 820；沒有未歸類的段落。
+### 1.1 已定案規則（現行行為）
 
-### 1.1 使用者 2027-01-01 早上的五項要求：都已完成
+- 首頁放師父的序言，預設收合；段落預設照日期由舊到新，可切記住的日期倒序；同一天維持原順序。
+- 每段預設顯示書稿，右上只剩「書稿 ⇄／口語稿 ⇄」，滑鼠移上去不改變文字、外觀或邊框，直接按一下才切換；沒有總開關；觸控裝置一直有框線。`aria-label` 說明按下會換成哪一種。
+- 段落不顯示出處與音檔連結；日期時間在播放鈕右側 `.when`；書籤與分享在標籤列最右側 `.acts`。搜尋結果與開場／收場仍保留出處與音檔。
+- 讀者畫面不顯示「AI 整理、可能有誤」之類文字，AI 稿也只標「書稿」。Word 匯出保留「【未校對 N】」編號。
+- 書籤頁仍「最近加入的在前」；首頁與導覽連到新版，舊版入口保留並列。
+- 自架字型子集缺部分簡體字，簡體標題用系統字型，只有繁體標題用 `Noto Serif TC`。
+- 沒有書稿的 3 段（`question-cbc920325e2c`、`question-9a86ae94cc29`、`question-8cff82ff186d-2`）仍收入書稿，讀者看到口語稿與「書稿整理中」，Word 匯出也收錄。
 
-| 要求 | 做法 |
-|---|---|
-| 首頁放師父的序言，預設收合 | `site/pages.py` 的 `prefaces()`，原生 `<details>`；內容在 `qa2_data/book/front_matter/`，匯入時漏掉的 4 處追蹤修訂文字已補 |
-| 可選日期正序或倒序 | 目錄各節、原 12 章、標籤頁的標題列有「日期正序／日期倒序」（與標題、段數同一行，靠右對齊；寬度不夠才換行），選擇記在瀏覽器（`qa2-order`）；同一天的段落維持原順序。只有一個日期的清單不顯示按鈕。排序在 `site/assets/prepaint.js` 的 `byDate()` |
-| 段落照日期排列 | 讀者網站預設由舊到新；`toc.new_order`（範本或管理員排的順序）只用在匯出的書，見 `export/content.py` 的 `segs()` |
-| 預設書稿，點「書稿」才切到口語稿 | 每段頂端右側一顆「書稿 ⇄」，滑鼠移上去不變文字，按一下才切換；觸控裝置一直有框線 |
-| 不要總開關 | 已移除；`?mode=verbatim` 只套用在分享連結指向的那一段 |
+### 1.2 特殊段落處理
 
-書籤頁仍是「最近加入的在前」，沒有改成照日期。使用者若要改，在 `site/assets/view.js` 的 `bookmarks()`。
+- `question-219ea3dcb722`：原 AI 稿因把誤放在回答欄的追問移回提問欄、並改寫編號，觸發「回答過短／提問長度／少了數字」檢查；逐段比對後內容完整、語氣與否定詞一致，已依使用者授權標為已校對（`reviewed_at` 保留時間），`checks` 的歷史提示保留。
 
-讀者畫面不顯示「AI 整理、可能有誤」之類文字，AI 稿也只標「書稿」（使用者決定，不可加回）。Word 匯出則保留「【未校對 N】」編號，供對照未校對清單。
-
-### 1.2 使用者 2027-01-01 下午的三項調整：都已完成
-
-| 要求 | 做法 |
-|---|---|
-| 段落不再顯示出處與音檔連結 | `site/pages.py` 的 `segment()` 與 `assets/render.js` 拿掉 `.from`、`.file`；舊目錄依日期排列改用 `data-day`（`prepaint.js`），不再從出處連結取日期。搜尋結果與開場／收場仍保留出處與音檔 |
-| 問句結尾的日期改到播放列 | 問句不再加 `（日期）`；改成播放鈕右側的 `.when`，有 `asked_time` 時顯示到分鐘（無 `asked_on` 時用場次日期的日期），資料檔帶上 `time`。`wenda2_ebook` 的顯示規則相同 |
-| 書籤與分享移到標籤列最右側 | `.acts` 放進 `.meta`，用 `margin-left: auto` 靠右，省一行高度 |
-
-書稿／口語稿切換鈕只顯示目前文字「書稿 ⇄」或「口語稿 ⇄」，滑鼠移上去不改變文字、外觀或邊框顏色，直接按一下就切換（使用者 2027-01-01 要求，取代原本移上去變成「切換成口語稿」按鈕的做法）；`aria-label` 仍說明按下會換成哪一種。
-
-### 1.3 抽查結果
+### 1.3 抽查與已知備註
 
 - 抽查 100 段，沒發現漏掉意思或添加內容。
-- 掃描 8,451 段 AI 稿，寫法不一致但不影響意思：中文與阿拉伯數字混用 118、結尾留有收場語或「好吧」97、開頭「这位…」75、提問空白 6（原文就遺失）。後三種多半是原話，不可機械刪除。
+- 掃描 AI 稿，寫法不一致但不影響意思：中文與阿拉伯數字混用、結尾留有收場語或「好吧」、開頭「这位…」、提問空白（原文即遺失）等；多半是原話，不可機械刪除。
+- 仍保留的審閱標記：`unclear` 321、`low_confidence` 737（供管理員佇列參考，不影響收錄）；`privacy` 已依使用者確認全部清除。
 
 ## 2. 指令
 
@@ -85,7 +86,8 @@ python3 tool/check_all.py --pytest
 
 - 範例站（`build/sample`）沒有一起重建會誤報失敗。
 - 管理員的瀏覽器測試（含在 pytest 裡）偶爾因電腦忙而逾時，先單獨重跑再判斷。
-- 改過書稿、序言或順序，要重匯：`$PY tool/qa2/export/export.py word --part 消业 --lang s t`，再跑 `$PY tool/qa2/export/roundtrip.py`，結尾應為「✓ 一致」。
+- 改過書稿、序言或順序，要重匯：`$PY tool/qa2/export/export.py --date YYYY-MM-DD`，再跑 `$PY tool/qa2/export/roundtrip.py`，結尾應為「✓ 一致」。
+- 發布：`python3 tool/qa2/publish.py` 預覽；`python3 tool/qa2/publish.py --push` 重建、檢查、提交並推送。發布範圍是 `qa2/`、`qa2_admin/`、`sitemap.xml`；執行前 `qa2_data/` 與這三者必須乾淨。
 
 給使用者試用：
 
@@ -108,7 +110,7 @@ $SV tool/qa2/audio_tail/tail_trim.py classify
 $SV tool/qa2/audio_tail/tail_trim.py listen
 ```
 
-先前估計辨識約需電腦 5 小時，複聽約 12 小時。兩者都可中斷，重下同一個指令會續跑。
+先前估計全量辨識約需電腦 5 小時，複聽約 12 小時。兩者都可中斷，重下同一個指令會續跑。
 
 判讀 `listen` 的結果（存於 `audio_tail/build/listen.json`）：
 
@@ -119,7 +121,11 @@ $SV tool/qa2/audio_tail/tail_trim.py listen
 | 兩者都對不上，需看文字 | 文字與錄音不同 | 列出 ID 回報 |
 | **修剪後少了答案結尾** | 可能切到答案 | **有一段就不可套用**，列出 ID 回報 |
 
-不要自行調整 `tail_trim.py` 的門檻。規則一改，就要重新抽樣試聽。使用者無法自己試聽，所以只能靠工具判斷。
+不要自行調整 `tail_trim.py` 的門檻。規則一改，就要重新抽樣試聽。使用者無法自己試聽，只能靠工具判斷。
+
+目前進度（2027-01-02）：`candidates.json` 350 段（r1 238、r2 112）已全部完成 `listen`（`listen.json` 350 段）：
+- 通過 303、結尾多出其他文字 38、兩者都對不上需看文字 9；**修剪後少了答案結尾 0**。
+- 需看文字的 9 段：`question-08ec65960231`、`question-26e4d15e37cf`、`question-29d8e9c45c94`、`question-3055bc905f76`、`question-52a5f7e67f67`、`question-aaaf977f1c1e`、`question-accab3a2fd73`、`question-c1bd96a19cde`、`question-ef65e756279e`。
 
 ### 3.2 套用（等同意）
 
@@ -131,58 +137,48 @@ $PY tool/qa2/schema/check_data.py
 
 - `check` 列出的「提前超過 8 秒」要逐一對照 `listen.json`。
 - 出錯就還原：`$PY tool/qa2/audio_tail/apply.py revert`。
+- **套用前必須取得使用者明確同意**；只做 `listen` 不等於同意套用。
 
-## 4. 上線（2027-01-01 已由使用者確認網址並發布）
+## 4. 上線與發布（2027-01-01 上線；2027-01-02 確認新舊共存）
 
 已上線：
 
-1. 讀者網站：`$PY tool/qa2/site/build.py --out qa2` → 根目錄 `qa2/`，網址 `https://taiguanglin.info/qa2/`（繁體入口 `index_trad.html`）。
-2. 管理員網站：`$PY tool/qa2/admin/build.py --out qa2_admin` → 根目錄 `qa2_admin/`，網址 `https://taiguanglin.info/qa2_admin/`（noindex＋robots Disallow，沒有權杖不能寫入，但任何人都能打開）。
+1. 讀者網站：`$PY tool/qa2/site/build.py --out qa2`（或 `publish.py --push`）→ 根目錄 `qa2/`，網址 <https://taiguanglin.info/qa2/>（繁體入口 `index_trad.html`）。
+2. 管理員網站：`$PY tool/qa2/admin/build.py --out qa2_admin`（或 `publish.py --push`）→ 根目錄 `qa2_admin/`，網址 <https://taiguanglin.info/qa2_admin/>（noindex＋robots Disallow，沒有權杖不能寫入，但任何人都能打開）。
 3. `tool/site_chrome/sitemap.py` 已收錄 `qa2/` 的可索引頁面（`view`、`search`、`s` 是 noindex，自動跳過）；`check_site.py` 已把 `qa2_admin` 納入三守門。
 4. `robots.txt` 已有 `/qa2_admin/`、`/tool/qa2/admin/` 的 Disallow。
+5. 本站首頁與導覽已連到新版（`qa2/`）；舊版入口仍保留並列。音檔路徑 `../audio/` 與舊電子書相同，線上 `/audio/` 已確認可取得。
+6. PWA 入口為 `/qa2/index_trad.html`，`/qa2/` 註冊根目錄 `/sw.js`；`sw.js` 快取 `/wenda2_ebook/`、`/ebook/`、`/qa2/` 頁面與 `/qa2/data/`。
 
-發布入口 `tool/qa2/publish.py` 已完成（規格 `IMPLEMENTATION.md` §9）：預設只預覽；`--push` 驗證、重建 `qa2/`、`qa2_admin/`、`sitemap.xml`，跑 `check_all.py`，再逐檔提交並推送。遠端只允許快轉，推送不使用 force。本站首頁與導覽已連到新版（`qa2/`）；舊版入口仍保留並列。
+舊網站（`wenda2_ebook/`、`audio_map*/`）在新舊共存期間照常運作，不可改動。
 
-仍未做：無（音檔路徑 `../audio/` 已於 2027-01-02 確認線上部署提供，回應 200）。
-
-舊網站（`wenda2_ebook/`、`wenda2/`、`audio_map*/`）在階段 8 之前必須照常運作，不可改動。
-
-## 5. 等使用者決定或提供
+## 5. 需要使用者決定或提供
 
 | 項目 | 說明 |
 |---|---|
-| 套用結尾修剪 | §3.2 |
-| 切換與刪除舊系統 | `IMPLEMENTATION.md` §10，切換與刪除分兩次提交 |
-| 真 GitHub 存檔測試 | 需要私人測試 repo，以及只授權該 repo「Contents 讀寫」的權杖。權杖直接填在頁面上，不可貼進對話或檔案 |
-| 建議不收 191 段 | 理由在各批 `draft/build/batches/bNNN.txt` 的 `@@` 行，也列在管理員網站的待辦 |
-| 標了 `privacy` 32 段、`unclear` 320 段 | 在管理員網站逐段看 |
-| 暱稱含或疑含電話號碼 | `b155` #16、`b175` #5、`b240` #18、`b279` #15、`b281` #3；`b111` #10 疑含真名 |
-| 可能也要標個資 | `b186` #24、`b203` #1、`b210` #21、`b249` #2、`b250` #5、#8、#9 |
-| 是否收錄 | `b085` #8、`b188` #14、`b300` #7、`b277` #9（可與 #10 合併） |
-| `question-219ea3dcb722` | 檢查未通過是因為移回了誤放的提問，內容沒有漏；讀者目前看到口語稿 |
-| 版面 | 請使用者用 Word 開 `build/export/word/消业_简体.docx`；PDF 目前是 A5。EPUB、PDF 放哪裡（文件建議 PDF 用 GitHub Release）、是否分冊也要問 |
+| 套用結尾修剪 | §3.2；350 段已聽完且無「修剪後少了答案結尾」，仍需使用者明確同意才可 `apply.py apply` |
+| EPUB 外部驗證與版面驗收 | `build/export/` 已重匯且 `roundtrip.py` 一致；外部 epubcheck 需要 Java，Word／PDF 版面仍需使用者人眼確認 |
+| 真 GitHub 存檔測試 | 需要私人測試 repo，以及只授權該 repo「Contents 讀寫」的權杖；權杖直接填在管理員頁面，不可貼進對話或檔案 |
+| 實體裝置與瀏覽器實測 | 實體手機、Safari、Firefox、螢幕報讀器、微信內建瀏覽器尚未測試 |
 
 （`bNNN` #N 是 `draft/build/batches/` 的批次與序號，只在本機。）
 
 ## 6. 其他待辦
 
-- **音頻更正已查證：** 提交 `60b3164` 在 `audio_map*/` 改動時間的 13 段，`qa2_data/` 都已是更正後的數值，不必再處理。
-- **看截圖：** 已於 2027-01-02 重拍並看過主要截圖（`mobile-dark-2-index-open.png`、`mobile-light-5-section-toc.png`、`desktop-light-4-section.png`），版面正常。重拍：`SHOTS=tool/qa2/build/shots node tool/qa2/site/browser_check.mjs tool/qa2/build/site`。
-- **匯出：** 已於 2027-01-02 重匯全部格式至 `build/export/`（Word、EPUB、PDF、HTML；日期 2027-01-02），`roundtrip.py` 一致。對外提供下載前仍需用 epubcheck 驗一次（這台電腦沒有可用的 Java）。
-- **未測：** 實體手機、Safari、Firefox、螢幕報讀器、微信內建瀏覽器。
+- **校對：** 尚有 AI 稿 8,454 段、無書稿 3 段待人工校對（已收入書稿與讀者網站）。`unclear` 321、`low_confidence` 737 仍可在管理員佇列查看；`privacy` 已清零。
+- **截圖：** 已於 2027-01-02 重拍並看過主要截圖（`mobile-dark-2-index-open.png`、`mobile-light-5-section-toc.png`、`desktop-light-4-section.png`），版面正常。重拍：`SHOTS=tool/qa2/build/shots node tool/qa2/site/browser_check.mjs tool/qa2/build/site`。
+- **匯出：** 已於 2027-01-02 重匯全部格式至 `build/export/`（日期 2027-01-02）；對外提供下載前仍需用 epubcheck 驗一次。
 - **已知小問題：** 手機播放跨檔錄音時檔名被擠得很窄；原 12 章有兩個節點既有段落又可展開，部分報讀器可能讀不出連結。
-- **待處理的段落：**
+- **內容品質備註（不影響收錄）：**
   - `question-fdd9990c5009`：來源註明以下音頻缺失。
-  - `question-5dafa1f264b1`、`question-219ea3dcb722`：回答欄混入提問。
+  - `question-5dafa1f264b1`：回答欄混入提問。
   - `question-37b35cba5903-1`：錄音比文字多很多。
-  - `question-af36b4dc0190`：只有標記文字，建議不收。
   - `question-29d8e9c45c94`：結尾仍含下一題的引言。
   - `2024-08-12-main` 第 8、9 段：時間重疊約 0.2 秒。
-- **校對時要聽錄音的書稿：** `b082` #4、`b272` #3、`b298` #12。
 
 ## 7. 日後有新的答疑要改稿
 
-檔案格式見 `draft/batch.py` 開頭，分工見 `draft/WORKER.md`，準則見 `draft/RULES.md`。
+檔案格式見 `draft/batch.py` 開頭，分工見 `draft/WORKER.md`。
 
 1. **改稿：** 讀 `RULES.md` 全文與 `bNNN.src.md`，寫 `bNNN.txt`。每段都要寫，不可用「同上」或省略號代替。
 2. **歸類：** 寫 `bNNN.labels.txt`，只能用既有節點與標籤；沒把握時最後一欄寫「低」。

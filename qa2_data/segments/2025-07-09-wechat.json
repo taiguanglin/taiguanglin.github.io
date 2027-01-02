@@ -1346,7 +1346,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有请对方先去听已发布的《圆觉经》音频，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-03",

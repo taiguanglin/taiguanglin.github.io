@@ -59,7 +59,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有群组事务通知，没有回答"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",
@@ -2896,7 +2896,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问不完整，回答对应不上，无法独立阅读"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-05-01",

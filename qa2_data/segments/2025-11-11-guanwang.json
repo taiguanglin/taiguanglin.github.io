@@ -1084,7 +1084,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问只剩开头，所附的佛像图片遗失，无法独立阅读"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-05",
@@ -1607,7 +1607,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-03-02",
@@ -2152,7 +2152,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-04",
@@ -2210,7 +2210,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问所说的“这样的感受”在本段没有说明，无法独立阅读"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-03-05",
@@ -2270,7 +2270,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-03",

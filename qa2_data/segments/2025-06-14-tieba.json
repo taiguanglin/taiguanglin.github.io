@@ -535,7 +535,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答的是“安疗和磕头怎么选”，与收录的提问不对应"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-12-05",
@@ -1796,7 +1796,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答与提问对不上，提问未得到回答"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-shenghuo-04-01",

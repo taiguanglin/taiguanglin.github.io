@@ -472,7 +472,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-03",
@@ -1056,7 +1056,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有请对方去看已讲完的《圆觉经》，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-03",
@@ -1231,7 +1231,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",

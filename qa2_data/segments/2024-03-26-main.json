@@ -376,9 +376,7 @@
         "heard_at": "2026-12-02 16:08"
       },
       "images": [],
-      "flags": [
-        "privacy"
-      ],
+      "flags": [],
       "trad_overrides": []
     },
     {
@@ -411,7 +409,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说前面已经讲过，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-02-02",

@@ -763,7 +763,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有“在贴吧已经回答过了”，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-02-02",
@@ -1119,7 +1119,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说已在贴吧回答过，没有其他内容；同一提问的回答见后面两段"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-shenghuo-01",
@@ -1294,7 +1294,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说已在贴吧回答过，没有其他内容；提问与第7段几乎相同"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-01-08",

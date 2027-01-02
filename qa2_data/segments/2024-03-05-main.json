@@ -1768,7 +1768,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说书里已经回答过，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-01-09",
@@ -3473,7 +3473,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只请对方去看《初禅》那篇，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-08-02",

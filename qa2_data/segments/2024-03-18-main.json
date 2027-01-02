@@ -2328,7 +2328,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只指出已在书中与长篇义理讲过"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-02-02",

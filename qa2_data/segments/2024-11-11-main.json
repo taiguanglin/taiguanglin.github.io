@@ -61,7 +61,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "没有提问，内容是印书致谢与道场事务通知"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",

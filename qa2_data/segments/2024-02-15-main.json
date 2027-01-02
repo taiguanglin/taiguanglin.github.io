@@ -2070,7 +2070,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有“以后再讲”，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-09-01",
@@ -2772,7 +2772,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说书上都有、请自己去看，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-08-08",

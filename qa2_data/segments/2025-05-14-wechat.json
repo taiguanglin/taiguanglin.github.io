@@ -705,7 +705,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "没有提问，回答也没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-07-10",

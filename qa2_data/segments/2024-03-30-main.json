@@ -61,7 +61,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问遗失，来源只有回答"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-03-08",

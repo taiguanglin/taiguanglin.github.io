@@ -296,7 +296,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "与第30段几乎相同，同一人重复提问，回答只有一句且第30段已包含"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-01-04",
@@ -413,7 +413,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问承接别处的上一题，单独看不出在比较哪两件事"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-02-03-04",
@@ -1015,7 +1015,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-04-02",

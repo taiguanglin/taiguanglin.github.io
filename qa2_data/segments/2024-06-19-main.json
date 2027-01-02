@@ -101,8 +101,8 @@
         }
       },
       "publish": {
-        "in_book": false,
-        "suggest_exclude": "範本已將內容併入 question-92f6b1d17d49"
+        "in_book": true,
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-03-02",
@@ -160,8 +160,8 @@
         }
       },
       "publish": {
-        "in_book": false,
-        "suggest_exclude": "範本已將內容併入 question-92f6b1d17d49"
+        "in_book": true,
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-03-02",

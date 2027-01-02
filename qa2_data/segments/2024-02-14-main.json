@@ -171,8 +171,8 @@
         }
       },
       "publish": {
-        "in_book": false,
-        "suggest_exclude": "範本已將內容併入 question-6c9924492f66"
+        "in_book": true,
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiaoye-04-02",

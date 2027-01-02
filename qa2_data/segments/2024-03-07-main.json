@@ -1772,9 +1772,7 @@
         "heard_at": "2026-12-06 14:04"
       },
       "images": [],
-      "flags": [
-        "privacy"
-      ],
+      "flags": [],
       "trad_overrides": []
     },
     {
@@ -2461,7 +2459,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有十年前的书都说了，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-08-01",
@@ -2756,7 +2754,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有请对方去看十年前的书，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-08-03",

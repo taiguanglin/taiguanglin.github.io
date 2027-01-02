@@ -1059,7 +1059,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有请对方去看《坐禅1》，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-02-01",

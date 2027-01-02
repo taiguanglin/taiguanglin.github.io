@@ -127,7 +127,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有请对方去看书，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-02-03",
@@ -188,7 +188,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有请对方去看书和请书的方式，没有回答问题"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-08-08",
@@ -1469,7 +1469,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-01-09",
@@ -1716,7 +1716,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-12-05",

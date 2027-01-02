@@ -794,7 +794,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "与本批第 7 段（同一人前一天的提问）几乎相同"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-03",

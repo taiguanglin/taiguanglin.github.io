@@ -1809,9 +1809,7 @@
         "heard_at": "2026-08-03 11:19"
       },
       "images": [],
-      "flags": [
-        "privacy"
-      ],
+      "flags": [],
       "trad_overrides": []
     },
     {
@@ -1844,7 +1842,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有录音音量的事务反映，没有佛法内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",

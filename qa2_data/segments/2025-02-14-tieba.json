@@ -1347,7 +1347,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说昨天已答过同样的问题，没有其他内容"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-05-03",

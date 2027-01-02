@@ -1,7 +1,7 @@
 # qa2/admin：校對網站
 
 讀寫 `qa2_data/` 的純前端頁面。需求見 `docs/wenda2-redesign/DESIGN.md` §8、§10，驗收見 `IMPLEMENTATION.md` §6.2。
-已上線到 `https://taiguanglin.info/qa2_admin/`；更新時用 `build.py --out qa2_admin` 複製到根目錄公開目錄。
+已上線到 `https://taiguanglin.info/qa2_admin/`；正常發布走 `tool/qa2/publish.py --push`，會一併重建讀者網站、管理員網站與 sitemap。手動更新時用 `build.py --out qa2_admin` 複製到根目錄公開目錄。
 
 | 路徑 | 用途 |
 |---|---|
@@ -35,7 +35,8 @@ PY=tool/word_audio_map2/.venv/bin/python
 node tool/qa2/admin/dev/serve.mjs              # 試用，權杖輸入 test-token；--port 可換埠
 $PY tool/qa2/admin/build.py                    # schema、canonical.mjs 或簡繁規則改過後要跑
 $PY tool/qa2/admin/build.py --check
-$PY tool/qa2/admin/build.py --out qa2_admin    # 上線
+$PY tool/qa2/admin/build.py --out qa2_admin    # 手動上線
+python3 tool/qa2/publish.py --push            # 建議：統一發布讀者＋管理員＋sitemap
 node --test tool/qa2/admin/dev/logic.test.mjs
 node --test tool/qa2/admin/dev/browser.test.mjs  # 需要 Chrome；位置不同時設 CHROME
 $PY -m pytest tool/qa2/tests/test_admin.py     # 以上兩組測試都包含在內

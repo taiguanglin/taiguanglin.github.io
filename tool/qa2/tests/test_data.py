@@ -53,6 +53,20 @@ def test_javascript_rewrites_real_files_unchanged():
 def test_published_data_is_valid():
     assert check_data.check() == []
 
+def test_every_legacy_qa2_card_is_included_in_book():
+    """wenda2_ebook/ 舊卡片能轉址到的段落都必須收入書稿（使用者 2027-01-02 決定）。"""
+    redirects = json.loads((check_data.DATA / "legacy_redirects.json").read_text(encoding="utf-8"))
+    segs = {}
+    for path in sorted((check_data.DATA / "segments").glob("*.json")):
+        for seg in json.loads(path.read_text(encoding="utf-8"))["segments"]:
+            segs[seg["id"]] = seg
+    targets = {v for kind in ("anchors", "merged") for v in redirects[kind].values() if v in segs}
+    assert len(targets) == 9271
+    missing = sorted(t for t in targets if not segs[t]["publish"]["in_book"])
+    assert missing == []
+
+
+
 
 @pytest.fixture
 def small(tmp_path):

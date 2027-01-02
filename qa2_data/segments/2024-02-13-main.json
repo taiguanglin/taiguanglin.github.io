@@ -2064,7 +2064,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问依附一张图片，图片内容不在文字中，无法独立阅读"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-02",
@@ -2246,7 +2246,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问遗失，来源只有回答"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-10-06",

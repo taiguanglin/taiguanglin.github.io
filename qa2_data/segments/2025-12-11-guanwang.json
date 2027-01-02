@@ -61,7 +61,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-xiuxin-09-03",
@@ -186,7 +186,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-08-05",
@@ -214,7 +214,6 @@
       "images": [],
       "flags": [
         "low_confidence",
-        "privacy",
         "unclear"
       ],
       "trad_overrides": []
@@ -251,7 +250,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-05",
@@ -276,8 +275,7 @@
       },
       "images": [],
       "flags": [
-        "low_confidence",
-        "privacy"
+        "low_confidence"
       ],
       "trad_overrides": []
     },
@@ -313,7 +311,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-08-05",
@@ -1541,7 +1539,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "提问缺少前文，无法独立阅读"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-04-03",
@@ -1851,7 +1849,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "來源殘缺或未回應（分類時標記）"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-04",

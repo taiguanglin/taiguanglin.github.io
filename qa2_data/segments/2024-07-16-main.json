@@ -1822,7 +1822,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "主要是询问联络方式，没有说出具体问题"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-01-08",

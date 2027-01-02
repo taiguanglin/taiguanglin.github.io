@@ -1324,7 +1324,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只说已经回答过，且与下一段提问相同"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-02-04",
@@ -2507,7 +2507,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "回答只有“回答过了”，提问与上一段相同"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-yili-06-03",

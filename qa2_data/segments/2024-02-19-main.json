@@ -59,7 +59,7 @@
       },
       "publish": {
         "in_book": true,
-        "suggest_exclude": "只有答疑帖的发帖规则，没有回答"
+        "suggest_exclude": null
       },
       "toc": {
         "new": "t-qita-05-01",
