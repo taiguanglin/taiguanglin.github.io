@@ -1,6 +1,6 @@
 # 問答錄2 新系統：進度與接手步驟
 
-更新：2027-01-01 08:45。給接手的人或模型。先讀本檔，再讀 `README.md`；要改規則時才讀 `docs/wenda2-redesign/DESIGN.md`。
+更新：2027-01-02。給接手的人或模型。先讀本檔，再讀 `README.md`；要改規則時才讀 `docs/wenda2-redesign/DESIGN.md`。
 一律用正體中文回覆使用者，程式註解照周圍檔案的寫法。
 
 ## 0. 不可做的事
@@ -23,14 +23,14 @@
 | 1 資料搬遷 | 完成 |
 | 2 準則、試稿、目錄、標籤 | 完成，使用者 2027-01-01 同意 |
 | 消業篇 12 條 | 完成，照使用者同意的建議寫入 |
-| 3 結尾修剪 | 350 段有候選值並機器試聽過；其餘約 8,844 段還沒辨識；套用**等同意** |
+| 3 結尾修剪 | 350 段有候選值；r2 112 段已機器試聽，r1 238 段待聽（`listen` 可續跑）；套用**等同意** |
 | 4 讀者網站 | 完成，已上線：`https://taiguanglin.info/qa2/`（繁體入口 `index_trad.html`） |
 | 5 管理員網站 | 完成，已上線：`https://taiguanglin.info/qa2_admin/`（noindex＋robots Disallow；仍在模擬的 GitHub 上測） |
 | 6 全量改稿、歸類 | 完成，308 批全部寫入，不要重做 |
 | 7 匯出 | 完成；EPUB 未經 epubcheck，版面未經人眼確認 |
 | 8 切換、刪除舊系統 | 未開始，**等同意** |
 
-全庫 9,271 段：AI 稿通過 8,450、未通過 1（`question-219ea3dcb722`，見 §5）、已校對 820；沒有未歸類的段落。
+全庫 9,278 段：AI 稿通過 8,454、未通過 1（`question-219ea3dcb722`，見 §5）、無書稿 3、已校對 820；沒有未歸類的段落。
 
 ### 1.1 使用者 2027-01-01 早上的五項要求：都已完成
 
@@ -141,11 +141,9 @@ $PY tool/qa2/schema/check_data.py
 3. `tool/site_chrome/sitemap.py` 已收錄 `qa2/` 的可索引頁面（`view`、`search`、`s` 是 noindex，自動跳過）；`check_site.py` 已把 `qa2_admin` 納入三守門。
 4. `robots.txt` 已有 `/qa2_admin/`、`/tool/qa2/admin/` 的 Disallow。
 
-仍未做：
+發布入口 `tool/qa2/publish.py` 已完成（規格 `IMPLEMENTATION.md` §9）：預設只預覽；`--push` 驗證、重建 `qa2/`、`qa2_admin/`、`sitemap.xml`，跑 `check_all.py`，再逐檔提交並推送。遠端只允許快轉，推送不使用 force。本站首頁與導覽已連到新版（`qa2/`）；舊版入口仍保留並列。
 
-1. **`tool/qa2/publish.py` 還沒寫**，規格在 `docs/wenda2-redesign/IMPLEMENTATION.md` §9。管理員網站的發布頁已經叫使用者執行它。要點：預設只預覽，`--push` 才推送；只提交 `qa2/`、`qa2_admin/`、`sitemap.xml`；遠端有新提交時只允許快轉；不可強制推送。
-2. 現有網站的首頁與導覽還沒有連到新網站。要不要放連結、放哪裡，問使用者。
-3. 音檔路徑 `../audio/` 與舊電子書相同；`audio/` 不進版控，線上能否播放取決於部署端是否提供 `/audio/`。
+仍未做：無（音檔路徑 `../audio/` 已於 2027-01-02 確認線上部署提供，回應 200）。
 
 舊網站（`wenda2_ebook/`、`wenda2/`、`audio_map*/`）在階段 8 之前必須照常運作，不可改動。
 
@@ -169,8 +167,8 @@ $PY tool/qa2/schema/check_data.py
 ## 6. 其他待辦
 
 - **音頻更正已查證：** 提交 `60b3164` 在 `audio_map*/` 改動時間的 13 段，`qa2_data/` 都已是更正後的數值，不必再處理。
-- **看截圖：** 先前的模型不能讀圖；現有截圖拍於 2027-01-01 07:48，之後又改了切換鈕位置與標題列，要先重拍。能讀圖的模型請看 `build/shots/`，先看 `mobile-dark-2-index-open.png`、`mobile-light-5-section-toc.png`、`desktop-light-4-section.png`。重拍：`SHOTS=tool/qa2/build/shots node tool/qa2/site/browser_check.mjs tool/qa2/build/site`。
-- **匯出：** `build/export/` 的 `pdf/`、`epub/`、`html/` 是 2027-01-01 00:03 的舊版，對外提供前要重匯。EPUB 要跑一次 epubcheck（這台電腦沒有可用的 Java）。
+- **看截圖：** 已於 2027-01-02 重拍並看過主要截圖（`mobile-dark-2-index-open.png`、`mobile-light-5-section-toc.png`、`desktop-light-4-section.png`），版面正常。重拍：`SHOTS=tool/qa2/build/shots node tool/qa2/site/browser_check.mjs tool/qa2/build/site`。
+- **匯出：** 已於 2027-01-02 重匯全部格式至 `build/export/`（Word、EPUB、PDF、HTML；日期 2027-01-02），`roundtrip.py` 一致。對外提供下載前仍需用 epubcheck 驗一次（這台電腦沒有可用的 Java）。
 - **未測：** 實體手機、Safari、Firefox、螢幕報讀器、微信內建瀏覽器。
 - **已知小問題：** 手機播放跨檔錄音時檔名被擠得很窄；原 12 章有兩個節點既有段落又可展開，部分報讀器可能讀不出連結。
 - **待處理的段落：**

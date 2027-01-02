@@ -15,6 +15,7 @@
 | `schema/*.schema.json` | `qa2_data/` 的格式定義 |
 | `schema/canonical.py`、`schema/canonical.mjs` | 固定序列化（兩種語言輸出必須逐位元相同） |
 | `schema/check_data.py` | 資料檢查，發布前必跑 |
+| `publish.py` | 發布入口：驗證、重建讀者／管理員網站與 sitemap、檢查後逐檔提交並推送；預設只預覽 |
 | `migrate/import_all.py` | 舊系統 → `qa2_data/`，並產生 `migrate/REPORT.md` |
 | `migrate/verify.py` | 匯入驗收，直接比對原始來源 |
 | `migrate/sources.py` | 讀取舊系統各種來源 |
@@ -40,6 +41,10 @@ $PY tool/qa2/migrate/import_all.py    # 整批覆寫 qa2_data/
 $PY tool/qa2/migrate/verify.py
 $PY tool/qa2/schema/check_data.py
 $PY -m pytest tool/qa2/tests
+
+# 發布（預設只預覽；--push 才重建、提交並推送）
+python3 tool/qa2/publish.py
+python3 tool/qa2/publish.py --push
 
 # 階段 2 審閱頁
 $PY tool/qa2/draft/proposal.py --md tool/qa2/draft/build/toc_proposal.md
