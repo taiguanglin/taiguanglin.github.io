@@ -14,7 +14,8 @@ const sample = process.argv[3] && resolve(process.argv[3]);
 const CHROME = process.env.CHROME || ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync);
 const SIZES = { 手機: [375, 812, true], 桌面: [1280, 900, false] };
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
-    '.txt': 'text/plain; charset=utf-8', '.webp': 'image/webp', '.opus': 'audio/ogg', '.woff2': 'font/woff2', '.ico': 'image/x-icon' };
+    '.txt': 'text/plain; charset=utf-8', '.webp': 'image/webp', '.opus': 'audio/ogg', '.woff2': 'font/woff2', '.ico': 'image/x-icon',
+    '.webmanifest': 'application/manifest+json' };
 
 let failed = 0, passed = 0;
 function check(ok, name, detail = '') {
@@ -177,6 +178,19 @@ async function pages(size, name) {
     await tab.go('/qa2/' + busy, SEGS);
     await layout(tab, `${name} 最大字級`);
     await tab.close(name);
+}
+
+async function pwa() {
+    const tab = await Tab.open(SIZES.桌面);
+    await tab.go('/qa2/index_trad.html', `document.querySelector('.toc a')`);
+    check(await tab.eval(`document.querySelector('link[rel="manifest"]')?.getAttribute('href') === '/manifest.webmanifest'`), 'qa2 引用 manifest');
+    const registered = await tab.eval(`navigator.serviceWorker.ready.then((r) => !!(r.active && r.scope === location.origin + '/'))`).catch(() => false);
+    check(registered, 'qa2 註冊根目錄 service worker');
+    await tab.run('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
+    await tab.go('/qa2/index.html', `document.querySelector('.toc a')`);
+    check(await tab.eval(`document.querySelectorAll('.toc a').length > 10`), '離線可開啟新版問答錄首頁');
+    await tab.run('Network.emulateNetworkConditions', { offline: false, latency: 0, downloadThroughput: -1, uploadThroughput: -1 });
+    await tab.close('PWA');
 }
 
 async function reading() {
@@ -616,7 +630,7 @@ try {
     if (process.env.SHOTS) await shots(resolve(process.env.SHOTS));
     else {
         for (const [name, size] of Object.entries(SIZES)) { await pages(size, name); await directory(size, name); }
-        for (const step of [reading, searching, playing, plain, samples]) await step();
+        for (const step of [pwa, reading, searching, playing, plain, samples]) await step();
     }
 } catch (error) {
     check(false, '執行中斷', error.stack);

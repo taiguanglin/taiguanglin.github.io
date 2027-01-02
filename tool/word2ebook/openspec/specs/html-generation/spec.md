@@ -222,7 +222,9 @@ Both templates SHALL include `<meta name="theme-color" content="#e75480">` and
 `<link rel="manifest" href="/manifest.webmanifest">` in `<head>` so ebook
 pages are installable and usable offline via the root `/sw.js` service worker
 (registered by `17-theme-pwa.js` only under `/wenda2_ebook/` and `/ebook/`).
-books2ebook's `_HEAD_TMPL` carries the same two tags.
+books2ebook's `_HEAD_TMPL` carries the same two tags. The qa2 reader site also
+links the root manifest and registers the same `/sw.js` under `/qa2/`; its
+manifest `start_url` is the new `/qa2/index_trad.html` entry.
 
 ### Requirement: Play Button Accessibility
 QA play buttons and lecture play buttons SHALL carry

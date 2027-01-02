@@ -7,6 +7,11 @@ import { enhance, mountSide } from './toc.js';
 const root = document.documentElement;
 const params = new URLSearchParams(location.search);
 
+// PWA：與舊版電子書共用根目錄 service worker（只在正式 /qa2/ 註冊，預覽與測試資料不註冊）
+if (/^\/qa2\//.test(location.pathname) && 'serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+}
+
 // ---- 書稿與口語稿：預設書稿，每段各自切換 ----
 
 const own = new Map();        // 切換過的段落：ID → 顯示哪一種文字

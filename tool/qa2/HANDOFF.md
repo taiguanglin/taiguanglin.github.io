@@ -77,7 +77,7 @@ $PY tool/qa2/schema/check_data.py
 $PY tool/qa2/tests/fixtures/site_data.py tool/qa2/build/sample-data
 $PY tool/qa2/site/build.py --data tool/qa2/build/sample-data --out tool/qa2/build/sample
 $PY tool/qa2/site/build.py
-node tool/qa2/site/browser_check.mjs tool/qa2/build/site tool/qa2/build/sample   # 應為 205 項全過
+node tool/qa2/site/browser_check.mjs tool/qa2/build/site tool/qa2/build/sample   # 應為 209 項全過
 $PY tool/qa2/site/accept.py                 # 約 5 分鐘，執行中不要改檔案
 $PY -m pytest tool/qa2/tests -q
 python3 tool/check_all.py --pytest

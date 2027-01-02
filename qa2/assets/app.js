@@ -1,11 +1,16 @@
 // 頁面共用功能：語言、閱讀設定、文字模式、書籤、分享、播放器；再依頁型載入內容。
-import { shard } from './text.js?v=1f5dec1745';
-import { h, ui, lang, suffix, fill, load, records, segment, tagNames } from './render.js?v=1f5dec1745';
-import { mountPlayer } from './player.js?v=1f5dec1745';
-import { enhance, mountSide } from './toc.js?v=1f5dec1745';
+import { shard } from './text.js?v=bf33da8094';
+import { h, ui, lang, suffix, fill, load, records, segment, tagNames } from './render.js?v=bf33da8094';
+import { mountPlayer } from './player.js?v=bf33da8094';
+import { enhance, mountSide } from './toc.js?v=bf33da8094';
 
 const root = document.documentElement;
 const params = new URLSearchParams(location.search);
+
+// PWA：與舊版電子書共用根目錄 service worker（只在正式 /qa2/ 註冊，預覽與測試資料不註冊）
+if (/^\/qa2\//.test(location.pathname) && 'serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js', { scope: '/' }).catch(() => {});
+}
 
 // ---- 書稿與口語稿：預設書稿，每段各自切換 ----
 
@@ -194,7 +199,7 @@ if (kind === 's') {
     ready.then(jump);
     addEventListener('hashchange', jump);
 } else if (kind === 'view') {
-    import('./view.js?v=1f5dec1745').then((m) => m.start());
+    import('./view.js?v=bf33da8094').then((m) => m.start());
 } else if (kind === 'search') {
-    import('./find.js?v=1f5dec1745').then((m) => m.start());
+    import('./find.js?v=bf33da8094').then((m) => m.start());
 }

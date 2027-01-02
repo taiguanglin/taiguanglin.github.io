@@ -63,7 +63,7 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | `lang-switch.js` | 全站繁/簡切換：一般頁 OpenCC 即時轉換；電子書區依偏好跳轉 `XX`↔`XX_trad`。一對多誤轉字集須與 `tool/word2ebook/utils/i18n_utils.py` 同步（Guard: CH-4）。**每頁都要含**（`audio_map*/` 刻意不加）；跨語系轉址保留 `location.hash`、繁簡雙頁段落 id 完全相同，改後跑 `node tool/site_chrome/lang_switch_harness.js`。 |
 | `sitemap.xml` | 由 `tool/site_chrome/sitemap.py` 產生（勿手改；`--check` 可驗）。 |
 | `robots.txt`, `CNAME` | Crawl／domain 設定。 |
-| `sw.js`, `manifest.webmanifest` | PWA：電子書頁面與搜尋索引 network-first（部署後開頁即最新，離線才吃快取）；音檔永不快取。 |
+| `sw.js`, `manifest.webmanifest` | PWA：入口為新版問答錄 `/qa2/index_trad.html`；`wenda2_ebook/`、`ebook/`、`qa2/` 頁面與搜尋／內容資料 network-first（部署後開頁即最新，離線才吃快取）；音檔永不快取。 |
 
 ### Content & media
 

@@ -1,5 +1,5 @@
 // 資料檔與畫面元件。段落結構與 pages.py 的 segment() 相同；所有文字一律以文字節點插入。
-import UI from './ui.js?v=1f5dec1745';
+import UI from './ui.js?v=bf33da8094';
 
 export const lang = document.documentElement.dataset.page === 's' ? QA2.lang : document.documentElement.dataset.lang;
 export const ui = UI[lang];

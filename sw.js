@@ -2,8 +2,8 @@
  *
  * 策略：
  *  - 靜態資產（電子書 CSS/JS/WASM、字型、vendor、圖片）→ cache-first。
- *  - 電子書頁面（/wenda2_ebook/、/ebook/ 下的 .html）與搜尋索引
- *    search_index*.json → network-first：每次導覽都以 cache:'no-cache'
+ *  - 電子書與新版問答錄頁面（/wenda2_ebook/、/ebook/、/qa2/ 下的 .html）
+ *    與搜尋／內容資料（search_index*.json、/qa2/data/）→ network-first：每次導覽都以 cache:'no-cache'
  *    重驗（GitHub Pages 支援 ETag 條件請求，未變更回 304、近乎零成本），
  *    有網路時永遠拿到最新版——校對後重建、push 上站，使用者「打開」
  *    即是新版，不再需要 Cmd+Shift+R；只有離線才回頭吃快取。
@@ -26,9 +26,10 @@
  */
 'use strict';
 
-var VERSION = 'v1-2027-01-01';
+var VERSION = 'v1-2027-01-02';
 var STATIC_CACHE = 'tgl-ebook-static-' + VERSION;
 var PAGES_CACHE = 'tgl-ebook-pages-' + VERSION;
+var QA2_ENTRY = ['/qa2/index.html', '/qa2/index_trad.html'];
 
 function isAsset(url) {
   if (url.origin !== location.origin) return false;
@@ -40,12 +41,14 @@ function isAsset(url) {
 
 function isEbookHtml(url) {
   if (url.origin !== location.origin) return false;
-  return /^\/(wenda2_ebook|ebook)\/.*\.html$/.test(url.pathname) ||
-         /^\/(wenda2_ebook|ebook)\/?$/.test(url.pathname);
+  return /^\/(wenda2_ebook|ebook|qa2)\/.*\.html$/.test(url.pathname) ||
+         /^\/(wenda2_ebook|ebook|qa2)\/?$/.test(url.pathname);
 }
 
-function isSearchIndex(url) {
-  return url.origin === location.origin && /search_index[^/]*\.json$/.test(url.pathname);
+function isDynamicData(url) {
+  if (url.origin !== location.origin) return false;
+  return /search_index[^/]*\.json$/.test(url.pathname) ||
+         /^\/qa2\/data\/.*\.(json|txt)$/.test(url.pathname);
 }
 
 function isAudio(url) {
@@ -96,7 +99,18 @@ function cacheFirst(request) {
   });
 }
 
-self.addEventListener('install', function () { self.skipWaiting(); });
+self.addEventListener('install', function (event) {
+  /* 新版問答錄第一次安裝即可離線開啟兩個入口；個別失敗不阻擋 SW 啟用 */
+  event.waitUntil(
+    caches.open(PAGES_CACHE).then(function (cache) {
+      return Promise.all(QA2_ENTRY.map(function (url) {
+        return fetch(url, { cache: 'no-cache' }).then(function (resp) {
+          return resp.ok ? cache.put(url, resp) : undefined;
+        }).catch(function () {});
+      }));
+    }).then(function () { return self.skipWaiting(); })
+  );
+});
 
 self.addEventListener('activate', function (event) {
   event.waitUntil(
@@ -114,7 +128,7 @@ self.addEventListener('fetch', function (event) {
   var url = new URL(request.url);
   if (isAudio(url)) return;                      /* 音檔：網路直連 */
   if (isAsset(url)) { event.respondWith(cacheFirst(request)); return; }
-  if (isEbookHtml(url) || isSearchIndex(url)) {
+  if (isEbookHtml(url) || isDynamicData(url)) {
     event.respondWith(networkFirst(request, isEbookHtml(url) ? PAGES_CACHE : STATIC_CACHE));
   }
   /* 其他請求不攔截 */

@@ -151,7 +151,7 @@ class Pages:
             f'<!DOCTYPE html>\n<html lang="{LANG[lang]}"{attrs(data_lang=lang, data_page=kind, **{f"data_{k}": x for k, x in data.items()})}>\n<head>\n'
             '<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             + "\n".join(head) +
-            '\n<link rel="icon" href="/images/favicon.ico">\n' + ('<link rel="stylesheet" href="/fonts/fonts.css">\n' if lang == "t" else "") +
+            '\n<link rel="icon" href="/images/favicon.ico">\n<link rel="manifest" href="/manifest.webmanifest">\n' + ('<link rel="stylesheet" href="/fonts/fonts.css">\n' if lang == "t" else "") +
             f'<link rel="stylesheet" href="assets/site.css?v={v}">\n<script src="assets/prepaint.js?v={v}"></script>\n'
             f'<script type="module" src="assets/app.js?v={v}"></script>\n</head>\n<body>\n'
             f'<header class="top"><div class="wrap">{opener}<a class="brand" href="index{SUFFIX[lang]}.html">{ui["site"]}</a>'

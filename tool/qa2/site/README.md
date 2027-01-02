@@ -13,7 +13,7 @@
 | `qtext.py` | 字形統一、拼音、分片、序號壓縮 |
 | `tables.py` → `tables/*.json` | 產生字形對照表與單字拼音表，兩個 JSON 進版控 |
 | `assets/prepaint.js` | 首繪前套用語言、深色、閱讀設定、目錄展開狀態與側欄（同步載入，不可 defer） |
-| `assets/app.js` | 每頁共用：單段切換書稿與口語稿、書籤、分享、閱讀設定、`s.html` 轉址 |
+| `assets/app.js` | 每頁共用：單段切換書稿與口語稿、書籤、分享、閱讀設定、`s.html` 轉址；在 `/qa2/` 註冊根目錄 `/sw.js`（PWA） |
 | `assets/toc.js` | 目錄元件：首頁、原 12 章、日期，以及閱讀時的側欄與抽屜 |
 | `assets/view.js` | 原 12 章、日期、標籤、書籤 |
 | `assets/find.js` | 搜尋頁畫面與篩選 |
@@ -87,3 +87,4 @@ python3 -m http.server 8000             # http://localhost:8000/tool/qa2/build/s
 - `.seg` 的日期放在 `data-day`（場次），`prepaint.js` 的日期排序與 `browser_check.mjs` 都讀它，不要改回從連結取。
 - 使用者資料一律以文字節點插入，不用 `innerHTML`。
 - 自架字型的子集缺約 1,900 個簡體字，所以內文與簡體標題用系統字型，只有繁體標題用 `Noto Serif TC`。
+- 每頁都引用根目錄 `/manifest.webmanifest`（`start_url` 為 `/qa2/index_trad.html`），並由 `app.js` 在 `/qa2/` 註冊根目錄 `/sw.js`；SW 安裝時預先快取簡繁首頁，瀏覽過的 `qa2/` 頁面與 `data/` 檔案以 network-first 快取供離線閱讀。

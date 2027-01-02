@@ -139,6 +139,15 @@ def test_status_table(status, book):
     assert pages.pick(status, "verbatim") == ("verbatim", "badge_verbatim")
 
 
+def test_pwa_install_support(built):
+    files, _, _ = built
+    for path in ("index.html", "index_trad.html", "t-one-a.html", "view.html", "search.html"):
+        assert '<link rel="manifest" href="/manifest.webmanifest">' in files[path], path
+    app = files["assets/app.js"]
+    assert "navigator.serviceWorker.register('/sw.js', { scope: '/' })" in app
+    assert "/^\\/qa2\\//.test(location.pathname)" in app
+
+
 def test_directory_is_native_and_only_on_the_front_page(built):
     files, site, _ = built
     for path in ("index.html", "index_trad.html"):
