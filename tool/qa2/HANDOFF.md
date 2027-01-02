@@ -126,6 +126,7 @@ $SV tool/qa2/audio_tail/tail_trim.py listen
 目前進度（2027-01-02）：`candidates.json` 350 段（r1 238、r2 112）已全部完成 `listen`（`listen.json` 350 段）：
 - 通過 303、結尾多出其他文字 38、兩者都對不上需看文字 9；**修剪後少了答案結尾 0**。
 - 需看文字的 9 段：`question-08ec65960231`、`question-26e4d15e37cf`、`question-29d8e9c45c94`、`question-3055bc905f76`、`question-52a5f7e67f67`、`question-aaaf977f1c1e`、`question-accab3a2fd73`、`question-c1bd96a19cde`、`question-ef65e756279e`。
+- 已製作暫時試聽頁 `/qa2_tail_review/`（noindex）給使用者聽這 9 段；收到決策後移除頁面與 robots 的暫行 Disallow。
 
 ### 3.2 套用（等同意）
 
