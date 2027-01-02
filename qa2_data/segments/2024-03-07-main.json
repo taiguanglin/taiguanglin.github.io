@@ -434,10 +434,15 @@
           {
             "file": "2024年3月07日Tai師父答疑.opus",
             "start": 426.35,
-            "end": 485
+            "end": 483.85
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 485,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-12-06 13:59"
       },
       "images": [],

@@ -130,10 +130,15 @@
           {
             "file": "2025年5月13日Tai師父貼吧答疑.opus",
             "start": 122.3,
-            "end": 170.7
+            "end": 162.475
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 170.7,
+          "tier": "R",
+          "suggested_end": null,
+          "checked_at": "2027-01-02 12:43"
+        },
         "heard_at": "2026-09-15 17:05"
       },
       "images": [],

@@ -2793,7 +2793,12 @@
             "end": 4151.68
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 4151.68,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-11 18:30"
       },
       "images": [],

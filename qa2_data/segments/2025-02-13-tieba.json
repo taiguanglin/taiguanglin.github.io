@@ -605,10 +605,15 @@
           {
             "file": "2025年2月13日Tai師父貼吧答疑.opus",
             "start": 529.95,
-            "end": 607.54
+            "end": 603.63
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 607.54,
+          "tier": "A2",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-05 21:32"
       },
       "images": [],
@@ -726,7 +731,12 @@
             "end": 896.05
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 896.05,
+          "tier": "R",
+          "suggested_end": 893.98,
+          "checked_at": null
+        },
         "heard_at": "2026-10-05 21:32"
       },
       "images": [],

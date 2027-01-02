@@ -2434,10 +2434,15 @@
           {
             "file": "2024年12月9日Tai師父公眾號答疑（下）.opus",
             "start": 590.695,
-            "end": 635.815
+            "end": 635.085
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 635.815,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-16 19:06"
       },
       "images": [],

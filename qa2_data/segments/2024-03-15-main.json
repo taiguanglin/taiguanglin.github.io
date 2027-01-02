@@ -602,10 +602,15 @@
           {
             "file": "2024年3月15日Tai師父答疑.opus",
             "start": 645.46,
-            "end": 722.96
+            "end": 722.43
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 722.96,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-12-04 07:25"
       },
       "images": [],

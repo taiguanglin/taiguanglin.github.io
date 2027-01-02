@@ -447,7 +447,12 @@
             "end": 688.58
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 688.58,
+          "tier": "R",
+          "suggested_end": 686.9,
+          "checked_at": null
+        },
         "heard_at": "2026-10-10 19:02"
       },
       "images": [],

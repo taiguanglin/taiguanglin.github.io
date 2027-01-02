@@ -3728,10 +3728,15 @@
           {
             "file": "2025年11月10日Tai師父官網答疑.opus",
             "start": 8176.4,
-            "end": 8222.89
+            "end": 8222.12
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 8222.89,
+          "tier": "R",
+          "suggested_end": 8221.46,
+          "checked_at": null
+        },
         "heard_at": "2026-08-06 15:21"
       },
       "images": [],

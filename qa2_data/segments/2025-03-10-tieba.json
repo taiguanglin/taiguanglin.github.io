@@ -395,7 +395,12 @@
             "end": 771.868
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 771.868,
+          "tier": "R",
+          "suggested_end": 769.498,
+          "checked_at": null
+        },
         "heard_at": "2026-09-28 15:05"
       },
       "images": [],

@@ -9,10 +9,11 @@
 - 新版讀者網站已上線：<https://taiguanglin.info/qa2/>（繁體入口 `index_trad.html`）；管理員網站已上線：<https://taiguanglin.info/qa2_admin/>（noindex＋robots Disallow）。
 - 發布入口 `tool/qa2/publish.py`：預設只預覽；`--push` 驗證、重建 `qa2/`、`qa2_admin/`、`sitemap.xml`，跑 `check_all.py` 後逐檔提交並推送。遠端只允許快轉，不可 force。
 - **收錄政策（2027-01-02 使用者決定）**：`wenda2_ebook/` 裡存在的每一段都要收錄。`qa2_data/` 全部 9,278 段 `publish.in_book = true`，191 個 `suggest_exclude` 已全部清除，`in_book = false` 的 4 段已改為 true。個資與電話已由使用者確認沒有問題，32 個 `privacy` 標記已清除。
+- **尾端修剪（2027-01-02 已套用）**：350 段全部套用（230 A1、34 A2、34 S、52 R），9 段依使用者試聽自訂結尾；`audio_map/`（128 筆）與 `audio_map2/`（163 筆）同步更新 `end`/`end_label`，`wenda2_ebook/` 與 `qa2/` 已重建。手動再微調舊 map 的流程見 §4.1。
 - 全庫 9,278 段：已校對 821（含 `question-219ea3dcb722`，見 §1.2）、AI 稿 8,454、無書稿 3；沒有被擋下的 AI 稿，沒有未歸類的段落。
 - PWA：`manifest.webmanifest` 的 `start_url` 為 `/qa2/index_trad.html`；`/qa2/` 引用 manifest、註冊根目錄 `/sw.js`，頁面與 `data/` 走 network-first，離線快取已測。
 - 匯出：`build/export/` 已於 2027-01-02 用目前資料重匯（Word、EPUB、PDF、HTML；日期 2027-01-02），`roundtrip.py` 一致；EPUB 尚未經外部 epubcheck（本機沒有可用的 Java）。
-- 驗證現況（2027-01-02）：`accept.py` 全部通過；`tool/qa2/tests` 137 項通過；`tool/check_all.py --pytest` 全部 12 項通過；`browser_check.mjs` 209 項通過；`publish.py` 預覽與 `--push` 無變更情境通過。
+- 驗證現況（2027-01-02）：`accept.py` 全部通過；`tool/qa2/tests` 140 項通過；`tool/check_all.py --pytest` 全部 12 項通過；`browser_check.mjs` 209 項通過；`publish.py` 預覽與 `--push` 無變更情境通過。
 - 線上確認：`https://taiguanglin.info/qa2/index.html`、`manifest.webmanifest` 與 `/audio/` 音檔皆回應 200。
 
 ### 0.1 不可做的事
@@ -35,7 +36,7 @@
 | 1 資料搬遷 | 完成 |
 | 2 準則、試稿、目錄、標籤 | 完成，使用者 2027-01-01 同意 |
 | 消業篇 12 條 | 完成，照使用者同意的建議寫入 |
-| 3 結尾修剪 | decode／classify／`listen` 完成（350 段；無「修剪後少了答案結尾」）；套用**等同意** |
+| 3 結尾修剪 | **已完成（2027-01-02）**：350 段全部套用（9 段使用者自訂結尾），舊 `audio_map/`、`audio_map2/` 同步更新 |
 | 4 讀者網站 | 完成，已上線：<https://taiguanglin.info/qa2/> |
 | 5 管理員網站 | 完成，已上線：<https://taiguanglin.info/qa2_admin/>（noindex＋robots Disallow；仍在模擬的 GitHub 上測） |
 | 6 全量改稿、歸類 | 完成，308 批全部寫入，不要重做 |
@@ -125,20 +126,19 @@ $SV tool/qa2/audio_tail/tail_trim.py listen
 
 目前進度（2027-01-02）：`candidates.json` 350 段（r1 238、r2 112）已全部完成 `listen`（`listen.json` 350 段）：
 - 通過 303、結尾多出其他文字 38、兩者都對不上需看文字 9；**修剪後少了答案結尾 0**。
-- 需看文字的 9 段：`question-08ec65960231`、`question-26e4d15e37cf`、`question-29d8e9c45c94`、`question-3055bc905f76`、`question-52a5f7e67f67`、`question-aaaf977f1c1e`、`question-accab3a2fd73`、`question-c1bd96a19cde`、`question-ef65e756279e`。
-- 已製作暫時試聽頁 `/qa2_tail_review/`（noindex）給使用者聽這 9 段；收到決策後移除頁面與 robots 的暫行 Disallow。
+- 需看文字的 9 段（2027-01-02 使用者已逐段試聽並給自訂結尾）：`question-08ec65960231`、`question-26e4d15e37cf`、`question-29d8e9c45c94`、`question-3055bc905f76`、`question-52a5f7e67f67`、`question-aaaf977f1c1e`、`question-accab3a2fd73`、`question-c1bd96a19cde`、`question-ef65e756279e`。暫時試聽頁與 robots 暫行規則已移除。
+- `question-26e4d15e37cf` 在 qa2 是兩段式；舊 `audio_map2` 對應的尾段是 `question-21d6bb0c8205`，兩邊都已套用自訂結尾 1231.364 秒（舊 `question-26e4d15e37cf` 維持 1106.95–1142.01）。
 
-### 3.2 套用（等同意）
+### 3.2 套用（已完成 2027-01-02）
 
 ```bash
-$PY tool/qa2/audio_tail/apply.py apply
 $PY tool/qa2/audio_tail/apply.py check
 $PY tool/qa2/schema/check_data.py
 ```
 
-- `check` 列出的「提前超過 8 秒」要逐一對照 `listen.json`。
-- 出錯就還原：`$PY tool/qa2/audio_tail/apply.py revert`。
-- **套用前必須取得使用者明確同意**；只做 `listen` 不等於同意套用。
+- 2027-01-02 已套用全部 350 個候選：230 A1、34 A2、34 S、52 R；9 個自訂結尾以使用者提供值覆蓋並設 `tail.checked_at`（`suggested_end=None`）。`check` 仍列出 2 段提前超過 8 秒，都是使用者已確認的自訂值（`question-accab3a2fd73` 8.6 秒、`question-3055bc905f76` 8.2 秒）。
+- 同步更新舊 `audio_map/`（128 筆）與 `audio_map2/`（163 筆）的 `end`/`end_label`；其餘 59 筆原結束時間不變。
+- 還原方式：`$PY tool/qa2/audio_tail/apply.py revert`（只還原尚未 checked 的段；自訂段需手動）。
 
 ## 4. 上線與發布（2027-01-01 上線；2027-01-02 確認新舊共存）
 
@@ -151,13 +151,25 @@ $PY tool/qa2/schema/check_data.py
 5. 本站首頁與導覽已連到新版（`qa2/`）；舊版入口仍保留並列。音檔路徑 `../audio/` 與舊電子書相同，線上 `/audio/` 已確認可取得。
 6. PWA 入口為 `/qa2/index_trad.html`，`/qa2/` 註冊根目錄 `/sw.js`；`sw.js` 快取 `/wenda2_ebook/`、`/ebook/`、`/qa2/` 頁面與 `/qa2/data/`。
 
-舊網站（`wenda2_ebook/`、`audio_map*/`）在新舊共存期間照常運作，不可改動。
+舊網站（`wenda2_ebook/`、`audio_map*/`）在新舊共存期間照常運作；除依使用者指示同步音訊時間外，不執行階段 8 切換與刪除。
+
+### 4.1 手動微調 `audio_map/` 或 `audio_map2/` 後重建兩套網站
+
+```bash
+PY=tool/word_audio_map2/.venv/bin/python
+$PY tool/qa2/audio_tail/sync_from_maps.py            # 預覽要同步的段
+$PY tool/qa2/audio_tail/sync_from_maps.py --apply    # 將 audio_map/、audio_map2/ 的 start/end 同步回 qa2_data/
+$PY tool/word2ebook/gen_all.py                       # 依 audio_map/、audio_map2/ 重建 wenda2_ebook/
+# 先提交 audio_map/、audio_map2/、qa2_data/ 的修改（publish.py 要求這些工作樹乾淨）
+python3 tool/qa2/publish.py --push                   # 重建 qa2/、qa2_admin/、sitemap.xml 並提交推送
+```
+
+`sync_from_maps.py` 只改 `qa2_data/` 的段落音訊時間，不動書稿／校對／目錄／標籤；qa2 切分與舊 map 不同的段落會列印 ID 並跳過（目前 14 段），需另行以管理員或人工同步。不要為此重跑 `import_all.py`（會覆寫整個 `qa2_data/`）。
 
 ## 5. 需要使用者決定或提供
 
 | 項目 | 說明 |
 |---|---|
-| 套用結尾修剪 | §3.2；350 段已聽完且無「修剪後少了答案結尾」，仍需使用者明確同意才可 `apply.py apply` |
 | EPUB 外部驗證與版面驗收 | `build/export/` 已重匯且 `roundtrip.py` 一致；外部 epubcheck 需要 Java，Word／PDF 版面仍需使用者人眼確認 |
 | 真 GitHub 存檔測試 | 需要私人測試 repo，以及只授權該 repo「Contents 讀寫」的權杖；權杖直接填在管理員頁面，不可貼進對話或檔案 |
 | 實體裝置與瀏覽器實測 | 實體手機、Safari、Firefox、螢幕報讀器、微信內建瀏覽器尚未測試 |

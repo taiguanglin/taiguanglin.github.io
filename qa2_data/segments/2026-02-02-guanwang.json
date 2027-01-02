@@ -1463,7 +1463,12 @@
             "end": 1802.48
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1802.48,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-13 18:23"
       },
       "images": [],
@@ -2062,7 +2067,12 @@
             "end": 2369.82
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2369.82,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-13 18:24"
       },
       "images": [],

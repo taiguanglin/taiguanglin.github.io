@@ -200,7 +200,12 @@
             "end": 220.06
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 220.06,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-15 12:40"
       },
       "images": [],
@@ -259,7 +264,12 @@
             "end": 279.3
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 279.3,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-15 12:40"
       },
       "images": [],

@@ -2038,10 +2038,15 @@
           {
             "file": "2026年3月2日Tai師父官網答疑.opus",
             "start": 2785.052,
-            "end": 2825.264
+            "end": 2825.254
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2825.264,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-14 18:02"
       },
       "images": [],
@@ -2400,7 +2405,12 @@
             "end": 3075.38
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 3075.38,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-14 18:03"
       },
       "images": [],

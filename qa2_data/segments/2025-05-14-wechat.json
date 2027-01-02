@@ -1896,7 +1896,12 @@
             "end": 2905
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2905,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-09-14 20:53"
       },
       "images": [],

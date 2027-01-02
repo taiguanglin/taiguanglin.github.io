@@ -142,7 +142,12 @@
             "end": 82.98
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 82.98,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-14 21:15"
       },
       "images": [],

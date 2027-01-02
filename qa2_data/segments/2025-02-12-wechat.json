@@ -2072,7 +2072,12 @@
             "end": 2049.42
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2049.42,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-05 21:45"
       },
       "images": [],

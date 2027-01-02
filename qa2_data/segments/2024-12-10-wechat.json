@@ -883,10 +883,15 @@
           {
             "file": "2024年12月10日Tai師父公眾號答疑.opus",
             "start": 1649.44,
-            "end": 1752.52
+            "end": 1751.29
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1752.52,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-16 17:21"
       },
       "images": [],

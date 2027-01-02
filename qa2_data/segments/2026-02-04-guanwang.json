@@ -448,7 +448,12 @@
             "end": 650.94
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 650.94,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-14 10:23"
       },
       "images": [],
@@ -2042,7 +2047,12 @@
             "end": 3470.24
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 3470.24,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-14 10:25"
       },
       "images": [],

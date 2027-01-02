@@ -1512,7 +1512,12 @@
             "end": 1641.46
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1641.46,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-11-23 16:32"
       },
       "images": [],
@@ -1745,7 +1750,12 @@
             "end": 1792.472
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1792.472,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-11-23 16:33"
       },
       "images": [],

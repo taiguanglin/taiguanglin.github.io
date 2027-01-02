@@ -1062,10 +1062,15 @@
           {
             "file": "2025年2月12日Tai師父貼吧答疑.opus",
             "start": 1395.59,
-            "end": 1446.44
+            "end": 1445.56
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1446.44,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-08 16:33"
       },
       "images": [],

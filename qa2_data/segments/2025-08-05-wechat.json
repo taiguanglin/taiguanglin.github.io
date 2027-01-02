@@ -609,7 +609,12 @@
             "end": 928.896
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 928.896,
+          "tier": "R",
+          "suggested_end": 925.826,
+          "checked_at": null
+        },
         "heard_at": "2026-08-03 11:00"
       },
       "images": [],

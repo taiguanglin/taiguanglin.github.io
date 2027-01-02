@@ -474,7 +474,12 @@
             "end": 107.46
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 107.46,
+          "tier": "R",
+          "suggested_end": 104.44,
+          "checked_at": null
+        },
         "heard_at": "2026-12-07 10:24"
       },
       "images": [],
@@ -1523,7 +1528,12 @@
             "end": 813.21
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 813.21,
+          "tier": "R",
+          "suggested_end": 807.78,
+          "checked_at": null
+        },
         "heard_at": "2026-12-07 10:27"
       },
       "images": [],

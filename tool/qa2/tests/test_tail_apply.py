@@ -16,8 +16,16 @@ SESSION = "2024-02-26-main"
 
 @pytest.fixture
 def folder(tmp_path):
+    """乾淨副本：把正式資料已套用的 tail（含 checked_at）還原成未套用狀態。"""
     shutil.copy(DATA / f"{SESSION}.json", tmp_path)
-    tail.revert(tmp_path)
+    path = tmp_path / f"{SESSION}.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    for seg in data["segments"]:
+        tail_data = seg["audio"]["tail"]
+        if tail_data:
+            seg["audio"]["parts"][-1]["end"] = tail_data["original_end"]
+            seg["audio"]["tail"] = None
+    tail.save(path, data)
     return tmp_path
 
 

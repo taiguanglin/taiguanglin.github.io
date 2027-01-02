@@ -1017,7 +1017,12 @@
             "end": 1634.57
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1634.57,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-09-22 15:42"
       },
       "images": [],

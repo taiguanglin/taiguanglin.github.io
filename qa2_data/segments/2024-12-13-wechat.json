@@ -194,10 +194,15 @@
           {
             "file": "2024年12月13日Tai師父公眾號答疑.opus",
             "start": 100.17,
-            "end": 161.19
+            "end": 160.99
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 161.19,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-14 15:30"
       },
       "images": [],

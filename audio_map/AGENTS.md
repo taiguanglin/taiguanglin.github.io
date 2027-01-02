@@ -154,8 +154,17 @@ previous cue’s end (effective lead may shrink to ~0 when speech is back-to-bac
   (下一个问题 + content score; skips already proofread 2025-06-12 / 06-13-wechat
   by default; scope `2025-06-13-tieba` + `date >= 2025-06-14`).
 - Backfill closing ranges: `tool/pdf_audio_map/backfill_closing.py --apply`.
-- After map edits that should reach the ebook: rebuild via
-  `tool/word2ebook/gen_all.py` (or `--only-pdf` inject), do not patch chapter HTML.
+- After map edits, rebuild the old ebook via `tool/word2ebook/gen_all.py` (or `--only-pdf` inject); do not patch chapter HTML.
+- To also reflect `audio_map/` edits in the new `qa2/` site, sync timings back to `qa2_data/` first (only audio start/end; book/review/toc untouched):
+  ```bash
+  PY=tool/word_audio_map2/.venv/bin/python
+  $PY tool/qa2/audio_tail/sync_from_maps.py            # 預覽
+  $PY tool/qa2/audio_tail/sync_from_maps.py --apply    # 寫入 qa2_data/
+  $PY tool/word2ebook/gen_all.py                       # 重建 wenda2_ebook/
+  # 先提交 audio_map/、audio_map2/、qa2_data/ 的修改，再發布新版
+  python3 tool/qa2/publish.py --push                   # 重建 qa2/、qa2_admin/、sitemap.xml 並推送
+  ```
+  `sync_from_maps.py` skips segments whose split differs between old maps and qa2 (it prints their IDs; currently 14) and never overwrites QA2 text/review data.
 
 ---
 

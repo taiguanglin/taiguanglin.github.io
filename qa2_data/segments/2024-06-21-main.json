@@ -304,7 +304,12 @@
             "end": 208.566
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 208.566,
+          "tier": "R",
+          "suggested_end": 203.786,
+          "checked_at": null
+        },
         "heard_at": "2026-11-18 16:57"
       },
       "images": [],
@@ -2479,7 +2484,12 @@
             "end": 2725.85
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2725.85,
+          "tier": "R",
+          "suggested_end": 2722.205,
+          "checked_at": null
+        },
         "heard_at": "2026-11-18 17:19"
       },
       "images": [],

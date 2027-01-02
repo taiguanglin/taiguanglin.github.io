@@ -2247,7 +2247,12 @@
             "end": 3869.03
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 3869.03,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-11-04 14:50"
       },
       "images": [],

@@ -1247,10 +1247,15 @@
           {
             "file": "2025年2月10日Tai師父微信公眾號答疑.opus",
             "start": 1571.9,
-            "end": 1737.9
+            "end": 1735.85
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1737.9,
+          "tier": "A2",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-10 17:23"
       },
       "images": [],
@@ -1650,10 +1655,15 @@
           {
             "file": "2025年2月10日Tai師父微信公眾號答疑.opus",
             "start": 2426.82,
-            "end": 2485.285
+            "end": 2484.435
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2485.285,
+          "tier": "R",
+          "suggested_end": 2481.335,
+          "checked_at": null
+        },
         "heard_at": "2026-10-10 17:25"
       },
       "images": [],

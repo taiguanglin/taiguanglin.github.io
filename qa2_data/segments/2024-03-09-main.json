@@ -2632,7 +2632,12 @@
             "end": 2145.57
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2145.57,
+          "tier": "R",
+          "suggested_end": 2144.23,
+          "checked_at": null
+        },
         "heard_at": "2026-12-06 11:25"
       },
       "images": [],

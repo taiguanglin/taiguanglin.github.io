@@ -77,10 +77,15 @@
           {
             "file": "2025年8月7日Tai師父貼吧答疑.opus",
             "start": 12.033,
-            "end": 203.87
+            "end": 202.33
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 203.87,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-03 15:16"
       },
       "images": [],

@@ -141,6 +141,22 @@ python3 -m http.server -d ~/tai/taiguanglin.github.io 8000
 - 重新產生 JSON：`tool/word_audio_map2/build_maps.py --all --apply`（會覆蓋月份 JSON；章節子題拆分
   已凍結，重跑**不會**再拆被併的子題）。
 
+## 微調 `audio_map/` 或 `audio_map2/` 後的同步與重建
+
+手動調整任一邊的 `start`／`end` 後，讓舊版 `wenda2_ebook/` 與新版 `qa2/` 都套用：
+
+```bash
+PY=tool/word_audio_map2/.venv/bin/python
+$PY tool/qa2/audio_tail/sync_from_maps.py            # 先看哪些段要同步／哪些段被跳過
+$PY tool/qa2/audio_tail/sync_from_maps.py --apply    # 把 audio_map/、audio_map2/ 的起訖同步回 qa2_data/
+$PY tool/word2ebook/gen_all.py                       # 重建 wenda2_ebook/（讀 audio_map/、audio_map2/）
+# 提交 audio_map/、audio_map2/ 與 qa2_data/ 的修改（publish.py 要求 qa2_data 乾淨）
+python3 tool/qa2/publish.py --push                   # 重建 qa2/、qa2_admin/、sitemap.xml 並推送
+```
+
+- `sync_from_maps.py` 只改 `qa2_data/` 的音訊 start／end，不動書稿、校對、目錄、標籤；qa2 切分與舊 map 不同的段落（例如 qa2 多 parts 或已拆分，目前 14 段）會列印並跳過，需另外處理。
+- 只改 `audio_map2/` 時，舊版重建同樣跑 `tool/word2ebook/gen_all.py`；`tool/qa2/publish.py --push` 會檢查 `qa2_data/`、`qa2/`、`qa2_admin/`、`sitemap.xml` 是否有未提交修改。
+
 ## 校對進度與歷史（耐久教訓索引）
 
 全部 14 個月（2024-02…2025-05）的第一字錨定與毫秒級重校**已完成**；逐月明細、

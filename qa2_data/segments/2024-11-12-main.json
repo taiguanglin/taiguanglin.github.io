@@ -1611,7 +1611,12 @@
             "end": 2511.41
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2511.41,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-27 18:09"
       },
       "images": [],
@@ -2819,10 +2824,15 @@
           {
             "file": "2024年11月12日Tai師父答疑.opus",
             "start": 4046.25,
-            "end": 4138.29
+            "end": 4134.96
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 4138.29,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-27 18:13"
       },
       "images": [],

@@ -427,10 +427,15 @@
           {
             "file": "2025年8月7日Tai師父微信公眾號答疑.opus",
             "start": 460.054,
-            "end": 545.492
+            "end": 545.282
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 545.492,
+          "tier": "R",
+          "suggested_end": 543.142,
+          "checked_at": null
+        },
         "heard_at": "2026-08-03 11:24"
       },
       "images": [],

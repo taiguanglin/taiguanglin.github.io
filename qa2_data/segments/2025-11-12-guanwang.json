@@ -388,10 +388,15 @@
           {
             "file": "2025年11月12日Tai師父官網答疑.opus",
             "start": 293.96,
-            "end": 323.71
+            "end": 323.01
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 323.71,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-07 19:02"
       },
       "images": [],

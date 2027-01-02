@@ -316,10 +316,15 @@
           {
             "file": "2026年1月6日Tai師父微信公眾號答疑.opus",
             "start": 183.114,
-            "end": 242.37
+            "end": 242
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 242.37,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-10 19:58"
       },
       "images": [],
@@ -495,10 +500,15 @@
           {
             "file": "2026年1月6日Tai師父微信公眾號答疑.opus",
             "start": 315.741,
-            "end": 351.78
+            "end": 351.5
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 351.78,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-10 19:59"
       },
       "images": [],

@@ -3316,10 +3316,15 @@
           {
             "file": "2025年12月8日Tai師父官網答疑.opus",
             "start": 4138.74,
-            "end": 4198.05
+            "end": 4197.78
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 4198.05,
+          "tier": "R",
+          "suggested_end": 4193.295,
+          "checked_at": null
+        },
         "heard_at": "2026-08-08 19:00"
       },
       "images": [],

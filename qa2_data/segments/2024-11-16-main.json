@@ -1102,10 +1102,15 @@
           {
             "file": "2024年11月16日Tai師父答疑.opus",
             "start": 2138.01,
-            "end": 2171.91
+            "end": 2171.1
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2171.91,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-18 16:48"
       },
       "images": [],
@@ -2093,10 +2098,15 @@
           {
             "file": "2024年11月16日Tai師父答疑.opus",
             "start": 3669.701,
-            "end": 3797.49
+            "end": 3795.97
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 3797.49,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-19 20:16"
       },
       "images": [],

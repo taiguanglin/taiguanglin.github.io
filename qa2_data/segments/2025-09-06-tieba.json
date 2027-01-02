@@ -905,10 +905,15 @@
           {
             "file": "2025年9月6日Tai師父貼吧答疑.opus",
             "start": 2064.58,
-            "end": 2155.82
+            "end": 2154.91
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2155.82,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-06 10:19"
       },
       "images": [],

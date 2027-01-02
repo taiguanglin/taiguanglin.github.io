@@ -1142,7 +1142,12 @@
             "end": 886.551
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 886.551,
+          "tier": "R",
+          "suggested_end": 883.701,
+          "checked_at": null
+        },
         "heard_at": "2026-09-09 17:41"
       },
       "images": [],

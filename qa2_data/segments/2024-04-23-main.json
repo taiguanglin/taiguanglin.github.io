@@ -1646,10 +1646,15 @@
           {
             "file": "2024年4月23日Tai師父答疑.opus",
             "start": 2084.47,
-            "end": 2093.656
+            "end": 2093.36
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2093.656,
+          "tier": "R",
+          "suggested_end": 2086.2,
+          "checked_at": null
+        },
         "heard_at": "2026-11-25 17:57"
       },
       "images": [],

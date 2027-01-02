@@ -1745,7 +1745,12 @@
             "end": 1820.691
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1820.691,
+          "tier": "R",
+          "suggested_end": 1812.356,
+          "checked_at": null
+        },
         "heard_at": "2026-08-03 11:18"
       },
       "images": [],

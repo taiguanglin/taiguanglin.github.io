@@ -674,7 +674,12 @@
             "end": 447.4
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 447.4,
+          "tier": "S",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-12-06 08:14"
       },
       "images": [],

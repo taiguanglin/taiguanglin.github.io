@@ -784,10 +784,15 @@
           {
             "file": "2025年1月14日Tai師父貼吧答疑.opus",
             "start": 1503.62,
-            "end": 1547.37
+            "end": 1543.7
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1547.37,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-10 20:17"
       },
       "images": [],

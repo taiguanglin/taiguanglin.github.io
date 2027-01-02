@@ -373,10 +373,15 @@
           {
             "file": "2026年1月10日Tai師父微信公眾號答疑.opus",
             "start": 258.94,
-            "end": 357.481
+            "end": 357.201
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 357.481,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-12 18:11"
       },
       "images": [],

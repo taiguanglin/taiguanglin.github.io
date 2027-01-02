@@ -143,10 +143,15 @@
           {
             "file": "2026年3月3日Tai師父官網答疑.opus",
             "start": 74.99,
-            "end": 135.27
+            "end": 134.39
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 135.27,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-14 18:20"
       },
       "images": [],

@@ -1906,10 +1906,15 @@
           {
             "file": "2024年8月13日Tai師父答疑.opus",
             "start": 2036.39,
-            "end": 2070.17
+            "end": 2068.46
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2070.17,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-11-09 21:29"
       },
       "images": [],

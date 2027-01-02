@@ -374,7 +374,12 @@
             "end": 354.171
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 354.171,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-07-31 18:30"
       },
       "images": [],

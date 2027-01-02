@@ -111,7 +111,7 @@ python3 tool/stories2html/extract.py && python3 tool/stories2html/build.py \
 | 坐禪/講經電子書 | `tool/books2ebook/` | `gen_all.py` |
 | 段落跟播 | `audio_map3/*.json`＋`tool/books2ebook/` | `sync_para_pids.py --apply` → `gen_all.py` → pytest（規則 13） |
 | 電子書原文 | `問答錄2/` | `gen_all.py` |
-| 播放鈕時間 | `audio_map/*.json`（SoT） | 重建電子書 |
+| 播放鈕時間 | `audio_map/*.json`（PDF 13–21）、`audio_map2/*.json`（Word 01–12） | `tool/qa2/audio_tail/sync_from_maps.py --apply`（同步 qa2_data）→ `tool/word2ebook/gen_all.py`（重建 `wenda2_ebook/`）→ commit → `python3 tool/qa2/publish.py --push`（重建並推送 `qa2/`） |
 | Landing／導覽 | root HTML＋`shared.js`／`style.css` | `sync.py --check` → commit |
 | 故事 | stories2html＋原始檔／`docs.py` | extract → build → build_index |
 | 圖解 | `infographic/`、`infographic.html` 等圖解頁 | AI 免責聲明勿移除（規則 7）→ `sync.py --check` |

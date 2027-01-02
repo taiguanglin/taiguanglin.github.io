@@ -1144,10 +1144,15 @@
           {
             "file": "2025年11月14日Tai師父微信公眾號答疑.opus",
             "start": 1479.82,
-            "end": 1533.69
+            "end": 1531.185
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1533.69,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-07 20:08"
       },
       "images": [],

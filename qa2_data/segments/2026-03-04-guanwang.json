@@ -1277,10 +1277,15 @@
           {
             "file": "2026年3月4日Tai師父官網答疑.opus",
             "start": 1555.89,
-            "end": 1746.59
+            "end": 1746.19
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 1746.59,
+          "tier": "A1",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-08-14 19:55"
       },
       "images": [],

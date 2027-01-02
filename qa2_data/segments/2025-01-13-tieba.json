@@ -1065,10 +1065,15 @@
           {
             "file": "2025年1月13日Tai師父貼吧答疑.opus",
             "start": 2049.13,
-            "end": 2236.48
+            "end": 2234.94
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 2236.48,
+          "tier": "A2",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-10 21:16"
       },
       "images": [],
@@ -1597,10 +1602,15 @@
           {
             "file": "2025年1月13日Tai師父貼吧答疑.opus",
             "start": 3342.72,
-            "end": 3416.36
+            "end": 3413.88
           }
         ],
-        "tail": null,
+        "tail": {
+          "original_end": 3416.36,
+          "tier": "A2",
+          "suggested_end": null,
+          "checked_at": null
+        },
         "heard_at": "2026-10-10 21:17"
       },
       "images": [],
