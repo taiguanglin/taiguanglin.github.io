@@ -10,7 +10,7 @@
 :root { color-scheme: light dark; --bg:#fdfafb; --card:#fff; --ink:#33202a; --soft:#5a414c; --mute:#7d6170; --line:#f0dde5; --rose:#b54d78; --tint:#f8eef2; }
 @media (prefers-color-scheme: dark) { :root { --bg:#1d1418; --card:#281c22; --ink:#f1e4ea; --soft:#d8c2cd; --mute:#b096a3; --line:#40303a; --rose:#efa3c3; --tint:#33232b; } }
 * { box-sizing: border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 "PingFang TC","PingFang SC","Noto Sans TC",sans-serif; padding-bottom:120px; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.75 "PingFang TC","PingFang SC","Noto Sans TC",sans-serif; padding-bottom:220px; }
 main { max-width: 980px; margin: 0 auto; padding: 24px 16px; }
 h1 { font-size: 1.5rem; color: var(--rose); margin: 0 0 8px; }
 .lede { color: var(--soft); margin: 0 0 20px; }
@@ -19,26 +19,46 @@ h1 { font-size: 1.5rem; color: var(--rose); margin: 0 0 8px; }
 .sub { margin:0; color: var(--mute); font-size: .88rem; }
 .meta { padding-left: 1.2em; color: var(--soft); font-size: .92rem; }
 .buttons { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
-button.play { font: inherit; cursor:pointer; padding:8px 14px; border-radius:999px; border:1px solid var(--rose); background:var(--tint); color:var(--ink); min-height:40px; }
-button.play:hover { background:var(--rose); color:#fff; }
+button { font: inherit; cursor:pointer; padding:8px 14px; border-radius:999px; border:1px solid var(--rose); background:var(--tint); color:var(--ink); min-height:40px; }
+button:hover:not(:disabled) { background:var(--rose); color:#fff; }
+button:disabled { opacity:.45; cursor:not-allowed; }
+.decision { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; padding:10px 12px; border-radius:12px; background:var(--tint); margin:8px 0 12px; }
+.decision label { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.decision select, .decision input { font:inherit; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:8px; padding:4px 8px; min-height:36px; max-width:100%; }
+.chosen { font-weight:600; color:var(--rose); }
 .textblock { border-top:1px solid var(--line); padding-top:10px; margin-top:10px; }
 .textblock h3 { margin:0 0 4px; font-size:.95rem; color:var(--rose); }
 .text { white-space: pre-wrap; overflow-wrap:anywhere; }
 details.heard { margin-top:12px; color:var(--mute); }
-.player { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line); padding:8px 12px; box-shadow:0 -4px 20px #0002; z-index:10; }
-.player .inner { max-width:980px; margin:0 auto; display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
-.player audio { flex:1 1 300px; min-width:220px; }
-#now { color:var(--soft); font-size:.9rem; flex:1 1 100%; order:-1; }
+.summary { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; margin-top:24px; }
+.summary h2 { margin:0 0 8px; color:var(--rose); }
+.summary textarea { width:100%; min-height:260px; font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--ink); background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:10px; }
+#copy-status { color:var(--soft); margin-left:8px; }
+.player { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--line); padding:10px 12px; box-shadow:0 -4px 20px #0002; z-index:10; max-height:75vh; overflow:auto; }
+.player .inner { max-width:980px; margin:0 auto; display:flex; flex-direction:column; gap:8px; }
+#now { color:var(--soft); font-size:.9rem; }
+#pos { font-weight:700; color:var(--ink); font-variant-numeric: tabular-nums; }
+.seekrow { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+#seek { flex:1 1 260px; min-width:180px; }
+#audio { width:100%; }
+.nudges { display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+.nudges button { min-height:38px; padding:4px 10px; }
+.nudges .sep { width:1px; height:24px; background:var(--line); margin:0 4px; }
 </style>
 </head>
 <body>
 <main>
 <h1>問答錄2 音頻結尾修剪：9 段待看文字</h1>
-<p class="lede">這 9 段是 <code>listen.json</code> 判定「兩者都對不上、需看文字」的段落。每段列出完整口語稿、書稿與音檔；請點按鈕試聽後回覆要保留原結尾、採用處理後結尾、採用建議結尾或另外指定。</p>
-<article class="card" id="question-08ec65960231">
+<p class="lede">這 9 段是 <code>listen.json</code> 判定「兩者都對不上、需看文字」的段落。每段列出完整口語稿、書稿與音檔。播放器可用進度條與 ±1／±0.5／±0.1 秒微調，找到正確結尾後按「記為目前段落結尾」；下方可即時查看全部決策並一鍵複製。</p>
+<article class="card" id="question-08ec65960231" data-id="question-08ec65960231" data-old-end="962.040" data-end="962.040" data-suggested="">
 <header><h2>question-08ec65960231</h2><p class="sub">2025-03-13-tieba・提問者 众生无尽愿无尽・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 411.16s／原結尾 962.04s／處理後 962.04s</li><li><b>音檔</b>：2025年3月13日Tai師父貼吧答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2025年3月13日Tai師父貼吧答疑.opus&quot;, 411.16, 962.04]]" data-label="question-08ec65960231 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2025年3月13日Tai師父貼吧答疑.opus&quot;, 942.04, 962.04]]" data-label="question-08ec65960231 原結尾最後 20 秒">▶ 原結尾</button></div>
+<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 411.160s／原結尾 962.040 秒（16:02.040）／處理後 962.040 秒（16:02.040）</li><li><b>音檔</b>：2025年3月13日Tai師父貼吧答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-08ec65960231" data-parts="[[&quot;2025年3月13日Tai師父貼吧答疑.opus&quot;, 411.16, 962.04]]" data-label="question-08ec65960231 整段">▶ 播放整段</button><button class="play" data-id="question-08ec65960231" data-parts="[[&quot;2025年3月13日Tai師父貼吧答疑.opus&quot;, 942.04, 962.04]]" data-label="question-08ec65960231 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-08ec65960231"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（962.040 秒（16:02.040））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-08ec65960231">尚未決定</span>
+<label>備註 <input class="note" data-id="question-08ec65960231" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">师父，现在有人王职业的发心，除了坚持修行，还能做什么、学什么，是对这个目标有用的？以这个发心来学习一些人间的知识，对这个目标有好处吗？比如爱看教员，历史，法律，爱看书，不想浪费时间。如果这些知识都没用，就少看了。总之，我的意思是：希望少干没用的事，最好做什么，都能为了这个大目标服务。
 师父，现在只有这个职业的发心，其他条件，比如福德那些都不行。就以这个发心先修，先不用管那些，到时候佛菩萨会安排，我先只管往前走，这么想对吗？</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">众生无尽愿无尽，想学人王，最好看点什么书？最好把历史都看一遍，基本大的框架都要了解。中国的，还有西方的一些历史，大的历史都要了解，每个历史阶段都有什么事，政体的发展过程都要了解，这个是必须的。
@@ -115,10 +135,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">国家也好国民也好他是他都要行那个呃一个硬件还是三个软件啊这个你去看一看吧下一个问题了</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">国家也好国民也好他是他都要行那个呃一个硬件还是三个软件啊这个你去看一看吧下一个问题了</div></section>
 </details>
-</article><article class="card" id="question-26e4d15e37cf">
+</article><article class="card" id="question-26e4d15e37cf" data-id="question-26e4d15e37cf" data-old-end="1142.010" data-end="1141.960" data-suggested="">
 <header><h2>question-26e4d15e37cf</h2><p class="sub">2024-02-26-main・提問者 果慧・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 1106.95s／原結尾 1142.01s／處理後 1141.96s</li><li><b>音檔</b>：2024年2月26日Tai師父答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2024年2月26日Tai師父答疑.opus&quot;, 1106.95, 1142.01], [&quot;2024年2月26日Tai師父答疑.opus&quot;, 1208.4, 1233.19]]" data-label="question-26e4d15e37cf 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2024年2月26日Tai師父答疑.opus&quot;, 1208.4, 1142.01]]" data-label="question-26e4d15e37cf 原結尾最後 20 秒">▶ 原結尾</button><button class="play" data-parts="[[&quot;2024年2月26日Tai師父答疑.opus&quot;, 1208.4, 1141.96]]" data-label="question-26e4d15e37cf 處理後結尾最後 20 秒">▶ 處理後結尾</button></div>
+<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 1106.950s／原結尾 1142.010 秒（19:02.010）／處理後 1141.960 秒（19:01.960）</li><li><b>音檔</b>：2024年2月26日Tai師父答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-26e4d15e37cf" data-parts="[[&quot;2024年2月26日Tai師父答疑.opus&quot;, 1106.95, 1142.01], [&quot;2024年2月26日Tai師父答疑.opus&quot;, 1208.4, 1233.19]]" data-label="question-26e4d15e37cf 整段">▶ 播放整段</button><button class="play" data-id="question-26e4d15e37cf" data-parts="[[&quot;2024年2月26日Tai師父答疑.opus&quot;, 1208.4, 1142.01]]" data-label="question-26e4d15e37cf 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button><button class="play" data-id="question-26e4d15e37cf" data-parts="[[&quot;2024年2月26日Tai師父答疑.opus&quot;, 1208.4, 1141.96]]" data-label="question-26e4d15e37cf 處理後結尾最後 20 秒">▶ 處理後結尾（最後 20 秒）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-26e4d15e37cf"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（1142.010 秒（19:02.010））</option><option value="trim">採用處理後結尾（1141.960 秒（19:01.960））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-26e4d15e37cf">尚未決定</span>
+<label>備註 <input class="note" data-id="question-26e4d15e37cf" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">1、听说给佛菩萨供水果就是给他们了，如果心里想吃他们的水果，只要有那个想法那就是犯了偷盗，吓得我现在都不敢怎么给佛菩萨供水果了。请问这样真的是犯了偷盗吗？</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">果慧，对佛菩萨像前的水果，心里想不算犯了偷盗，你真的偷了才算偷盗。论心无圣人，这个只能论迹，一旦论心就没有圣人。所以佛菩萨也是知道的，你心里想什么他是知道的，但是不会因为心里想了就把你怎么样，人家也不会干预这种事情。你要真的遭了报应，那也是你心里想了，然后又做了什么，才算是有。
 
@@ -130,10 +155,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">人家也不会干预这种事情你要真的遭到暴雨那也是你心里想了然后又做了什么才算是有还有你这个</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">人家也不会干预这种事情你要真的遭到暴雨那也是你心里想了然后又做了什么才算是有还有你这个</div></section>
 </details>
-</article><article class="card" id="question-29d8e9c45c94">
+</article><article class="card" id="question-29d8e9c45c94" data-id="question-29d8e9c45c94" data-old-end="2004.330" data-end="2004.330" data-suggested="">
 <header><h2>question-29d8e9c45c94</h2><p class="sub">2025-03-10-wechat・提問者 九月・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 1947.46s／原結尾 2004.33s／處理後 2004.33s</li><li><b>音檔</b>：2025年3月10日Tai師父微信公眾號答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2025年3月10日Tai師父微信公眾號答疑.opus&quot;, 1947.46, 2004.33]]" data-label="question-29d8e9c45c94 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2025年3月10日Tai師父微信公眾號答疑.opus&quot;, 1984.33, 2004.33]]" data-label="question-29d8e9c45c94 原結尾最後 20 秒">▶ 原結尾</button></div>
+<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 1947.460s／原結尾 2004.330 秒（33:24.330）／處理後 2004.330 秒（33:24.330）</li><li><b>音檔</b>：2025年3月10日Tai師父微信公眾號答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-29d8e9c45c94" data-parts="[[&quot;2025年3月10日Tai師父微信公眾號答疑.opus&quot;, 1947.46, 2004.33]]" data-label="question-29d8e9c45c94 整段">▶ 播放整段</button><button class="play" data-id="question-29d8e9c45c94" data-parts="[[&quot;2025年3月10日Tai師父微信公眾號答疑.opus&quot;, 1984.33, 2004.33]]" data-label="question-29d8e9c45c94 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-29d8e9c45c94"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（2004.330 秒（33:24.330））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-29d8e9c45c94">尚未決定</span>
+<label>備註 <input class="note" data-id="question-29d8e9c45c94" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">师父看这个截图磕大头可以帮助他人治病吗？</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">九月，磕大头能不能帮助他人治病，你得有准确地指向性地发愿，你要替别人承受什么样的痛苦，有这样的发愿是会起到一定效果的。
 
@@ -148,10 +178,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">來代替他的痛苦其他消費分承擔一份惡報這個可以這樣發揚下一個問題</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">來代替他的痛苦其他消費分承擔一份惡報這個可以這樣發揚下一個問題</div></section>
 </details>
-</article><article class="card" id="question-3055bc905f76">
+</article><article class="card" id="question-3055bc905f76" data-id="question-3055bc905f76" data-old-end="170.700" data-end="170.700" data-suggested="159.590">
 <header><h2>question-3055bc905f76</h2><p class="sub">2025-05-13-tieba・提問者 贴吧匿名1966・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：R</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：之後還有其他語音：看看这个前面已经都说了很多遍了啊那下一个问题嗯对了</li><li><b>時間</b>：start 122.30s／原結尾 170.70s／處理後 170.70s／建議 159.59s</li><li><b>音檔</b>：2025年5月13日Tai師父貼吧答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2025年5月13日Tai師父貼吧答疑.opus&quot;, 122.3, 170.7]]" data-label="question-3055bc905f76 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2025年5月13日Tai師父貼吧答疑.opus&quot;, 150.7, 170.7]]" data-label="question-3055bc905f76 原結尾最後 20 秒">▶ 原結尾</button><button class="play" data-parts="[[&quot;2025年5月13日Tai師父貼吧答疑.opus&quot;, 139.59, 159.59]]" data-label="question-3055bc905f76 建議結尾最後 20 秒">▶ 建議結尾（159.59s）</button></div>
+<ul class="meta"><li><b>分級</b>：R</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：之後還有其他語音：看看这个前面已经都说了很多遍了啊那下一个问题嗯对了</li><li><b>時間</b>：start 122.300s／原結尾 170.700 秒（02:50.700）／處理後 170.700 秒（02:50.700）／建議 159.590 秒（02:39.590）</li><li><b>音檔</b>：2025年5月13日Tai師父貼吧答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-3055bc905f76" data-parts="[[&quot;2025年5月13日Tai師父貼吧答疑.opus&quot;, 122.3, 170.7]]" data-label="question-3055bc905f76 整段">▶ 播放整段</button><button class="play" data-id="question-3055bc905f76" data-parts="[[&quot;2025年5月13日Tai師父貼吧答疑.opus&quot;, 150.7, 170.7]]" data-label="question-3055bc905f76 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button><button class="play" data-id="question-3055bc905f76" data-parts="[[&quot;2025年5月13日Tai師父貼吧答疑.opus&quot;, 139.59, 159.59]]" data-label="question-3055bc905f76 建議結尾最後 20 秒">▶ 建議結尾（最後 20 秒，159.59s）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-3055bc905f76"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（170.700 秒（02:50.700））</option><option value="suggested">採用建議結尾（159.590 秒（02:39.590））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-3055bc905f76">尚未決定</span>
+<label>備註 <input class="note" data-id="question-3055bc905f76" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">2、还有一个问题，打坐的时候，一开始都是默念佛号，大概二十分后就不想念了，脑子里也不想事情了，念头感觉跟死了一样，不想动脑子了，只想静静地坐着，这是正确的吗？我是想一直持续念佛号的。</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">还有你说打坐二十分钟的时候不去想，以前也讲过了，如果什么都不去想的话，就容易掉入到无记空当中。这样的话，貌似是进入禅定，但实际上不是，你也灭不了注意力。所以还得找个抓力点，就是用功的地方，念佛念累了，就可以观佛或者思佛。你先试着思佛，思佛不行就选择观佛。思佛就是用情绪来思念，是没有形象的，也没有文字的，你试着练一练。</div></section>
 <section class="textblock"><h3>提問（書稿）</h3><div class="text">打坐的时候，一开始都是默念佛号，大概二十分后就不想念了，脑子里也不想事情了，念头感觉跟死了一样，不想动脑子了，只想静静地坐着，这是正确的吗？我是想一直持续念佛号的。</div></section>
@@ -160,10 +195,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">前面已经不说了很多遍了下一个问题对了</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">前面已经不说了很多遍了下一个问题对了</div></section>
 </details>
-</article><article class="card" id="question-52a5f7e67f67">
+</article><article class="card" id="question-52a5f7e67f67" data-id="question-52a5f7e67f67" data-old-end="3779.920" data-end="3779.920" data-suggested="">
 <header><h2>question-52a5f7e67f67</h2><p class="sub">2024-11-11-main・提問者 李磊・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：A1</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：之後只有靜音或語助詞</li><li><b>時間</b>：start 3683.53s／原結尾 3779.92s／處理後 3779.92s</li><li><b>音檔</b>：2024年11月11日Tai師父答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2024年11月11日Tai師父答疑.opus&quot;, 3683.53, 3779.92]]" data-label="question-52a5f7e67f67 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2024年11月11日Tai師父答疑.opus&quot;, 3759.92, 3779.92]]" data-label="question-52a5f7e67f67 原結尾最後 20 秒">▶ 原結尾</button></div>
+<ul class="meta"><li><b>分級</b>：A1</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：之後只有靜音或語助詞</li><li><b>時間</b>：start 3683.530s／原結尾 3779.920 秒（62:59.920）／處理後 3779.920 秒（62:59.920）</li><li><b>音檔</b>：2024年11月11日Tai師父答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-52a5f7e67f67" data-parts="[[&quot;2024年11月11日Tai師父答疑.opus&quot;, 3683.53, 3779.92]]" data-label="question-52a5f7e67f67 整段">▶ 播放整段</button><button class="play" data-id="question-52a5f7e67f67" data-parts="[[&quot;2024年11月11日Tai師父答疑.opus&quot;, 3759.92, 3779.92]]" data-label="question-52a5f7e67f67 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-52a5f7e67f67"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（3779.920 秒（62:59.920））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-52a5f7e67f67">尚未決定</span>
+<label>備註 <input class="note" data-id="question-52a5f7e67f67" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">2、另外除了“时差”之外，也想请Tai师父您帮忙开示下， 地藏菩萨创造的世界与极乐世界，还有娑婆世界，用相同时间，比如五十年，修行的，修行效果或者说修行成就，之间的差别。 感谢Tai师父！</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">还有你问的这个地藏菩萨时间……，那个地方的时间更长，应该算是更快，更快所以时间感是更长的，因为他在下边嘛，在人间一年的话，地府最起码应该是算十年，而且差别越来越大，地府不是一个层的，地府是有很多层的，基本上都是人间一年，地府十年这样来算。
 
@@ -178,10 +218,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">所以对下边的众生应该有心怀慈悲因为那边的众生比我们想象的痛苦的多</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">所以对下边的众生应该有心怀慈悲因为那边的众生比我们想象的痛苦的多</div></section>
 </details>
-</article><article class="card" id="question-aaaf977f1c1e">
+</article><article class="card" id="question-aaaf977f1c1e" data-id="question-aaaf977f1c1e" data-old-end="1260.181" data-end="1260.181" data-suggested="">
 <header><h2>question-aaaf977f1c1e</h2><p class="sub">2025-07-12-tieba・提問者 如梦如幻・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 1250.69s／原結尾 1260.18s／處理後 1260.18s</li><li><b>音檔</b>：2025年7月12日Tai師父貼吧答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2025年7月12日Tai師父貼吧答疑.opus&quot;, 1250.69, 1260.181]]" data-label="question-aaaf977f1c1e 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2025年7月12日Tai師父貼吧答疑.opus&quot;, 1250.69, 1260.181]]" data-label="question-aaaf977f1c1e 原結尾最後 20 秒">▶ 原結尾</button></div>
+<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 1250.690s／原結尾 1260.181 秒（21:00.181）／處理後 1260.181 秒（21:00.181）</li><li><b>音檔</b>：2025年7月12日Tai師父貼吧答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-aaaf977f1c1e" data-parts="[[&quot;2025年7月12日Tai師父貼吧答疑.opus&quot;, 1250.69, 1260.181]]" data-label="question-aaaf977f1c1e 整段">▶ 播放整段</button><button class="play" data-id="question-aaaf977f1c1e" data-parts="[[&quot;2025年7月12日Tai師父貼吧答疑.opus&quot;, 1250.69, 1260.181]]" data-label="question-aaaf977f1c1e 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-aaaf977f1c1e"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（1260.181 秒（21:00.181））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-aaaf977f1c1e">尚未決定</span>
+<label>備註 <input class="note" data-id="question-aaaf977f1c1e" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">1、念佛、观佛、思佛是不是就是对应著灭除妄想、注意力、情
 绪？</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">如梦如幻，对呀。</div></section>
@@ -191,10 +236,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">下一个问题如梦如幻念佛观佛思佛是不是就是对应着面出妄想追理情绪对呀</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">下一个问题如梦如幻念佛观佛思佛是不是就是对应着面出妄想追理情绪对呀</div></section>
 </details>
-</article><article class="card" id="question-accab3a2fd73">
+</article><article class="card" id="question-accab3a2fd73" data-id="question-accab3a2fd73" data-old-end="974.710" data-end="974.620" data-suggested="964.840">
 <header><h2>question-accab3a2fd73</h2><p class="sub">2025-02-15-tieba・提問者 贴吧用户_QUDy8Na・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：R</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：之後還有其他語音：果挺辛苦的嗯好嗯下下一个题题</li><li><b>時間</b>：start 915.93s／原結尾 974.71s／處理後 974.62s／建議 964.84s</li><li><b>音檔</b>：2025年2月15日Tai師父貼吧答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 915.93, 974.71]]" data-label="question-accab3a2fd73 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 954.71, 974.71]]" data-label="question-accab3a2fd73 原結尾最後 20 秒">▶ 原結尾</button><button class="play" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 954.62, 974.62]]" data-label="question-accab3a2fd73 處理後結尾最後 20 秒">▶ 處理後結尾</button><button class="play" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 944.84, 964.84]]" data-label="question-accab3a2fd73 建議結尾最後 20 秒">▶ 建議結尾（964.84s）</button></div>
+<ul class="meta"><li><b>分級</b>：R</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：之後還有其他語音：果挺辛苦的嗯好嗯下下一个题题</li><li><b>時間</b>：start 915.930s／原結尾 974.710 秒（16:14.710）／處理後 974.620 秒（16:14.620）／建議 964.840 秒（16:04.840）</li><li><b>音檔</b>：2025年2月15日Tai師父貼吧答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-accab3a2fd73" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 915.93, 974.71]]" data-label="question-accab3a2fd73 整段">▶ 播放整段</button><button class="play" data-id="question-accab3a2fd73" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 954.71, 974.71]]" data-label="question-accab3a2fd73 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button><button class="play" data-id="question-accab3a2fd73" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 954.62, 974.62]]" data-label="question-accab3a2fd73 處理後結尾最後 20 秒">▶ 處理後結尾（最後 20 秒）</button><button class="play" data-id="question-accab3a2fd73" data-parts="[[&quot;2025年2月15日Tai師父貼吧答疑.opus&quot;, 944.84, 964.84]]" data-label="question-accab3a2fd73 建議結尾最後 20 秒">▶ 建議結尾（最後 20 秒，964.84s）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-accab3a2fd73"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（974.710 秒（16:14.710））</option><option value="trim">採用處理後結尾（974.620 秒（16:14.620））</option><option value="suggested">採用建議結尾（964.840 秒（16:04.840））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-accab3a2fd73">尚未決定</span>
+<label>備註 <input class="note" data-id="question-accab3a2fd73" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">几天前得到师父答疑，克服腿无知觉的恐惧，双盘时间从十五分钟强忍到三十五分钟，请问师父，因为每天有慢跑，吃素多年，每天念经念咒，我打算以每天多盘五分钟为递进目标，向两小时的目标靠拢，请问这个速度合适吗？补充，我本身身体虚弱，有不少病痛。不知每天多盘五分钟会不会太急切，请师父指点?</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">贴吧用户_QUDy8Na，双盘三十五分钟开始，每天要加五分钟，我觉得有点儿太快了。哪怕你真的一个星期加五分钟，稳定下来之后，下一个星期再加五分钟，这样也行。
 
@@ -206,10 +256,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">下回請休息下一個問題</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">下回請休息下一個問題</div></section>
 </details>
-</article><article class="card" id="question-c1bd96a19cde">
+</article><article class="card" id="question-c1bd96a19cde" data-id="question-c1bd96a19cde" data-old-end="2755.930" data-end="2755.930" data-suggested="">
 <header><h2>question-c1bd96a19cde</h2><p class="sub">2024-08-15-main・提問者 Io・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 2694.27s／原結尾 2755.93s／處理後 2755.93s</li><li><b>音檔</b>：2024年8月15日Tai師父答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2024年8月15日Tai師父答疑.opus&quot;, 2694.27, 2755.93]]" data-label="question-c1bd96a19cde 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2024年8月15日Tai師父答疑.opus&quot;, 2735.93, 2755.93]]" data-label="question-c1bd96a19cde 原結尾最後 20 秒">▶ 原結尾</button></div>
+<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 2694.270s／原結尾 2755.930 秒（45:55.930）／處理後 2755.930 秒（45:55.930）</li><li><b>音檔</b>：2024年8月15日Tai師父答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-c1bd96a19cde" data-parts="[[&quot;2024年8月15日Tai師父答疑.opus&quot;, 2694.27, 2755.93]]" data-label="question-c1bd96a19cde 整段">▶ 播放整段</button><button class="play" data-id="question-c1bd96a19cde" data-parts="[[&quot;2024年8月15日Tai師父答疑.opus&quot;, 2735.93, 2755.93]]" data-label="question-c1bd96a19cde 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-c1bd96a19cde"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（2755.930 秒（45:55.930））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-c1bd96a19cde">尚未決定</span>
+<label>備註 <input class="note" data-id="question-c1bd96a19cde" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">1、师父说默言禅，少说话不说话可以减少文字妄想，可是我们年轻人找工作面试得会说多说说得好，修行和世俗有时候有矛盾冲突，增加了烦恼，该如何平衡这种矛盾呢？</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">Io，修行和世俗的问题，矛盾冲突，咱们不管矛盾不矛盾的问题，而是只看重时间。你把每天的二十四小时，从中几点到几点是修行的时间，先把这个定好，这段时间你就专注的修行，两个小时或者三个小时，一天至少能保持两个小时以上的修行是最好的，然后其他时间你该干嘛干嘛，不要在工作的时候还想着修行的事儿。
 
@@ -223,10 +278,15 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>新結尾辨識</h3><div class="text">就专注的去工作好了然后呢修行的时候呢那就专注的修行这个时间算好了专注修行这两者不要嗯</div></section>
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">就专注的去工作好了然后呢修行的时候呢那就专注的修行这个时间算好了专注修行这两者不要嗯</div></section>
 </details>
-</article><article class="card" id="question-ef65e756279e">
+</article><article class="card" id="question-ef65e756279e" data-id="question-ef65e756279e" data-old-end="188.440" data-end="188.350" data-suggested="">
 <header><h2>question-ef65e756279e</h2><p class="sub">2025-12-11-wechat・提問者 清净・書稿狀態 AI 初稿</p></header>
-<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 87.74s／原結尾 188.44s／處理後 188.35s</li><li><b>音檔</b>：2025年12月11日Tai師父微信公眾號答疑.opus</li></ul>
-<div class="buttons"><button class="play" data-parts="[[&quot;2025年12月11日Tai師父微信公眾號答疑.opus&quot;, 87.74, 188.44]]" data-label="question-ef65e756279e 整段">▶ 播放整段</button><button class="play" data-parts="[[&quot;2025年12月11日Tai師父微信公眾號答疑.opus&quot;, 168.44, 188.44]]" data-label="question-ef65e756279e 原結尾最後 20 秒">▶ 原結尾</button><button class="play" data-parts="[[&quot;2025年12月11日Tai師父微信公眾號答疑.opus&quot;, 168.35, 188.35]]" data-label="question-ef65e756279e 處理後結尾最後 20 秒">▶ 處理後結尾</button></div>
+<ul class="meta"><li><b>分級</b>：S</li><li><b>機器判定</b>：兩者都對不上，需看文字</li><li><b>原因</b>：辨識文字對不上答案結尾</li><li><b>時間</b>：start 87.740s／原結尾 188.440 秒（03:08.440）／處理後 188.350 秒（03:08.350）</li><li><b>音檔</b>：2025年12月11日Tai師父微信公眾號答疑.opus</li></ul>
+<div class="buttons"><button class="play" data-id="question-ef65e756279e" data-parts="[[&quot;2025年12月11日Tai師父微信公眾號答疑.opus&quot;, 87.74, 188.44]]" data-label="question-ef65e756279e 整段">▶ 播放整段</button><button class="play" data-id="question-ef65e756279e" data-parts="[[&quot;2025年12月11日Tai師父微信公眾號答疑.opus&quot;, 168.44, 188.44]]" data-label="question-ef65e756279e 原結尾最後 20 秒">▶ 原結尾（最後 20 秒）</button><button class="play" data-id="question-ef65e756279e" data-parts="[[&quot;2025年12月11日Tai師父微信公眾號答疑.opus&quot;, 168.35, 188.35]]" data-label="question-ef65e756279e 處理後結尾最後 20 秒">▶ 處理後結尾（最後 20 秒）</button></div>
+<div class="decision">
+<label>決策 <select class="choice" data-id="question-ef65e756279e"><option value="undecided">尚未決定</option><option value="keep">保留原結尾（188.440 秒（03:08.440））</option><option value="trim">採用處理後結尾（188.350 秒（03:08.350））</option><option value="custom">自訂結尾（由播放器「記為目前段落結尾」設定）</option><option value="other">其他（請寫在備註）</option></select></label>
+<span class="chosen" id="chosen-question-ef65e756279e">尚未決定</span>
+<label>備註 <input class="note" data-id="question-ef65e756279e" placeholder="可留空"></label>
+</div>
 <section class="textblock"><h3>提問（口語稿）</h3><div class="text">2、如果公婆执意要办百日宴的话，有什么办法能帮孩子避开其中所造杀业呢？</div></section>
 <section class="textblock"><h3>回答（口語稿）</h3><div class="text">第二个问题，公婆执意要办百日宴，你都已经生孩子了，恭喜呀！有什么办法能帮孩子避开其中所造杀业？
 
@@ -244,43 +304,168 @@ details.heard { margin-top:12px; color:var(--mute); }
 <section class="textblock"><h3>原結尾辨識</h3><div class="text">就开始对你参与到你的生活当中开始对你举手画脚所以能不请帮忙是不请帮忙最好</div></section>
 </details>
 </article>
+<section class="summary">
+<h2>決策彙總（9 段）</h2>
+<p>下方即時顯示每段目前選擇與結尾時間；按「複製全部資訊」後可直接貼回 session。</p>
+<button type="button" id="copy-all">複製全部資訊</button><span id="copy-status"></span>
+<textarea id="summary" readonly></textarea>
+</section>
 </main>
-<div class="player"><div class="inner"><div id="now">尚未播放</div><audio id="audio" controls preload="metadata"></audio></div></div>
+<div class="player"><div class="inner">
+<div id="now">尚未播放</div>
+<audio id="audio" controls preload="metadata"></audio>
+<div class="seekrow"><input id="seek" type="range" min="0" max="1" step="0.001" value="0" disabled><span id="pos">目前位置：00 分 00 秒 000 毫秒</span></div>
+<div class="nudges">
+<button type="button" data-delta="-1" disabled>−1 秒</button>
+<button type="button" data-delta="-0.5" disabled>−0.5 秒</button>
+<button type="button" data-delta="-0.1" disabled>−0.1 秒</button>
+<button type="button" data-delta="0.1" disabled>+0.1 秒</button>
+<button type="button" data-delta="0.5" disabled>+0.5 秒</button>
+<button type="button" data-delta="1" disabled>+1 秒</button>
+<span class="sep"></span>
+<button type="button" id="set-end" disabled>記為目前段落結尾</button>
+</div>
+</div></div>
 <script>
 (() => {
+  const IDS = ["question-08ec65960231", "question-26e4d15e37cf", "question-29d8e9c45c94", "question-3055bc905f76", "question-52a5f7e67f67", "question-aaaf977f1c1e", "question-accab3a2fd73", "question-c1bd96a19cde", "question-ef65e756279e"];
   const audio = document.getElementById('audio');
   const now = document.getElementById('now');
-  let queue = [], index = 0, stopAt = 0, loading = false;
+  const pos = document.getElementById('pos');
+  const seek = document.getElementById('seek');
+  const setEnd = document.getElementById('set-end');
+  const nudgeButtons = [...document.querySelectorAll('.nudges button[data-delta]')];
+  let queue = [], index = 0, stopAt = 0, clipStart = 0, clipEnd = 0, loading = false, activeId = null;
+  const state = {};
+  for (const id of IDS) state[id] = { choice: 'undecided', custom: null };
+  const cards = new Map([...document.querySelectorAll('article.card')].map((el) => [el.dataset.id, el]));
+
+  const mmss = (sec) => {
+    const ms = Math.round(sec * 1000), m = Math.floor(ms / 60000), rem = ms % 60000, s = Math.floor(rem / 1000), milli = rem % 1000;
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}.${String(milli).padStart(3, '0')}`;
+  };
+  const longTime = (sec) => {
+    const ms = Math.round(sec * 1000), m = Math.floor(ms / 60000), rem = ms % 60000, s = Math.floor(rem / 1000), milli = rem % 1000;
+    return `${m} 分 ${s} 秒 ${String(milli).padStart(3, '0')} 毫秒（${mmss(sec)}，${Number(sec).toFixed(3)} 秒）`;
+  };
+  const shortTime = (sec) => `${Number(sec).toFixed(3)} 秒（${mmss(sec)}）`;
   const url = (file) => '/audio/' + encodeURIComponent(file);
+  function syncPos() {
+    const t = Number.isFinite(audio.currentTime) ? audio.currentTime : 0;
+    pos.textContent = '目前位置：' + longTime(t);
+    if (audio.readyState >= 1) {
+      const v = Math.min(clipEnd, Math.max(clipStart, t));
+      if (document.activeElement !== seek) seek.value = String(v);
+    }
+    const loaded = audio.readyState >= 1 && !loading && !!activeId;
+    seek.disabled = !loaded;
+    for (const b of nudgeButtons) b.disabled = !loaded;
+    setEnd.disabled = !(loaded && index === queue.length - 1);
+  }
   function playNext() {
     if (index >= queue.length) { now.textContent = '播放結束'; audio.pause(); return; }
     const [file, start, end] = queue[index];
-    stopAt = end; loading = true;
+    clipStart = start; clipEnd = end; stopAt = end; loading = true;
     audio.src = url(file); audio.load();
     audio.onloadedmetadata = () => {
       loading = false;
+      seek.min = String(start); seek.max = String(end); seek.value = String(start);
       try { audio.currentTime = start; } catch (e) {}
       audio.play().catch(() => { now.textContent = '瀏覽器阻擋自動播放，請再按一次播放'; });
+      syncPos();
     };
-    now.textContent = `正在播放：${audio.dataset.label || ''}（${start.toFixed(1)}–${end.toFixed(1)} 秒）`;
+    now.textContent = `正在播放：${audio.dataset.label || ''}（${start.toFixed(3)}–${end.toFixed(3)} 秒）`;
+  }
+  function startQueue(id, parts, label) {
+    activeId = id; queue = parts; index = 0; audio.dataset.label = label || '';
+    if (queue.length) playNext();
   }
   audio.addEventListener('timeupdate', () => {
+    syncPos();
     if (loading || !stopAt || audio.currentTime < stopAt) return;
     if (queue.length > 1 && index < queue.length - 1) { index += 1; playNext(); }
-    else { queue = []; index = 0; audio.pause(); now.textContent = '片段播放結束'; }
+    else { audio.pause(); now.textContent = '片段播放結束（可微調位置後按原生播放鍵續播）'; }
   });
+  audio.addEventListener('seeked', syncPos);
+  audio.addEventListener('play', syncPos);
+  audio.addEventListener('pause', syncPos);
   audio.addEventListener('ended', () => {
     if (queue.length > 1 && index < queue.length - 1) { index += 1; playNext(); }
-    else { queue = []; index = 0; now.textContent = '播放結束'; }
+    else { now.textContent = '播放結束'; syncPos(); }
   });
+  seek.addEventListener('input', () => {
+    if (audio.readyState >= 1) { audio.currentTime = Number(seek.value); syncPos(); }
+  });
+  for (const btn of nudgeButtons) {
+    btn.addEventListener('click', () => {
+      if (audio.readyState < 1) return;
+      const delta = Number(btn.dataset.delta);
+      const next = Math.min(clipEnd, Math.max(clipStart, audio.currentTime + delta));
+      audio.currentTime = next;
+      syncPos();
+    });
+  }
   document.addEventListener('click', (e) => {
     const btn = e.target.closest('button.play');
     if (!btn) return;
-    try { queue = JSON.parse(btn.dataset.parts); } catch (e) { queue = []; }
-    audio.dataset.label = btn.dataset.label || '';
-    index = 0;
-    if (queue.length) playNext();
+    let parts = [];
+    try { parts = JSON.parse(btn.dataset.parts); } catch (err) {}
+    startQueue(btn.dataset.id, parts, btn.dataset.label);
   });
+  setEnd.addEventListener('click', () => {
+    if (!activeId || audio.readyState < 1) return;
+    const t = Math.round(audio.currentTime * 1000) / 1000;
+    state[activeId].choice = 'custom';
+    state[activeId].custom = t;
+    const card = cards.get(activeId);
+    card.querySelector('select.choice').value = 'custom';
+    now.textContent = `已將 ${activeId} 的結尾記為 ${shortTime(t)}`;
+    render();
+  });
+  function chosenText(id) {
+    const card = cards.get(id), s = state[id];
+    const oldEnd = Number(card.dataset.oldEnd), end = Number(card.dataset.end), suggested = card.dataset.suggested ? Number(card.dataset.suggested) : null;
+    if (s.choice === 'keep') return `保留原結尾 ${shortTime(oldEnd)}`;
+    if (s.choice === 'trim') return `採用處理後結尾 ${shortTime(end)}`;
+    if (s.choice === 'suggested' && suggested !== null) return `採用建議結尾 ${shortTime(suggested)}`;
+    if (s.choice === 'custom') return s.custom === null ? '自訂結尾（尚未標記）' : `自訂結尾 ${shortTime(s.custom)}`;
+    if (s.choice === 'other') return '其他（請看備註）';
+    return '尚未決定';
+  }
+  function render() {
+    const lines = ['問答錄2 音頻結尾修剪決策'];
+    for (const id of IDS) {
+      const card = cards.get(id), s = state[id];
+      const oldEnd = Number(card.dataset.oldEnd), end = Number(card.dataset.end), suggested = card.dataset.suggested ? Number(card.dataset.suggested) : null;
+      const note = card.querySelector('input.note').value.trim();
+      lines.push(`${id}：${chosenText(id)}；原結尾 ${shortTime(oldEnd)}；處理後 ${shortTime(end)}` + (suggested === null ? '' : `；建議 ${shortTime(suggested)}`) + `；備註：${note || '（無）'}`);
+    }
+    const el = document.getElementById('summary');
+    el.value = lines.join('\n') + '\n';
+    for (const id of IDS) document.getElementById('chosen-' + id).textContent = chosenText(id);
+  }
+  for (const select of document.querySelectorAll('select.choice')) {
+    select.addEventListener('change', () => {
+      const id = select.dataset.id;
+      state[id].choice = select.value;
+      render();
+    });
+  }
+  for (const input of document.querySelectorAll('input.note')) input.addEventListener('input', render);
+  document.getElementById('copy-all').addEventListener('click', async () => {
+    const el = document.getElementById('summary');
+    const status = document.getElementById('copy-status');
+    try {
+      await navigator.clipboard.writeText(el.value);
+      status.textContent = '已複製全部資訊';
+    } catch (err) {
+      el.focus(); el.select();
+      const ok = document.execCommand && document.execCommand('copy');
+      status.textContent = ok ? '已複製全部資訊' : '請手動全選上方文字複製';
+    }
+  });
+  render();
+  syncPos();
 })();
 </script>
 </body>
